@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2013-09-20"
   opening: "2013-10-10"
   closing: "2014-02-09"
 counts:
-  previews: null
+  previews: 22
   performances: 141
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2013-10-10"
       end: "2014-02-09"
@@ -86,7 +86,67 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Janis Joplin [Alternate]"
+      performer: "Kacee Clanton"
+      person_id: "61679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joplinaire, Chantel, Bessie Smith, Blues Singer"
+      performer: "Taprena Michelle Augustine"
+      person_id: "103074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joplinaire, Chantel, Nina Simone, Odetta"
+      performer: "De'Adre Aziza"
+      person_id: "22522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joplinaire, Blues Woman, Aretha Franklin"
+      performer: "Allison Blackwell"
+      person_id: "3859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "NaTasha Yvette Williams"
+      person_id: "83277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joplinaire, Etta James, Chantel"
+      performer: "Nikki Kimbrough"
+      person_id: "84845"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Janis Joplin; Joplinaires"
+      performer: "Alison Cusano"
+      person_id: "3588"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Joplinaires"
+      performer: "Emmy Raver Lampman"
+      person_id: "30982"
+      covers: null
+      start: null
+      end: null
+    - character: "Joplinaires"
+      performer: "Allison Blackwell"
+      person_id: "3859"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -102,6 +162,22 @@ people:
       role: "conductor"
       name: "Ross Seligman"
       person_id: "96418"
+    - department: "music"
+      role: "Music Director"
+      name: "Ross Seligman"
+      person_id: "96418"
+    - department: "music"
+      role: "Conductor"
+      name: "Ross Seligman"
+      person_id: "96418"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Tyler Evans"
+      person_id: "106343"
+    - department: "music"
+      role: "Original Music Director & Arranger"
+      name: "Len Rhodes"
+      person_id: "65930"
     - department: "direction"
       role: "choreographer"
       name: "Patricia Wilcox"
@@ -114,6 +190,22 @@ people:
       role: "associate director"
       name: "Tyler Rhodes"
       person_id: "106352"
+    - department: "direction"
+      role: "Director"
+      name: "Randy Johnson"
+      person_id: "91374"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Wilcox"
+      person_id: "87128"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tyler Rhodes"
+      person_id: "106352"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Len Gill"
+      person_id: "pbp-lengill"
     - department: "design"
       role: "costume designer"
       name: "Amy Clark"
@@ -150,6 +242,58 @@ people:
       role: "hair designer"
       name: "Leah J Loukas"
       person_id: "65498"
+    - department: "design"
+      role: "Scenic and Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Costume Design"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carl Casella"
+      person_id: "14242"
+    - department: "design"
+      role: "Projection Design"
+      name: "Darrel Maloney"
+      person_id: "21308"
+    - department: "design"
+      role: "Hair and Make-Up Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Dan Ozminkowski"
+      person_id: "20721"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Liebert"
+      person_id: "60312"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "David Bengali"
+      person_id: "pbp-davidbengali"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Assistant Video Designer"
+      name: "C. Andrew Bauer"
+      person_id: "pbp-candrewbauer"
+    - department: "design"
+      role: "Assistant to the Hair/Wig Designer"
+      name: "Jessica Ray Harrison"
+      person_id: "pbp-jessicarayharrison"
   producers:
     - role: "producer (original 2012 production)"
       name: "Artistic Director; Edgar Dobie Arena Stage (molly Smith Executive"
@@ -160,6 +304,93 @@ people:
     - role: "executive producer"
       name: "Red Awning"
       person_id: "91923"
+    - role: "Executive Producer"
+      name: "Red Awning"
+      person_id: "91923"
+    - role: "Producer"
+      name: "Daniel Chilewich"
+      person_id: "pbp-danielchilewich"
+    - role: "Producer"
+      name: "Todd Gershwin"
+      person_id: "pbp-toddgershwin"
+    - role: "Producer"
+      name: "Michael Cohl"
+      person_id: "pbp-michaelcohl"
+    - role: "Producer"
+      name: "Jeffrey Jampol"
+      person_id: "pbp-jeffreyjampol"
+    - role: "Producer"
+      name: "TCG Entertainment, LLC"
+      person_id: "pbp-tcgentertainmentllc"
+    - role: "Producer"
+      name: "Red Tail Entertainment"
+      person_id: "pbp-redtailentertainment"
+    - role: "Producer"
+      name: "Stephen Tenenbaum"
+      person_id: "pbp-stephentenenbaum"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "Michael J. Moritz, Jr."
+      person_id: "pbp-michaeljmoritzjr"
+    - role: "Producer"
+      name: "Corey Brunish"
+      person_id: "pbp-coreybrunish"
+    - role: "Producer"
+      name: "Brisa Trinchero"
+      person_id: "pbp-brisatrinchero"
+    - role: "Producer"
+      name: "Ginger Productions"
+      person_id: "pbp-gingerproductions"
+    - role: "Producer"
+      name: "Bill Ham"
+      person_id: "pbp-billham"
+    - role: "Producer"
+      name: "Claudio Loureiro"
+      person_id: "pbp-claudioloureiro"
+    - role: "Producer"
+      name: "Keith Mardak"
+      person_id: "pbp-keithmardak"
+    - role: "Producer"
+      name: "Ragovoy Entertainment LLC"
+      person_id: "pbp-ragovoyentertainmentllc"
+    - role: "Producer"
+      name: "Bob &amp; Laurie Wolfe"
+      person_id: "pbp-bobamplauriewolfe"
+    - role: "Producer"
+      name: "Neil Kahanovitz"
+      person_id: "pbp-neilkahanovitz"
+    - role: "Producer"
+      name: "Mike Stoller"
+      person_id: "79646"
+    - role: "Producer"
+      name: "Corky Hale Stoller"
+      person_id: "pbp-corkyhalestoller"
+    - role: "Producer"
+      name: "Darren P. Deverna"
+      person_id: "pbp-darrenpdeverna"
+    - role: "Producer"
+      name: "Susan DuBow"
+      person_id: "pbp-susandubow"
+    - role: "Producer"
+      name: "Tanya Grubich"
+      person_id: "pbp-tanyagrubich"
+    - role: "Producer"
+      name: "Jeremiah J Harris"
+      person_id: "54704"
+    - role: "Producer"
+      name: "Jerry Rosenberg"
+      person_id: "pbp-jerryrosenberg"
+    - role: "Producer"
+      name: "AJ Michaels"
+      person_id: "pbp-ajmichaels"
+    - role: "Producer"
+      name: "Herb Spivak"
+      person_id: "pbp-herbspivak"
+    - role: "Executive Producer"
+      name: "Nicole Kastrinos"
+      person_id: "84782"
   crew:
     - role: "production manager"
       name: "Hudson Theatrical Associates"
@@ -170,6 +401,15 @@ people:
     - role: "stage manager"
       name: "Jamie Greathouse"
       person_id: "52342"
+    - role: "Production Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Stage Manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
+    - role: "Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
   orchestra:
     - instrument: "trumpet"
       performer: "Craig Taylor"
@@ -195,7 +435,43 @@ people:
       performer: "Tyler Evans"
       person_id: "106343"
       chair: null
-  replacements: []
+    - instrument: "Guitar"
+      performer: "Ross Seligman"
+      person_id: "96418"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Tyler Evans"
+      person_id: "106343"
+      chair: null
+    - instrument: "Bass"
+      performer: "Patrick Harry"
+      person_id: "87191"
+      chair: null
+    - instrument: "Drums"
+      performer: "Mitch Wilson"
+      person_id: "81178"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Stephen Flakus"
+      person_id: "pbp-stephenflakus"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "John Scarpulla"
+      person_id: "58508"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Michael Boscarino"
+      person_id: "78482"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Craig Taylor"
+      person_id: "20001"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Allison Blackwell"
+      person_id: "3859"
+      character: "Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2013-09-22"
@@ -344,11 +620,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -375,7 +648,7 @@ sources:
 
 # A Night With Janis Joplin
 
-*Original musical · opened 10 October 2013 at the Lyceum Theatre (Broadway), New York*
+*Original musical · opened 10 October 2013 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -397,12 +670,13 @@ Davies. Davies, …
 | Field | Value |
 | --- | --- |
 | Opened | 2013-10-10 |
-| Previewed from | — |
+| Previewed from | 2013-09-20 |
+| Previews | 22 |
 | Closed | 2014-02-09 |
 | Performances | 141 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -419,19 +693,39 @@ No pre-Broadway engagement recorded.
 | Blues Woman/Aretha Franklin | Allison Blackwell |
 | Janis Joplin | Kacee Clanton |
 | Janis Joplin | Mary Bridget Davies |
+| Janis Joplin [Alternate] | Kacee Clanton |
+| Joplinaire, Blues Woman, Aretha Franklin | Allison Blackwell |
+| Joplinaire, Chantel, Bessie Smith, Blues Singer | Taprena Michelle Augustine |
+| Joplinaire, Chantel, Nina Simone, Odetta | De'Adre Aziza |
+| Joplinaire, Etta James, Chantel | Nikki Kimbrough |
 | Performer | Emmy Raver Lampman |
 | Performer | Alison Cusano |
+| Unnamed role | NaTasha Yvette Williams |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Joplinaires | Allison Blackwell | Understudy/Swing |
+| Swing; Janis Joplin; Joplinaires | Alison Cusano | Understudy/Swing |
+| Swing; Joplinaires | Emmy Raver Lampman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Allison Blackwell | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Tyler Evans |
+| Conductor | Ross Seligman |
+| Music Director | Ross Seligman |
+| Original Music Director & Arranger | Len Rhodes |
 | conductor | Ross Seligman |
 | lyricist (additional lyrics) | George David Weiss |
 | musical director (original) | Len Rhodes |
@@ -440,6 +734,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Tyler Rhodes |
+| Choreographer | Patricia Wilcox |
+| Director | Randy Johnson |
+| Director of Marketing | Len Gill |
 | associate director | Tyler Rhodes |
 | choreographer | Patricia Wilcox |
 | director | Randy Johnson |
@@ -448,6 +746,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Projection Designer | David Bengali, Lucy Mackinnon |
+| Assistant Video Designer | C. Andrew Bauer |
+| Assistant to the Hair/Wig Designer | Jessica Ray Harrison |
+| Associate Costume Designer | Justin Hall |
+| Associate Lighting Designer | Dan Ozminkowski |
+| Associate Scenic Designer | Caleb Levengood |
+| Associate Sound Designer | Josh Liebert |
+| Costume Design | Amy Clark |
+| Hair and Make-Up Design | Leah J Loukas |
+| Projection Design | Darrel Maloney |
+| Scenic and Lighting Design | Justin Townsend |
+| Sound Design | Carl Casella |
 | associate costume designer | Justin Hall |
 | associate lighting designer | Dan Ozminkowski |
 | associate scenic designer | Caleb Levengood |
@@ -462,6 +772,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising & Marketing | AKA, Serino Coyne, twenty6two |
+| Associate General Manager | Steve Dow |
+| Casting | Laura Stanczyk |
+| Company Manager | Carol M. Oune, Roseanna Sharrow |
+| Digital Marketing | Situation Interactive |
+| Executive Producer | Nicole Kastrinos, Red Awning |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Aaron Meier, Amy Kass, Chris Boneau, Michelle Farabaugh |
+| Producer | AJ Michaels, Bill Ham, Bob &amp; Laurie Wolfe, Brisa Trinchero, Claudio Loureiro, Corey Brunish, Corky Hale Stoller, Daniel Chilewich, Darren P. Deverna, Ginger Productions, Herb Spivak, Jeffrey Jampol, Jeremiah J Harris, Jerry Rosenberg, Keith Mardak, Michael Cohl, Michael J. Moritz, Jr., Mike Stoller, Neil Kahanovitz, Ragovoy Entertainment LLC, Red Tail Entertainment, Richard Winkler, Stephen Tenenbaum, Susan DuBow, TCG Entertainment, LLC, Tanya Grubich, Todd Gershwin |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Laura Stanczyk C.S.A. |
 | company manager | Roseanna M Sharrow |
@@ -476,6 +795,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | J Philip Bassett |
+| Stage Manager | Amber White, Jamie Greathouse |
 | production manager | Hudson Theatrical Associates |
 | production stage manager | J Philip Bassett |
 | stage manager | Jamie Greathouse |
@@ -484,6 +805,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Patrick Harry |
+| Drums | Mitch Wilson |
+| Guitar | Ross Seligman, Stephen Flakus |
+| Keyboard | Tyler Evans |
+| Saxophone | John Scarpulla |
+| Trombone | Michael Boscarino |
+| Trumpet | Craig Taylor |
 | bass | Patrick Harry |
 | drums | Mitch Wilson |
 | keyboard | Tyler Evans |
@@ -495,6 +823,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Jack Viertel, Red Awning |
+| Dance Captain | Taprena Michelle Augustine |
+| Digital Outreach/Website/Video | Serino Coyne |
+| Featuring the songs of | Janis Joplin |
+| General Management | Bespoke Theatricals |
+| Music Coordinator | Howard Joines |
+| Originating Theatre | Arena Stage, Cleveland Play House |
+| Presented in Association with | Jeffrey Jampol, The Estate of Janis Joplin |
+| Production Management | Hudson Theatrical Associates |
+| Production Photographer | Joan Marcus |
+| Vocal Coach | Deborah Hecht |
+| Writer | Randy Johnson |
 | bookwriter | Randy Johnson |
 | creative consultant | Jack Viertel |
 | dance captain | Taprena Michelle Augustine |
@@ -542,13 +882,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

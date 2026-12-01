@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1959-10-06"
       end: "1959-11-01"
@@ -149,12 +149,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Client; Committeeman"
+      performer: "Eric Berry"
+      person_id: "31111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Younger Draftsman"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Committeeman; Police Captain"
+      performer: "Albert Quinton"
+      person_id: "2201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Committeeman; Policeman"
+      performer: "Ray Reinhardt"
+      person_id: "91604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Older Draftsman"
+      performer: "Elliot Sullivan"
+      person_id: "90498"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "David Amram"
+      person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
       name: "David Amram"
       person_id: "21492"
     - department: "direction"
@@ -169,6 +208,14 @@ people:
       role: "director"
       name: "Stuart Vaughan"
       person_id: "101876"
+    - department: "direction"
+      role: "Director"
+      name: "Stuart Vaughan"
+      person_id: "101876"
+    - department: "direction"
+      role: "Managing Director of the Coronet Theatre"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -177,10 +224,28 @@ people:
       role: "costume designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
+    - role: "Producer"
+      name: "APA"
+      person_id: "pbp-apa"
   crew:
     - role: "stage manager"
       name: "Gordon Davidson"
@@ -188,6 +253,12 @@ people:
     - role: "production stage manager"
       name: "Richard Blofson"
       person_id: "92533"
+    - role: "Production Stage Manager"
+      name: "Richard Blofson"
+      person_id: "92533"
+    - role: "Stage Manager"
+      name: "Gordon Davidson"
+      person_id: "41263"
   orchestra: []
   replacements: []
 box_office:
@@ -246,7 +317,7 @@ sources:
 
 # The Great God Brown
 
-*Revival play · opened 06 October 1959 at the Walter Kerr Theatre, New York*
+*Revival play · opened 06 October 1959 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -258,11 +329,12 @@ The Great God Brown is a play by Eugene O'Neill, first staged on January 23, 192
 | --- | --- |
 | Opened | 1959-10-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-11-01 |
 | Performances | 32 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -274,8 +346,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Client | Eric Berry |
+| A Client; Committeeman | Eric Berry |
 | Committeeman | Albert Quinton |
 | Committeeman | Ray Reinhardt |
+| Committeeman; Police Captain | Albert Quinton |
+| Committeeman; Policeman | Ray Reinhardt |
 | Cybel | Gerry Jedd |
 | Dion Anthony | Fritz Weaver |
 | Eldest Son | John Hillerman |
@@ -285,10 +360,12 @@ No pre-Broadway engagement recorded.
 | Mrs. Anthony | Patricia Ripley |
 | Mrs. Brown | Sasha Von Scherler |
 | Older Draftsman | Elliot Sullivan |
+| Older Draftsman | Elliot Sullivan |
 | Policeman | Tom Bellin |
 | Second Son | Murray Levy |
 | William A. Brown | Robert Lansing |
 | Younger Draftsman | "i" John Heffernan |
+| Younger Draftsman | John Heffernan |
 | Youngest Son | Corydon Erickson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -297,16 +374,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Stuart Vaughan |
+| Managing Director of the Coronet Theatre | Lester Osterman Jr. |
 | assistant to the director | Jenny Egan |
 | director | Stuart Vaughan |
 | publicity director | Ben Kornzweig |
@@ -315,6 +399,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Will Steven Armstrong |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Will Steven Armstrong |
 | lighting designer | Tharon Musser |
 
@@ -322,6 +409,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Robert Ganshaw |
+| Company Manager | Harold Kusell |
+| General Manager For the Phoenix Theatre | Nathan Parnes |
+| General Press Representative | Ben Kornzweig, Karl N Bernstein |
+| Producer | APA, The Phoenix Theatre |
 | associate press representative | Robert Ganshaw |
 | company manager | Harold Kussell |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -330,6 +422,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Blofson |
+| Stage Manager | Gordon Davidson |
 | production stage manager | Richard Blofson |
 | stage manager | Gordon Davidson |
 
@@ -341,6 +435,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | assistant to mr. armstrong | Peter Wingate |
 | playwright | Eugene O'Neill |
 

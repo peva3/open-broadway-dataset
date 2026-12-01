@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-02-15"
-  closing: null
+  closing: "1932-05-01"
 counts:
   previews: null
   performances: 108
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1932-02-15"
-      end: null
+      end: "1932-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -58,6 +58,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Florence"
+      performer: "Dame May Whitty"
+      person_id: "pbp-damemaywhitty"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -66,8 +73,15 @@ people:
       role: "director (staging)"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Staging"
+      name: "Auriol Lee"
+      person_id: "7767"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -105,7 +119,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -147,12 +160,13 @@ In 1941, the play was updated into a loosely adapted film One Night in Lisbon st
 | --- | --- |
 | Opened | 1932-02-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-01 |
 | Performances | 108 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -164,6 +178,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dwight Houston | Herbert Marshall |
 | Florence | May Whitty |
+| Florence | Dame May Whitty |
 | Leonora Perrycoste | Edna Best |
 | Peter Walmsley | Cyril Raymond |
 
@@ -173,6 +188,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,6 +200,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
 ## Design
@@ -191,6 +211,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -205,6 +226,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 
 ## Box Office
@@ -225,7 +247,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

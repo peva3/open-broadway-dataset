@@ -48,8 +48,14 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "stage manager"
+      name: "Robert Abbot"
+      person_id: "93673"
+    - role: "Stage Manager"
       name: "Robert Abbot"
       person_id: "93673"
   orchestra: []
@@ -132,6 +138,7 @@ sources:
 | --- | --- |
 | Opened | 1957-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-10-20 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -155,6 +162,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -171,6 +182,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Hector |
+| Press Representative | Martin Feinstein, Michael Sweeley |
+| Producer | S Hurok |
 | press representative | Martin Feinstein |
 | producer | S Hurok |
 | producer (in association with) | Roger L Stevens |
@@ -179,6 +193,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Abbot |
 | stage manager | Robert Abbot |
 
 ## Orchestra
@@ -187,7 +202,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on stories by | Dylan Thomas |
+| Book Adaptation | Emlyn Williams |
+| Produced in Association With | Roger L Stevens |
 
 ## Box Office
 

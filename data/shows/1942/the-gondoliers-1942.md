@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1942-03-03"
-  closing: null
+  closing: "1942-03-14"
 counts:
   previews: null
   performances: 3
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1942-03-03"
-      end: null
+      end: "1942-03-14"
       note: null
   pre_broadway:
     flagged: false
@@ -150,6 +150,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Boston Opera Company Ensemble"
+      person_id: "pbp-bostonoperacompanyensemble"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -158,10 +165,20 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -197,7 +214,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -223,7 +239,7 @@ sources:
 
 # The Gondoliers
 
-*Revival opera · opened 03 March 1942 at the St. James Theatre (Broadway), New York*
+*Revival opera · opened 03 March 1942 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -237,12 +253,13 @@ The Gondoliers was Gilbert and Sullivan's last great success. In this opera, Gil
 | --- | --- |
 | Opened | 1942-03-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1942-03-14 |
 | Performances | 3 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -256,6 +273,7 @@ No pre-Broadway engagement recorded.
 | Casilda | Margaret Roy |
 | Chorus | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Don Alhambra Del Bolero | Robert Pitkin |
+| Ensemble | Boston Opera Company Ensemble |
 | Fiametta | Marie Valdez |
 | Francesco | Lawrence Shindel |
 | Gianetta | Kathleen Roche |
@@ -276,10 +294,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
@@ -294,6 +317,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -308,6 +332,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | RH Burnside, Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -333,7 +359,6 @@ In the next scene, the two gondoliers have married Tessa and Gianetta, and as th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

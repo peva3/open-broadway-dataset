@@ -415,6 +415,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Produced in Association with"
+      performer: "The Manhattan Little Theatre Club, Inc."
+      person_id: "pbp-themanhattanlittletheatreclubinc"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Green"
+      performer: "Frederick Kiendl"
+      person_id: "pbp-frederickkiendl"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Lord; Ensemble"
+      performer: "Frederick Seward"
+      person_id: "37048"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -431,11 +452,18 @@ people:
       role: "director (staging)"
       name: "Albert S Howson"
       person_id: "2226"
+    - department: "direction"
+      role: "Staging"
+      name: "Albert S Howson"
+      person_id: "2226"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -503,6 +531,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-07 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -518,6 +547,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Lord; Ensemble | Frederick Seward |
 | Audrey Lyle | Loretta Howson |
 | Bullock | Ted Moir |
 | Condell | Andrew Shuman |
@@ -567,11 +597,13 @@ No pre-Broadway engagement recorded.
 | Jack Kemp | Walter Claypoole |
 | Mary Fytton | Elsie Cropper |
 | Oldfield | E Ryland Carter |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
 | Richard Burbage | Walter Savell |
 | Robin | Henry Porter |
 | Sir Thomas Lucy | Alan Hudson |
 | Stalker | John B Bruns |
 | Tom Green | Fred Kiendl |
+| Tom Green | Frederick Kiendl |
 | Will Shakespeare | William Linton |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -579,6 +611,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -591,6 +627,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Albert S Howson |
 | director (staging) | Albert S Howson |
 
 ## Design
@@ -601,6 +638,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -614,7 +652,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Harry B Smith |
+| Music | Geoffrey O'Hara |
 
 ## Box Office
 

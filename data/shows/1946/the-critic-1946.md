@@ -198,6 +198,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Neptune; Second Sentinel"
+      performer: "George Cooper"
+      person_id: "38541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master of the Horse; Thames"
+      performer: "Kenneth Edwards"
+      person_id: "63332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Bank; Servant"
+      performer: "Robin Lloyd"
+      person_id: "95152"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +227,16 @@ people:
       role: "musical director"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "direction"
       role: "director"
+      name: "Miles Malleson"
+      person_id: "79938"
+    - department: "direction"
+      role: "Director"
       name: "Miles Malleson"
       person_id: "79938"
     - department: "design"
@@ -218,10 +247,28 @@ people:
       role: "costume designer"
       name: "Tanya Moiseiwitsch"
       person_id: "103065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tanya Moiseiwitsch"
+      person_id: "103065"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -298,6 +345,7 @@ In 1911, Herbert Beerbohm Tree mounted a star-studded production of The Critic a
 | --- | --- |
 | Opened | 1946-05-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-22 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -317,16 +365,19 @@ No pre-Broadway engagement recorded.
 | Confidant | Joyce Redman |
 | Earl of Leicester | Michael Raghan |
 | First Bank | Robin Lloyd |
+| First Bank; Servant | Robin Lloyd |
 | First Niece | Diana Maddox |
 | First Scene Shifter | William Squire |
 | First Sentinel | Frank Duncan |
 | Governor | Nicholas Hannen |
 | Lord Burleigh | Ralph Richardson |
 | Master of the Horse | Kenneth Edwards |
+| Master of the Horse; Thames | Kenneth Edwards |
 | Mr. Dangle | George Relph |
 | Mr. Puff | Laurence Olivier |
 | Mr. Sneer | Peter Copley |
 | Mrs. Dangle | Margaret Leighton |
+| Neptune; Second Sentinel | George Cooper |
 | Second Bank | Joseph James |
 | Second Niece | Jane Wenham |
 | Second Scene Shifter | Max Brent |
@@ -344,22 +395,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Herbert Menges |
 | musical director | Herbert Menges |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Miles Malleson |
 | director | Miles Malleson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tanya Moiseiwitsch |
+| Lighting Design | John Sullivan |
+| Scenic Design | Tanya Moiseiwitsch |
 | costume designer | Tanya Moiseiwitsch |
 | lighting designer | John Sullivan |
 
@@ -367,6 +427,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -381,6 +442,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Richard Brinsley Sheridan |
 | playwright | Richard Brinsley Sheridan |
 
 ## Box Office

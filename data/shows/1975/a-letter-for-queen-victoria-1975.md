@@ -7,22 +7,22 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-03-19"
   opening: "1975-03-22"
-  closing: null
+  closing: "1975-04-06"
 counts:
-  previews: null
+  previews: 3
   performances: 18
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1975-03-22"
-      end: null
+      end: "1975-04-06"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Robert Wilson"
+      person_id: "95006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,6 +129,14 @@ people:
       role: "composer"
       name: "Alan Lloyd"
       person_id: "1867"
+    - department: "music"
+      role: "Musical Director"
+      name: "Michael Galasso"
+      person_id: "78684"
+    - department: "music"
+      role: "Collaborating Lyricist"
+      name: "Michael Galasso"
+      person_id: "78684"
     - department: "direction"
       role: "choreographer"
       name: "Andrew De Groat"
@@ -130,6 +145,14 @@ people:
       role: "director"
       name: "Robert Wilson"
       person_id: "95005"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Wilson"
+      person_id: "95006"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andrew De Groat"
+      person_id: "4686"
     - department: "design"
       role: "lighting designer"
       name: "Beverly Emmons"
@@ -142,12 +165,34 @@ people:
       role: "scenic designer"
       name: "Peter Harvey"
       person_id: "89213"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Harvey"
+      person_id: "89213"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carol Mullins"
+      person_id: "14786"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
   crew:
     - role: "stage manager"
+      name: "Robert W Chambers"
+      person_id: "94939"
+    - role: "Stage Manager"
+      name: "Francis Brooks"
+      person_id: "pbp-francisbrooks"
+    - role: "Stage Manager"
       name: "Robert W Chambers"
       person_id: "94939"
   orchestra:
@@ -170,6 +215,26 @@ people:
     - instrument: "2nd violin"
       performer: "Susan Krongold"
       person_id: "102125"
+      chair: null
+    - instrument: "1st Violin"
+      performer: "Michael Galasso"
+      person_id: "78684"
+      chair: null
+    - instrument: "2nd Violin"
+      performer: "Susan Krongold"
+      person_id: "102125"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Epstein"
+      person_id: "64901"
+      chair: null
+    - instrument: "Flute"
+      performer: "Kathryn Cation"
+      person_id: "62597"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kevin Byrnes"
+      person_id: "63603"
       chair: null
   replacements: []
 box_office:
@@ -204,8 +269,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -229,7 +292,7 @@ sources:
 
 # A Letter for Queen Victoria
 
-*Original musical · opened 22 March 1975 at the ANTA Washington Square Theatre, New York*
+*Original musical · opened 22 March 1975 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -240,13 +303,14 @@ A Letter for Queen Victoria is a theatrical work written and directed by Robert 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-03-22 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1975-03-19 |
+| Previews | 3 |
+| Closed | 1975-04-06 |
 | Performances | 18 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | ANTA Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -266,6 +330,7 @@ No pre-Broadway engagement recorded.
 | Performer | Julia Busto |
 | Performer | Kathryn Cation |
 | Performer | Robert Wilson |
+| Performer | Robert Wilson |
 | Performer | Scotty Snyder |
 | Performer | Sheryl Sutton |
 
@@ -275,16 +340,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Collaborating Lyricist | Michael Galasso |
+| Musical Director | Michael Galasso |
 | composer | Alan Lloyd |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Andrew De Groat |
+| Director | Robert Wilson |
 | choreographer | Andrew De Groat |
 | director | Robert Wilson |
 
@@ -292,6 +365,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Carol Mullins |
+| Costume Design | Peter Harvey |
+| Lighting Design | Beverly Emmons |
+| Scenic Design | Peter Harvey |
 | assistant lighting designer | Carol Mullins |
 | lighting designer | Beverly Emmons |
 | scenic designer | Peter Harvey |
@@ -300,6 +377,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Sandra Manley, The Merlin Group, Ltd. |
 | press representative | Sandra Manley |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -307,14 +385,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Francis Brooks, Robert W Chambers |
 | stage manager | Robert W Chambers |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| 1st Violin | Michael Galasso |
 | 1st violin | Michael Galasso |
+| 2nd Violin | Susan Krongold |
 | 2nd violin | Susan Krongold |
+| Cello | Laura Epstein |
+| Flute | Kathryn Cation |
+| Violin | Kevin Byrnes |
 | cello | Laura Epstein |
 | flute | Kathryn Cation |
 | violin | Kevin Byrnes |
@@ -323,6 +407,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Act III Dialogue | Cynthia Lubar |
+| Book | Robert Wilson |
+| Introductory Letter | Stefan Brecht |
+| Lyrics | Alan Lloyd |
+| Music | Alan Lloyd |
+| Music in collaboration with | Michael Galasso |
+| Sundance Kid Speech | Christopher Knowles |
+| Verbal Tape Constructions | Christopher Knowles |
 | bookwriter | Robert Wilson |
 
 ## Box Office
@@ -343,8 +435,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.

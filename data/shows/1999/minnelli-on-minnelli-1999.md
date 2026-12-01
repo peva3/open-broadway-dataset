@@ -7,22 +7,22 @@ aliases: []
 show_type: "concert"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-12-01"
   opening: "1999-12-08"
-  closing: null
+  closing: "2000-01-02"
 counts:
-  previews: null
+  previews: 5
   performances: 20
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1999-12-08"
-      end: null
+      end: "2000-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Jeffrey Lee Broadhurst"
+      person_id: "54320"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -99,6 +106,70 @@ people:
       role: "orchestrator"
       name: "Torrie Zito"
       person_id: "106016"
+    - department: "music"
+      role: "Musical Director"
+      name: "Bill LaVorgna"
+      person_id: "11181"
+    - department: "music"
+      role: "Conductor"
+      name: "Bill LaVorgna"
+      person_id: "11181"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Michael Abene"
+      person_id: "pbp-michaelabene"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Jorge Calendrelli"
+      person_id: "pbp-jorgecalendrelli"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ned Ginsburg"
+      person_id: "pbp-nedginsburg"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Russell Kassoff"
+      person_id: "96969"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Peter Matz"
+      person_id: "89326"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Sebesky"
+      person_id: "24103"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Torrie Zito"
+      person_id: "106016"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Billy Stritch"
+      person_id: "11622"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Marvin Hamlisch"
+      person_id: "75467"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "director"
       name: "Fred Ebb"
@@ -111,6 +182,18 @@ people:
       role: "choreographer"
       name: "John DeLuca"
       person_id: "57249"
+    - department: "direction"
+      role: "Director"
+      name: "Fred Ebb"
+      person_id: "36386"
+    - department: "direction"
+      role: "Choreographer"
+      name: "John DeLuca"
+      person_id: "57249"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Joey Pizzi"
+      person_id: "56667"
     - department: "design"
       role: "projection designer"
       name: "Inc. Batwin & Robin Productions"
@@ -143,6 +226,46 @@ people:
       role: "sound designer"
       name: "Peter J Fitzgerald"
       person_id: "89241"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Mackie"
+      person_id: "12077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "batwin + robin productions"
+      person_id: "pbp-batwinrobinproductions"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Kutos"
+      person_id: "21941"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Chad McCarver"
+      person_id: "15774"
   producers:
     - role: "assistant to producer"
       name: "Bonnie Comley"
@@ -153,11 +276,35 @@ people:
     - role: "producer"
       name: "Scott Nederlander"
       person_id: "99031"
+    - role: "Executive Producer of LM Concerts"
+      name: "Gary Labriola"
+      person_id: "37728"
+    - role: "Executive Producer"
+      name: "Edward J. Micone, Jr."
+      person_id: "pbp-edwardjmiconejr"
+    - role: "Producer"
+      name: "Radio City Music Hall Productions"
+      person_id: "pbp-radiocitymusichallproductions"
+    - role: "Producer"
+      name: "LM Concerts"
+      person_id: "pbp-lmconcerts"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
   crew:
     - role: "production stage manager"
       name: "Karl Lengel"
       person_id: "61910"
     - role: "stage manager"
+      name: "Sherry Cohen"
+      person_id: "99814"
+    - role: "Production Stage Manager"
+      name: "Karl Lengel"
+      person_id: "61910"
+    - role: "Stage Manager"
       name: "Sherry Cohen"
       person_id: "99814"
   orchestra:
@@ -221,6 +368,94 @@ people:
       performer: "Sean Smith"
       person_id: "99174"
       chair: null
+    - instrument: "Drums"
+      performer: "Bill LaVorgna"
+      person_id: "11181"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Lisa Brooke"
+      person_id: "67963"
+      chair: null
+    - instrument: "Bass"
+      performer: "Sean Smith"
+      person_id: "99174"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "George Flynn"
+      person_id: "38730"
+      chair: null
+    - instrument: "Cello"
+      performer: "Monica LaVorgna"
+      person_id: "81658"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Kaitilin Mahoney"
+      person_id: "61698"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Bill Washer"
+      person_id: "11314"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dom Cicchetti"
+      person_id: "23853"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "David Stahl"
+      person_id: "22307"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Hayes"
+      person_id: "11148"
+      chair: null
+    - instrument: "Piano/Keyboards"
+      performer: "Russell Kassoff"
+      person_id: "96969"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Mark Vinci"
+      person_id: "pbp-markvinci"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Andrew Drelles"
+      person_id: "pbp-andrewdrelles"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Michael Migliore"
+      person_id: "pbp-michaelmigliore"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Frank Perowsky"
+      person_id: "pbp-frankperowsky"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Ed Xiques"
+      person_id: "26650"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Clint Sharman"
+      person_id: "19147"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dale Kirkland"
+      person_id: "20526"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Ross Konikoff"
+      person_id: "pbp-rosskonikoff"
+      chair: null
+    - instrument: "Viola"
+      performer: "John Dexter"
+      person_id: "57270"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ethel Abelson"
+      person_id: "31923"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -279,8 +514,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -301,20 +534,21 @@ sources:
 
 # Minnelli on Minnelli
 
-*Original concert · opened 08 December 1999 at the Palace Theatre (Broadway), New York*
+*Original concert · opened 08 December 1999 at the Palace Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1999-12-08 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1999-12-01 |
+| Previews | 5 |
+| Closed | 2000-01-02 |
 | Performances | 20 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Palace Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -328,6 +562,7 @@ No pre-Broadway engagement recorded.
 | Performer | Billy Hartung |
 | Performer | Alec Timerman |
 | Performer | Jeffrey Broadhurst |
+| Performer | Jeffrey Lee Broadhurst |
 | Performer | Jim Newman |
 | Performer | Liza Minnelli |
 | Performer | Sebastian LaCause |
@@ -338,10 +573,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Bill LaVorgna |
+| Dance Music Arrangements | David Krane, Peter Howard |
+| Music Orchestrator | Don Sebesky, Jonathan Tunick, Jorge Calendrelli, Ned Ginsburg, Peter Matz, Russell Kassoff, Torrie Zito, William David Brohn |
+| Musical Director | Bill LaVorgna |
+| Musical Supervisor | Billy Stritch, Marvin Hamlisch |
+| Orchestrator | Michael Abene |
+| Vocal Arrangements | Billy Stritch |
 | conductor | Bill LaVorgna |
 | dance music arranger | David Krane |
 | music arranger | Billy Stritch |
@@ -351,6 +597,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Joey Pizzi |
+| Choreographer | John DeLuca |
+| Director | Fred Ebb |
 | associate choreographer | Joey Pizzi |
 | choreographer | John DeLuca |
 | director | Fred Ebb |
@@ -359,6 +608,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Patrick Wiley |
+| Assistant Lighting Design | Chad McCarver |
+| Assistant Scenic Design | David Kutos, Frank Hartenstein |
+| Associate Scenic Design | Brian Webb |
+| Costume Design | Bob Mackie |
+| Lighting Design | Howell Binkley |
+| Projection Design | batwin + robin productions |
+| Scenic Design | John Arnone |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Chad McCarver |
 | assistant scenic designer | Brian Webb |
@@ -372,6 +630,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Todd Shotz |
+| Assistant to the General Managers | Karl Baudendistel |
+| Associate General Manager | David Auster |
+| Casting | Jay Binder |
+| Company Manager | Judith Drasner |
+| Executive Producer | Edward J. Micone, Jr. |
+| Executive Producer of LM Concerts | Gary Labriola |
+| General Manager | 101 Productions, Ltd. |
+| Press Representative | Barlow Hartman, John Barlow, Michael Hartman |
+| Producer | LM Concerts, Radio City Music Hall Productions, Scott Nederlander, Stewart F Lane |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Todd Shotz |
 | assistant to producer | Bonnie Comley |
@@ -387,6 +656,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Karl Lengel |
+| Stage Manager | Sherry Cohen |
 | production stage manager | Karl Lengel |
 | stage manager | Sherry Cohen |
 
@@ -394,6 +665,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Sean Smith |
+| Bass Trombone | George Flynn |
+| Cello | Monica LaVorgna |
+| Concertmaster | Lisa Brooke |
+| Drums | Bill LaVorgna |
+| French Horn | Kaitilin Mahoney |
+| Guitars | Bill Washer |
+| Keyboards | Dom Cicchetti |
+| Lead Trumpet | David Stahl |
+| Percussion | Bill Hayes |
+| Piano/Keyboards | Russell Kassoff |
+| Reeds | Andrew Drelles, Ed Xiques, Frank Perowsky, Mark Vinci, Michael Migliore |
+| Trombone | Clint Sharman, Dale Kirkland |
+| Trumpet | Danny Cahn, Ross Konikoff |
+| Viola | John Dexter |
+| Violin | Ethel Abelson |
 | bass | Sean Smith |
 | bass trombone | George Flynn |
 | cello | Monica LaVorgna |
@@ -414,6 +701,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Lane | Bonnie Comley |
+| Book | Fred Ebb |
+| Dance Captain | Alec Timerman |
+| Featured Songs | Jimmy Campbell |
+| Film Sequences | Jack Haley, Jr. |
+| Music Arrangements | Billy Stritch, Marvin Hamlisch |
+| Music Contractor | Russell Kassoff |
+| Music Preparation | Chelsea Music Services, Inc., Music Preparation International |
+| Songs from the movies of | Vincente Minnelli |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
+| Vice President Entertainment Finance, RCE | Bob Garcia |
 | bookwriter | Fred Ebb |
 | concert master | Lisa Brooke |
 | dance captain | Alec Timerman |
@@ -452,8 +750,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

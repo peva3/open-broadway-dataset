@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2009-04-27"
       end: "2009-07-05"
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Abbie Putnam"
+      performer: "Kelly Hutchinson"
+      person_id: "63087"
+      covers: null
+      start: null
+      end: null
+    - character: "Eben Cabot"
+      performer: "Christian Conn"
+      person_id: "17812"
+      covers: null
+      start: null
+      end: null
+    - character: "Ephraim Cabot"
+      performer: "John Henry Cox"
+      person_id: "57700"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Cabot; Simeon Cabot"
+      performer: "Michael Laurence"
+      person_id: "78882"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +133,14 @@ people:
       role: "director"
       name: "Robert Falls"
       person_id: "94085"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "assistant costume designer"
       name: "Amelia Dombrowski"
@@ -141,6 +173,50 @@ people:
       role: "scenic designer"
       name: "Walt Spangler"
       person_id: "108898"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walt Spangler"
+      person_id: "108898"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ana Kuzmanic"
+      person_id: "4465"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael S Philippi"
+      person_id: "79138"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Ann Bartek"
+      person_id: "pbp-annbartek"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Paul Hackenmueller"
+      person_id: "87663"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Erich Bechtel"
+      person_id: "31316"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Nathaniel Hare"
+      person_id: "83967"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -154,6 +230,66 @@ people:
     - role: "producer"
       name: "Steve Traxler"
       person_id: "101604"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Steve Traxler"
+      person_id: "101604"
+    - role: "Producer"
+      name: "Bat-Barry Productions"
+      person_id: "pbp-batbarryproductions"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Norton Herrick"
+      person_id: "85547"
+    - role: "Producer"
+      name: "Judith Resnick"
+      person_id: "60725"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Alan D. Marks"
+      person_id: "pbp-alandmarks"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Michael Fuchs"
+      person_id: "78679"
+    - role: "Producer"
+      name: "Jay and Cindy Gutterman"
+      person_id: "pbp-jayandcindygutterman"
+    - role: "Producer"
+      name: "Amy Danis"
+      person_id: "4353"
+    - role: "Producer"
+      name: "Mark Johannes"
+      person_id: "pbp-markjohannes"
+    - role: "Producer"
+      name: "Jack Thomas"
+      person_id: "50702"
+    - role: "Producer"
+      name: "Morris Berchard"
+      person_id: "pbp-morrisberchard"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Associate Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
   crew:
     - role: "stage manager"
       name: "Lois Griffing"
@@ -161,6 +297,12 @@ people:
     - role: "production stage manager"
       name: "\"i\" Robert Bennett"
       person_id: "93760"
+    - role: "Production Stage Manager"
+      name: "Robert Bennett"
+      person_id: "93759"
+    - role: "Stage Manager"
+      name: "Lois Griffing"
+      person_id: "68329"
   orchestra: []
   replacements: []
 box_office:
@@ -221,10 +363,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -249,7 +390,7 @@ sources:
 
 # Desire Under the Elms
 
-*Revival play · opened 27 April 2009 at the St. James Theatre (Broadway), New York*
+*Revival play · opened 27 April 2009 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -261,11 +402,12 @@ Desire Under the Elms is a 1924 play written by Eugene O'Neill. Like Mourning Be
 | --- | --- |
 | Opened | 2009-04-27 |
 | Previewed from | 2009-04-14 |
+| Previews | unknown |
 | Closed | 2009-07-05 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -290,7 +432,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abbie Putnam | Kelly Hutchinson | Understudy/Swing |
+| Eben Cabot | Christian Conn | Understudy/Swing |
+| Ephraim Cabot | John Henry Cox | Understudy/Swing |
+| Peter Cabot; Simeon Cabot | Michael Laurence | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -302,6 +453,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Falls |
+| Fight Director | Rick Sordelet |
 | director | Robert Falls |
 | fight director | Rick Sordelet |
 
@@ -309,6 +462,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Amelia Dombrowski |
+| Assistant Lighting Design | Paul Hackenmueller |
+| Assistant Scenic Design | Ann Bartek, Jisun Kim |
+| Assistant Sound Design | Erich Bechtel, Nathaniel Hare |
+| Costume Design | Ana Kuzmanic |
+| Lighting Design | Michael S Philippi |
+| Scenic Design | Walt Spangler |
+| Sound Design | Richard Woodbury |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | Amelia Dombrowski |
 | assistant lighting designer | Paul Hackenmueller |
 | assistant scenic designer | Jisun Kim |
@@ -322,6 +484,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | John E Gendron |
+| Associate Producer | Broadway+Across+America |
+| Casting | Telsey + Company |
+| Company Manager | Jolie Gabler |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | Jeffrey Richards Associates |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alana Karpoff, Diana Rissetto, Elon Rutberg, Irene Gandy, Shane Marshall Brown |
+| Producer | Alan D. Marks, Amy Danis, Bat-Barry Productions, Daryl Roth, Eric Falkenstein, Jack Thomas, Jay and Cindy Gutterman, Jeffrey Richards, Jerry Frankel, Judith Resnick, Mark Johannes, Michael Fuchs, Morris Berchard, Morton Swinsky, Norton Herrick, Ronald Frankel, Scott M. Delman, Steve Traxler, Weinstein Live Entertainment |
 | advertising | Inc. Spotco |
 | associate general manager | John E Gendron |
 | associate producer | Broadway+Across+America |
@@ -338,6 +510,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Bennett |
+| Stage Manager | Lois Griffing |
 | production stage manager | "i" Robert Bennett |
 | stage manager | Lois Griffing |
 
@@ -349,6 +523,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Patricia Fletcher |
+| General Management Assistant | Cesar Hawas |
+| General Management Associate | Jeromy Smith |
+| In Association with | JAM Theatricals, Jamie deRoy, Jujamcyn Theaters, Terri B. Childs, Timothy Childs |
+| Original Music | Richard Woodbury |
+| Playwright | Eugene O'Neill |
+| Previously Produced | The Goodman Theatre |
+| Production Photographer | Liz Lauren |
+| Technical Supervisor | Larry Morley |
 | dialect coach | Patricia Fletcher |
 | playwright | Eugene O'Neill |
 | production photographer | Liz Lauren |
@@ -401,13 +584,11 @@ Abbie bids Eben goodbye as he …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

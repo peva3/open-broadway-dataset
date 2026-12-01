@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1957-01-17"
       end: "1957-05-11"
@@ -100,6 +100,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mme. St. Pé"
+      performer: "Mildred Natwick"
+      person_id: "79839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General St. Pé"
+      performer: "Ralph Richardson"
+      person_id: "91161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gaston"
+      performer: "Johnny Stewart"
+      person_id: "58976"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,16 +129,37 @@ people:
       role: "composer"
       name: "John Hotchkis"
       person_id: "57752"
+    - department: "music"
+      role: "Incidental Music"
+      name: "John Hotchkis"
+      person_id: "57752"
     - department: "direction"
       role: "director"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Director"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
       role: "scenic designer"
       name: "Ben Edwards"
       person_id: "9169"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "General Press Representative for The Producers Theatre"
+      name: "Barry Hyams"
+      person_id: "8543"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
@@ -130,6 +172,15 @@ people:
     - role: "assistant stage manager"
       name: "Jonathan Anderson"
       person_id: "59090"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Assistant Stage Manager"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+    - role: "Assistant Stage Manager"
+      name: "Chester Doherty"
+      person_id: "17537"
   orchestra: []
   replacements: []
 box_office:
@@ -265,7 +316,7 @@ sources:
 
 # The Waltz of the Toreadors
 
-*Original play · opened 17 January 1957 at the Walter Kerr Theatre, New York*
+*Original play · opened 17 January 1957 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -277,11 +328,12 @@ The Waltz of the Toreadors (La Valse des toréadors) is a 1951 play by Jean Anou
 | --- | --- |
 | Opened | 1957-01-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-05-11 |
 | Performances | 132 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -296,8 +348,11 @@ No pre-Broadway engagement recorded.
 | Estelle | Sudie Bond |
 | Father Ambrose | William Hansen |
 | First Maid | Frieda Altman |
+| Gaston | Johnny Stewart |
+| General St. Pé | Ralph Richardson |
 | Mlle. de St.-Euverte | Meriel Forbes |
 | Mme. DuPont-Fredaine | Louise Kirtland |
+| Mme. St. Pé | Mildred Natwick |
 | New Maid | Helen Seamon |
 | Sidonia | Mary Grace Canfield |
 | Unnamed role | Mildred Natwick |
@@ -309,28 +364,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | John Hotchkis |
 | composer | John Hotchkis |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Clurman |
 | director | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ben Edwards |
 | scenic designer | Ben Edwards |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Terry Fay |
+| Company Manager | Harold Kusell |
+| General Manager | Oscar E Olesen |
+| General Press Representative for The Producers Theatre | Barry Hyams |
+| Press Representative | Abner D Klipstein |
+| Producer | Robert Whitehead, The Producers Theatre |
 | advertising | Lawrence Weiner |
 | casting | Terry Fay |
 | company manager | Harold Kussell |
@@ -342,6 +411,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Chester Doherty, Jonathan Anderson |
+| Production Stage Manager | Frederic de Wilde |
 | assistant stage manager | Jonathan Anderson |
 | production stage manager | Frederic de Wilde |
 | stage manager | Chester Doherty |
@@ -354,6 +425,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| English Version | Lucienne Hill |
+| Writer | Jean Anouilh |
 | assistant to ben edwards | Richard Burns |
 | playwright | Jean Anouilh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-16"
-  closing: null
+  closing: "1928-04-30"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Klaw Theatre"
       city: "New York"
       start: "1928-04-16"
-      end: null
+      end: "1928-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Amos Strett"
+      performer: "Harry D Blakemore"
+      person_id: "43879"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +115,21 @@ people:
       role: "director"
       name: "J C Nugent"
       person_id: "49307"
+    - department: "direction"
+      role: "Director"
+      name: "J C Nugent"
+      person_id: "49307"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Dinehart"
+      person_id: "1800"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +166,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +195,13 @@ sources:
 | --- | --- |
 | Opened | 1928-04-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-30 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Klaw Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +213,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Belch" Atkins | Conrad Cantzen |
 | Amos Strett | Harry Blakemore |
+| Amos Strett | Harry D Blakemore |
 | Amy | Sylvia Sidney |
 | Badger | Edward H Loeffler |
 | Hank Dolf | Claude Cooper |
@@ -210,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Dinehart, J C Nugent |
 | director | J C Nugent |
 
 ## Design
@@ -228,6 +252,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 
 ## Stage Crew
@@ -242,6 +267,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elliott Nugent, J C Nugent |
 | playwright | Elliott Nugent |
 
 ## Box Office
@@ -262,7 +288,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

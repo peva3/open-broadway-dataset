@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-29"
-  closing: null
+  closing: "1928-11-01"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Charles Hopkins Theatre"
       city: "New York"
       start: "1928-10-29"
-      end: null
+      end: "1928-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -51,18 +51,43 @@ people:
       start: null
       end: null
       note: null
+    - character: "Aude"
+      performer: "Beatrice Thomson"
+      person_id: "8902"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "William Keighley"
+      person_id: "110978"
     - department: "design"
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick W. Jones III"
+      person_id: "pbp-frederickwjonesiii"
   producers:
     - role: "producer (by arrangement with)"
       name: "\"i\" Arts Theatre"
       person_id: "7432"
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - role: "Associated Producer"
+      name: "Arts Theatre"
+      person_id: "pbp-artstheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -99,7 +124,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -129,12 +153,13 @@ sources:
 | --- | --- |
 | Opened | 1928-10-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-01 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Charles Hopkins Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -146,6 +171,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A French Soldier | Lester Vail |
 | An Elderly Man | Tyrone Power Sr. |
+| Aude | Beatrice Thomson |
 | Aude | Beatrix Thomson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -154,24 +180,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | William Keighley |
+| Staging | Charles Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick W. Jones III |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Arts Theatre |
+| General Manager | Charles Hopkins |
+| Press Representative | Frank J Wilstach |
+| Producer | Charles Hopkins |
 | press representative | Frank J Wilstach |
 | producer (by arrangement with) | "i" Arts Theatre |
 
@@ -187,6 +225,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Aude's Costumes | Henri Bendel, Inc. |
+| Furnishing | Jones and Erwin |
+| Translation | Cecil Lewis |
+| Writer | Paul Raynal |
 | playwright | Paul Raynal |
 | theatre owner / operator | Charles Hopkins |
 
@@ -208,7 +250,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

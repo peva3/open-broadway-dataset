@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-21"
-  closing: null
+  closing: "1927-03-01"
 counts:
   previews: null
   performances: 16
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1927-02-21"
-      end: null
+      end: "1927-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -143,8 +143,18 @@ people:
       role: "director"
       name: "Rollo Lloyd"
       person_id: "95552"
+    - department: "direction"
+      role: "Director"
+      name: "Rollo Lloyd"
+      person_id: "95552"
   producers:
     - role: "producer"
+      name: "A E Riskin"
+      person_id: "173"
+    - role: "Producer"
+      name: "R R Riskin"
+      person_id: "90736"
+    - role: "Producer"
       name: "A E Riskin"
       person_id: "173"
   crew: []
@@ -182,7 +192,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -208,7 +217,7 @@ sources:
 
 # A Lady in Love
 
-*Original play · opened 21 February 1927 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 21 February 1927 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -220,12 +229,13 @@ A Lady in Love is a 1920 American silent drama film directed by Walter Edwards a
 | --- | --- |
 | Opened | 1927-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-03-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Lyceum Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -257,6 +267,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,6 +279,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rollo Lloyd |
 | director | Rollo Lloyd |
 
 ## Design
@@ -275,6 +290,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A E Riskin, R R Riskin |
 | producer | A E Riskin |
 
 ## Stage Crew
@@ -289,6 +305,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dorrance Davis |
 | playwright | Dorrance Davis |
 
 ## Box Office
@@ -309,7 +326,6 @@ As described in a film magazine, Barbara elopes from covenant school with Barton
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

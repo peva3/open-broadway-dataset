@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mary MacDonald"
+      performer: "Alice Brady"
+      person_id: "3166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sandy MacDonald"
+      performer: "Mildred McLeod"
+      person_id: "79824"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,10 +185,24 @@ people:
       role: "director"
       name: "John Meehan"
       person_id: "58140"
+    - department: "direction"
+      role: "Director"
+      name: "John Meehan"
+      person_id: "58140"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
   producers:
     - role: "producer"
       name: "R R Riskin"
       person_id: "90736"
+    - role: "Producer"
+      name: "R R Riskin"
+      person_id: "90736"
+    - role: "Producer"
+      name: "A E Riskin"
+      person_id: "173"
   crew: []
   orchestra: []
   replacements: []
@@ -241,6 +269,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -262,6 +291,7 @@ No pre-Broadway engagement recorded.
 | Freddy Gribble | Robert Ames |
 | George Hunter | Denis Gurney |
 | Mary MacDonald | Alice Brady |
+| Mary MacDonald | Alice Brady |
 | Member of the Choir | Bertha Rodgers |
 | Member of the Choir | Clark Bremer |
 | Member of the Choir | Edwin Marshall |
@@ -272,6 +302,7 @@ No pre-Broadway engagement recorded.
 | Miss Quigley | Marjorie Dalton |
 | Rev. Robert MacDonald | George Alison |
 | Sandy MacDonald | Mildred MacLeod |
+| Sandy MacDonald | Mildred McLeod |
 | Senator Gribble | George Lessey |
 | Timothy Bradley | Charles Bickford |
 | Tony Nazarro | Eugene Donovan |
@@ -282,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -290,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott, John Meehan |
 | director | John Meehan |
 
 ## Design
@@ -300,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A E Riskin, R R Riskin |
 | producer | R R Riskin |
 
 ## Stage Crew
@@ -314,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Meehan, Robert Riskin |
 | playwright | Robert Riskin |
 
 ## Box Office

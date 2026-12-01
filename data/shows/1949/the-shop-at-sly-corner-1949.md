@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1949-01-18"
       end: "1949-01-22"
@@ -108,12 +108,27 @@ people:
       role: "director (staging)"
       name: "Margaret Perry"
       person_id: "72609"
+    - department: "direction"
+      role: "Staging"
+      name: "Margaret Perry"
+      person_id: "72609"
     - department: "design"
       role: "scenic designer"
       name: "William Knighton"
       person_id: "111008"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Knighton"
+      person_id: "111008"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Knighton"
+      person_id: "111008"
   producers:
     - role: "producer"
+      name: "Gant Gaither"
+      person_id: "37574"
+    - role: "Producer"
       name: "Gant Gaither"
       person_id: "37574"
   crew: []
@@ -177,7 +192,7 @@ sources:
 
 # The Shop at Sly Corner
 
-*Original play · opened 18 January 1949 at the Booth Theatre (Broadway), New York*
+*Original play · opened 18 January 1949 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -190,11 +205,12 @@ An earlier version of the work had premiered at the Theatre Royal, Brighton, in 
 | --- | --- |
 | Opened | 1949-01-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-01-22 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -222,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -230,18 +250,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Margaret Perry |
 | director (staging) | Margaret Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Knighton |
+| Scenic Design | William Knighton |
 | scenic designer | William Knighton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gant Gaither |
 | producer | Gant Gaither |
 
 ## Stage Crew
@@ -256,6 +280,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Percy |
 | playwright | Edward Percy |
 
 ## Box Office

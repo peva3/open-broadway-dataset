@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-04-15"
   opening: "2005-05-02"
   closing: "2008-01-20"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "2005-05-02"
       end: "2008-01-20"
@@ -121,7 +121,150 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "James Monroe Iglehart"
+      person_id: "51929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greta Lee"
+      person_id: "42043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barrett Foa"
+      person_id: "8490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Bahorek"
+      person_id: "100837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jared Gertner"
+      person_id: "53065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Josh Gad"
+      person_id: "60303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucia Spina"
+      person_id: "69771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Simard"
+      person_id: "54604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Snow Wilson"
+      person_id: "55218"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenni Barber"
+      person_id: "54427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron J Albano"
+      person_id: "481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas Panch"
+      performer: "Jay Reiss"
+      person_id: "53342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darrell Hammond"
+      person_id: "pbp-darrellhammond"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mo Rocca"
+      person_id: "pbp-morocca"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Greg Stuhr"
+      person_id: "41915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Pearce"
+      person_id: "21034"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sara Inbar"
+      person_id: "98628"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Douglas Panch; Leaf Coneybear; Mitch Mahoney; William Barfee"
+      performer: "Todd Buonopane"
+      person_id: "105217"
+      covers: null
+      start: null
+      end: null
+    - character: "Logainne Schwartzandgrubenierre; Marcy Park; Olive Ostrovsky"
+      performer: "Kate Wetherhead"
+      person_id: "62139"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip Tolentino; Douglas Panch; Mitch Mahoney"
+      performer: "Willis White"
+      person_id: "111815"
+      covers: null
+      start: null
+      end: null
+    - character: "Marcy Park; Olive Ostrovsky; Rona Lisa Peretti"
+      performer: "Lisa Yuen"
+      person_id: "68066"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -137,6 +280,26 @@ people:
       role: "lyricist"
       name: "William Finn"
       person_id: "110610"
+    - department: "music"
+      role: "Music Director"
+      name: "Vadim Feichtner"
+      person_id: "106517"
+    - department: "music"
+      role: "Conductor"
+      name: "Vadim Feichtner"
+      person_id: "106517"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Carmel Dean"
+      person_id: "14595"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Carmel Dean"
+      person_id: "14595"
     - department: "direction"
       role: "choreographer"
       name: "Dan Knechtges"
@@ -149,6 +312,22 @@ people:
       role: "director"
       name: "James Lapine"
       person_id: "51785"
+    - department: "direction"
+      role: "Director"
+      name: "James Lapine"
+      person_id: "51785"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Darren Katz"
+      person_id: "21326"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Knechtges"
+      person_id: "20677"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "DJ Gray"
+      person_id: "20404"
     - department: "design"
       role: "scenic designer"
       name: "Beowulf Boritt"
@@ -189,10 +368,64 @@ people:
       role: "associate lighting designer"
       name: "Philip S Rosenberg"
       person_id: "89837"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Caprio"
+      person_id: "54507"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Marty Kopulsky"
+      person_id: "75418"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jo Winiarski"
+      person_id: "55792"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
   producers:
     - role: "producer"
       name: "Barbara Whitman"
       person_id: "8419"
+    - role: "Producer"
+      name: "David Stone"
+      person_id: "22321"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Barbara Whitman"
+      person_id: "8419"
+    - role: "Producer"
+      name: "Patrick Catullo"
+      person_id: "pbp-patrickcatullo"
+    - role: "Producer"
+      name: "Barrington Stage Company"
+      person_id: "pbp-barringtonstagecompany"
+    - role: "Producer"
+      name: "Second Stage Theater"
+      person_id: "99201"
   crew:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
@@ -206,6 +439,30 @@ people:
     - role: "assistant stage manager"
       name: "Lisa Yuen"
       person_id: "68066"
+    - role: "Production Manager"
+      name: "Kai Brothers"
+      person_id: "61690"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Stage Manager"
+      name: "Kelly Hance"
+      person_id: "pbp-kellyhance"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Yuen"
+      person_id: "68066"
+    - role: "Stage Manager"
+      name: "Dan Shaheen"
+      person_id: "20746"
+    - role: "Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "Assistant Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "Assistant Stage Manager"
+      name: "Cathryn Basile"
+      person_id: "15504"
   orchestra:
     - instrument: "cello"
       performer: "Amy Ralske"
@@ -219,7 +476,79 @@ people:
       performer: "Vadim Feichtner"
       person_id: "106517"
       chair: null
-  replacements: []
+    - instrument: "Piano"
+      performer: "Vadim Feichtner"
+      person_id: "106517"
+      chair: null
+    - instrument: "Cello"
+      performer: "Amy Ralske"
+      person_id: "4419"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Glenn Rhian"
+      person_id: "40990"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Todd Buonopane"
+      person_id: "105217"
+      character: "Chip Tolentino"
+    - role: "Replacement Performer"
+      name: "Maurice Murphy"
+      person_id: "77203"
+      character: "Chip Tolentino; Douglas Panch; Leaf Coneybear; Mitch Mahoney"
+    - role: "Replacement Performer"
+      name: "Brian Gonzales"
+      person_id: "12858"
+      character: "Chip Tolentino; Douglas Panch; Leaf Coneybear; William Barfee"
+    - role: "Replacement Performer"
+      name: "Kevin Smith Kirkwood"
+      person_id: "63720"
+      character: "Chip Tolentino; Mitch Mahoney"
+    - role: "Replacement Performer"
+      name: "Rory O'Malley"
+      person_id: "95896"
+      character: "Douglas Panch; Leaf Coneybear; William Barfee"
+    - role: "Replacement Performer"
+      name: "Law Tarello"
+      person_id: "pbp-lawtarello"
+      character: "Douglas Panch; William Barfee"
+    - role: "Replacement Performer"
+      name: "Lee Zarrett"
+      person_id: "65775"
+      character: "Leaf Coneybear; William Barfee"
+    - role: "Replacement Performer"
+      name: "Sarah Stiles"
+      person_id: "98812"
+      character: "Logainne Schwartzandgrubenierre; Marcy Park; Olive Ostrovsky"
+    - role: "Replacement Performer"
+      name: "Jacqui Polk"
+      person_id: "51051"
+      character: "Logainne Schwartzandgrubenierre; Olive Ostrovsky; Marcy Park"
+    - role: "Replacement Performer"
+      name: "Robin Lee Gallo"
+      person_id: "pbp-robinleegallo"
+      character: "Marcy Park"
+    - role: "Replacement Performer"
+      name: "Lauren Worsham"
+      person_id: "65106"
+      character: "Marcy Park; Olive Ostrovsky"
+    - role: "Replacement Performer"
+      name: "Carly Hughes"
+      person_id: "14577"
+      character: "Marcy Park; Rona Lisa Peretti"
+    - role: "Replacement Performer"
+      name: "Angelica-Lee Aspiras"
+      person_id: "pbp-angelicaleeaspiras"
+      character: "Marcy Park; Rona Lisa Peretti"
+    - role: "Replacement Performer"
+      name: "Cathryn Basile"
+      person_id: "15504"
+      character: "Olive Ostrovsky; Rona Lisa Peretti; Marcy Park"
+    - role: "Replacement Performer"
+      name: "Elsa Carmona"
+      person_id: "pbp-elsacarmona"
+      character: "Rona Lisa Peretti"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-04-17"
@@ -1063,11 +1392,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1093,7 +1420,7 @@ sources:
 
 # The 25th Annual Putnam County Spelling Bee
 
-*Original musical · opened 02 May 2005 at the Circle in the Square (Broadway), New York*
+*Original musical · opened 02 May 2005 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -1106,12 +1433,13 @@ An unusual aspect of the show is that four real audience members are invited on 
 | Field | Value |
 | --- | --- |
 | Opened | 2005-05-02 |
-| Previewed from | — |
+| Previewed from | 2005-04-15 |
+| Previews | unknown |
 | Closed | 2008-01-20 |
 | Performances | 1,136 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -1123,6 +1451,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Chip Tolentino | Jose Llana |
+| Douglas Panch | Jay Reiss |
 | Leaf Coneybear | Jesse Tyler Ferguson |
 | Logainne Schwartzandgrubenierre | Sarah Saltzberg |
 | Marcy Park | Deborah S Craig |
@@ -1133,6 +1462,22 @@ No pre-Broadway engagement recorded.
 | Mitch Mahoney | Derrick Baskin |
 | Olive Ostrovsky | Celia Keenan Bolger |
 | Rona Lisa Peretti | Lisa Howard |
+| Unnamed role | Stanley Bahorek |
+| Unnamed role | Daniel Pearce |
+| Unnamed role | Greg Stuhr |
+| Unnamed role | Greta Lee |
+| Unnamed role | Aaron J Albano |
+| Unnamed role | James Monroe Iglehart |
+| Unnamed role | Jared Gertner |
+| Unnamed role | Jenni Barber |
+| Unnamed role | Jennifer Simard |
+| Unnamed role | Jessica Snow Wilson |
+| Unnamed role | Josh Gad |
+| Unnamed role | Lucia Spina |
+| Unnamed role | Barrett Foa |
+| Unnamed role | Sara Inbar |
+| Unnamed role | Darrell Hammond |
+| Unnamed role | Mo Rocca |
 | Vice Principal Douglas Panch | Jay Reiss |
 | William Barfee | Dan Fogler |
 
@@ -1140,12 +1485,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chip Tolentino; Douglas Panch; Mitch Mahoney | Willis White | Understudy/Swing |
+| Douglas Panch; Leaf Coneybear; Mitch Mahoney; William Barfee | Todd Buonopane | Understudy/Swing |
+| Logainne Schwartzandgrubenierre; Marcy Park; Olive Ostrovsky | Kate Wetherhead | Understudy/Swing |
+| Marcy Park; Olive Ostrovsky; Rona Lisa Peretti | Lisa Yuen | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chip Tolentino | Todd Buonopane | Replacement Performer |
+| Chip Tolentino; Douglas Panch; Leaf Coneybear; Mitch Mahoney | Maurice Murphy | Replacement Performer |
+| Chip Tolentino; Douglas Panch; Leaf Coneybear; William Barfee | Brian Gonzales | Replacement Performer |
+| Chip Tolentino; Mitch Mahoney | Kevin Smith Kirkwood | Replacement Performer |
+| Douglas Panch; Leaf Coneybear; William Barfee | Rory O'Malley | Replacement Performer |
+| Douglas Panch; William Barfee | Law Tarello | Replacement Performer |
+| Leaf Coneybear; William Barfee | Lee Zarrett | Replacement Performer |
+| Logainne Schwartzandgrubenierre; Marcy Park; Olive Ostrovsky | Sarah Stiles | Replacement Performer |
+| Logainne Schwartzandgrubenierre; Olive Ostrovsky; Marcy Park | Jacqui Polk | Replacement Performer |
+| Marcy Park | Robin Lee Gallo | Replacement Performer |
+| Marcy Park; Olive Ostrovsky | Lauren Worsham | Replacement Performer |
+| Marcy Park; Rona Lisa Peretti | Carly Hughes | Replacement Performer |
+| Marcy Park; Rona Lisa Peretti | Angelica-Lee Aspiras | Replacement Performer |
+| Olive Ostrovsky; Rona Lisa Peretti; Marcy Park | Cathryn Basile | Replacement Performer |
+| Rona Lisa Peretti | Elsa Carmona | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Carmel Dean |
+| Conductor | Vadim Feichtner |
+| Music Director | Vadim Feichtner |
+| Music Orchestrations | Michael Starobin |
+| Vocal Arrangements | Carmel Dean |
 | associate conductor | Carmel Dean |
 | lyricist | William Finn |
 | orchestrator | Michael Starobin |
@@ -1154,6 +1529,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | DJ Gray |
+| Choreographer | Dan Knechtges |
+| Director | James Lapine |
+| Resident Director | Darren Katz |
 | choreographer | Dan Knechtges |
 | director | James Lapine |
 | resident director | Darren Katz |
@@ -1162,6 +1541,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brian Russman |
+| Assistant Lighting Designer | John Viesta |
+| Assistant Set Designer | Jo Winiarski |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Sound Designer | David Bullard |
+| Costume Design | Jennifer Caprio |
+| Hair and Wig Design | Marty Kopulsky |
+| Lighting Design | Natasha Katz |
+| Sound Design | Dan Moses Schreier |
 | assistant costume designer | Brian Russman |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Jo Winiarski |
@@ -1177,6 +1565,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | The TRC Company |
+| Company Manager | Lisa Koch Rao, Seth Marquette |
+| General Manager | 321 Theatrical Management |
+| General Press Representative | The Publicity Office |
+| Marketing | The Araca Group |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, Ryan Ratelle |
+| Producer | Barbara Whitman, Barrington Stage Company, David Stone, James L Nederlander, Patrick Catullo, Second Stage Theater |
 | advertising | Inc. Serino Coyne |
 | casting | Tara Rubin Casting |
 | company manager | Lisa Koch Rao |
@@ -1188,6 +1584,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alex Lyu Volckhausen, Cathryn Basile, Charlene Speyerer, Lisa Yuen |
+| Production Manager | Kai Brothers |
+| Production Stage Manager | Andrea J Testani |
+| Stage Manager | Dan Shaheen, Kelly Hance |
 | assistant stage manager | Lisa Yuen |
 | production manager | Kai Brothers |
 | production stage manager | "Spook" Andrea Testani |
@@ -1197,6 +1597,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Cello | Amy Ralske |
+| Drums/Percussion | Glenn Rhian |
+| Piano | Vadim Feichtner |
 | cello | Amy Ralske |
 | drums/percussion | Glenn Rhain |
 | piano | Vadim Feichtner |
@@ -1205,6 +1608,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Jay Reiss |
+| Based on <i>C-R-E-P-U-S-C-U-L-E</I>, an original play by | The Farm |
+| Book | Rachel Sheinkin |
+| Conceiver | Rebecca Feldman |
+| Dance Arrangements | Vadim Feichtner |
+| Dance Captain | Derrick Baskin |
+| Lyrics | William Finn |
+| Music | William Finn |
+| Music Coordinator | Michael Keller |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Joan Marcus |
+| Reed | Rick Heckman |
+| Set Design | Beowulf Boritt |
+| Synthesizer | Carmel Dean |
+| Synthesizer Programming | Bruce Samuels |
 | additional material | Jay Reiss |
 | automated lights programmer | Laura Frank |
 | book | Rachel Sheinkin |
@@ -1265,12 +1683,9 @@ Marcy reveals more about her stressful life ("I Speak Six …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

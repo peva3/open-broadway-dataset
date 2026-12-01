@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-03-12"
   opening: "2002-04-07"
   closing: "2002-08-11"
 counts:
-  previews: null
+  previews: 31
   performances: 144
   intermissions: 0
 runtime_minutes: null
@@ -58,7 +58,26 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Booth"
+      performer: "Mos Def"
+      person_id: "81965"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Booth"
+      performer: "Jeremiah Birkett"
+      person_id: "54701"
+      covers: null
+      start: null
+      end: null
+    - character: "Lincoln"
+      performer: "Kevin Jackson"
+      person_id: "63649"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -66,6 +85,18 @@ people:
       role: "director"
       name: "George C Wolfe"
       person_id: "38480"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Raelle Myrick-Hodges"
+      person_id: "pbp-raellemyrickhodges"
+    - department: "direction"
+      role: "NYSF Managing Director"
+      name: "Michael Hurst"
+      person_id: "78782"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -82,6 +113,38 @@ people:
       role: "lighting designer"
       name: "Scott Zielinski"
       person_id: "99093"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emilio Sosa"
+      person_id: "30660"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Scott Zielinski"
+      person_id: "99093"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Chad McArver"
+      person_id: "15773"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Charlene Alexis Gross"
+      person_id: "pbp-charlenealexisgross"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Heather Gilbert"
+      person_id: "44856"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David Bullard"
+      person_id: "21571"
   producers:
     - role: "executive producer"
       name: "Greg Holland"
@@ -92,6 +155,39 @@ people:
     - role: "producer (in association with)"
       name: "Rick Steiner"
       person_id: "93364"
+    - role: "NYSF Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Waxman Williams Entertainment"
+      person_id: "pbp-waxmanwilliamsentertainment"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Freddy De Mann"
+      person_id: "36767"
+    - role: "Producer"
+      name: "Susan Dietz"
+      person_id: "pbp-susandietz"
+    - role: "Producer"
+      name: "Ina Lea Meibach"
+      person_id: "pbp-inaleameibach"
+    - role: "Producer"
+      name: "Scott Nederlander"
+      person_id: "99031"
+    - role: "Producer"
+      name: "Ira Pittelman"
+      person_id: "48369"
+    - role: "Executive Producer"
+      name: "Alexander Fraser"
+      person_id: "2620"
+    - role: "Executive Producer"
+      name: "Greg Holland"
+      person_id: "41886"
   crew:
     - role: "stage manager"
       name: "Gwendolyn M Gilliam"
@@ -99,6 +195,12 @@ people:
     - role: "production stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
   orchestra: []
   replacements: []
 box_office:
@@ -269,11 +371,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -311,7 +410,8 @@ Topdog/Underdog is a play by American playwright Suzan-Lori Parks that premiered
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-07 |
-| Previewed from | — |
+| Previewed from | 2002-03-12 |
+| Previews | 31 |
 | Closed | 2002-08-11 |
 | Performances | 144 |
 | Intermissions | 0 |
@@ -329,6 +429,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | BooTh | Jeremiah W Birkett |
 | BooTh | Mos Def |
+| Booth | Mos Def |
 | Lincoln | Jeffrey Wright |
 | Lincoln | Kevin Jackson |
 
@@ -336,7 +437,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Booth | Jeremiah Birkett | Understudy/Swing |
+| Lincoln | Kevin Jackson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -346,12 +454,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Raelle Myrick-Hodges |
+| Director | George C Wolfe |
+| NYSF Managing Director | Michael Hurst |
 | director | George C Wolfe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Charlene Alexis Gross |
+| Assistant Lighting Design | Heather Gilbert |
+| Assistant Scenic Design | Chad McArver |
+| Assistant Sound Design | David Bullard |
+| Costume Design | Emilio Sosa |
+| Lighting Design | Scott Zielinski |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Dan Moses Schreier |
 | costume designer | Emilio Sosa |
 | lighting designer | Scott Zielinski |
 | scenic designer | Riccardo Hernandez |
@@ -361,6 +480,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate General Manager | David Auster |
+| Casting | Heidi Griffiths, Jordan Thaler |
+| Company Manager | Bruce Klinger |
+| Executive Producer | Alexander Fraser, Greg Holland |
+| General Manager | 101 Productions, Ltd. |
+| NYSF Producer | George C Wolfe |
+| Press Associate | Amy Jacobs, Jim Mannino, Juliana Hannett |
+| Press Representative | Aperture Public Relations |
+| Producer | Bob Boyett, Carole Shorenstein Hays, Freddy De Mann, Ina Lea Meibach, Ira Pittelman, Scott Nederlander, Susan Dietz, Waxman Williams Entertainment |
 | advertising | Inc. Serino Coyne |
 | associate general manager | David Auster |
 | casting | Jordan Thaler |
@@ -376,6 +505,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Rick Steiger |
+| Stage Manager | Gwendolyn M Gilliam |
 | production stage manager | Rick Steiger |
 | stage manager | Gwendolyn M Gilliam |
 
@@ -387,6 +518,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audience Development | Marcia Pendelton |
+| In Association with | Frederic H Mayerson, Hits Magazine, Kelpie Arts, Rick Steiner |
+| Originally Produced in Association with | AT&amp;T OnStage ® |
+| Originally Produced in July 2001 by | The Joseph Papp Public Theater / New York Shakespeare Festival |
+| Photographer | Michal Daniel |
+| Technical Supervisor | Tech Production Services, Inc. |
+| Writer | Suzan Lori Parks |
 | production photographer | Michal Daniel |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -434,13 +572,9 @@ As Lincoln cuts the stocking, Booth brings a gun to Lincoln's neck and shoots hi
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

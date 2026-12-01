@@ -13,13 +13,13 @@ dates:
   opening: "1958-01-16"
   closing: "1959-10-31"
 counts:
-  previews: null
+  previews: 2
   performances: 750
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1958-01-16"
       end: "1959-10-31"
@@ -44,12 +44,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Dana Andrews"
+      person_id: "pbp-danaandrews"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hal March"
+      person_id: "42915"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Darren McGavin"
+      person_id: "21330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Grant"
+      person_id: "65619"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -60,8 +92,23 @@ people:
       role: "costume designer"
       name: "Virginia Volland"
       person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Virginia Volland"
+      person_id: "108058"
   producers:
     - role: "producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "Producer"
       name: "Fred Coe"
       person_id: "36352"
   crew:
@@ -71,8 +118,34 @@ people:
     - role: "assistant stage manager"
       name: "Richard Via"
       person_id: "93220"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "Phillip Pruneau"
+      person_id: "89930"
+    - role: "Assistant Stage Manager"
+      name: "Richard Via"
+      person_id: "93220"
+    - role: "Stage Manager"
+      name: "Richard Via"
+      person_id: "93220"
+    - role: "Assistant Stage Manager"
+      name: "William Armitage"
+      person_id: "110188"
+    - role: "Assistant Stage Manager"
+      name: "Steven Meyer"
+      person_id: "101689"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Tahmin"
+      person_id: "pbp-marytahmin"
+      character: "Gittel Mosca"
+    - role: "Replacement Performer"
+      name: "James Pritchett"
+      person_id: "52037"
+      character: "Jerry Ryan"
 box_office:
   source: null
   first_week: null
@@ -176,7 +249,7 @@ sources:
 
 # Two for the Seesaw
 
-*Original play · opened 16 January 1958 at the Booth Theatre (Broadway), New York*
+*Original play · opened 16 January 1958 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -189,11 +262,12 @@ Published in 1959, a year after Two for the Seesaw opened on Broadway, The Seesa
 | --- | --- |
 | Opened | 1958-01-16 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1959-10-31 |
 | Performances | 750 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -206,12 +280,23 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Gittel Mosca | Anne Bancroft |
 | Jerry Ryan | Henry Fonda |
+| Unnamed role | Darren McGavin |
+| Unnamed role | Hal March |
+| Unnamed role | Lee Grant |
+| Unnamed role | Dana Andrews |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gittel Mosca | Mary Tahmin | Replacement Performer |
+| Jerry Ryan | James Pritchett | Replacement Performer |
 
 ## Music
 
@@ -221,12 +306,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | director | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Virginia Volland |
 | scenic designer | George Jenkins |
 
@@ -234,6 +323,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Leon Spachner |
+| General Manager | Joseph Harris |
+| General Press Representative | Arthur Cantor |
+| Press Representative | Gertrude Kirschner, Howard Newman, Ted Goldsmith |
+| Producer | Fred Coe |
 | general manager | Joseph Harris |
 | general press representative | Arthur Cantor |
 | press representative | Howard Newman |
@@ -243,6 +337,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Via, Steven Meyer, William Armitage |
+| Production Stage Manager | Porter Van Zandt |
+| Stage Manager | Phillip Pruneau, Richard Via |
 | assistant stage manager | Richard Via |
 | production stage manager | Porter Van Zandt |
 
@@ -254,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Gibson |
 | playwright | William Gibson |
 | theatre owner / operator | The Shubert Organization |
 

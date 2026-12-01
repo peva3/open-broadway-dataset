@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-09-16"
-  closing: null
+  closing: "1936-04-04"
 counts:
   previews: null
   performances: 235
@@ -22,7 +22,7 @@ venues:
     - name: "Ambassador Theatre"
       city: "New York"
       start: "1935-09-16"
-      end: null
+      end: "1936-04-04"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clerk of Court"
+      performer: "George Anderson"
+      person_id: "pbp-georgeanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,14 +171,25 @@ people:
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
+      name: "Herbert Moore"
+      person_id: "46677"
+    - department: "design"
+      role: "Scenic Design"
       name: "Herbert Moore"
       person_id: "46677"
   producers:
     - role: "producer"
       name: "Ltd. A.h. Woods"
       person_id: "408"
+    - role: "Producer"
+      name: "A H Woods"
+      person_id: "211"
   crew: []
   orchestra: []
   replacements: []
@@ -207,7 +225,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -246,12 +263,13 @@ The play was first produced in 1934 in Los Angeles under the title Woman on Tria
 | --- | --- |
 | Opened | 1935-09-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-04-04 |
 | Performances | 235 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ambassador Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -264,6 +282,7 @@ No pre-Broadway engagement recorded.
 | "Guts" Regan | Walter Pidgeon |
 | Bailiff | Donald Oliver |
 | Clerk of Court | "i" George Anderson |
+| Clerk of Court | George Anderson |
 | Court Stenographer | Richard French |
 | Defense Attorney Stevens | Robert Shayne |
 | District Attorney Flint | Edmund Breese |
@@ -286,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,18 +317,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Hayden |
 | director (staging) | John Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Herbert Moore |
 | scenic designer | Herbert Moore |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | Ltd. A.h. Woods |
 
 ## Stage Crew
@@ -320,6 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ayn Rand |
 | playwright | Ayn Rand |
 
 ## Box Office
@@ -344,7 +371,6 @@ The final act continues Andre's testimony; she is now somber rather than defiant
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

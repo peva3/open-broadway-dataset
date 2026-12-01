@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-12-07"
-  closing: null
+  closing: "1949-01-09"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1948-12-07"
-      end: null
+      end: "1949-01-09"
       note: null
   pre_broadway:
     flagged: false
@@ -86,6 +86,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tobya mute"
+      performer: "Leo Coleman"
+      person_id: "66051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monica; Mrs. Gobineau"
+      performer: "Derna de  Lys"
+      person_id: "pbp-dernadelys"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame FloraBaba"
+      performer: "Margery Mayer"
+      person_id: "72783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madame FloraBaba"
+      performer: "Marie Powers"
+      person_id: "73659"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,8 +122,20 @@ people:
       role: "musical director"
       name: "Emanuel Balaban"
       person_id: "30526"
+    - department: "music"
+      role: "Musical Director"
+      name: "Emanuel Balaban"
+      person_id: "30526"
     - department: "design"
       role: "costume designer"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Horace Armistead"
+      person_id: "47264"
+    - department: "design"
+      role: "Costume Design"
       name: "Horace Armistead"
       person_id: "47264"
   producers:
@@ -105,9 +145,16 @@ people:
     - role: "producer (by arrangement with)"
       name: "Edith Luytens"
       person_id: "27130"
+    - role: "Producer"
+      name: "New York City Center Drama Company"
+      person_id: "pbp-newyorkcitycenterdramacompany"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Paul King"
+      person_id: "87754"
+      character: "Ben"
 box_office:
   source: null
   first_week: null
@@ -155,7 +202,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -197,12 +243,13 @@ It was also filmed for Australian TV in 1960.
 | --- | --- |
 | Opened | 1948-12-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1949-01-09 |
 | Performances | 40 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -214,12 +261,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Madame Flora | Margery Mayer |
 | Madame Flora | Marie Powers |
+| Madame FloraBaba | Margery Mayer |
+| Madame FloraBaba | Marie Powers |
 | Monica | Evelyn Keller |
+| Monica; Mrs. Gobineau | Derna de  Lys |
 | Mr. Gobineau | Paul King |
 | Mrs. Gobineau | Maria D'Attili |
 | Mrs. Gobineau | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Mrs. Nolan | Virginia Beeler |
 | Toby | Leo Coleman |
+| Tobya mute | Leo Coleman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -227,10 +278,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben | Paul King | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Emanuel Balaban |
 | musical director | Emanuel Balaban |
 
 ## Direction and Choreography
@@ -241,12 +299,15 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Horace Armistead |
+| Scenic Design | Horace Armistead |
 | costume designer | Horace Armistead |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Center Drama Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (by arrangement with) | Edith Luytens |
 
@@ -262,6 +323,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Gian Carlo Menotti |
+| Music | Gian Carlo Menotti |
+| Produced by Arrangement with | Chandler Cowles, Edith Luytens, Efrem Zimbalist Jr., The Ballet Society |
 | bookwriter | Gian Carlo Menotti |
 
 ## Box Office
@@ -292,7 +356,6 @@ Toby is giving a puppet show for Monica. Their mutual love becomes more obvious.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

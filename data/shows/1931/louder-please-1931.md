@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kendall King"
+      performer: "Frank M Thomas"
+      person_id: "35706"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,10 +150,17 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
   producers:
     - role: "producer"
       name: "A L Jones"
       person_id: "254"
+    - role: "Producer"
+      name: "Al Jones"
+      person_id: "1610"
   crew: []
   orchestra: []
   replacements: []
@@ -223,6 +237,7 @@ It was successful enough for Krasna to be hired as a writer for Columbia Picture
 | --- | --- |
 | Opened | 1931-11-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 68 |
 | Intermissions | 0 |
@@ -248,6 +263,7 @@ No pre-Broadway engagement recorded.
 | Herbert White | Lee Tracy |
 | Herman Schneider | Charles G Wilson |
 | Kathryn Block | Aleta Freel |
+| Kendall King | Frank M Thomas |
 | Kendall King | Frank Thomas |
 | Polly Madison | Louise Brooks |
 | Ruth | Mildred Wall |
@@ -260,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -268,6 +288,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
@@ -278,6 +299,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Jones |
 | producer | A L Jones |
 
 ## Stage Crew
@@ -292,6 +314,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Norman Krasna |
 | playwright | Norman Krasna |
 
 ## Box Office

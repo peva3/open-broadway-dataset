@@ -6,11 +6,14 @@ a highly visual infographic site second. The reference point for the visual
 language is [usefulcharts.com](https://usefulcharts.com/) — dense, legible,
 chart-first, not a generic web app.
 
-**Status:** data build. 7,377 productions are indexed: 7,178 from the seed
-(including undated never-opened projects) plus 199 runs discovered in weekly
-box-office reports since 2021. 3,561 have a matched Wikipedia article (2,314
-with a plot section), 1,569 have weekly box office and 1,645 have structured Tony
-Awards records. The front end comes after the dataset is populated.
+**Status:** data build. 7,366 productions are indexed: 7,178 from the seed
+(including undated never-opened projects), 188 runs discovered in weekly
+box-office reports since 2021, and 19 later runs folded back into seed records
+that the 2020 cut-off had marked never-opened. 3,561 have a matched Wikipedia
+article (2,314 with a plot section), 1,431 have weekly box office, 1,649 have
+structured Tony Awards records, and 7,070 carry cast credits (2,405 with
+understudies or swings).
+The front end comes after the dataset is populated.
 
 ## Quick start
 
@@ -21,6 +24,7 @@ PYTHONPATH=src python3 -m broadway_charts stats
 PYTHONPATH=src python3 -m broadway_charts enrich     # resolve Wikipedia articles (cached)
 PYTHONPATH=src python3 -m broadway_charts boxoffice  # Playbill weekly grosses, 1985→present
 PYTHONPATH=src python3 -m broadway_charts awards     # Tony nominations and wins, 1947→present
+PYTHONPATH=src python3 -m broadway_charts vault      # Playbill cast, understudies and production credits
 PYTHONPATH=src python3 -m broadway_charts generate --min-year 1927
 ```
 

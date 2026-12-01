@@ -129,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Merlin"
+      person_id: "35770"
   producers:
     - role: "producer"
+      name: "Mack Hilliard"
+      person_id: "71190"
+    - role: "Producer"
       name: "Mack Hilliard"
       person_id: "71190"
   crew: []
@@ -207,6 +214,7 @@ It was made at the Lime Grove Studios in Shepherd's Bush. The film's sets were d
 | --- | --- |
 | Opened | 1932-04-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -242,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -250,6 +262,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Merlin |
 | director (staging) | Frank Merlin |
 
 ## Design
@@ -260,6 +273,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Mack Hilliard |
 | producer | Mack Hilliard |
 
 ## Stage Crew
@@ -274,6 +288,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Nat N Dorfman |
 | playwright | Nat N Dorfman |
 
 ## Box Office

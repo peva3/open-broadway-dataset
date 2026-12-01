@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-11-26"
   opening: "1976-12-16"
   closing: "1977-02-20"
 counts:
-  previews: null
+  previews: 23
   performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1976-12-16"
       end: "1977-02-20"
@@ -142,12 +142,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Herr Fahrenkopf"
+      performer: "John Rose"
+      person_id: "pbp-johnrose"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maxine Faulk"
+      performer: "Darlene Conley"
+      person_id: "21294"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Jelkes"
+      performer: "Amelia Laurenson"
+      person_id: "4263"
+      covers: null
+      start: null
+      end: null
+    - character: "Pancho; Pedro; Wolfgang"
+      performer: "Martin Rabbett"
+      person_id: "75339"
+      covers: null
+      start: null
+      end: null
+    - character: "The Reverend T. Lawrence Shannon"
+      performer: "John Rose"
+      person_id: "pbp-johnrose"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte Goodall"
+      performer: "Jennifer Savidge"
+      person_id: "54602"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Hardy"
+      person_id: "59653"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Hardy"
       person_id: "59653"
     - department: "design"
@@ -158,10 +199,25 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Lighting Design"
+      name: "H R Poindexter"
+      person_id: "42697"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -172,6 +228,15 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
+    - role: "Assistant Stage Manager"
+      name: "Martin Rabbett"
+      person_id: "75339"
   orchestra: []
   replacements: []
 box_office:
@@ -203,11 +268,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -231,7 +293,7 @@ sources:
 
 # The Night of the Iguana
 
-*Revival play · opened 16 December 1976 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 16 December 1976 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -242,12 +304,13 @@ The Night of the Iguana is a stage play written by American author Tennessee Wil
 | Field | Value |
 | --- | --- |
 | Opened | 1976-12-16 |
-| Previewed from | — |
+| Previewed from | 1976-11-26 |
+| Previews | 23 |
 | Closed | 1977-02-20 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -263,6 +326,7 @@ No pre-Broadway engagement recorded.
 | Hank | Matt Bennett |
 | Hannah Jelkes | Dorothy McGuire |
 | Herr Fahrenkopf | "i" John Rose |
+| Herr Fahrenkopf | John Rose |
 | Hilda | Jennifer Savidge |
 | Jake Latta | Benjamin Stewart |
 | Maxine Faulk | Sylvia Miles |
@@ -279,7 +343,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte Goodall | Jennifer Savidge | Understudy/Swing |
+| Hannah Jelkes | Amelia Laurenson | Understudy/Swing |
+| Maxine Faulk | Darlene Conley | Understudy/Swing |
+| Pancho; Pedro; Wolfgang | Martin Rabbett | Understudy/Swing |
+| The Reverend T. Lawrence Shannon | John Rose | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -289,12 +363,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Hardy |
 | director | Joseph Hardy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | H R Poindexter |
+| Scenic Design | H R Poindexter |
 | costume designer | Noel Taylor |
 | scenic designer | H R Poindexter |
 
@@ -302,6 +380,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Cathy Perry, The Blaine Thompson Agency |
+| Casting | Deborah Brown, Lynn Kressel |
+| Circle in the Square General Press Representative | Merle Debuskey |
+| Company Manager | William Conn |
+| Press Representative | Susan L Schulman |
+| Producer | Circle in the Square |
 | advertising | Cathy Perry |
 | casting | Lynn Kressel |
 | circle in the square general press representative | Merle Debuskey |
@@ -313,6 +397,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Martin Rabbett |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | assistant stage manager | Martin Rabbett |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
@@ -325,6 +412,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | production photographer | Martha Swope |
 
@@ -346,8 +435,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -355,7 +442,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2009-10-06"
   closing: "2009-12-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 25
+  performances: 72
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -332,8 +332,9 @@ Hamlet is one of the world's most frequently performed plays, with a rich and di
 | --- | --- |
 | Opened | 2009-10-06 |
 | Previewed from | — |
+| Previews | 25 |
 | Closed | 2009-12-06 |
-| Performances | unknown |
+| Performances | 72 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
@@ -373,6 +374,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-03-23"
   opening: "2006-04-09"
   closing: "2006-05-20"
 counts:
-  previews: null
+  previews: 20
   performances: 49
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Little Girl [Alternate]"
+      performer: "Meredith Lipson"
+      person_id: "78236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Little Girl [Alternate]"
+      performer: "Ryan Simpkins"
+      person_id: "97563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim"
+      performer: "CJ Wilson"
+      person_id: "13922"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Christian; Michael; Helmut; Kim"
+      performer: "Michael Bakkensen"
+      person_id: "78435"
+      covers: null
+      start: null
+      end: null
+    - character: "Helene; Else; Pia; Mette"
+      performer: "Natalie Gold"
+      person_id: "83808"
+      covers: null
+      start: null
+      end: null
+    - character: "Helge; Grandfather; Poul; Lars"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      covers: null
+      start: null
+      end: null
+    - character: "Gbatokai; Lars; Kim"
+      performer: "Ezra Knight"
+      person_id: "33119"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -177,6 +222,14 @@ people:
       person_id: "96849"
     - department: "direction"
       role: "fight director"
+      name: "Terry King"
+      person_id: "103559"
+    - department: "direction"
+      role: "Director"
+      name: "Rufus Norris"
+      person_id: "96849"
+    - department: "direction"
+      role: "Fight Director"
       name: "Terry King"
       person_id: "103559"
     - department: "design"
@@ -211,6 +264,30 @@ people:
       role: "sound designer"
       name: "Paul Arditti"
       person_id: "87427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joan Wadge"
+      person_id: "56053"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Kalman"
+      person_id: "53607"
+    - department: "design"
+      role: "Sound Design"
+      name: "Paul Arditti"
+      person_id: "87427"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Fiona Simpson"
+      person_id: "33777"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Christopher Cronin"
+      person_id: "18047"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -218,11 +295,23 @@ people:
     - role: "producer"
       name: "Marla Rubin"
       person_id: "74868"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Producer"
+      name: "Marla Rubin"
+      person_id: "74868"
   crew:
     - role: "production stage manager"
       name: "Michael McGoff"
       person_id: "78968"
     - role: "stage manager"
+      name: "Richard Rauscher"
+      person_id: "93074"
+    - role: "Production Stage Manager"
+      name: "Michael McGoff"
+      person_id: "78968"
+    - role: "Stage Manager"
       name: "Richard Rauscher"
       person_id: "93074"
   orchestra: []
@@ -300,11 +389,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -340,7 +426,8 @@ Festen is a British stage adaptation of the 1998 Danish film of the same name (T
 | Field | Value |
 | --- | --- |
 | Opened | 2006-04-09 |
-| Previewed from | — |
+| Previewed from | 2006-03-23 |
+| Previews | 20 |
 | Closed | 2006-05-20 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -366,10 +453,13 @@ No pre-Broadway engagement recorded.
 | Helge | Larry Bryggman |
 | Helmut | Christopher Evan Welch |
 | Kim | C J Wilson |
+| Kim | CJ Wilson |
 | Kim | Ezra Knight |
 | Lars | Stephen Kunken |
 | Little Girl | Meredith Lipson |
 | Little Girl | Ryan Simpkins |
+| Little Girl [Alternate] | Meredith Lipson |
+| Little Girl [Alternate] | Ryan Simpkins |
 | Mette | Carrie Preston |
 | Mette | Natalie Gold |
 | Michael | Jeremy Sisto |
@@ -380,7 +470,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christian; Michael; Helmut; Kim | Michael Bakkensen | Understudy/Swing |
+| Gbatokai; Lars; Kim | Ezra Knight | Understudy/Swing |
+| Helene; Else; Pia; Mette | Natalie Gold | Understudy/Swing |
+| Helge; Grandfather; Poul; Lars | Edward James Hyland | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -392,6 +491,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Rufus Norris |
+| Fight Director | Terry King |
 | director | Rufus Norris |
 | fight director | Terry King |
 
@@ -399,6 +500,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Mitchell Bloom |
+| Associate Lighting Designer | Fiona Simpson |
+| Associate Sound Designer | Christopher Cronin |
+| Costume Design | Joan Wadge |
+| Lighting Design | Jean Kalman |
+| Sound Design | Paul Arditti |
 | associate costume designer | Mitchell Bloom |
 | associate lighting designer | Fiona Simpson |
 | associate sound designer | Christopher Cronin |
@@ -412,6 +519,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Casting | Jim Carnahan |
+| Company Manager | Brig Berney |
+| General Press Representative | The Publicity Office |
+| Marketing | HHC Marketing |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Producer | Bill Kenwright, Marla Rubin |
 | advertising | Jon Bierman |
 | company manager | Brig Berney |
 | general manager | Jim Brandeberry |
@@ -424,6 +538,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael McGoff |
+| Stage Manager | Richard Rauscher |
 | production stage manager | Michael McGoff |
 | stage manager | Richard Rauscher |
 
@@ -435,6 +551,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dogme Original Film/Play | Bo Hr. Hansen, Mogens Rukov, Thomas Vinterberg |
+| Dramatization | David Eldridge |
+| Fight Captain | Michael McGoff |
+| Fight Coordinator | Michael G Chin |
+| General Management | Alan Wasser Associates, Jim Brandeberry |
+| Music | Orlando Gough |
+| Originating Theatre | The Almeida Theatre |
+| Production Photographer | Joan Marcus |
+| Production Staff | Actors' Equity Association |
+| Set Design | Ian MacNeil |
+| Technical Supervisor | Larry Morley |
+| Vocal Coach | Deborah Hecht |
 | fight coordinator | Michael G Chin |
 | playwright | David Eldridge |
 | production photographer | Joan Marcus |
@@ -475,14 +603,10 @@ As the time arises for birthday speeches to be made to the party's subject, one 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

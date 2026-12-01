@@ -13,8 +13,8 @@ dates:
   opening: "2012-12-06"
   closing: "2013-01-19"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 53
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -156,7 +156,181 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Siggie"
+      performer: "Michael Aronov"
+      person_id: "78425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tokio"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lewis"
+      performer: "Demosthenes Chrysan"
+      person_id: "22918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drake"
+      performer: "Sean Cullen"
+      person_id: "99121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anna"
+      performer: "Dagmara Dominczyk"
+      person_id: "20423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxy Gottlieb"
+      performer: "Ned Eisenberg"
+      person_id: "84039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pepper White; Boxer, Trainer, Gangster, Cop"
+      performer: "Brad Fleischer"
+      person_id: "12563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Call Boy; Boxer, Trainer, Gangster, Cop"
+      performer: "Karl Glusman"
+      person_id: "61891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Carp"
+      performer: "Jonathan Hadary"
+      person_id: "59144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Boxer, Trainer, Gangster, Cop"
+      performer: "Daniel Jenkins"
+      person_id: "20959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Moody"
+      performer: "Danny Mastrogiorgio"
+      person_id: "21191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam; Boxer, Trainer, Gangster, Cop"
+      performer: "Dion Mucciacito"
+      person_id: "23627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joe Bonaparte"
+      performer: "Seth Numrich"
+      person_id: "99344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Driscoll; Boxer, Trainer, Gangster, Cop"
+      performer: "Vayu O'Donnell"
+      person_id: "106766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Bonaparte; Boxer, Trainer, Gangster, Cop"
+      performer: "Lucas Caleb Rooney"
+      person_id: "69735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Bonaparte"
+      performer: "Tony Shalhoub"
+      person_id: "105966"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lorna Moon"
+      performer: "Yvonne Strahovski"
+      person_id: "112444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey; Boxer, Trainer, Gangster, Cop"
+      performer: "David Wohl"
+      person_id: "22430"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Tom Moody"
+      performer: "Sean Cullen"
+      person_id: "99121"
+      covers: null
+      start: null
+      end: null
+    - character: "Lorna Moon; Anna"
+      performer: "Diane Davis"
+      person_id: "23361"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Bonaparte; Pepper White"
+      performer: "Karl Glusman"
+      person_id: "61891"
+      covers: null
+      start: null
+      end: null
+    - character: "Tokio"
+      performer: "Vayu O'Donnell"
+      person_id: "106766"
+      covers: null
+      start: null
+      end: null
+    - character: "Siggie; Frank Bonaparte"
+      performer: "Dion Mucciacito"
+      person_id: "23627"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Bonaparte"
+      performer: "Demosthenes Chrysan"
+      person_id: "22918"
+      covers: null
+      start: null
+      end: null
+    - character: "Mickey; Lewis; Drake; Barker"
+      performer: "Christopher McHale"
+      person_id: "18118"
+      covers: null
+      start: null
+      end: null
+    - character: "Call Boy; Sam; Driscoll"
+      performer: "Andres Munar"
+      person_id: "pbp-andresmunar"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -172,6 +346,34 @@ people:
       role: "director"
       name: "Bartlett Sher"
       person_id: "8630"
+    - department: "direction"
+      role: "Director"
+      name: "Bartlett Sher"
+      person_id: "8630"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Noah Himmelstein"
+      person_id: "85057"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Executive Director of Development & Planning"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "LCT Managing Director"
+      name: "Adam Siegel"
+      person_id: "824"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -188,12 +390,97 @@ people:
       role: "sound designer"
       name: "Peter John Still"
       person_id: "89254"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Holder"
+      person_id: "24273"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter John Still"
+      person_id: "89254"
+    - department: "design"
+      role: "Sound Design"
+      name: "Marc Salzberg"
+      person_id: "72053"
+    - department: "design"
+      role: "Hair and Wig Designer"
+      name: "Jon Carter"
+      person_id: "59015"
+    - department: "design"
+      role: "Make-up and Special FX Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Associate Make-up and Special FX Designer"
+      name: "Barry Berger"
+      person_id: "pbp-barryberger"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Jisun Kim"
+      person_id: "55734"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Ryan Park"
+      person_id: "97552"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Caroline Chao"
+      person_id: "14905"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Benjamin Furiga"
+      person_id: "9397"
   producers:
     - role: "producer (executive producer, lincoln center theater)"
       name: "Bernard Gersten"
       person_id: "9601"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+  crew:
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "LCT Associate Production Manager"
+      name: "Paul Smithyman"
+      person_id: "87999"
+    - role: "Stage Manager"
+      name: "Jennifer Rae Moore"
+      person_id: "54587"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Ann Chernoff"
+      person_id: "pbp-lisaannchernoff"
+    - role: "Assistant Stage Manager"
+      name: "B. Bales Karlin"
+      person_id: "pbp-bbaleskarlin"
+  orchestra:
+    - instrument: "Leadership support provided by The Peter Jay Sharp Foundation's Special Fund for LCT"
+      performer: "Peter Jay Sharp"
+      person_id: "pbp-peterjaysharp"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -398,12 +685,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -441,8 +724,9 @@ Golden Boy is a drama by Clifford Odets. The play was initially produced on Broa
 | --- | --- |
 | Opened | 2012-12-06 |
 | Previewed from | 2012-11-09 |
+| Previews | 30 |
 | Closed | 2013-01-19 |
-| Performances | unknown |
+| Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
@@ -456,7 +740,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anna | Dagmara Dominczyk |
+| Barker; Boxer, Trainer, Gangster, Cop | Daniel Jenkins |
+| Call Boy; Boxer, Trainer, Gangster, Cop | Karl Glusman |
+| Drake | Sean Cullen |
+| Driscoll; Boxer, Trainer, Gangster, Cop | Vayu O'Donnell |
 | Eddie Fuseli | Anthony Crivello |
+| Frank Bonaparte; Boxer, Trainer, Gangster, Cop | Lucas Caleb Rooney |
+| Joe Bonaparte | Seth Numrich |
+| Lewis | Demosthenes Chrysan |
+| Lorna Moon | Yvonne Strahovski |
+| Mickey; Boxer, Trainer, Gangster, Cop | David Wohl |
+| Mr. Bonaparte | Tony Shalhoub |
+| Mr. Carp | Jonathan Hadary |
+| Pepper White; Boxer, Trainer, Gangster, Cop | Brad Fleischer |
 | Performer | Tony Shalhoub |
 | Performer | Vayu O'Donnell |
 | Performer | Yvonne Strahovski |
@@ -474,12 +771,30 @@ No pre-Broadway engagement recorded.
 | Performer | Ned Eisenberg |
 | Performer | Sean Cullen |
 | Performer | Seth Numrich |
+| Roxy Gottlieb | Ned Eisenberg |
+| Sam; Boxer, Trainer, Gangster, Cop | Dion Mucciacito |
+| Siggie | Michael Aronov |
+| Tokio | Danny Burstein |
+| Tom Moody | Danny Mastrogiorgio |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Call Boy; Sam; Driscoll | Andres Munar | Understudy/Swing |
+| Joe Bonaparte; Pepper White | Karl Glusman | Understudy/Swing |
+| Lorna Moon; Anna | Diane Davis | Understudy/Swing |
+| Mickey; Lewis; Drake; Barker | Christopher McHale | Understudy/Swing |
+| Mr. Bonaparte | Demosthenes Chrysan | Understudy/Swing |
+| Siggie; Frank Bonaparte | Dion Mucciacito | Understudy/Swing |
+| Tokio | Vayu O'Donnell | Understudy/Swing |
+| Tom Moody | Sean Cullen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -489,6 +804,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Noah Himmelstein |
+| Director | Bartlett Sher |
+| Fight Director | BH Barry |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Marketing | Linda Mason Ross |
+| LCT Executive Director of Development & Planning | Hattie K Jutagir |
+| LCT Managing Director | Adam Siegel |
 | director | Bartlett Sher |
 | fight director | BH Barry |
 | producer (artistic director, lincoln center theater) | Andre Bishop |
@@ -497,6 +819,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell, Ryan Park |
+| Assistant Lighting Designer | Caroline Chao, Jeanne Koenig, Karen Spahn |
+| Assistant Set Designer | Jisun Kim |
+| Assistant Sound Designer | Benjamin Furiga |
+| Associate Make-up and Special FX Designer | Barry Berger |
+| Associate Set Designer | Mikiko Suzuki MacAdams |
+| Costume Design | Catherine Zuber |
+| Hair and Wig Designer | Jon Carter |
+| Lighting Design | Donald Holder |
+| Make-up and Special FX Designer | Angelina Avallone |
+| Sound Design | Marc Salzberg, Peter John Still |
 | costume designer | Catherine Zuber |
 | lighting designer | Donald Holder |
 | set designer | Michael Yeargan |
@@ -506,21 +839,44 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Daniel Swee |
+| Company Manager | Bruce Klinger |
+| LCT Associate General Manager | Meghan Lantzy |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Jessica Niebanck |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Assistant | Michael Sanders |
+| LCT Press Associate | Amanda Kaus |
+| Producer | Lincoln Center Theater |
 | general manager | Jessica Niebanck |
 | producer (executive producer, lincoln center theater) | Bernard Gersten |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | B. Bales Karlin, Lisa Ann Chernoff |
+| LCT Associate Production Manager | Paul Smithyman |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Jennifer Rae Moore |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Leadership support provided by The Peter Jay Sharp Foundation's Special Fund for LCT | Peter Jay Sharp |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Fight Captain | Daniel Jenkins |
+| Playwright | Clifford Odets |
+| Production Photographer | Paul Kolnik |
+| Set Design | Michael Yeargan |
+| Technical Supervision | Patrick Merryman, William Nagle |
 | playwright | Clifford Odets |
 
 ## Box Office
@@ -569,13 +925,8 @@ Six months later, Joe has become a top-ranked prizefighter. He has become disill
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

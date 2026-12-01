@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-17"
-  closing: null
+  closing: "1930-02-01"
 counts:
   previews: null
   performances: 65
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1929-12-17"
-      end: null
+      end: "1930-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Piotr"
+      performer: "Luther Adler"
+      person_id: "70244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Terekhine"
+      performer: "Herbert Biberman"
+      person_id: "46530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Passerby; Secretary; Supervisor"
+      performer: "Charles Peyton"
+      person_id: "16835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Petrossian"
+      performer: "Elliot Sullivan"
+      person_id: "90498"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,10 +269,17 @@ people:
       role: "director"
       name: "Herbert J Biberman"
       person_id: "46633"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Biberman"
+      person_id: "46530"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -281,7 +316,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -311,12 +345,13 @@ sources:
 | --- | --- |
 | Opened | 1929-12-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-02-01 |
 | Performances | 65 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -329,6 +364,7 @@ No pre-Broadway engagement recorded.
 | 1st Old Woman | Helen Plaut |
 | 1st Passerby | Wells Richardson |
 | 2nd Old Woman | Lizzie Rechelle |
+| 2nd Passerby; Secretary; Supervisor | Charles Peyton |
 | 3rd Passerby | Frank Verigun |
 | Andrei | Harry M Cooke |
 | Beggar | Thomas Fisher |
@@ -346,9 +382,12 @@ No pre-Broadway engagement recorded.
 | Olga | Ruth Chorpenning |
 | Peddler | George F Shoemaker |
 | Petrossian | Elliot Sullivan |
+| Petrossian | Elliot Sullivan |
 | Pimples | Lee Strasberg |
 | Piotr | Lutha Adler |
+| Piotr | Luther Adler |
 | Secretary | Charles Peyton |
+| Terekhine | Herbert Biberman |
 | Terekhine | Herbert J Biberman |
 | Varvara | Virginia Berry |
 | Vassili | Ackland Powell |
@@ -362,6 +401,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -370,6 +413,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Biberman |
 | director | Herbert J Biberman |
 
 ## Design
@@ -380,6 +424,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -394,6 +439,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Frank Vernon, Virginia Vernon |
+| Writer | Alexander N Ouspensky, V. Kirchon |
 | playwright | Alexander N Ouspensky |
 
 ## Box Office
@@ -414,7 +461,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

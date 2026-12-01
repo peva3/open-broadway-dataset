@@ -205,6 +205,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Cyrano de Bergerac"
+      performer: "Alejandro Ulloa"
+      person_id: "2416"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roxana"
+      performer: "Francisca Ferrandiz"
+      person_id: "35109"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Conde De Guiche"
+      performer: "Pedro Gil"
+      person_id: "88435"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cristian De Neuvillette"
+      performer: "Enrique Cerro"
+      person_id: "31062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rageuneau"
+      performer: "Miguel Garcia"
+      person_id: "79551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Le Bret"
+      performer: "Emilio Menendez"
+      person_id: "30658"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Capitan Caron De Castel-Jaloux; Ligniere"
+      performer: "Rafael Calvo"
+      person_id: "90937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vizconde De Valvert; Cadet"
+      performer: "Luis Torner"
+      person_id: "70146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Duena"
+      performer: "Pilar Olivar"
+      person_id: "90216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa"
+      performer: "Carmen Pradillo"
+      person_id: "14639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Alojera"
+      performer: "Maria Rollan"
+      person_id: "73144"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brissaille; Marques; Cadet"
+      performer: "José Poveda"
+      person_id: "60420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Montfleury; Un Capuchino"
+      performer: "Manuel Calzada"
+      person_id: "71904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellerose"
+      performer: "Luis Calvo"
+      person_id: "70124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuigy"
+      performer: "Pedro Calis"
+      person_id: "88430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Un Ratero"
+      performer: "Antonio Mora"
+      person_id: "pbp-antoniomora"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet"
+      performer: "Luis Vinas"
+      person_id: "70149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet"
+      performer: "Manuel Alvarez"
+      person_id: "71902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Poet"
+      performer: "Francisco Camacho"
+      person_id: "35114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet"
+      performer: "Manuel Sanchez"
+      person_id: "71929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poet"
+      performer: "Luis Rosson"
+      person_id: "70142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rosario De La Torre"
+      person_id: "pbp-rosariodelatorre"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -213,16 +367,30 @@ people:
       role: "director (staging)"
       name: "Alejandro Ulloa"
       person_id: "2416"
+    - department: "direction"
+      role: "Staging"
+      name: "Alejandro Ulloa"
+      person_id: "2416"
     - department: "design"
       role: "scenic designer"
+      name: "Ramon Batlle"
+      person_id: "91241"
+    - department: "design"
+      role: "Scenic Design"
       name: "Ramon Batlle"
       person_id: "91241"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Spanish Theatre Repertory Company"
+      person_id: "pbp-spanishtheatrerepertorycompany"
   crew:
     - role: "stage manager"
+      name: "Pedro Cadiz"
+      person_id: "88429"
+    - role: "Stage Manager"
       name: "Pedro Cadiz"
       person_id: "88429"
   orchestra: []
@@ -297,6 +465,7 @@ The play has been translated and performed many times, and it is responsible for
 | --- | --- |
 | Opened | 1953-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-12-12 |
 | Performances | 31 |
 | Intermissions | 0 |
@@ -312,6 +481,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bellerose | Luis Calvo |
+| Brissaille; Marques; Cadet | José Poveda |
+| Cadet | Luis Vinas |
+| Cadet | Manuel Alvarez |
+| Cadet | Manuel Sanchez |
+| Cadet; Poet | Francisco Camacho |
+| Capitan Caron De Castel-Jaloux; Ligniere | Rafael Calvo |
+| Conde De Guiche | Pedro Gil |
+| Cristian De Neuvillette | Enrique Cerro |
+| Cuigy | Pedro Calis |
+| Cyrano de Bergerac | Alejandro Ulloa |
+| La Alojera | Maria Rollan |
+| La Duena | Pilar Olivar |
+| Le Bret | Emilio Menendez |
+| Lisa | Carmen Pradillo |
+| Montfleury; Un Capuchino | Manuel Calzada |
 | Performer | Carmen Pradillo |
 | Performer | Alejandro Ulloa |
 | Performer | A Mendez |
@@ -337,12 +522,22 @@ No pre-Broadway engagement recorded.
 | Performer | Pedro Gil |
 | Performer | Pilar Olivar |
 | Performer | Rafael Calvo |
+| Performer | Rosario De La Torre |
+| Poet | Luis Rosson |
+| Rageuneau | Miguel Garcia |
+| Roxana | Francisca Ferrandiz |
+| Un Ratero | Antonio Mora |
+| Vizconde De Valvert; Cadet | Luis Torner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -352,24 +547,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alejandro Ulloa |
 | director (staging) | Alejandro Ulloa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ramon Batlle |
 | scenic designer | Ramon Batlle |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Spanish Theatre Repertory Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Pedro Cadiz |
 | stage manager | Pedro Cadiz |
 
 ## Orchestra
@@ -380,6 +579,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Spanish adaptation | Señor Tintore, Señor Vila |
+| Writer | Edmond Rostand |
 | playwright | Edmond Rostand |
 
 ## Box Office

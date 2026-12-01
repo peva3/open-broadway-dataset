@@ -13,7 +13,7 @@ dates:
   opening: "1969-03-05"
   closing: "1969-03-08"
 counts:
-  previews: null
+  previews: 10
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Suzy Corey"
+      performer: "Karen Anderson"
+      person_id: "61753"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Corey"
+      performer: "Javotte Greene"
+      person_id: "53226"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim Corey"
+      performer: "Stanley Greene"
+      person_id: "100881"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Hartman"
+      performer: "Robert H Harris"
+      person_id: "94188"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose Hartman"
+      performer: "Viola Harris"
+      person_id: "107567"
+      covers: null
+      start: null
+      end: null
+    - character: "David Hartman"
+      performer: "Bob Hennessey"
+      person_id: "12025"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -154,6 +190,10 @@ people:
       role: "assistant to the director"
       name: "Joy Small"
       person_id: "60469"
+    - department: "direction"
+      role: "Director"
+      name: "Delbert Mann"
+      person_id: "22836"
     - department: "design"
       role: "costume designer"
       name: "Hazel Roy"
@@ -162,6 +202,18 @@ people:
       role: "scenic designer"
       name: "Will Steven Armstrong"
       person_id: "110050"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Will Steven Armstrong"
+      person_id: "110050"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hazel Roy"
+      person_id: "44804"
   producers:
     - role: "producer"
       name: "Charles Isenberg"
@@ -169,8 +221,17 @@ people:
     - role: "producer (in association with)"
       name: "Gerald B Seiff"
       person_id: "39849"
+    - role: "Producer"
+      name: "Arthur Hoffe"
+      person_id: "7066"
+    - role: "Producer"
+      name: "Charles Isenberg"
+      person_id: "16506"
   crew:
     - role: "stage manager"
+      name: "Stanley Greene"
+      person_id: "100881"
+    - role: "Stage Manager"
       name: "Stanley Greene"
       person_id: "100881"
   orchestra: []
@@ -204,12 +265,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -236,6 +295,7 @@ sources:
 | --- | --- |
 | Opened | 1969-03-05 |
 | Previewed from | — |
+| Previews | 10 |
 | Closed | 1969-03-08 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -272,7 +332,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexander Hartman | Robert H Harris | Understudy/Swing |
+| Christine Corey | Javotte Greene | Understudy/Swing |
+| David Hartman | Bob Hennessey | Understudy/Swing |
+| Jim Corey | Stanley Greene | Understudy/Swing |
+| Rose Hartman | Viola Harris | Understudy/Swing |
+| Suzy Corey | Karen Anderson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,6 +353,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Delbert Mann |
 | assistant to the director | Joy Small |
 | director | Delbert Mann |
 
@@ -289,6 +361,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hazel Roy |
+| Lighting Design | Will Steven Armstrong |
+| Scenic Design | Will Steven Armstrong |
 | costume designer | Hazel Roy |
 | scenic designer | Will Steven Armstrong |
 
@@ -296,6 +371,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| General Press Representative | Frank Goodman |
+| Press Representative | Alan Eichler |
+| Producer | Arthur Hoffe, Charles Isenberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Ben Rosenberg |
 | general manager | Victor Samrock |
@@ -308,6 +389,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Stanley Greene |
 | stage manager | Stanley Greene |
 
 ## Orchestra
@@ -318,6 +400,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Gerald B Seiff |
+| Production Supervisor | Howard Whitfield |
+| Writer | Sylvia Regan |
 | playwright | Sylvia Regan |
 | production supervisor | Howard Whitfield |
 
@@ -340,7 +425,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -348,7 +432,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

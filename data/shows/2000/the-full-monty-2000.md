@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-09-25"
   opening: "2000-10-26"
   closing: "2002-09-01"
 counts:
@@ -205,7 +205,210 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Daniel Stewart Sherman"
+      person_id: "21068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Lukowski [Alternate]"
+      performer: "Nicholas Cutro"
+      person_id: "84551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Connor Paolo"
+      person_id: "pbp-connorpaolo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Michael Hall"
+      person_id: "pbp-dennismichaelhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Nutter"
+      person_id: "pbp-aaronnutter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jay Douglas"
+      person_id: "53265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Gurwin"
+      person_id: "21173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carol Linnea Johnson"
+      person_id: "pbp-carollinneajohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Noah \"Horse\" T. Simmons"
+      performer: "Andre De Shields"
+      person_id: "4528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Marshall"
+      person_id: "64748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nathan Lukowski [Alternate]"
+      performer: "Thomas Michael Fiss"
+      person_id: "104655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Connell"
+      person_id: "52516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Diamantopoulos"
+      person_id: "pbd-chrisdiamantopoulos"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Skybell"
+      person_id: "101711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Burns"
+      person_id: "4567"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Chase"
+      person_id: "109934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Police Sergeant"
+      performer: "CE Smith"
+      person_id: "13900"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Estelle Genovese; Georgie Bukatinsky; Pam Lukowski"
+      performer: "Sue Anne Morrow"
+      person_id: "101958"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ethan Girard; Malcolm MacGregor"
+      performer: "Jason Opsahl"
+      person_id: "53167"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jerry Lukowski"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Noah \"Horse\" T. Simmons"
+      performer: "Ronald Wyche"
+      person_id: "95826"
+      covers: null
+      start: null
+      end: null
+    - character: "Jerry Lukowski; Malcolm MacGregor"
+      performer: "Jay Douglas"
+      person_id: "53265"
+      covers: null
+      start: null
+      end: null
+    - character: "Estelle Genovese; Georgie Bukatinsky; Pam Lukowski; Vicki Nichols"
+      performer: "Laura Marie Duncan"
+      person_id: "64966"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy \"Keno\" Walsh"
+      performer: "Angelo Fraboni"
+      person_id: "5022"
+      covers: null
+      start: null
+      end: null
+    - character: "Ethan Girard"
+      performer: "Denis Jones"
+      person_id: "22941"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgie Bukatinsky"
+      performer: "Jannie Jones"
+      person_id: "53040"
+      covers: null
+      start: null
+      end: null
+    - character: "Vicki Nichols"
+      performer: "Liz McConahay"
+      person_id: "68136"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeanette Burmeister"
+      performer: "Patti Perkins"
+      person_id: "87362"
+      covers: null
+      start: null
+      end: null
+    - character: "Dave Bukatinsky"
+      performer: "Jimmy Smagula"
+      person_id: "55706"
+      covers: null
+      start: null
+      end: null
+    - character: "Noah \"Horse\" T. Simmons"
+      performer: "CE Smith"
+      person_id: "13900"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Nichols"
+      performer: "Todd Weeks"
+      person_id: "105259"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -229,6 +432,30 @@ people:
       role: "associate conductor"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ted Sperling"
+      person_id: "103286"
+    - department: "music"
+      role: "Conductor"
+      name: "Kimberly Grigsby"
+      person_id: "63848"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Howard Joines"
+      person_id: "47447"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal and Incidental Music Arrangements"
+      name: "Ted Sperling"
+      person_id: "103286"
     - department: "direction"
       role: "director"
       name: "Jack O'Brien"
@@ -245,6 +472,22 @@ people:
       role: "assistant director"
       name: "Philip Schneidman"
       person_id: "89844"
+    - department: "direction"
+      role: "Director"
+      name: "Jack O'Brien"
+      person_id: "50540"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Philip Shneidman"
+      person_id: "pbp-philipshneidman"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Michele Lynch"
+      person_id: "79385"
     - department: "design"
       role: "lighting designer"
       name: "Howell Binkley"
@@ -261,10 +504,51 @@ people:
       role: "sound designer"
       name: "Tom Clark"
       person_id: "105334"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Morgan"
+      person_id: "94566"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Mark T Simpson"
+      person_id: "74817"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brian Webb"
+      person_id: "12969"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Michele K Short"
+      person_id: "79382"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Nevin Steinberg"
+      person_id: "84483"
   producers:
     - role: "producer"
       name: "Fox Searchlight Pictures"
       person_id: "34475"
+    - role: "Producer"
+      name: "Fox Searchlight Pictures"
+      person_id: "34475"
+    - role: "Producer"
+      name: "Lindsay Law"
+      person_id: "pbp-lindsaylaw"
+    - role: "Producer"
+      name: "Thomas Hall"
+      person_id: "pbp-thomashall"
   crew:
     - role: "assistant stage manager"
       name: "Matthew Aaron Stern"
@@ -272,8 +556,120 @@ people:
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Zane Mark"
+      person_id: "112516"
+      chair: null
+    - instrument: "Bass"
+      performer: "Chris Smylie"
+      person_id: "pbp-chrissmylie"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dean Sharenow"
+      person_id: "22593"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Piano"
+      performer: "Dan Lipton"
+      person_id: "pbp-danlipton"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Lino Gomez"
+      person_id: "67887"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Paul Vercesi"
+      person_id: "pbp-paulvercesi"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Herb Besson"
+      person_id: "46481"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kevin Batchelor"
+      person_id: "pbp-kevinbatchelor"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jay Douglas"
+      person_id: "53265"
+      character: "Buddy \"Keno\" Walsh"
+    - role: "Replacement Performer"
+      name: "Sloan Just"
+      person_id: "100418"
+      character: "Estelle Genovese; Georgie Bukatinsky"
+    - role: "Replacement Performer"
+      name: "Matthew Stocke"
+      person_id: "76780"
+      character: "Harold Nichols"
+    - role: "Replacement Performer"
+      name: "Kevin M Burrows"
+      person_id: "63666"
+      character: "Minister"
+    - role: "Replacement Performer"
+      name: "Sal Viviano"
+      person_id: "97838"
+      character: "Reg Willoughby"
+    - role: "Replacement Performer"
+      name: "Lori Chase"
+      person_id: "pbp-lorichase"
+      character: "Susan Hershey; Estelle Genovese; Jeanette Burmeister; Vicki Nichols"
+    - role: "Replacement Performer"
+      name: "Sarah Zimmerman"
+      person_id: "98828"
+      character: "Susan Hershey; Estelle Genovese; Pam Lukowski"
+    - role: "Replacement Performer"
+      name: "Heidi Blickenstaff"
+      person_id: "44925"
+      character: "Susan Hershey; Vicki Nichols"
+    - role: "Replacement Performer"
+      name: "Courtney Young"
+      person_id: "19917"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Julie Foldesi"
+      person_id: "61171"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kate Baldwin"
+      person_id: "61985"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Patti Mariano"
+      person_id: "87356"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "James Moye"
+      person_id: "51948"
+      character: "Teddy Slaughter; Swing"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-10-01"
@@ -839,7 +1235,7 @@ awards:
     result: "nominated"
     recipient: "André De Shields"
     recipient_type: "person"
-    person_id: null
+    person_id: "4528"
     productions:
       - "The Full Monty"
     production_ids:
@@ -957,12 +1353,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -1000,7 +1393,8 @@ In this Americanized musical stage version adapted from the 1997 British film of
 | Field | Value |
 | --- | --- |
 | Opened | 2000-10-26 |
-| Previewed from | — |
+| Previewed from | 2000-09-25 |
+| Previews | unknown |
 | Closed | 2002-09-01 |
 | Performances | 770 |
 | Intermissions | 1 |
@@ -1030,28 +1424,84 @@ No pre-Broadway engagement recorded.
 | Molly MacGregor | Patti Perkins |
 | Nathan Lukowski | Thomas Michael Fiss |
 | Nathan Lukowski | Nicholas Cutro |
+| Nathan Lukowski [Alternate] | Thomas Michael Fiss |
+| Nathan Lukowski [Alternate] | Nicholas Cutro |
+| Noah "Horse" T. Simmons | Andre De Shields |
 | Pam Lukowski | Lisa Datz |
 | Performer | Sue Anne Morrow |
 | Performer | Jason Opsahl |
 | Performer | Matthew Stocke |
 | Performer | Ronald Wyche |
 | Police Sergeant | C E Smith |
+| Police Sergeant | CE Smith |
 | Reg Willoughby | Todd Weeks |
 | Susan Hershey | Laura Marie Duncan |
 | Teddy Slaughter | Angelo Fraboni |
 | Tony Giordano | Jimmy Smagula |
+| Unnamed role | Steven Skybell |
+| Unnamed role | Will Chase |
+| Unnamed role | Daniel Stewart Sherman |
+| Unnamed role | Danny Gurwin |
+| Unnamed role | Andrea Burns |
+| Unnamed role | Jane Connell |
+| Unnamed role | Jay Douglas |
+| Unnamed role | Larry Marshall |
+| Unnamed role | Chris Diamantopoulos |
+| Unnamed role | Aaron Nutter |
+| Unnamed role | Carol Linnea Johnson |
+| Unnamed role | Connor Paolo |
+| Unnamed role | Dennis Michael Hall |
 | Vicki Nichols | Emily Skinner |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Buddy "Keno" Walsh | Angelo Fraboni | Understudy/Swing |
+| Dave Bukatinsky | Jimmy Smagula | Understudy/Swing |
+| Estelle Genovese; Georgie Bukatinsky; Pam Lukowski; Vicki Nichols | Laura Marie Duncan | Understudy/Swing |
+| Ethan Girard | Denis Jones | Understudy/Swing |
+| Georgie Bukatinsky | Jannie Jones | Understudy/Swing |
+| Harold Nichols | Todd Weeks | Understudy/Swing |
+| Jeanette Burmeister | Patti Perkins | Understudy/Swing |
+| Jerry Lukowski; Malcolm MacGregor | Jay Douglas | Understudy/Swing |
+| Noah "Horse" T. Simmons | CE Smith | Understudy/Swing |
+| Swing; Estelle Genovese; Georgie Bukatinsky; Pam Lukowski | Sue Anne Morrow | Understudy/Swing |
+| Swing; Ethan Girard; Malcolm MacGregor | Jason Opsahl | Understudy/Swing |
+| Swing; Jerry Lukowski | Matthew Stocke | Understudy/Swing |
+| Swing; Noah "Horse" T. Simmons | Ronald Wyche | Understudy/Swing |
+| Vicki Nichols | Liz McConahay | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Buddy "Keno" Walsh | Jay Douglas | Replacement Performer |
+| Estelle Genovese; Georgie Bukatinsky | Sloan Just | Replacement Performer |
+| Harold Nichols | Matthew Stocke | Replacement Performer |
+| Minister | Kevin M Burrows | Replacement Performer |
+| Reg Willoughby | Sal Viviano | Replacement Performer |
+| Susan Hershey; Estelle Genovese; Jeanette Burmeister; Vicki Nichols | Lori Chase | Replacement Performer |
+| Susan Hershey; Estelle Genovese; Pam Lukowski | Sarah Zimmerman | Replacement Performer |
+| Susan Hershey; Vicki Nichols | Heidi Blickenstaff | Replacement Performer |
+| Swing | Courtney Young | Replacement Performer |
+| Swing | Julie Foldesi | Replacement Performer |
+| Swing | Kate Baldwin | Replacement Performer |
+| Swing | Patti Mariano | Replacement Performer |
+| Teddy Slaughter; Swing | James Moye | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Howard Joines |
+| Associate Conductor | Zane Mark |
+| Conductor | Kimberly Grigsby |
+| Musical Director | Ted Sperling |
+| Orchestrations | Harold Wheeler |
+| Vocal and Incidental Music Arrangements | Ted Sperling |
 | associate conductor | Zane Mark |
 | conductor | Kimberly Grigsby |
 | lyricist | David Yazbek |
@@ -1062,6 +1512,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Michele Lynch |
+| Assistant Director | Philip Shneidman |
+| Choreographer | Jerry Mitchell |
+| Director | Jack O'Brien |
 | assistant choreographer | Michele Lynch |
 | assistant director | Philip Schneidman |
 | choreographer | Jerry Mitchell |
@@ -1071,6 +1525,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Michele K Short |
+| Associate Lighting Designer | Mark T Simpson |
+| Associate Scenic Designer | Brian Webb |
+| Associate Sound Designer | Nevin Steinberg |
+| Costume Design | Robert Morgan |
+| Lighting Design | Howell Binkley |
+| Scenic Design | John Arnone |
+| Sound Design | Tom Clark |
 | costume designer | Robert Morgan |
 | lighting designer | Howell Binkley |
 | scenic designer | John Arnone |
@@ -1080,6 +1542,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Liz Woodman Casting |
+| Company Manager | Dave Harris, Matthew Markoff |
+| General Manager | The Charlotte Wilcox Company |
+| Marketing | The Walton Group |
+| Press Representative | Barlow Hartman, Michael Hartman, Wayne Wolfe |
+| Producer | Fox Searchlight Pictures, Lindsay Law, Thomas Hall |
 | casting | Liz Woodman Casting |
 | company manager | Matthew Markoff |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -1091,17 +1559,39 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Matthew Aaron Stern |
+| Production Stage Manager | Nancy Harrington |
+| Stage Manager | Julie Baldauff, Stephen R Gruse |
 | assistant stage manager | Matthew Aaron Stern |
 | production stage manager | Nancy Harrington |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Chris Smylie |
+| Drums | Dean Sharenow |
+| Guitar | Steve Bargonetti |
+| Keyboards | Zane Mark |
+| Percussion | Howard Joines |
+| Piano | Dan Lipton |
+| Reeds | Lino Gomez, Paul Vercesi |
+| Trombone | Herb Besson, Mike Boschen |
+| Trumpet | Kevin Batchelor, Robert Millikan |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Book | Terrence McNally |
+| Dance Arrangements | Zane Mark |
+| Dance Captain | Denis Jones |
+| Lyrics | David Yazbek |
+| Music | David Yazbek |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Ronald Sell |
+| Production Supervisor | Gene O'Donovan |
+| World Premiere | The Old Globe Theatre |
 | bookwriter | Terrence McNally |
 | dance captain | Denis Jones |
 | music copyist | Emily Grishman Music Preparation |
@@ -1156,13 +1646,9 @@ While relocated to Buffalo, New York, the musical closely follows the film.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

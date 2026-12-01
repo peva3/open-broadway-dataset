@@ -94,15 +94,30 @@ people:
       role: "director"
       name: "Thomas C Stowell"
       person_id: "104382"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas C Stowell"
+      person_id: "104382"
     - department: "design"
       role: "scenic designer"
       name: "Dorothy Lathrop"
       person_id: "25220"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Dorothy Lathrop"
+      person_id: "25220"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul M. Hewlett"
+      person_id: "pbp-paulmhewlett"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -170,6 +185,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-08 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -200,6 +216,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -208,18 +228,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Thomas C Stowell |
 | director | Thomas C Stowell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Dorothy Lathrop, Paul M. Hewlett |
 | scenic designer | Dorothy Lathrop |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -235,6 +258,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
+| Writer | Thomas C Stowell |
 | playwright | Thomas C Stowell |
 
 ## Box Office

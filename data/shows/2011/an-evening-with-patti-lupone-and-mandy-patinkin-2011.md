@@ -13,8 +13,8 @@ dates:
   opening: "2011-11-21"
   closing: "2012-01-13"
 counts:
-  previews: null
-  performances: 0
+  previews: 6
+  performances: 57
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -52,12 +52,20 @@ people:
       role: "musical director"
       name: "Paul Ford"
       person_id: "87607"
+    - department: "music"
+      role: "Music Director"
+      name: "Paul Ford"
+      person_id: "87607"
     - department: "direction"
       role: "choreographer"
       name: "Ann Reinking"
       person_id: "5393"
     - department: "direction"
       role: "director"
+      name: "Mandy Patinkin"
+      person_id: "71856"
+    - department: "direction"
+      role: "Director"
       name: "Mandy Patinkin"
       person_id: "71856"
     - department: "design"
@@ -76,12 +84,64 @@ people:
       role: "costume designer"
       name: "Jon Can Coskunses"
       person_id: "59013"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jon Can Coskunses"
+      person_id: "59013"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - department: "design"
+      role: "Sound Design"
+      name: "Daniel J. Gerhard"
+      person_id: "pbp-danieljgerhard"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Cory Pattak"
+      person_id: "19858"
   producers:
     - role: "producer"
       name: "Jon B Platt"
       person_id: "59009"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Staci Levine"
+      person_id: "100754"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Jessica R Jenen"
+      person_id: "55198"
+    - role: "Executive Producer"
+      name: "Groundswell Theatricals, Inc."
+      person_id: "pbp-groundswelltheatricalsinc"
+  crew:
+    - role: "Production Manager"
+      name: "Eric Cornwell"
+      person_id: "31135"
+    - role: "Production Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Assistant Stage Manager"
+      name: "Laura Skolnik"
+      person_id: "pbp-lauraskolnik"
+  orchestra:
+    - instrument: "Piano"
+      performer: "Paul Ford"
+      person_id: "87607"
+      chair: null
+    - instrument: "Onstage Bass Player"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -161,8 +221,6 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -190,8 +248,9 @@ sources:
 | --- | --- |
 | Opened | 2011-11-21 |
 | Previewed from | 2011-11-16 |
+| Previews | 6 |
 | Closed | 2012-01-13 |
-| Performances | unknown |
+| Performances | 57 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
@@ -214,16 +273,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Director | Paul Ford |
 | musical director | Paul Ford |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Mandy Patinkin |
 | choreographer | Ann Reinking |
 | director | Mandy Patinkin |
 
@@ -231,6 +296,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Cory Pattak |
+| Associate Scenic Designer | Rod Lemmond |
+| Costume Design | Jon Can Coskunses |
+| Lighting Design | Eric Cornwell |
+| Sound Design | Daniel J. Gerhard |
 | costume designer | Jon Can Coskunses |
 | lighting designer | Eric Cornwell |
 | production designer | David Korins |
@@ -240,21 +310,41 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising and Marketing | Serino Coyne |
+| Company Manager | Jennifer Hindman Kemp |
+| Executive Producer | Groundswell Theatricals, Inc. |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Christine Olver, Susanne Tighe |
+| Producer | Jessica R Jenen, Jon B Platt, Staci Levine, The+Dodgers |
 | general manager richards / climan, inc. | Tamar Climan |
 | producer | Jon B Platt |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Laura Skolnik |
+| Production Manager | Eric Cornwell |
+| Production Stage Manager | Matthew Aaron Stern |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Onstage Bass Player | John Beal |
+| Piano | Paul Ford |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Consultant | Jim Borstelmann |
+| Conception | Mandy Patinkin, Paul Ford |
+| Dance Consultant | Ann Reinking |
+| General Management | RichardsCliman Inc |
+| Photographer | Joan Marcus |
+| Production Design | David Korins |
+| Production Management | Aurora Productions |
+| Production Photos | Brigitte Lacombe |
 | conceiver | Mandy Patinkin |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -290,8 +380,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

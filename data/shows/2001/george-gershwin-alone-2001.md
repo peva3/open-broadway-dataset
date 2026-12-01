@@ -7,22 +7,22 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-04-17"
   opening: "2001-04-30"
-  closing: null
+  closing: "2001-07-22"
 counts:
-  previews: null
+  previews: 16
   performances: 96
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2001-04-30"
-      end: null
+      end: "2001-07-22"
       note: null
   pre_broadway:
     flagged: false
@@ -37,7 +37,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "George Gershwin"
+      performer: "Alfred Checchi"
+      person_id: "pbp-alfredchecchi"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -47,6 +53,10 @@ people:
       person_id: "48353"
     - department: "direction"
       role: "director"
+      name: "Joel Zwick"
+      person_id: "56635"
+    - department: "direction"
+      role: "Director"
       name: "Joel Zwick"
       person_id: "56635"
     - department: "design"
@@ -61,15 +71,46 @@ people:
       role: "scenic designer"
       name: "Yael Pardess"
       person_id: "112208"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Yael Pardess"
+      person_id: "112208"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Gottlieb"
+      person_id: "59032"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeff Brangan"
+      person_id: "54146"
   producers:
     - role: "producer"
       name: "Richard Willis"
       person_id: "93266"
+    - role: "Producer"
+      name: "Richard Willis"
+      person_id: "93266"
+    - role: "Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Producer"
+      name: "HTG Productions, Inc."
+      person_id: "pbp-htgproductionsinc"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "assistant stage manager"
+      name: "Lena Losey"
+      person_id: "65947"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Assistant Stage Manager"
       name: "Lena Losey"
       person_id: "65947"
   orchestra: []
@@ -173,12 +214,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -199,20 +236,21 @@ sources:
 
 # George Gershwin Alone
 
-*Original play · opened 30 April 2001 at the Hayes Theatre, New York*
+*Original play · opened 30 April 2001 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2001-04-30 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 2001-04-17 |
+| Previews | 16 |
+| Closed | 2001-07-22 |
 | Performances | 96 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Helen Hayes Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -228,7 +266,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| George Gershwin | Alfred Checchi | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -240,12 +284,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joel Zwick |
 | director | Joel Zwick |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jeff Brangan |
+| Lighting Design | James F Ingalls |
+| Scenic Design | Yael Pardess |
+| Sound Design | Jon Gottlieb |
 | lighting designer | James F Ingalls |
 | scenic designer | Yael Pardess |
 | sound designer | Jon Gottlieb |
@@ -254,6 +303,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Company Manager | Robert Brinkerhoff |
+| General Manager | Snug Harbor Productions, Steven Chaikelson |
+| General Press Representative | Keith Sherman &amp; Associates |
+| Marketing | The Walton Group |
+| Press Representative | Brett Oberman, Dan Fortune, Miller Wright, Peter Kindlon |
+| Producer | HTG Productions, Inc., Martin Markinson, Richard Willis |
 | advertising | Jon Bierman |
 | associate company manager | Robert Brinkerhoff |
 | general manager | Snug Harbor Productions |
@@ -265,6 +321,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lena Losey |
+| Production Stage Manager | Arthur Gaffin |
 | assistant stage manager | Lena Losey |
 | production stage manager | Arthur Gaffin |
 
@@ -276,6 +334,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | George Gershwin, Ira Gershwin |
+| Music | George Gershwin, Ira Gershwin |
+| Originally Developed in Los Angeles at | Tiffany Theatre |
+| Photographer | Carol Rosegg |
+| Playwright | Hershey Felder |
+| Technical Supervisor | Neil A Mazzella |
 | bookwriter | Hershey Felder |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Donald Tick |
@@ -311,16 +375,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

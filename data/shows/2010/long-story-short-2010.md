@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "2010-11-09"
       end: "2011-03-05"
@@ -49,6 +49,10 @@ people:
       role: "director"
       name: "Jerry Seinfeld"
       person_id: "55020"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Seinfeld"
+      person_id: "55020"
     - department: "design"
       role: "sound designer"
       name: "\"Kit\" Christopher Bond"
@@ -73,12 +77,90 @@ people:
       role: "associate scenic designer"
       name: "Steven C Kemp"
       person_id: "101634"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Projection Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Bond"
+      person_id: "18020"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Steven Kemp"
+      person_id: "pbp-stevenkemp"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Animator/Associate Projection Designer"
+      name: "Steve Channon"
+      person_id: "101496"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Amanda Zieve"
+      person_id: "4210"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
   producers:
     - role: "producer"
       name: "Richard Winkler"
       person_id: "93268"
+    - role: "Producer"
+      name: "Eva Price"
+      person_id: "32660"
+    - role: "Producer"
+      name: "Richard Martini"
+      person_id: "92962"
+    - role: "Producer"
+      name: "Will Dombrowski"
+      person_id: "pbp-willdombrowski"
+    - role: "Producer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - role: "Producer"
+      name: "George Shapiro"
+      person_id: "pbp-georgeshapiro"
+    - role: "Producer"
+      name: "Matthew Salloway"
+      person_id: "pbp-matthewsalloway"
+    - role: "Producer"
+      name: "Jack Thomas"
+      person_id: "50702"
+    - role: "Producer"
+      name: "Debbie Bisno"
+      person_id: "22628"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Sheldon Fireman"
+      person_id: "pbp-sheldonfireman"
+    - role: "Producer"
+      name: "Dan Frishwasser"
+      person_id: "pbp-danfrishwasser"
+    - role: "Producer"
+      name: "Avram Freedberg/Mary Beth Dale"
+      person_id: "pbp-avramfreedbergmarybethdale"
+    - role: "Producer"
+      name: "Allen Spivak"
+      person_id: "3817"
   crew:
     - role: "production stage manager"
+      name: "Daniel Kells"
+      person_id: "20965"
+    - role: "Production Stage Manager"
       name: "Daniel Kells"
       person_id: "20965"
   orchestra: []
@@ -116,6 +198,7 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -135,7 +218,7 @@ sources:
 
 # Long Story Short
 
-*Original play · opened 09 November 2010 at the Hayes Theatre, New York*
+*Original play · opened 09 November 2010 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -143,11 +226,12 @@ sources:
 | --- | --- |
 | Opened | 2010-11-09 |
 | Previewed from | 2010-10-22 |
+| Previews | unknown |
 | Closed | 2011-03-05 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -166,6 +250,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -176,12 +264,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Seinfeld |
 | director | Jerry Seinfeld |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Animator/Associate Projection Designer | Steve Channon |
+| Assistant Lighting Designer | Amanda Zieve |
+| Assistant Projection Designer | Caite Hevner |
+| Associate Lighting Designer | Ryan O'Gara |
+| Associate Scenic Designer | Steven Kemp |
+| Lighting Design | Howell Binkley |
+| Projection Design | David Gallo |
+| Scenic Design | David Gallo |
+| Sound Design | Christopher Bond |
 | associate lighting designer | Ryan O'Gara |
 | associate projection designer | Steve Channon |
 | associate scenic designer | Steven C Kemp |
@@ -193,6 +291,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Agency 212, Hofstetter + Partners |
+| Company Manager | Holly Sutton |
+| General Manager | Cesa Entertainment, Jamie Cesa, KL Management, MEP |
+| General Press Representative | Rubenstein Communications, Inc. |
+| Marketing | HHC Marketing |
+| Press Representative | Amy Jacobs, Tom Keaney |
+| Producer | Allen Spivak, Avram Freedberg/Mary Beth Dale, Dan Frishwasser, Debbie Bisno, Eva Price, George Shapiro, Jack Thomas, Jerry Frankel, Matthew Salloway, Richard Martini, Richard Winkler, Sheldon Fireman, Will Dombrowski |
 | advertising | Hofstetter + Partners |
 | company manager | Holly Sutton |
 | general manager | KL Management |
@@ -203,6 +308,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Daniel Kells |
 | production stage manager | Daniel Kells |
 
 ## Orchestra
@@ -213,6 +319,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Colin Quinn |
+| Creative Consultant | Hal Brooks |
+| Dramaturg | Dani Vetere |
+| Original Compositions | Scott Elmegreen |
+| Photographer | Carol Rosegg |
+| Website & Social Media | Bay+Bridge+Productions |
 | creative consultant | Hal Brooks |
 | playwright | Colin Quinn |
 | production photographer | Carol Rosegg |
@@ -236,6 +348,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

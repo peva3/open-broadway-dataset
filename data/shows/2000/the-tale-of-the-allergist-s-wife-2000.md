@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-10-11"
   opening: "2000-11-02"
   closing: "2002-09-15"
 counts:
-  previews: null
+  previews: 25
   performances: 777
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Valerie Harper"
+      person_id: "106598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rhea Perlman"
+      person_id: "pbp-rheaperlman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marilu Henner"
+      person_id: "73808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kind"
+      person_id: "92878"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frieda"
+      performer: "Rose Arrick"
+      person_id: "96046"
+      covers: null
+      start: null
+      end: null
+    - character: "Lee; Marjorie"
+      performer: "Jana Robbins"
+      person_id: "52445"
+      covers: null
+      start: null
+      end: null
+    - character: "Ira"
+      performer: "Jamie Ross"
+      person_id: "52360"
+      covers: null
+      start: null
+      end: null
+    - character: "Mohammed"
+      performer: "Deep Katdare"
+      person_id: "22790"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +161,22 @@ people:
       role: "assistant director"
       name: "Terry Berliner"
       person_id: "103518"
+    - department: "direction"
+      role: "Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Terry Berliner"
+      person_id: "103518"
+    - department: "direction"
+      role: "Associate Artistic Director"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "costume designer"
       name: "Ann Roth"
@@ -137,10 +205,68 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce Ellman"
+      person_id: "13162"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Ms. Lavin's Hair"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Ms. Lavin's Make-Up"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Emily Beck"
+      person_id: "30667"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michelle Matland"
+      person_id: "79433"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jeff Brangan"
+      person_id: "54146"
   producers:
     - role: "producer"
       name: "Stuart Thompson"
       person_id: "101874"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Douglas S. Cramer"
+      person_id: "pbp-douglasscramer"
   crew:
     - role: "stage manager"
       name: "Laurie Goldfeder"
@@ -148,8 +274,30 @@ people:
     - role: "production stage manager"
       name: "William Joseph Barnes"
       person_id: "110967"
+    - role: "Production Stage Manager"
+      name: "William Joseph Barnes"
+      person_id: "110967"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Chevi Colton"
+      person_id: "17579"
+      character: "Frieda"
+    - role: "Replacement Performer"
+      name: "Rose Arrick"
+      person_id: "96046"
+      character: "Frieda [Alternate]"
+    - role: "Replacement Performer"
+      name: "Samir A. Younis"
+      person_id: "pbp-samirayounis"
+      character: "Mohammed"
+    - role: "Replacement Performer"
+      name: "Charles Daniel Sandoval"
+      person_id: "pbp-charlesdanielsandoval"
+      character: "Mohammed; Mohammed"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2000-10-15"
@@ -728,11 +876,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -773,7 +918,8 @@ The original Manhattan Theatre Club production opened on …
 | Field | Value |
 | --- | --- |
 | Opened | 2000-11-02 |
-| Previewed from | — |
+| Previewed from | 2000-10-11 |
+| Previews | 25 |
 | Closed | 2002-09-15 |
 | Performances | 777 |
 | Intermissions | 0 |
@@ -798,12 +944,30 @@ No pre-Broadway engagement recorded.
 | Marjorie | Linda Lavin |
 | Mohammed | Deep Katdare |
 | Mohammed | Anil Kumar |
+| Unnamed role | Valerie Harper |
+| Unnamed role | Marilu Henner |
+| Unnamed role | Richard Kind |
+| Unnamed role | Rhea Perlman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frieda | Rose Arrick | Understudy/Swing |
+| Ira | Jamie Ross | Understudy/Swing |
+| Lee; Marjorie | Jana Robbins | Understudy/Swing |
+| Mohammed | Deep Katdare | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Frieda | Chevi Colton | Replacement Performer |
+| Frieda [Alternate] | Rose Arrick | Replacement Performer |
+| Mohammed | Samir A. Younis | Replacement Performer |
+| Mohammed; Mohammed | Charles Daniel Sandoval | Replacement Performer |
 
 ## Music
 
@@ -813,6 +977,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Assistant Director | Terry Berliner |
+| Associate Artistic Director | Michael Bush |
+| Director | Lynne Meadow |
 | assistant director | Terry Berliner |
 | director | Lynne Meadow |
 | mtc associate artistic director | Michael Bush |
@@ -821,6 +989,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Michelle Matland |
+| Assistant Lighting Designer | Jeff Brangan |
+| Assistant Scenic Designer | Emily Beck |
+| Costume Design | Ann Roth |
+| Lighting Design | Christopher Akerlind |
+| Ms. Lavin's Hair | J Roy Helland |
+| Ms. Lavin's Make-Up | J Roy Helland |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Brian Ronan, Bruce Ellman |
 | assistant costume designer | Michelle Matland |
 | assistant lighting designer | Jeff Brangan |
 | assistant scenic designer | Emily Beck |
@@ -833,6 +1010,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
+| Company Manager | Sean Free |
+| Executive Producer | Barry Grove |
+| General Manager | Stuart Thompson Productions |
+| Marketing/Promotions | TMG - The Marketing Group |
+| Press Representative | Aperture Public Relations |
+| Producer | Carole Shorenstein Hays, Daryl Roth, Douglas S. Cramer, Manhattan+Theatre+Club, Stuart Thompson |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Sean Free |
@@ -844,6 +1029,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Joseph Barnes |
+| Stage Manager | Laurie Goldfeder |
 | production stage manager | William Joseph Barnes |
 | stage manager | Laurie Goldfeder |
 
@@ -855,6 +1042,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | Erica Norgaard |
+| Cover Art | Roz Chast |
+| General Management Assistant | Caroline Prugh |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Gene O'Donovan |
+| Writer | Charles Busch |
 | playwright | Charles Busch |
 | production photographer | Joan Marcus |
 | technical supervisor | Gene O'Donovan |
@@ -899,14 +1092,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -513,6 +513,244 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lady of the Ensemble"
+      performer: "Grace Alden"
+      person_id: "41393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Amy Alexander"
+      person_id: "4330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Marion Blau"
+      person_id: "73970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Marjorie Booth"
+      person_id: "74327"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Lisette Braddock"
+      person_id: "68080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Evelyn Brown"
+      person_id: "32818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Blanche Burtt"
+      person_id: "11750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Maude Carleton"
+      person_id: "76941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Sally Galbreaith"
+      person_id: "97921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Milton Gallagher"
+      person_id: "80073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "James Gardner"
+      person_id: "76465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Ida Goodrich"
+      person_id: "48020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Peggy Guilbert"
+      person_id: "88573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helen Held"
+      person_id: "45276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Harry Knabenshue"
+      person_id: "44133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George Koenig"
+      person_id: "38975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Anna Koons"
+      person_id: "5591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Florine Lacluyze"
+      person_id: "34353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Mary Leavitt"
+      person_id: "75981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Theresa Masters"
+      person_id: "104250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Nell McCormick"
+      person_id: "84224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Eileen McGann"
+      person_id: "28775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Roy Miller"
+      person_id: "96585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Frances Moore"
+      person_id: "34760"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helen Petrie"
+      person_id: "45516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Dolly Pierce"
+      person_id: "23772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Pearl Saunders"
+      person_id: "88407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Adele Savoy"
+      person_id: "1042"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Helen Smythe"
+      person_id: "45605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Adeline White"
+      person_id: "1079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Homer Wright"
+      person_id: "47196"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Bronek Wrobleski"
+      person_id: "13054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Francesco Yannelli"
+      person_id: "34928"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -529,11 +767,26 @@ people:
       role: "composer"
       name: "Victor Herbert"
       person_id: "107173"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Kroll"
+      person_id: "69156"
     - department: "direction"
       role: "director"
       name: "Milton Aborn"
       person_id: "80047"
-  producers: []
+    - department: "direction"
+      role: "Staging for Entire Production"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
+  producers:
+    - role: "Producer"
+      name: "Jolson Theatre Musical Comedy Company"
+      person_id: "pbp-jolsontheatremusicalcomedycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -599,6 +852,7 @@ sources:
 | --- | --- |
 | Opened | 1929-10-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-11-02 |
 | Performances | 16 |
 | Intermissions | 1 |
@@ -629,6 +883,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Florine Lacluyze |
 | Ensemble | Frances Moore |
 | Ensemble | Francesco Yannelli |
+| Ensemble | George Koenig |
 | Ensemble | Grace Alden |
 | Ensemble | Amy Alexander |
 | Ensemble | Harry Knabenshue |
@@ -656,27 +911,60 @@ No pre-Broadway engagement recorded.
 | Florenze | William J McCarthy |
 | Gentleman of the Ensemble | William Barry |
 | Gentleman of the Ensemble | William Ellis |
+| Gentleman of the Ensemble | Bronek Wrobleski |
 | Gentleman of the Ensemble | Alexander Stock |
+| Gentleman of the Ensemble | Francesco Yannelli |
 | Gentleman of the Ensemble | Frank Alexander |
 | Gentleman of the Ensemble | George Koenig |
+| Gentleman of the Ensemble | Harry Knabenshue |
+| Gentleman of the Ensemble | Homer Wright |
 | Gentleman of the Ensemble | James Gardner |
 | Gentleman of the Ensemble | Louis Diamond |
+| Gentleman of the Ensemble | James Gardner |
+| Gentleman of the Ensemble | Milton Gallagher |
 | Gentleman of the Ensemble | Roy Miller |
+| Gentleman of the Ensemble | Roy Miller |
+| Gentleman of the Ensemble | Bert Melrose |
 | Graziella | Ruth Sharpe |
 | Indian | Edward Taylor |
 | Knife Grinder | Bernie Sager |
+| Lady of the Ensemble | Adele Savoy |
+| Lady of the Ensemble | Theresa Masters |
 | Lady of the Ensemble | Betty Hines |
+| Lady of the Ensemble | Adeline White |
+| Lady of the Ensemble | Blanche Burtt |
 | Lady of the Ensemble | Cecelia Stockdale |
+| Lady of the Ensemble | Dolly Pierce |
 | Lady of the Ensemble | Dorothy Wadleigh |
+| Lady of the Ensemble | Eileen McGann |
 | Lady of the Ensemble | Eleanor Meyer |
 | Lady of the Ensemble | Emma Curtis |
+| Lady of the Ensemble | Evelyn Brown |
 | Lady of the Ensemble | Florence Lamorer'e |
+| Lady of the Ensemble | Florine Lacluyze |
+| Lady of the Ensemble | Frances Moore |
 | Lady of the Ensemble | Gertrude Noble |
+| Lady of the Ensemble | Grace Alden |
+| Lady of the Ensemble | Amy Alexander |
+| Lady of the Ensemble | Helen Held |
+| Lady of the Ensemble | Helen Petrie |
+| Lady of the Ensemble | Helen Smythe |
+| Lady of the Ensemble | Ida Goodrich |
 | Lady of the Ensemble | Ione Haals |
 | Lady of the Ensemble | Jane Walters |
+| Lady of the Ensemble | Anna Koons |
 | Lady of the Ensemble | Lillian Wallace |
+| Lady of the Ensemble | Lisette Braddock |
+| Lady of the Ensemble | Marion Blau |
+| Lady of the Ensemble | Marjorie Booth |
+| Lady of the Ensemble | Mary Leavitt |
 | Lady of the Ensemble | Mary Thurman |
+| Lady of the Ensemble | Maude Carleton |
 | Lady of the Ensemble | Meredith Young |
+| Lady of the Ensemble | Nell McCormick |
+| Lady of the Ensemble | Pearl Saunders |
+| Lady of the Ensemble | Peggy Guilbert |
+| Lady of the Ensemble | Sally Galbreaith |
 | Lieut. Governor Grandet | Herbert L Waterous |
 | Lizette | Eulalie Young |
 | Marietta D'Altena | Ilse Marvenga |
@@ -690,10 +978,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Louis Kroll |
 | composer | Victor Herbert |
 | lyricist | Rida Johnson Young |
 | musical director | Louis Kroll |
@@ -702,15 +995,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging for Entire Production | Milton Aborn |
 | director | Milton Aborn |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Tams |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jolson Theatre Musical Comedy Company |
 
 ## Stage Crew
 
@@ -722,7 +1020,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Libretto | Rida Johnson Young |
+| Music | Victor Herbert |
 
 ## Box Office
 

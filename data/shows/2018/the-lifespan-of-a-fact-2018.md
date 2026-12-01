@@ -13,8 +13,8 @@ dates:
   opening: "2018-10-18"
   closing: "2019-01-13"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 101
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -51,7 +51,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Jim"
+      performer: "Daniel Radcliffe"
+      person_id: "21046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John"
+      performer: "Bobby Cannavale"
+      person_id: "12256"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jim; John"
+      performer: "Maurice Jones"
+      person_id: "77172"
+      covers: null
+      start: null
+      end: null
+    - character: "Emily"
+      performer: "Opal Alladin"
+      person_id: "86086"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -59,6 +85,14 @@ people:
       role: "director"
       name: "Leigh Silverman"
       person_id: "65812"
+    - department: "direction"
+      role: "Director"
+      name: "Leigh Silverman"
+      person_id: "65812"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kyle Brown"
+      person_id: "64253"
     - department: "design"
       role: "lighting designer"
       name: "Jen Schriever"
@@ -79,6 +113,58 @@ people:
       role: "sound designer"
       name: "Palmer Hefferan"
       person_id: "86579"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mimi Lien"
+      person_id: "80182"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jen Schriever"
+      person_id: "54397"
+    - department: "design"
+      role: "Projection Design"
+      name: "Lucy Mackinnon"
+      person_id: "70034"
+    - department: "design"
+      role: "Original Music & Sound Design"
+      name: "Palmer Hefferan"
+      person_id: "86579"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Brittany Vasta"
+      person_id: "pbp-brittanyvasta"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Alice Tavener"
+      person_id: "pbp-alicetavener"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Catherine Clark"
+      person_id: "15341"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Katherine Freer"
+      person_id: "pbp-katherinefreer"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "ien DeNio"
+      person_id: "pbp-iendenio"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ben Truppin-Brown"
+      person_id: "pbp-bentruppinbrown"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Rachael Geier"
+      person_id: "pbp-rachaelgeier"
   producers:
     - role: "associate producer"
       name: "Jacob S Porter"
@@ -86,7 +172,79 @@ people:
     - role: "producer"
       name: "Norman Twain"
       person_id: "85512"
-  crew: []
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Norman &amp; Deanna Twain"
+      person_id: "pbp-normanampdeannatwain"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Suzanne Grant"
+      person_id: "pbp-suzannegrant"
+    - role: "Producer"
+      name: "Gold-Ross Productions"
+      person_id: "pbp-goldrossproductions"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Jennifer Manocherian"
+      person_id: "54567"
+    - role: "Producer"
+      name: "Barbara Manocherian"
+      person_id: "pbp-barbaramanocherian"
+    - role: "Producer"
+      name: "ManGol Productions"
+      person_id: "pbp-mangolproductions"
+    - role: "Producer"
+      name: "Federman-Moellenberg"
+      person_id: "pbp-federmanmoellenberg"
+    - role: "Producer"
+      name: "Ken Greiner"
+      person_id: "pbp-kengreiner"
+    - role: "Producer"
+      name: "Van Kaplan"
+      person_id: "pbp-vankaplan"
+    - role: "Producer"
+      name: "Dominick LaRuffa, Jr."
+      person_id: "pbp-dominicklaruffajr"
+    - role: "Producer"
+      name: "Marc David Levine"
+      person_id: "pbp-marcdavidlevine"
+    - role: "Producer"
+      name: "Witzend Productions"
+      person_id: "112060"
+    - role: "Producer"
+      name: "Eric Falkenstein/Moreland Mott"
+      person_id: "pbp-ericfalkensteinmorelandmott"
+    - role: "Producer"
+      name: "Caiola Productions"
+      person_id: "pbp-caiolaproductions"
+    - role: "Producer"
+      name: "Remmel T. Dickinson"
+      person_id: "pbp-remmeltdickinson"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Associate Producer"
+      name: "Jacob Soroken Porter"
+      person_id: "50904"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Martha Donaldson"
+      person_id: "75062"
+    - role: "Stage Manager"
+      name: "Brian Rardin"
+      person_id: "12934"
+    - role: "Production Stage Manager"
+      name: "Cynthia Cahill"
+      person_id: "20184"
   orchestra: []
   replacements: []
 box_office:
@@ -203,12 +361,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -236,8 +391,9 @@ sources:
 | --- | --- |
 | Opened | 2018-10-18 |
 | Previewed from | 2018-09-20 |
+| Previews | 32 |
 | Closed | 2019-01-13 |
-| Performances | unknown |
+| Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -252,14 +408,23 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Emily | Cherry Jones |
+| Jim | Daniel Radcliffe |
 | Jim Fingal | Daniel Radcliffe |
+| John | Bobby Cannavale |
 | John D'Agata | Bobby Cannavale |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emily | Opal Alladin | Understudy/Swing |
+| Jim; John | Maurice Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,12 +434,27 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Kyle Brown |
+| Director | Leigh Silverman |
 | director | Leigh Silverman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Ben Truppin-Brown |
+| Associate Costume Designer | Alice Tavener |
+| Associate Hair & Wig Designer | Rachael Geier |
+| Associate Lighting Designer | Catherine Clark |
+| Associate Projection Designer | Katherine Freer |
+| Associate Scenic Designer | Brittany Vasta |
+| Associate Sound Designer | ien DeNio |
+| Costume Design | Linda Cho |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Jen Schriever |
+| Original Music & Sound Design | Palmer Hefferan |
+| Projection Design | Lucy Mackinnon |
+| Scenic Design | Mimi Lien |
 | costume designer | Linda Cho |
 | lighting designer | Jen Schriever |
 | projection designer | Lucy Mackinnon |
@@ -285,13 +465,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Casting by | Stephen Kopel |
+| Advertising | AKA |
+| Associate Producer | Jacob Soroken Porter |
+| Company Manager | Jason Haft |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Alex Seeley, Alexander Kaufman, Lauren Murphy, Matt Polk, Tom D'Ambrosio |
+| Producer | Barbara Freitag, Barbara Manocherian, Caiola Productions, Dominick LaRuffa, Jr., Eric Falkenstein/Moreland Mott, Federman-Moellenberg, Gold-Ross Productions, Jamie deRoy, Jayne Baron Sherman, Jeffrey Richards, Jennifer Manocherian, Ken Greiner, ManGol Productions, Marc David Levine, Norman &amp; Deanna Twain, Remmel T. Dickinson, Suzanne Grant, Van Kaplan, Will Trice, Witzend Productions |
 | associate producer | Jacob S Porter |
 | general manager | Alan Williams |
 | producer | Norman Twain |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Cynthia Cahill, Martha Donaldson |
+| Stage Manager | Brian Rardin |
 
 ## Orchestra
 
@@ -301,6 +491,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Essay/Book by | Jim Fingal, John D'Agata |
+| Dramaturg | John Dias |
+| General Management | Allan Williams, Foresight Theatrical |
+| Playwright | David Murrell, Gordon Farrell, Jeremy Kareken |
+| Production Photographer | Peter Cunningham |
+| Technical Supervision | Hudson Theatrical Associates |
 | playwright | David Murrell |
 
 ## Box Office
@@ -334,15 +530,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

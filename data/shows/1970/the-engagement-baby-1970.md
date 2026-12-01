@@ -13,13 +13,13 @@ dates:
   opening: "1970-05-21"
   closing: "1970-05-23"
 counts:
-  previews: null
+  previews: 8
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1970-05-21"
       end: "1970-05-23"
@@ -128,7 +128,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Dr. Brien; Voice from Cave"
+      performer: "Angus Cairns"
+      person_id: "5049"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Job Dispenser; Rev. Henning"
+      performer: "James Karen"
+      person_id: "51733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Whitney"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Nelson Longhurst; Rev. Henning"
+      performer: "Angus Cairns"
+      person_id: "5049"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Bard; Walter Whitney"
+      performer: "James Karen"
+      person_id: "51733"
+      covers: null
+      start: null
+      end: null
+    - character: "Neusom; Roger Porter"
+      performer: "Lenard Norris"
+      person_id: "65958"
+      covers: null
+      start: null
+      end: null
+    - character: "Constanzia; Mary Ann; Miss Stone; Vivian Whitney"
+      performer: "Marie Puma"
+      person_id: "73663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +181,16 @@ people:
       role: "composer (incidental music)"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Charles Gross"
+      person_id: "16376"
     - department: "direction"
       role: "director"
+      name: "Gene Frankel"
+      person_id: "37940"
+    - department: "direction"
+      role: "Director"
       name: "Gene Frankel"
       person_id: "37940"
     - department: "design"
@@ -152,6 +205,18 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "JI Rodale"
@@ -159,6 +224,12 @@ people:
     - role: "producer (in association with)"
       name: "Nan Pearlman"
       person_id: "83374"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "JI Rodale"
+      person_id: "49923"
   crew: []
   orchestra: []
   replacements: []
@@ -191,12 +262,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -216,7 +285,7 @@ sources:
 
 # The Engagement Baby
 
-*Original play · opened 21 May 1970 at the Hayes Theatre, New York*
+*Original play · opened 21 May 1970 at the Helen Hayes Theatre, New York*
 
 ## Run
 
@@ -224,11 +293,12 @@ sources:
 | --- | --- |
 | Opened | 1970-05-21 |
 | Previewed from | — |
+| Previews | 8 |
 | Closed | 1970-05-23 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -241,6 +311,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Constanzia | Antonia Rey |
 | Dr. Brien | Angus Cairns |
+| Dr. Brien; Voice from Cave | Angus Cairns |
+| Job Dispenser; Rev. Henning | James Karen |
 | Mary Ann | Holly Peters |
 | Miss Stone | Candy Azzara |
 | Nelson Longhurst | Henderson Forsythe |
@@ -252,30 +324,45 @@ No pre-Broadway engagement recorded.
 | Vivian Whitney | Constance Towers |
 | Vivian Whitney | Marie Puma |
 | Walter Whitney | Barry Nelson |
+| Walter Whitney | Barry Nelson |
 | Wino in Alley | Gigi Cascio |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Constanzia; Mary Ann; Miss Stone; Vivian Whitney | Marie Puma | Understudy/Swing |
+| Nelson Longhurst; Rev. Henning | Angus Cairns | Understudy/Swing |
+| Neusom; Roger Porter | Lenard Norris | Understudy/Swing |
+| Victor Bard; Walter Whitney | James Karen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Charles Gross |
 | composer (incidental music) | Charles Gross |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Frankel |
 | director | Gene Frankel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
 | costume designer | Ann Roth |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -284,6 +371,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edgar Lansbury, JI Rodale |
 | producer | JI Rodale |
 | producer (in association with) | Nan Pearlman |
 
@@ -299,6 +387,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Nan Pearlman |
+| Sound Created | Gigi Cascio |
+| Writer | Stanley Shapiro |
 | playwright | Stanley Shapiro |
 | production associate | Joseph Beruh |
 
@@ -321,7 +412,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -330,7 +420,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

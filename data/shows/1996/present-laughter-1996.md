@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-10-25"
   opening: "1996-11-18"
   closing: "1997-04-20"
 counts:
-  previews: null
+  previews: 28
   performances: 175
   intermissions: 0
 runtime_minutes: null
@@ -142,12 +142,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Garry Essendine"
+      performer: "David Cale"
+      person_id: "21591"
+      covers: null
+      start: null
+      end: null
+    - character: "Daphne Stillington; Joanna Lyppiatt; Liz Essendine; Monica Reed"
+      performer: "Orlagh Cassidy"
+      person_id: "86145"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred; Henry Lyppiatt; Morris Dixon; Roland Maule"
+      performer: "Ken Marks"
+      person_id: "63192"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Saltburn; Miss Erikson; Monica Reed"
+      performer: "Susan Pellegrino"
+      person_id: "102158"
+      covers: null
+      start: null
+      end: null
+    - character: "Daphne Stillington; Joanna Lyppiatt; Lady Saltburn; Liz Essendine; Miss Erikson"
+      performer: "Gayton Scott"
+      person_id: "37860"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred; Garry Essendine; Henry Lyppiatt; Morris Dixon; Roland Maule"
+      performer: "John Wojda"
+      person_id: "58854"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Scott Elliott"
+      person_id: "98959"
+    - department: "direction"
+      role: "Director"
       name: "Scott Elliott"
       person_id: "98959"
     - department: "design"
@@ -166,6 +206,30 @@ people:
       role: "sound designer"
       name: "Raymond D Schilke"
       person_id: "91695"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Derek McLane"
+      person_id: "23124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Raymond Schilke"
+      person_id: "pbp-raymondschilke"
+    - department: "design"
+      role: "Hair Design"
+      name: "Mitch Ely"
+      person_id: "81164"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,11 +237,29 @@ people:
     - role: "producer"
       name: "Anita Waxman"
       person_id: "5162"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Assistant Producer"
+      name: "Ilana Kats"
+      person_id: "pbp-ilanakats"
+    - role: "Assistant Producer"
+      name: "Joelle Anderson"
+      person_id: "pbp-joelleanderson"
   crew:
     - role: "production stage manager"
       name: "Barnaby Harris"
       person_id: "8450"
     - role: "stage manager"
+      name: "John J Harmon"
+      person_id: "57802"
+    - role: "Production Stage Manager"
+      name: "Barnaby Harris"
+      person_id: "8450"
+    - role: "Stage Manager"
       name: "John J Harmon"
       person_id: "57802"
   orchestra: []
@@ -355,11 +437,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -399,7 +478,8 @@ Coward starred as Garry during the original run, which began with a long provinc
 | Field | Value |
 | --- | --- |
 | Opened | 1996-11-18 |
-| Previewed from | — |
+| Previewed from | 1996-10-25 |
+| Previews | 28 |
 | Closed | 1997-04-20 |
 | Performances | 175 |
 | Intermissions | 0 |
@@ -436,7 +516,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Daphne Stillington; Joanna Lyppiatt; Lady Saltburn; Liz Essendine; Miss Erikson | Gayton Scott | Understudy/Swing |
+| Daphne Stillington; Joanna Lyppiatt; Liz Essendine; Monica Reed | Orlagh Cassidy | Understudy/Swing |
+| Fred; Garry Essendine; Henry Lyppiatt; Morris Dixon; Roland Maule | John Wojda | Understudy/Swing |
+| Fred; Henry Lyppiatt; Morris Dixon; Roland Maule | Ken Marks | Understudy/Swing |
+| Garry Essendine | David Cale | Understudy/Swing |
+| Lady Saltburn; Miss Erikson; Monica Reed | Susan Pellegrino | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -446,12 +537,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Scott Elliott |
 | director | Scott Elliott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Jeffrey Whitsett |
+| Costume Design | Ann Roth |
+| Hair Design | Mitch Ely |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Derek McLane |
+| Sound Design | Raymond Schilke |
 | costume designer | Ann Roth |
 | lighting designer | Brian MacDevitt |
 | scenic designer | Derek McLane |
@@ -461,6 +559,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc., Jon Bierman |
+| Assistant Producer | Ilana Kats, Joelle Anderson |
+| Casting | Telsey + Company |
+| Company Manager | Nick Kaledin |
+| General Manager | Albert Poland |
+| General Press Representative | Jeffrey Richards Associates |
+| Press Representative | Irene Gandy, Mark Cannistraro, Roger Bean |
+| Producer | Anita Waxman, David Richenthal |
+| Promotions and Marketing | Pro-Marketing |
 | advertising | Grey Entertainment & Media |
 | casting | Inc. Bernard Telsey Casting |
 | company manager | Nick Kaledin |
@@ -473,6 +580,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barnaby Harris |
+| Stage Manager | John J Harmon |
 | production stage manager | Barnaby Harris |
 | stage manager | John J Harmon |
 
@@ -484,6 +593,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Stephen Gabis |
+| Photographer | Carol Rosegg |
+| Produced in Association with | Jujamcyn Theaters |
+| Technical Supervisor | Neil A Mazzella |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | technical supervisor | Neil A Mazzella |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -525,13 +639,9 @@ All three acts of the play are set in Garry Essendine's London flat. He is a suc
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

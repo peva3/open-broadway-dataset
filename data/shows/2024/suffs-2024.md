@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2024-03-26"
   opening: "2024-04-18"
   closing: "2025-01-05"
 counts:
@@ -29,14 +29,596 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Ensemble; Major Sylvester; Senator Burn"
+      performer: "Jenna Bainbridge"
+      person_id: "pbp-jennabainbridge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruza Wenclawska"
+      performer: "Kim Blanck"
+      person_id: "pbp-kimblanck"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Burns"
+      performer: "Ally Bonino"
+      person_id: "pbp-allybonino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dudley Malone"
+      performer: "Tsilala Brock"
+      person_id: "pbp-tsilalabrock"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carrie Chapman Catt"
+      performer: "Jenn Colella"
+      person_id: "54409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Dr. White; Mailman"
+      performer: "Dana Costello"
+      person_id: "20780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Inez Milholland"
+      performer: "Hannah Cruz"
+      person_id: "pbp-hannahcruz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris Stevens"
+      performer: "Nadia Dandashi"
+      person_id: "pbp-nadiadandashi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Phyllis Terrell; Robin; Ensemble"
+      performer: "Laila Erica Drew"
+      person_id: "pbp-lailaericadrew"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ida B. Wells"
+      performer: "Nikki M James"
+      person_id: "84847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mollie Hay; Ensemble"
+      performer: "Jaygee Macapugay"
+      person_id: "53376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mary Church Terrell"
+      performer: "Anastacia McCleskey"
+      person_id: "4481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "President Woodrow Wilson"
+      performer: "Grace McLean"
+      person_id: "41624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Speaker of the House"
+      performer: "Monica Tulia Ramirez"
+      person_id: "pbp-monicatuliaramirez"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alva Belmont; Phoebe Burn"
+      performer: "Emily Skinner"
+      person_id: "30782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Paul"
+      performer: "Shaina Taub"
+      person_id: "pbp-shainataub"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Herndon"
+      performer: "Ada Westfall"
+      person_id: "pbp-adawestfall"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Alternate for Alice Paul"
+      performer: "Hawley Gould"
+      person_id: "pbp-hawleygould"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Inez Milholland; Ruza Wenclawska; Lucy Burns; Mollie Hay"
+      performer: "Christine Heesun Hwang"
+      person_id: "pbp-christineheesunhwang"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Alice Paul; Lucy Burns; Doris Stevens"
+      performer: "Chessa Metz"
+      person_id: "pbp-chessametz"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Carrie Chapman Catt; Alva Belmont/Phoebe Burn; Mollie Hay"
+      performer: "Kirsten Scott"
+      person_id: "63945"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ida B. Wells; Dudley Malone; Mary Church Terrell; Phyllis Terrell/Robin"
+      performer: "Housso Sémon"
+      person_id: "pbp-houssosemon"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ida B. Wells; Dudley Malone; Mary Church Terrell; Phyllis Terrell/Robin"
+      performer: "D'Kaylah Unique Whitley"
+      person_id: "pbp-dkaylahuniquewhitley"
+      covers: null
+      start: null
+      end: null
+    - character: "Doris Stevens"
+      performer: "Jenna Bainbridge"
+      person_id: "pbp-jennabainbridge"
+      covers: null
+      start: null
+      end: null
+    - character: "Carrie Chapman Catt; President Woodrow Wilson; Alva Belmont/Phoebe Burn"
+      performer: "Dana Costello"
+      person_id: "20780"
+      covers: null
+      start: null
+      end: null
+    - character: "President Woodrow Wilson"
+      performer: "Jaygee Macapugay"
+      person_id: "53376"
+      covers: null
+      start: null
+      end: null
+    - character: "Inez Milholland; Ruza Wenclawska"
+      performer: "Monica Tulia Ramirez"
+      person_id: "pbp-monicatuliaramirez"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
-  orchestra: []
+  creative:
+    - department: "music"
+      role: "Conductor"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Emily Whitaker Borge"
+      person_id: "pbp-emilywhitakerborge"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Shaina Taub"
+      person_id: "pbp-shainataub"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Shaina Taub"
+      person_id: "pbp-shainataub"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Andrea Grody"
+      person_id: "4582"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Emily Whitaker Borge"
+      person_id: "pbp-emilywhitakerborge"
+    - department: "direction"
+      role: "Director"
+      name: "Leigh Silverman"
+      person_id: "65812"
+    - department: "direction"
+      role: "Choreography"
+      name: "Mayte Natalio"
+      person_id: "pbp-maytenatalio"
+    - department: "direction"
+      role: "Original Choreographer"
+      name: "Raja Feather Kelly"
+      person_id: "90981"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Lori Elizabeth Parquet"
+      person_id: "pbp-lorielizabethparquet"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Kristin Yancy"
+      person_id: "pbp-kristinyancy"
+    - department: "direction"
+      role: "Artistic Director, The Public Theater"
+      name: "Oskar Eustis"
+      person_id: "86284"
+    - department: "direction"
+      role: "Executive Director, The Public Theater"
+      name: "Patrick Willingham"
+      person_id: "87279"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Rebecca Kritzer"
+      person_id: "pbp-rebeccakritzer"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lap Chi Chu"
+      person_id: "pbp-lapchichu"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Marcelo Martínez García"
+      person_id: "pbp-marcelomartinezgarcia"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Maruti Evans"
+      person_id: "pbp-marutievans"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Miguel Urbino"
+      person_id: "pbp-miguelurbino"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kim Krumm Sorenson"
+      person_id: "pbp-kimkrummsorenson"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Riva Fairhall"
+      person_id: "pbp-rivafairhall"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jaechelle Johnson"
+      person_id: "pbp-jaechellejohnson"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sun Hee Kil"
+      person_id: "pbp-sunheekil"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Loren Skora"
+      person_id: "pbp-lorenskora"
+    - department: "design"
+      role: "Associate Makeup Designer"
+      name: "Suki Tsujimoto"
+      person_id: "pbp-sukitsujimoto"
+  producers:
+    - role: "Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
+    - role: "Producer"
+      name: "Rachel Sussman"
+      person_id: "pbp-rachelsussman"
+    - role: "Producer"
+      name: "Hillary Rodham Clinton"
+      person_id: "pbp-hillaryrodhamclinton"
+    - role: "Producer"
+      name: "Malala Yousafzai"
+      person_id: "pbp-malalayousafzai"
+    - role: "Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+    - role: "Co-Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Co-Producer"
+      name: "Allison Rubler"
+      person_id: "pbp-allisonrubler"
+    - role: "Co-Producer"
+      name: "Cue to Cue Productions"
+      person_id: "pbp-cuetocueproductions"
+    - role: "Co-Producer"
+      name: "Sanford Robertson"
+      person_id: "98578"
+    - role: "Co-Producer"
+      name: "Kevin Ryan &amp; Diane Scott Carter"
+      person_id: "pbp-kevinryanampdianescottcarter"
+    - role: "Co-Producer"
+      name: "Renee Ring &amp; Paul Zofnass"
+      person_id: "pbp-reneeringamppaulzofnass"
+    - role: "Co-Producer"
+      name: "Walport Productions"
+      person_id: "pbp-walportproductions"
+    - role: "Co-Producer"
+      name: "Judith Teel Davis &amp; Joe Carroll"
+      person_id: "pbp-judithteeldavisampjoecarroll"
+    - role: "Co-Producer"
+      name: "Tom and Michael D’Angora"
+      person_id: "pbp-tomandmichaeldangora"
+    - role: "Co-Producer"
+      name: "Louise L. Gund"
+      person_id: "pbp-louiselgund"
+    - role: "Co-Producer"
+      name: "Erica Lynn Schwartz"
+      person_id: "31302"
+    - role: "Co-Producer"
+      name: "Stone Arch Theatricals/Mayer Productions"
+      person_id: "pbp-stonearchtheatricalsmayerproductions"
+    - role: "Co-Producer"
+      name: "Xan Weiser/Matters of the Art"
+      person_id: "pbp-xanweisermattersoftheart"
+    - role: "Co-Producer"
+      name: "Nothing Ventured Productions"
+      person_id: "pbp-nothingventuredproductions"
+    - role: "Co-Producer"
+      name: "Christin Brecher"
+      person_id: "pbp-christinbrecher"
+    - role: "Co-Producer"
+      name: "Chutzpah Productions"
+      person_id: "pbp-chutzpahproductions"
+    - role: "Co-Producer"
+      name: "Morgan Steward"
+      person_id: "pbp-morgansteward"
+    - role: "Associate Producer"
+      name: "Morgan Steward"
+      person_id: "pbp-morgansteward"
+    - role: "Co-Producer"
+      name: "16 Sunset Productions"
+      person_id: "pbp-16sunsetproductions"
+    - role: "Co-Producer"
+      name: "The Broadway Investor's Club"
+      person_id: "pbp-thebroadwayinvestorsclub"
+    - role: "Co-Producer"
+      name: "Ari Conte"
+      person_id: "pbp-ariconte"
+    - role: "Co-Producer"
+      name: "Rose Maxi"
+      person_id: "pbp-rosemaxi"
+    - role: "Co-Producer"
+      name: "Jennifer Friedland"
+      person_id: "pbp-jenniferfriedland"
+    - role: "Co-Producer"
+      name: "David Carroll"
+      person_id: "21604"
+    - role: "Co-Producer"
+      name: "Julie Cohen"
+      person_id: "pbp-juliecohen"
+    - role: "Co-Producer"
+      name: "Lynne &amp; Marvin Garelick"
+      person_id: "pbp-lynneampmarvingarelick"
+    - role: "Co-Producer"
+      name: "Phenomenal Media &amp; Meena Harris"
+      person_id: "pbp-phenomenalmediaampmeenaharris"
+    - role: "Co-Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Co-Producer"
+      name: "Laura Lonergan"
+      person_id: "pbp-lauralonergan"
+    - role: "Co-Producer"
+      name: "Sally Martin"
+      person_id: "pbp-sallymartin"
+    - role: "Co-Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Co-Producer"
+      name: "The Mehiels"
+      person_id: "pbp-themehiels"
+    - role: "Co-Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Co-Producer"
+      name: "Brian Spector"
+      person_id: "pbp-brianspector"
+    - role: "Co-Producer"
+      name: "Candy Spelling"
+      person_id: "14150"
+    - role: "Co-Producer"
+      name: "Edward Walson"
+      person_id: "28366"
+    - role: "Co-Producer"
+      name: "Zuckerberg/Segal"
+      person_id: "pbp-zuckerbergsegal"
+    - role: "Co-Producer"
+      name: "Needle Productions/Oddly Specific Productions"
+      person_id: "pbp-needleproductionsoddlyspecificproductions"
+    - role: "Co-Producer"
+      name: "Alissandra Aronow/Wandi Productions"
+      person_id: "pbp-alissandraaronowwandiproductions"
+    - role: "Co-Producer"
+      name: "Craig Balsam/Jennifer Kroman"
+      person_id: "pbp-craigbalsamjenniferkroman"
+    - role: "Co-Producer"
+      name: "Burkhardt Jones Productions/Adam Cohen"
+      person_id: "pbp-burkhardtjonesproductionsadamcohen"
+    - role: "Co-Producer"
+      name: "Vibecke Dahle Dellapolla/Samantha Squeri"
+      person_id: "pbp-vibeckedahledellapollasamanthasqueri"
+    - role: "Co-Producer"
+      name: "Funroe Productions/Kim Khoury"
+      person_id: "pbp-funroeproductionskimkhoury"
+    - role: "Co-Producer"
+      name: "Sheri Clark Henriksen/Robert Tichio"
+      person_id: "pbp-shericlarkhenriksenroberttichio"
+    - role: "Co-Producer"
+      name: "Michelle Noh/Todd B. Rubin"
+      person_id: "pbp-michellenohtoddbrubin"
+    - role: "Co-Producer"
+      name: "Vasi Laurence/Nick Padgett"
+      person_id: "pbp-vasilaurencenickpadgett"
+    - role: "Co-Producer"
+      name: "Seaview/Level Forward"
+      person_id: "pbp-seaviewlevelforward"
+    - role: "Co-Producer"
+      name: "Six Point Productions/Theatre Nerd Productions"
+      person_id: "pbp-sixpointproductionstheatrenerdproductions"
+    - role: "Co-Producer"
+      name: "Stanley S. Shuman/Marcie Hermelin Orley"
+      person_id: "pbp-stanleysshumanmarciehermelinorley"
+    - role: "Co-Producer"
+      name: "Soto Productions/The Cohn Sisters"
+      person_id: "pbp-sotoproductionsthecohnsisters"
+    - role: "Co-Producer"
+      name: "Theatre Producers of Color"
+      person_id: "pbp-theatreproducersofcolor"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Associate Producer"
+      name: "Miranda Gohh"
+      person_id: "pbp-mirandagohh"
+    - role: "Co-Producer"
+      name: "True Story Productions"
+      person_id: "pbp-truestoryproductions"
+    - role: "Co-Producer"
+      name: "Bryan McCaffrey"
+      person_id: "pbp-bryanmccaffrey"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Stage Manager"
+      name: "David Lurie-Perret"
+      person_id: "pbp-davidlurieperret"
+    - role: "Assistant Stage Manager"
+      name: "Jessie Moore"
+      person_id: "55281"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Kurtis Lutz"
+      person_id: "pbp-matthewkurtislutz"
+    - role: "Production Props"
+      name: "Denise J. Grillo"
+      person_id: "pbp-denisejgrillo"
+  orchestra:
+    - instrument: "Keyboard 2"
+      performer: "Andrea Grody"
+      person_id: "4582"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Emily Whitaker Borge"
+      person_id: "pbp-emilywhitakerborge"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Liesl Whitaker"
+      person_id: "pbp-lieslwhitaker"
+      chair: null
+    - instrument: "Trumpet 2"
+      performer: "Rebecca Steinberg"
+      person_id: "pbp-rebeccasteinberg"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Sara Jacovino"
+      person_id: "pbp-sarajacovino"
+      chair: null
+    - instrument: "Drums/SPD"
+      performer: "Rosa Avila"
+      person_id: "pbp-rosaavila"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Beth Callen"
+      person_id: "pbp-bethcallen"
+      chair: null
+    - instrument: "Tenor Banjo"
+      performer: "Beth Callen"
+      person_id: "pbp-bethcallen"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Yuka Tadano"
+      person_id: "pbp-yukatadano"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Yuka Tadano"
+      person_id: "pbp-yukatadano"
+      chair: null
+    - instrument: "Violin/Concertmaster"
+      performer: "Mazz Swift"
+      person_id: "pbp-mazzswift"
+      chair: null
+    - instrument: "Cello"
+      performer: "Dara Hankins"
+      person_id: "pbp-darahankins"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Trumpet 1"
+      performer: "Max Darché"
+      person_id: "pbp-maxdarche"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Matt Melore"
+      person_id: "pbp-mattmelore"
+      chair: null
+    - instrument: "Acoustic Bass"
+      performer: "Julia Adamy"
+      person_id: "pbp-juliaadamy"
+      chair: null
+    - instrument: "Electric Bass"
+      performer: "Julia Adamy"
+      person_id: "pbp-juliaadamy"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -318,7 +900,7 @@ awards:
     result: "nominated"
     recipient: "Nikki M. James"
     recipient_type: "person"
-    person_id: null
+    person_id: "84847"
     productions:
       - "Suffs"
     production_ids:
@@ -333,7 +915,7 @@ awards:
     result: "nominated"
     recipient: "Paul Tazewell"
     recipient_type: "person"
-    person_id: null
+    person_id: "88040"
     productions:
       - "Suffs"
     production_ids:
@@ -348,7 +930,7 @@ awards:
     result: "nominated"
     recipient: "Leigh Silverman"
     recipient_type: "person"
-    person_id: null
+    person_id: "65812"
     productions:
       - "Suffs"
     production_ids:
@@ -362,17 +944,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -401,7 +976,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2024-04-18 |
-| Previewed from | — |
+| Previewed from | 2024-03-26 |
+| Previews | unknown |
 | Closed | 2025-01-05 |
 | Performances | 301 |
 | Intermissions | unknown |
@@ -415,39 +991,159 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Alice Paul | Shaina Taub |
+| Alva Belmont; Phoebe Burn | Emily Skinner |
+| Carrie Chapman Catt | Jenn Colella |
+| Doris Stevens | Nadia Dandashi |
+| Dudley Malone | Tsilala Brock |
+| Ensemble; Dr. White; Mailman | Dana Costello |
+| Ensemble; Major Sylvester; Senator Burn | Jenna Bainbridge |
+| Ensemble; Mrs. Herndon | Ada Westfall |
+| Ensemble; Speaker of the House | Monica Tulia Ramirez |
+| Ida B. Wells | Nikki M James |
+| Inez Milholland | Hannah Cruz |
+| Lucy Burns | Ally Bonino |
+| Mary Church Terrell | Anastacia McCleskey |
+| Mollie Hay; Ensemble | Jaygee Macapugay |
+| Phyllis Terrell; Robin; Ensemble | Laila Erica Drew |
+| President Woodrow Wilson | Grace McLean |
+| Ruza Wenclawska | Kim Blanck |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alternate for Alice Paul | Hawley Gould | Understudy/Swing |
+| Carrie Chapman Catt; President Woodrow Wilson; Alva Belmont/Phoebe Burn | Dana Costello | Understudy/Swing |
+| Doris Stevens | Jenna Bainbridge | Understudy/Swing |
+| Inez Milholland; Ruza Wenclawska | Monica Tulia Ramirez | Understudy/Swing |
+| President Woodrow Wilson | Jaygee Macapugay | Understudy/Swing |
+| Swing; Alice Paul; Lucy Burns; Doris Stevens | Chessa Metz | Understudy/Swing |
+| Swing; Carrie Chapman Catt; Alva Belmont/Phoebe Burn; Mollie Hay | Kirsten Scott | Understudy/Swing |
+| Swing; Ida B. Wells; Dudley Malone; Mary Church Terrell; Phyllis Terrell/Robin | D'Kaylah Unique Whitley | Understudy/Swing |
+| Swing; Ida B. Wells; Dudley Malone; Mary Church Terrell; Phyllis Terrell/Robin | Housso Sémon | Understudy/Swing |
+| Swing; Inez Milholland; Ruza Wenclawska; Lucy Burns; Mollie Hay | Christine Heesun Hwang | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Conductor | Emily Whitaker Borge |
+| Associate Music Director | Emily Whitaker Borge |
+| Conductor | Andrea Grody |
+| Incidental Music Arrangements | Andrea Grody, Michael Starobin, Shaina Taub |
+| Orchestrations | Michael Starobin |
+| Vocal Arrangements | Andrea Grody, Shaina Taub |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director, The Public Theater | Oskar Eustis |
+| Assistant Choreographer | Rebecca Kritzer |
+| Associate Choreographer | Kristin Yancy |
+| Associate Director | Lori Elizabeth Parquet |
+| Choreography | Mayte Natalio |
+| Director | Leigh Silverman |
+| Executive Director, The Public Theater | Patrick Willingham |
+| Original Choreographer | Raja Feather Kelly |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Kim Krumm Sorenson, Michael Zecker |
+| Assistant Lighting Designer | Riva Fairhall |
+| Assistant Scenic Designer | Maruti Evans, Miguel Urbino |
+| Associate Costume Designer | Rachel Attridge |
+| Associate Hair Designer | Loren Skora |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Makeup Designer | Suki Tsujimoto |
+| Associate Scenic Designer | Marcelo Martínez García |
+| Associate Sound Designer | Jaechelle Johnson, Sun Hee Kil |
+| Costume Design | Paul Tazewell |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Lap Chi Chu |
+| Makeup Design | Joe Dulude II |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Jason Crystal |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Assistant General Manager | Adam First |
+| Associate General Manager | Jessica Fried, Susie Brant |
+| Associate Producer | Miranda Gohh, Morgan Steward |
+| Casting | Heidi Griffiths, Kate Murray |
+| Co-Producer | 16 Sunset Productions, Alissandra Aronow/Wandi Productions, Allison Rubler, Ari Conte, Brian Spector, Bryan McCaffrey, Burkhardt Jones Productions/Adam Cohen, Candy Spelling, Christin Brecher, Chutzpah Productions, Craig Balsam/Jennifer Kroman, Cue to Cue Productions, David Carroll, Edward Walson, Erica Lynn Schwartz, Funroe Productions/Kim Khoury, Jennifer Friedland, John Gore Organization, Judith Teel Davis &amp; Joe Carroll, Julie Cohen, Kevin Ryan &amp; Diane Scott Carter, Laura Lonergan, Louise L. Gund, Lynne &amp; Marvin Garelick, Michelle Noh/Todd B. Rubin, Morgan Steward, Nederlander Presentations Inc, Needle Productions/Oddly Specific Productions, Nothing Ventured Productions, Peter May, Phenomenal Media &amp; Meena Harris, Renee Ring &amp; Paul Zofnass, Rose Maxi, Roy Furman, Sally Martin, Sanford Robertson, Seaview/Level Forward, Sheri Clark Henriksen/Robert Tichio, Six Point Productions/Theatre Nerd Productions, Soto Productions/The Cohn Sisters, Stanley S. Shuman/Marcie Hermelin Orley, Stone Arch Theatricals/Mayer Productions, The Broadway Investor's Club, The Mehiels, The Shubert Organization, Theatre Producers of Color, Tom and Michael D’Angora, True Story Productions, Vasi Laurence/Nick Padgett, Vibecke Dahle Dellapolla/Samantha Squeri, Walport Productions, Xan Weiser/Matters of the Art, Zuckerberg/Segal |
+| Company Manager | Jenny Peek |
+| Digital Marketing | Situation Interactive |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Rubenstein |
+| Marketing | SpotCo |
+| Marketing Supervisor | Brand Nexus, Michele Groner |
+| Press Representative | Amy Jacobs, Andy Jacobson, Anna Chichester, Marta Gryb, Nicole Suder |
+| Producer | Hillary Rodham Clinton, Jill Furman, Malala Yousafzai, Rachel Sussman, The Public Theater |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Jessie Moore, Matthew Kurtis Lutz |
+| Production Props | Denise J. Grillo |
+| Production Stage Manager | Lisa Iacucci |
+| Stage Manager | David Lurie-Perret |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Acoustic Bass | Julia Adamy, Yuka Tadano |
+| Cello | Dara Hankins |
+| Drums/SPD | Rosa Avila |
+| Electric Bass | Julia Adamy, Yuka Tadano |
+| Guitars | Beth Callen |
+| Keyboard 1 | Emily Whitaker Borge |
+| Keyboard 2 | Andrea Grody |
+| Keyboard Programmer | Randy Cohen |
+| Tenor Banjo | Beth Callen |
+| Tenor Trombone | Matt Melore, Sara Jacovino |
+| Trumpet 1 | Liesl Whitaker, Max Darché |
+| Trumpet 2 | Rebecca Steinberg |
+| Violin/Concertmaster | Mazz Swift |
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Shaina Taub |
+| Dance Captain | Hawley Gould |
+| Development Consultant | Raja Feather Kelly |
+| Dialect Coach | Dawn-Elin Fraser |
+| Euphonium | Matt Melore, Sara Jacovino |
+| Lyrics | Shaina Taub |
+| Music | Shaina Taub |
+| Music Coordinator | Kristy Norter |
+| Music Copying | Emily Grishman |
+| Music Direction | Andrea Grody |
+| Music Preparation | Adriana Grace, Alden Terry |
+| Music Supervision | Andrea Grody |
+| Production Photographer | Joan Marcus |
+| Reed 1 | Brian Krock, Emily Pecoraro |
+| Reed 2 | Chris MacDonnell |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Vocal Coach | Mike Ruckles |
+| Vocal Coach to Shaina Taub | Liz Caplan |
 
 ## Box Office
 
@@ -491,18 +1187,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

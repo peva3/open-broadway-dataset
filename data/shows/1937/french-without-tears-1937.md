@@ -108,8 +108,20 @@ people:
       role: "director"
       name: "Harold French"
       person_id: "43282"
+    - department: "direction"
+      role: "Director"
+      name: "Harold French"
+      person_id: "43282"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -119,8 +131,17 @@ people:
     - role: "producer (in association with)"
       name: "Howard Wyndham"
       person_id: "47574"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew:
     - role: "stage manager"
+      name: "Basil Langton"
+      person_id: "8668"
+    - role: "Stage Manager"
+      name: "Knox Laing"
+      person_id: "pbp-knoxlaing"
+    - role: "Stage Manager"
       name: "Basil Langton"
       person_id: "8668"
   orchestra: []
@@ -195,6 +216,7 @@ French Without Tears is a comic play written by a 25-year-old Terence Rattigan i
 | --- | --- |
 | Opened | 1937-09-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 111 |
 | Intermissions | 0 |
@@ -227,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -235,18 +261,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold French |
+| General Stage Director | Lewis Allen |
 | director | Harold French |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Frederic McKay |
+| General Manager | Harry Fleischman |
+| Press Representative | Bernard Simon |
+| Producer | Gilbert Miller |
 | company manager | Frederic McKay |
 | general manager | Harry Fleischman |
 | press representative | Bernard Simon |
@@ -257,6 +290,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Basil Langton, Knox Laing |
 | stage manager | Basil Langton |
 
 ## Orchestra
@@ -267,6 +301,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Alexander Haas |
+| Orchestra Direction | Alexander Haas |
+| Original Scenic Sketch | G. K. Benda |
+| Produced In Association With | Bronson Albery, Howard Wyndham |
+| Writer | Terence Rattigan |
 | playwright | Terence Rattigan |
 
 ## Box Office

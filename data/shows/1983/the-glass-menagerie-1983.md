@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-11-24"
   opening: "1983-12-01"
   closing: "1984-02-19"
 counts:
-  previews: null
+  previews: 8
   performances: 92
   intermissions: 0
 runtime_minutes: null
@@ -86,7 +86,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Amanda Wingfield"
+      performer: "Jessica Tandy"
+      person_id: "55206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Wingfield"
+      performer: "Bruce Davison"
+      person_id: "13149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Gentleman Caller (Jim O'Connor)"
+      performer: "John Heard"
+      person_id: "57684"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laura Wingfield"
+      performer: "Amanda Plummer"
+      person_id: "4194"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Laura Wingfield"
+      performer: "Kymberly Dakin"
+      person_id: "64287"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda Wingfield"
+      performer: "Mary Doyle"
+      person_id: "75711"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Wingfield"
+      performer: "Alfred Karl"
+      person_id: "2987"
+      covers: null
+      start: null
+      end: null
+    - character: "The Gentleman Caller"
+      performer: "Bennett Liss"
+      person_id: "9474"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -94,6 +146,14 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
+    - department: "direction"
+      role: "Director"
+      name: "John Dexter"
+      person_id: "57270"
     - department: "design"
       role: "lighting designer"
       name: "Andy Phillips"
@@ -126,10 +186,53 @@ people:
       role: "projections"
       name: "Wendall Harrington"
       person_id: "109665"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ming Cho Lee"
+      person_id: "80250"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Andy Phillips"
+      person_id: "4894"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Projections Producer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - department: "design"
+      role: "Hair Design"
+      name: "Phyllis Della"
+      person_id: "90032"
+    - department: "design"
+      role: "Ms. Tandy's Wig"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Maurice Rosenfield"
       person_id: "77215"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Maurice Rosenfield"
+      person_id: "77215"
+    - role: "Producer"
+      name: "Lois F Rosenfield"
+      person_id: "68320"
+    - role: "Producer"
+      name: "Ray Larsen"
+      person_id: "pbp-raylarsen"
   crew:
     - role: "stage manager"
       name: "Bonnie Panson"
@@ -137,6 +240,12 @@ people:
     - role: "production stage manager"
       name: "William Chance"
       person_id: "110379"
+    - role: "Production Stage Manager"
+      name: "William Chance"
+      person_id: "110379"
+    - role: "Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
   orchestra: []
   replacements: []
 box_office:
@@ -168,11 +277,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -207,7 +313,8 @@ The play premiered in Chicago on 26 December 1944. After a shaky start, it was c
 | Field | Value |
 | --- | --- |
 | Opened | 1983-12-01 |
-| Previewed from | — |
+| Previewed from | 1983-11-24 |
+| Previews | 8 |
 | Closed | 1984-02-19 |
 | Performances | 92 |
 | Intermissions | 0 |
@@ -223,35 +330,58 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Amanda Wingfield | Jessica Tandy |
+| Laura Wingfield | Amanda Plummer |
 | The Daughter | Amanda Plummer |
 | The Daughter | Kymberly Dakin |
 | The Gentleman Caller | John Heard |
 | The Gentleman Caller | Bennett Liss |
+| The Gentleman Caller (Jim O'Connor) | John Heard |
 | The Mother | Jessica Tandy |
 | The Mother | Mary Doyle |
 | The Son | Bruce Davison |
 | The Son | Alfred Karl |
+| Tom Wingfield | Bruce Davison |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda Wingfield | Mary Doyle | Understudy/Swing |
+| Laura Wingfield | Kymberly Dakin | Understudy/Swing |
+| The Gentleman Caller | Bennett Liss | Understudy/Swing |
+| Tom Wingfield | Alfred Karl | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | John Dexter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Phyllis Della |
+| Lighting Design | Andy Phillips |
+| Ms. Tandy's Wig | Paul Huntley |
+| Projections Producer | Wendall K Harrington |
+| Scenic Design | Ming Cho Lee |
+| Sound Design | Otts Munderloh |
 | costume designer | Patricia Zipprodt |
 | hair designer | Phyllis Della |
 | lighting designer | Andy Phillips |
@@ -265,6 +395,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Susan Gustafson |
+| General Manager | McCann &amp; Nugent Productions, Inc. |
+| General Press Representative | Joshua Ellis, Louise Weiner Ment, Solters / Roskin / Friedman, Inc. |
+| Producer | Elizabeth I McCann, Lois F Rosenfield, Maurice Rosenfield, Nelle Nugent, Ray Larsen |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Susan Gustafson |
 | general manager | McCann  Nugent |
@@ -275,6 +410,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Chance |
+| Stage Manager | Bonnie Panson |
 | production stage manager | William Chance |
 | stage manager | Bonnie Panson |
 
@@ -286,6 +423,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Adaptation | Michael Dansicker |
+| Music Arrangements | Michael Dansicker |
+| Photographer | Ken Howard |
+| Poster Design | Gilbert Lesser |
+| Production Coordinator | Mary T Nealon |
+| Voice and Dialect Consultant | Cindia Huppeler |
+| Writer | Tennessee Williams |
 | glass figurines | The Glass Garden |
 | musical adaptation | Michael Dansicker |
 | playwright | Tennessee Williams |
@@ -316,15 +460,13 @@ The play concludes with Tom saying that he left home soon afterward and never re
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-01-22"
   opening: "1973-02-06"
   closing: "1973-03-03"
 counts:
-  previews: null
+  previews: 16
   performances: 31
   intermissions: 1
 runtime_minutes: null
@@ -100,7 +100,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Wednesday November"
+      performer: "Susan Browning"
+      person_id: "102044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria"
+      performer: "Joanna Merlin"
+      person_id: "56093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maud"
+      performer: "Marcia Rodd"
+      person_id: "72184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "television Crew"
+      performer: "Britt Swanson"
+      person_id: "13016"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arthur"
+      performer: "Charles Collins"
+      person_id: "16101"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria; Maud"
+      performer: "Lucy Martin"
+      person_id: "70037"
+      covers: null
+      start: null
+      end: null
+    - character: "Michael"
+      performer: "David Snell"
+      person_id: "22297"
+      covers: null
+      start: null
+      end: null
+    - character: "Wednesday November"
+      performer: "Britt Swanson"
+      person_id: "13016"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +172,22 @@ people:
       role: "orchestrator"
       name: "Thomas Pierson"
       person_id: "104705"
+    - department: "music"
+      role: "Musical Director"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
+      role: "Composer"
+      name: "Nancy Ford"
+      person_id: "83481"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Thomas Pierson"
+      person_id: "104705"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Kirk Nurock"
+      person_id: "63931"
     - department: "direction"
       role: "director"
       name: "Austin Pendleton"
@@ -128,10 +196,38 @@ people:
       role: "choreographer (musical staging)"
       name: "Sammy Bayes"
       person_id: "98269"
+    - department: "direction"
+      role: "Director"
+      name: "Austin Pendleton"
+      person_id: "7797"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Sammy Bayes"
+      person_id: "98269"
     - department: "design"
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Projection Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Projection Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
   producers:
     - role: "associate producer"
       name: "Julie Hughes"
@@ -139,11 +235,26 @@ people:
     - role: "producer"
       name: "Peter Flood"
       person_id: "89148"
+    - role: "Producer"
+      name: "Richard Fields"
+      person_id: "pbp-richardfields"
+    - role: "Producer"
+      name: "Peter Flood"
+      person_id: "89148"
+    - role: "Associate Producer"
+      name: "Julie Hughes"
+      person_id: "61193"
   crew:
     - role: "production manager"
       name: "John Actman"
       person_id: "56735"
     - role: "stage manager"
+      name: "John Andrews"
+      person_id: "56775"
+    - role: "Production Manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Stage Manager"
       name: "John Andrews"
       person_id: "56775"
   orchestra: []
@@ -192,11 +303,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -233,7 +341,8 @@ In 2017, a concert production was staged at 54 Below starring Cryer's son, Jon C
 | Field | Value |
 | --- | --- |
 | Opened | 1973-02-06 |
-| Previewed from | — |
+| Previewed from | 1973-01-22 |
+| Previews | 16 |
 | Closed | 1973-03-03 |
 | Performances | 31 |
 | Intermissions | 1 |
@@ -250,26 +359,43 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arthur | Tony Wells |
+| Gloria | Joanna Merlin |
 | Maud | Lucy Martin |
+| Maud | Marcia Rodd |
 | Michael | Terry Kiser |
 | Michael | David Snell |
 | Performer | Susan Browning |
 | Performer | Britt Swanson |
 | Performer | Joanna Merlin |
 | Performer | Marcia Rodd |
+| television Crew | Britt Swanson |
 | television Crew | Charles Collins |
 | Voice of the Director | Philip Kraus |
+| Wednesday November | Susan Browning |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur | Charles Collins | Understudy/Swing |
+| Gloria; Maud | Lucy Martin | Understudy/Swing |
+| Michael | David Snell | Understudy/Swing |
+| Wednesday November | Britt Swanson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Nancy Ford |
+| Music Orchestrations | Thomas Pierson |
+| Musical Director | Kirk Nurock |
+| Vocal Arrangements | Kirk Nurock |
 | composer | Nancy Ford |
 | lyricist | Gretchen Cryer |
 | musical director | Kirk Nurock |
@@ -279,6 +405,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Austin Pendleton |
+| Musical Staging | Sammy Bayes |
 | choreographer (musical staging) | Sammy Bayes |
 | director | Austin Pendleton |
 
@@ -286,12 +414,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Lighting Design | Richard Pilbrow |
+| Projection Design | Richard Pilbrow, Tony Walton |
+| Scenic Design | Tony Walton |
 | scenic designer | Tony Walton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Julie Hughes |
+| Press Representative | Marilynn LeVine, Solters / Sabinson / Roskin Inc. |
+| Producer | Peter Flood, Richard Fields |
 | associate producer | Julie Hughes |
 | press representative | Marilynn LeVine |
 | producer | Peter Flood |
@@ -300,6 +435,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | John Actman |
+| Stage Manager | John Andrews |
 | production manager | John Actman |
 | stage manager | John Andrews |
 
@@ -309,7 +446,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Gretchen Cryer |
+| Electronic Arrangements | Thomas Pierson |
+| Lyrics | Gretchen Cryer |
 
 ## Box Office
 
@@ -335,14 +476,12 @@ Michael is a television writer, who writes commercials, lives in a studio, which
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

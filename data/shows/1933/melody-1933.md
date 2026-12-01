@@ -541,6 +541,174 @@ people:
       start: null
       end: null
       note: null
+    - character: "Anstruther; Jean Blanchon"
+      performer: "Harrison Brockbank"
+      person_id: "43670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizette; Vivienne Grandet; Lady of the Ensemble"
+      performer: "Marjorie Dille"
+      person_id: "74361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leon Tabar; Toby"
+      performer: "Milton Douglas"
+      person_id: "82783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie; Lady of the Ensemble"
+      performer: "Consuelo Flowerton"
+      person_id: "19641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andree De Nemours; Paula DeLaurier"
+      performer: "Evelyn Herbert"
+      person_id: "32903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Perecin; A Clerk"
+      performer: "Neil Moore"
+      person_id: "84153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frederick B Manatt"
+      person_id: "36859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camille; Bridesmaid; Dress Model No. 6; Lady of the Ensemble"
+      performer: "Peggy Moseley"
+      person_id: "88639"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mariette; Sabine Pataille"
+      performer: "Mildred Parisette"
+      person_id: "79847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis LeBeau; Gentleman of the Ensemble"
+      performer: "Carlos Roca"
+      person_id: "14531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henri Fanchery; Gentleman of the Ensemble"
+      performer: "Carl Rose"
+      person_id: "14371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "François Trapadoux"
+      performer: "Hal Skelly"
+      person_id: "42938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Dress Model No. 7; Lady of the Ensemble"
+      performer: "Johanna Allen"
+      person_id: "56688"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman of the Ensemble"
+      performer: "Al Bennett"
+      person_id: "pbp-albennett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Dress Model No. 1; Lady of the Ensemble"
+      performer: "Hazel Boffinger"
+      person_id: "44712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Dress Model No. 8; Lady of the Ensemble"
+      performer: "Toni Chase"
+      person_id: "105788"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Anne Collins"
+      person_id: "pbp-annecollins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Dress Model No. 5; Lady of the Ensemble"
+      performer: "Hope Dare"
+      person_id: "47232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Dress Model No. 3; Lady of the Ensemble"
+      performer: "Lois Eckhart"
+      person_id: "68316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Dress Model No. 2; Lady of the Ensemble"
+      performer: "Georgia Ellis"
+      person_id: "39710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Gentleman of the Ensemble"
+      performer: "Glenn Graham"
+      person_id: "40969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Dress Model No. 4; Lady of the Ensemble"
+      performer: "Hilda Knight"
+      person_id: "47002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bridesmaid; Lady of the Ensemble"
+      performer: "Alma Saunders"
+      person_id: "3971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady of the Ensemble"
+      performer: "Drucilla Strain"
+      person_id: "25850"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -557,6 +725,18 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
+    - department: "direction"
+      role: "Director"
+      name: "George White"
+      person_id: "39604"
+    - department: "direction"
+      role: "Musical Number Staging"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -565,8 +745,19 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "George White"
+      person_id: "39604"
+    - role: "Producer"
       name: "George White"
       person_id: "39604"
   crew: []
@@ -643,6 +834,7 @@ The cast of Melody was led by Evelyn Herbert in the main parts of Andree De Nemo
 | --- | --- |
 | Opened | 1933-02-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-04-22 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -658,18 +850,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andree De Nemours; Paula DeLaurier | Evelyn Herbert |
 | Angelique Normand | Venita Varden |
+| Anstruther; Jean Blanchon | Harrison Brockbank |
 | Antoine | Jerome Daley |
 | Bob | Charles Fowler |
 | Boris | Michael Dalmatoff |
 | Bridesmaid | Toni Chase |
 | Bridesmaid | Johanna Allen |
 | Bridesmaid | Peggy Moseley |
+| Bridesmaid; Dress Model No. 1; Lady of the Ensemble | Hazel Boffinger |
+| Bridesmaid; Dress Model No. 2; Lady of the Ensemble | Georgia Ellis |
+| Bridesmaid; Dress Model No. 3; Lady of the Ensemble | Lois Eckhart |
+| Bridesmaid; Dress Model No. 4; Lady of the Ensemble | Hilda Knight |
+| Bridesmaid; Dress Model No. 5; Lady of the Ensemble | Hope Dare |
+| Bridesmaid; Dress Model No. 7; Lady of the Ensemble | Johanna Allen |
+| Bridesmaid; Dress Model No. 8; Lady of the Ensemble | Toni Chase |
+| Bridesmaid; Lady of the Ensemble | Alma Saunders |
+| Butler; Gentleman of the Ensemble | Glenn Graham |
+| Camille; Bridesmaid; Dress Model No. 6; Lady of the Ensemble | Peggy Moseley |
 | Claire Lolive | Rose Louise |
 | Compte Gustave De Nemours | Victor Morley |
 | Designer | David Morton |
 | Dress Model No. 1 | Hazel Boffinger |
 | Eugenie Revelle | Jeanne Aubert |
+| François Trapadoux | Hal Skelly |
 | Gentleman of the Ensemble | Walter Tarone |
 | Gentleman of the Ensemble | Carl Rose |
 | Gentleman of the Ensemble | Carl Weber |
@@ -684,7 +889,9 @@ No pre-Broadway engagement recorded.
 | Gentleman of the Ensemble | Barry Hyams |
 | Gentleman of the Ensemble | Ralph Moran |
 | Gentleman of the Ensemble | Richard Black |
+| Gentleman of the Ensemble | Al Bennett |
 | George Richards | Walter Woolf |
+| Henri Fanchery; Gentleman of the Ensemble | Carl Rose |
 | Jacqueline Grimaud | Vivian Fay |
 | Jean Blanchon | Harrison Brockbank |
 | Lady of the Ensemble | Sylvia Roberts |
@@ -693,6 +900,7 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Billy Cortez |
 | Lady of the Ensemble | Consuelo Flowerton |
 | Lady of the Ensemble | Drucila Strain |
+| Lady of the Ensemble | Drucilla Strain |
 | Lady of the Ensemble | Edwinna Steele |
 | Lady of the Ensemble | Evelyn March |
 | Lady of the Ensemble | Evelyn Neilson |
@@ -715,9 +923,15 @@ No pre-Broadway engagement recorded.
 | Lady of the Ensemble | Paula Sands |
 | Lady of the Ensemble | Peggy Ring |
 | Lady of the Ensemble | Ruth Doran |
+| Lady of the Ensemble | Anne Collins |
 | Lazare | Frederick B Manatt |
+| Leon Tabar; Toby | Milton Douglas |
 | Lise | Valerie Bergere |
+| Lizette; Vivienne Grandet; Lady of the Ensemble | Marjorie Dille |
 | Louis LeBeau | Carlos Roca |
+| Louis LeBeau; Gentleman of the Ensemble | Carlos Roca |
+| Marie; Lady of the Ensemble | Consuelo Flowerton |
+| Mariette; Sabine Pataille | Mildred Parisette |
 | Max DeLaurier | Milton LeRoy |
 | Ninon Revelle | Louise Kirtland |
 | Paula DeLaurier | Evelyn Herbert |
@@ -725,9 +939,11 @@ No pre-Broadway engagement recorded.
 | Pierre, Vicompte DeLaurier | George Houston |
 | Sabine Pataille | Mildred Parisette |
 | Sergeant Perecin | Neil Moore |
+| Sergeant Perecin; A Clerk | Neil Moore |
 | Shabby Man | Lyle Evans |
 | Toby | Milton Douglas |
 | Tristan Robillard | Everett Marshall |
+| Unnamed role | Frederick B Manatt |
 | Unnamed role | Hal Skelly |
 | Vivienne Grandet | Marjorie Dille |
 | Waiter | Jack Saltzman |
@@ -738,22 +954,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
 | composer | Sigmund Romberg |
 | lyricist | Irving Caesar |
 | musical director | Al Goodman |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | George White |
+| Musical Number Staging | Bobby Connolly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Joseph Urban |
 | costume designer | Charles Le Maire |
 | scenic designer | Joseph Urban |
 
@@ -761,6 +987,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George White |
 | producer | George White |
 
 ## Stage Crew
@@ -775,6 +1002,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Edward Childs Carpenter |
+| Lyrics | Irving Caesar |
+| Music | Sigmund Romberg |
 | bookwriter | Edward Childs Carpenter |
 
 ## Box Office

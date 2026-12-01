@@ -541,6 +541,181 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Ford Leary"
+      person_id: "pbp-fordleary"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Milton Douglas"
+      person_id: "82783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Al Norman"
+      person_id: "pbp-alnorman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sailor Val; Felix Charrel"
+      performer: "Valia Valentinoff"
+      person_id: "106649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Tihmar"
+      person_id: "pbp-davidtihmar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ross Wyse Jr."
+      person_id: "96423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine"
+      performer: "Charles Conaway Jr."
+      person_id: "16108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Stevens"
+      person_id: "61838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman; Shore Patrol"
+      performer: "Ernest Goodheart"
+      person_id: "31501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Arden"
+      person_id: "pbp-janearden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mimi Walters"
+      person_id: "pbp-mimiwalters"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jo Ann Whitney"
+      person_id: "pbp-joannwhitney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archie Smith; Seaman Pennywhistle"
+      performer: "Frank Kreig"
+      person_id: "35645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flirtatious Miss; Showgirl"
+      performer: "Dell Parker"
+      person_id: "22849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "June Mann"
+      person_id: "61464"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Barry"
+      person_id: "pbp-johnbarry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Officer Flanagan"
+      performer: "George Spaulding"
+      person_id: "39420"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yokel Sailor; Singer"
+      performer: "William Tabbert"
+      person_id: "111581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Tatler"
+      person_id: "46411"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Herne"
+      person_id: "11152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Girl Fan; Dancing Girl"
+      performer: "Terry Kelly"
+      person_id: "103556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Boy"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl"
+      performer: "Kathryn Lazell"
+      person_id: "62650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Lawrence Lieberman"
+      person_id: "65342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Girl Fan; Dancing Girl"
+      performer: "Rae MacGregor"
+      person_id: "90922"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -561,6 +736,58 @@ people:
       role: "orchestrator"
       name: "Julian Work"
       person_id: "61117"
+    - department: "music"
+      role: "Conductor"
+      name: "Will Irwin"
+      person_id: "109984"
+    - department: "music"
+      role: "Conductor"
+      name: "Clifford Pascarella"
+      person_id: "19103"
+    - department: "music"
+      role: "Orchestration"
+      name: "Van Cleve"
+      person_id: "pbp-vancleve"
+    - department: "music"
+      role: "Orchestration"
+      name: "Charles Cook"
+      person_id: "16114"
+    - department: "music"
+      role: "Orchestration"
+      name: "Henry Cowen"
+      person_id: "pbp-henrycowen"
+    - department: "music"
+      role: "Orchestration"
+      name: "Joe Glover"
+      person_id: "56331"
+    - department: "music"
+      role: "Orchestration"
+      name: "Bob Haggart"
+      person_id: "pbp-bobhaggart"
+    - department: "music"
+      role: "Orchestration"
+      name: "Geo. Leeman"
+      person_id: "pbp-geoleeman"
+    - department: "music"
+      role: "Orchestration"
+      name: "Walter Paul"
+      person_id: "pbp-walterpaul"
+    - department: "music"
+      role: "Orchestration"
+      name: "Cornell Tannassy"
+      person_id: "pbp-cornelltannassy"
+    - department: "music"
+      role: "Orchestration"
+      name: "Ernie Watson"
+      person_id: "pbp-erniewatson"
+    - department: "music"
+      role: "Orchestration"
+      name: "Julian Work"
+      person_id: "61117"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Bobby Tucker"
+      person_id: "12346"
     - department: "direction"
       role: "choreographer"
       name: "Catherine Littlefield"
@@ -573,6 +800,14 @@ people:
       role: "director"
       name: "Harry Delmar"
       person_id: "43903"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Delmar"
+      person_id: "43903"
+    - department: "direction"
+      role: "Assistant to the Choreographer"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
     - department: "design"
       role: "lighting designer"
       name: "Howard Bay"
@@ -581,10 +816,31 @@ people:
       role: "costume designer"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
       name: "Dave Wolper"
       person_id: "21459"
+    - role: "Producer"
+      name: "David J Wolper"
+      person_id: "21881"
+    - role: "Associated Producer"
+      name: "Albert Borde"
+      person_id: "pbp-albertborde"
+    - role: "Producer"
+      name: "Albert Borde"
+      person_id: "pbp-albertborde"
   crew:
     - role: "stage manager"
       name: "Edward Scanlon"
@@ -592,8 +848,232 @@ people:
     - role: "assistant stage manager"
       name: "Frank Kreig"
       person_id: "35645"
+    - role: "Stage Manager"
+      name: "Edward Scanlon"
+      person_id: "28274"
+    - role: "Assistant Stage Manager"
+      name: "Frank Kreig"
+      person_id: "35645"
+    - role: "Assistant Stage Manager"
+      name: "Robert Kirland"
+      person_id: "94352"
+    - role: "Stage Manager"
+      name: "Paul Porter"
+      person_id: "87919"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ruth Rathbun"
+      person_id: "97370"
+      character: "1st Girl Fan"
+    - role: "Replacement Performer"
+      name: "Terry Townes"
+      person_id: "103589"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "William Campbell"
+      person_id: "110354"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "William Hunter"
+      person_id: "110887"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Charles Chartier"
+      person_id: "16073"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Edward Hackett"
+      person_id: "27947"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Frank De Winters"
+      person_id: "35371"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "George Thornton"
+      person_id: "39478"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Harry Lee Rogers"
+      person_id: "44170"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "James Elsegood"
+      person_id: "51479"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Joseph Paz"
+      person_id: "59910"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Michael Conrad"
+      person_id: "78547"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Robert Cain"
+      person_id: "93842"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Edward Feder"
+      person_id: "pbp-edwardfeder"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Jack Foley"
+      person_id: "pbp-jackfoley"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Peter Thomas"
+      person_id: "pbp-peterthomas"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Peyton Blowe"
+      person_id: "pbp-peytonblowe"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Randy Kaye"
+      person_id: "pbp-randykaye"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Ted Cona"
+      person_id: "pbp-tedcona"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Willim Clarke"
+      person_id: "pbp-willimclarke"
+      character: "Dancing Boy"
+    - role: "Replacement Performer"
+      name: "Alice Anthony"
+      person_id: "3131"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Georgina Yaeger"
+      person_id: "39829"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Gisella Svetlik"
+      person_id: "40676"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Gloria Evans"
+      person_id: "41056"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Jane Everett"
+      person_id: "52561"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Jeanne Lewis"
+      person_id: "54003"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Jessie Fullum"
+      person_id: "55256"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Joan Vohs"
+      person_id: "56052"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Kathryn Lazell"
+      person_id: "62650"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Lorraine Latham"
+      person_id: "68742"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Myra Green"
+      person_id: "83128"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Randee Sanford"
+      person_id: "91311"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Beau Monte"
+      person_id: "pbp-beaumonte"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Cookie Conklin"
+      person_id: "pbp-cookieconklin"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Daurine Andrews"
+      person_id: "pbp-daurineandrews"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Evelyn Swirson"
+      person_id: "pbp-evelynswirson"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Jeanne Bantle"
+      person_id: "pbp-jeannebantle"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Jeanne Remy"
+      person_id: "pbp-jeanneremy"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Marian Harvey"
+      person_id: "pbp-marianharvey"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Marjorie Noble"
+      person_id: "pbp-marjorienoble"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Roie Curie"
+      person_id: "pbp-roiecurie"
+      character: "Dancing Girl"
+    - role: "Replacement Performer"
+      name: "Richard Dana"
+      person_id: "92641"
+      character: "Petty Officer Banner"
+    - role: "Replacement Performer"
+      name: "David Tihmar"
+      person_id: "pbp-davidtihmar"
+      character: "Sailor Dave"
+    - role: "Replacement Performer"
+      name: "Mildred Hughes"
+      person_id: "79783"
+      character: "Showgirl"
+    - role: "Replacement Performer"
+      name: "Phyllis Manning"
+      person_id: "90078"
+      character: "Showgirl"
+    - role: "Replacement Performer"
+      name: "Ann Mace"
+      person_id: "pbp-annmace"
+      character: "Showgirl"
+    - role: "Replacement Performer"
+      name: "Dana Stearley"
+      person_id: "pbp-danastearley"
+      character: "Showgirl"
+    - role: "Replacement Performer"
+      name: "Margie McDonnell"
+      person_id: "pbp-margiemcdonnell"
+      character: "Showgirl"
+    - role: "Replacement Performer"
+      name: "Ernest Anderson"
+      person_id: "31442"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Arthur Ulisse"
+      person_id: "7353"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Jeffrey Clay"
+      person_id: "pbp-jeffreyclay"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "William Rains"
+      person_id: "pbp-williamrains"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -664,6 +1144,7 @@ A major wartime hit in both New York City and London, its thin plot about a burl
 | --- | --- |
 | Opened | 1944-04-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-18 |
 | Performances | 888 |
 | Intermissions | 1 |
@@ -680,12 +1161,16 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Girl Fan | Terry Kelly |
+| 1st Girl Fan; Dancing Girl | Terry Kelly |
+| 2nd Girl Fan; Dancing Girl | Rae MacGregor |
 | Anna Viskinova | Irina Baranova |
 | Archie Smith | Frank Kreig |
+| Archie Smith; Seaman Pennywhistle | Frank Kreig |
 | Bob Monroe | Frank Parker |
 | Bubbles LaMarr | Gertrude Niesen |
 | Captain Hawkins | Walter Long |
 | Catherine Pepburn | Geraldine Stroock |
+| Cigarette Girl | Kathryn Lazell |
 | Dan Daley | Robert Tower |
 | Dance Team in Canteen | The Di Gatanos |
 | Dancing Boy | Walter Hastings |
@@ -694,6 +1179,7 @@ No pre-Broadway engagement recorded.
 | Dancing Boy | Danny Aiello |
 | Dancing Boy | David Pullman |
 | Dancing Boy | Don Miraglia |
+| Dancing Boy | Eric Kristen |
 | Dancing Boy | Erik Kristen |
 | Dancing Boy | Francois Brouillard |
 | Dancing Boy | George Sabo |
@@ -720,6 +1206,7 @@ No pre-Broadway engagement recorded.
 | Dancing Girl | Ruthe Reid |
 | Dancing Girl | Sherri Phillips |
 | Dinky Riley | Buster West |
+| Doorman; Shore Patrol | Ernest Goodheart |
 | Ensemble/Other Roles | "i" Terry Kelly |
 | Ensemble/Other Roles | Val Valentinoff |
 | Ensemble/Other Roles | Charles Conaway Jr. |
@@ -729,10 +1216,14 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | June Mann |
 | Ensemble/Other Roles | Kathryn Lazell |
 | Flirtatious Miss | Dell Parker |
+| Flirtatious Miss; Showgirl | Dell Parker |
 | Goofy Gale | Jackie Gleason |
+| Marine | Charles Conaway Jr. |
+| Officer Flanagan | George Spaulding |
 | Peggy Baker | Dorothy Keller |
 | Petty Officer Banner | Lee Davis |
 | Phyllis Brent | Toni Gilman |
+| Sailor Val; Felix Charrel | Valia Valentinoff |
 | Showgirl | Dorothea Pinto |
 | Showgirl | Dorothy Wygal |
 | Showgirl | Joan Myles |
@@ -747,11 +1238,26 @@ No pre-Broadway engagement recorded.
 | Singer | John O'Neil |
 | Singer | Larry Lieberman |
 | Singer | Larry Mayo |
+| Singer | Lawrence Lieberman |
 | Singer | Richard Harvey |
 | Singer | Robert Thomas |
 | Singer | Bernard Kovler |
 | Spud Doolittle | Tim Herbert |
+| Unnamed role | Bill Herne |
+| Unnamed role | Henry Tatler |
+| Unnamed role | June Mann |
+| Unnamed role | Karen Stevens |
+| Unnamed role | Milton Douglas |
+| Unnamed role | Ross Wyse Jr. |
+| Unnamed role | Al Norman |
+| Unnamed role | David Tihmar |
+| Unnamed role | Ford Leary |
+| Unnamed role | Jane Arden |
+| Unnamed role | Jo Ann Whitney |
+| Unnamed role | John Barry |
+| Unnamed role | Mimi Walters |
 | Yokel Sailor | Bill Tabbert |
+| Yokel Sailor; Singer | William Tabbert |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -759,10 +1265,71 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Girl Fan | Ruth Rathbun | Replacement Performer |
+| Dancing Boy | Terry Townes | Replacement Performer |
+| Dancing Boy | William Campbell | Replacement Performer |
+| Dancing Boy | William Hunter | Replacement Performer |
+| Dancing Boy | Charles Chartier | Replacement Performer |
+| Dancing Boy | Edward Hackett | Replacement Performer |
+| Dancing Boy | Frank De Winters | Replacement Performer |
+| Dancing Boy | George Thornton | Replacement Performer |
+| Dancing Boy | Harry Lee Rogers | Replacement Performer |
+| Dancing Boy | James Elsegood | Replacement Performer |
+| Dancing Boy | Joseph Paz | Replacement Performer |
+| Dancing Boy | Michael Conrad | Replacement Performer |
+| Dancing Boy | Robert Cain | Replacement Performer |
+| Dancing Boy | Edward Feder | Replacement Performer |
+| Dancing Boy | Jack Foley | Replacement Performer |
+| Dancing Boy | Peter Thomas | Replacement Performer |
+| Dancing Boy | Peyton Blowe | Replacement Performer |
+| Dancing Boy | Randy Kaye | Replacement Performer |
+| Dancing Boy | Ted Cona | Replacement Performer |
+| Dancing Boy | Willim Clarke | Replacement Performer |
+| Dancing Girl | Alice Anthony | Replacement Performer |
+| Dancing Girl | Georgina Yaeger | Replacement Performer |
+| Dancing Girl | Gisella Svetlik | Replacement Performer |
+| Dancing Girl | Gloria Evans | Replacement Performer |
+| Dancing Girl | Jane Everett | Replacement Performer |
+| Dancing Girl | Jeanne Lewis | Replacement Performer |
+| Dancing Girl | Jessie Fullum | Replacement Performer |
+| Dancing Girl | Joan Vohs | Replacement Performer |
+| Dancing Girl | Kathryn Lazell | Replacement Performer |
+| Dancing Girl | Lorraine Latham | Replacement Performer |
+| Dancing Girl | Myra Green | Replacement Performer |
+| Dancing Girl | Randee Sanford | Replacement Performer |
+| Dancing Girl | Ruth Mitchell | Replacement Performer |
+| Dancing Girl | Beau Monte | Replacement Performer |
+| Dancing Girl | Cookie Conklin | Replacement Performer |
+| Dancing Girl | Daurine Andrews | Replacement Performer |
+| Dancing Girl | Evelyn Swirson | Replacement Performer |
+| Dancing Girl | Jeanne Bantle | Replacement Performer |
+| Dancing Girl | Jeanne Remy | Replacement Performer |
+| Dancing Girl | Marian Harvey | Replacement Performer |
+| Dancing Girl | Marjorie Noble | Replacement Performer |
+| Dancing Girl | Roie Curie | Replacement Performer |
+| Petty Officer Banner | Richard Dana | Replacement Performer |
+| Sailor Dave | David Tihmar | Replacement Performer |
+| Showgirl | Mildred Hughes | Replacement Performer |
+| Showgirl | Phyllis Manning | Replacement Performer |
+| Showgirl | Ann Mace | Replacement Performer |
+| Showgirl | Dana Stearley | Replacement Performer |
+| Showgirl | Margie McDonnell | Replacement Performer |
+| Singer | Ernest Anderson | Replacement Performer |
+| Singer | Arthur Ulisse | Replacement Performer |
+| Singer | Jeffrey Clay | Replacement Performer |
+| Singer | William Rains | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Clifford Pascarella, Will Irwin |
+| Orchestration | Bob Haggart, Charles Cook, Cornell Tannassy, Ernie Watson, Geo. Leeman, Henry Cowen, Joe Glover, Julian Work, Van Cleve, Walter Paul |
+| Vocal Arrangements | Bobby Tucker |
 | conductor | Clifford Pascarella |
 | lyricist | Dan Shapiro |
 | orchestrator | Julian Work |
@@ -772,6 +1339,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Choreographer | Dorothie Littlefield |
+| Staging | Harry Delmar |
 | assistant to the choreographer | Dorothie Littlefield |
 | choreographer | Catherine Littlefield |
 | director | Harry Delmar |
@@ -780,6 +1349,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lou Eisele |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Lou Eisele |
 | lighting designer | Howard Bay |
 
@@ -787,6 +1359,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Albert Borde |
+| General Manager | Thomas V Bodkin |
+| Press Representative | Zac Freedman |
+| Producer | Albert Borde, David J Wolper |
 | general manager | Thomas V Bodkin |
 | press representative | Zac Freedman |
 | producer | Dave Wolper |
@@ -795,6 +1371,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Kreig, Robert Kirland |
+| Stage Manager | Edward Scanlon, Paul Porter |
 | assistant stage manager | Frank Kreig |
 | stage manager | Edward Scanlon |
 
@@ -806,6 +1384,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Text | Fred Thompson |
+| Book | Eddie Davis, Guy Bolton |
+| Dance Supervisor | Francois Brouillard |
+| Dances and Ensembles | Catherine Littlefield |
+| Fabric | Dazian's, Inc. |
+| Lyrics | Dan Shapiro, Milton Pascal, Philip Charig |
+| Music | Dan Shapiro, Milton Pascal, Philip Charig |
+| Orchestra Personnel Manager | Albert Pearl |
+| Sound Consultant | Saki Oura |
+| Theatre Operator | Affiliated Theatre Building Co., Inc. |
 | additional material | Fred Thompson |
 | orchestra personnel manager | Albert Pearl |
 | sound (consultant) | Saki Oura |

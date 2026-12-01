@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-12-21"
-  closing: null
+  closing: "1930-01-04"
 counts:
   previews: null
   performances: 17
@@ -22,7 +22,7 @@ venues:
     - name: "Plymouth Theatre"
       city: "New York"
       start: "1929-12-21"
-      end: null
+      end: "1930-01-04"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Detective; Second Porter"
+      performer: "Hal K Dawson"
+      person_id: "42906"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Detective; First Porter"
+      performer: "Arthur Shaw"
+      person_id: "7295"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +157,14 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -180,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1929-12-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-04 |
 | Performances | 17 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Plymouth Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -229,6 +250,7 @@ No pre-Broadway engagement recorded.
 | Dennis | Paul Porter |
 | Dr. Mannering | Edward Reese |
 | Dr. Wolheim | Siegfried Rumann |
+| First Detective; First Porter | Arthur Shaw |
 | First Policeman | Robert Bunce Williams |
 | First Porter | Arthur Shaw |
 | Helena Grey | Dorothy Sands |
@@ -236,6 +258,7 @@ No pre-Broadway engagement recorded.
 | Judge Sturgis | Walter Walker |
 | Pauline | Laura Hamilton |
 | Rush Bigelow | Walter Regan |
+| Second Detective; Second Porter | Hal K Dawson |
 | Second Policeman | Philip Beveridge |
 | Second Porter | Hal K Dawson |
 | Stephen Ferrier | Donn Cook |
@@ -247,6 +270,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -255,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
@@ -263,7 +291,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -277,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sidney Howard |
 | playwright | Sidney Howard |
 
 ## Box Office
@@ -297,7 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

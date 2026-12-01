@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. David Janossy"
+      performer: "Leon Ames"
+      person_id: "66165"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +157,15 @@ people:
       role: "director (staging)"
       name: "Monty Collins"
       person_id: "81756"
+    - department: "direction"
+      role: "Director"
+      name: "Monty Collins"
+      person_id: "81756"
   producers:
     - role: "producer"
+      name: "Louis Macloon"
+      person_id: "69183"
+    - role: "Producer"
       name: "Louis Macloon"
       person_id: "69183"
   crew: []
@@ -229,6 +243,7 @@ The Broadway production was directed by Monty Collins at the Morosco Theatre, op
 | --- | --- |
 | Opened | 1933-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -247,6 +262,7 @@ No pre-Broadway engagement recorded.
 | A Gentleman of Annoyance | Edward Walters |
 | A Gentleman of Intoxication | George Shutta |
 | Butler | Clyde Armstrong |
+| Dr. David Janossy | Leon Ames |
 | Dr. David Janossy | Leon Waycoff |
 | Folkes | Caryl Gillin |
 | Greta Kasda | Jane Starr |
@@ -267,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -275,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Monty Collins |
 | director (staging) | Monty Collins |
 
 ## Design
@@ -285,6 +306,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Louis Macloon |
 | producer | Louis Macloon |
 
 ## Stage Crew
@@ -299,6 +321,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Painting | Peter J. Donigan |
+| Set Conception | Clive A Rickabaugh |
+| Writer | George Redman, Louis Macloon |
 | playwright | George Redman |
 
 ## Box Office

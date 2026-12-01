@@ -7,18 +7,23 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-12-02"
   opening: "1965-12-14"
-  closing: null
+  closing: "1965-12-18"
 counts:
-  previews: null
+  previews: 12
   performances: 7
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "54th Street Theatre"
+      city: "New York"
+      start: "1965-12-14"
+      end: "1965-12-18"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -235,6 +240,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Spanish Tourist; Other"
+      performer: "Marcelo Gamboa"
+      person_id: "72137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Spanish Tourist; Other"
+      performer: "Diane Coup&eacute;"
+      person_id: "pbp-dianecoupeacute"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "La Fouillette; Berthozeau"
+      performer: "Tony Doonan"
+      person_id: "105876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Chief d'Etat"
+      performer: "Max Vialle"
+      person_id: "77426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Photographer; Bald Man"
+      performer: "Bernard Gauthron"
+      person_id: "9600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of customs; Pedralini"
+      performer: "John Maxim"
+      person_id: "58081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Little Porter; Other"
+      performer: "Bert Michaels"
+      person_id: "9897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby's Maid; Other"
+      performer: "Maureen Byrnes"
+      person_id: "77060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Scout; Other"
+      performer: "George Tregre"
+      person_id: "39500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other"
+      performer: "Diana Brill"
+      person_id: "pbp-dianabrill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other"
+      performer: "Patricia Gosling"
+      person_id: "pbp-patriciagosling"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,6 +337,18 @@ people:
       role: "musical director"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Karen Gustafson"
+      person_id: "61786"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Gerard Calvi"
+      person_id: "40027"
     - department: "direction"
       role: "choreographer"
       name: "Colette Brosset"
@@ -267,6 +361,18 @@ people:
       role: "associate choreographer"
       name: "Tom Panko"
       person_id: "105550"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Dhéry"
+      person_id: "93983"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Colette Brosset"
+      person_id: "19284"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tom Panko"
+      person_id: "105550"
     - department: "design"
       role: "scenic designer"
       name: "Jacques Dupont"
@@ -275,14 +381,41 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jacques Dupont"
+      person_id: "51018"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jacques Dupont"
+      person_id: "51018"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
+      name: "Arthur Lesser"
+      person_id: "7143"
+    - role: "Associate Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
       name: "Arthur Lesser"
       person_id: "7143"
   crew:
     - role: "production stage manager"
       name: "Bob Burland"
       person_id: "11950"
+    - role: "Production Stage Manager"
+      name: "Bob Burland"
+      person_id: "11950"
+    - role: "Stage Manager"
+      name: "Pierre Billon"
+      person_id: "pbp-pierrebillon"
   orchestra: []
   replacements: []
 box_office:
@@ -314,14 +447,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -341,20 +470,21 @@ sources:
 
 # La Grosse Valise
 
-*Original musical · opened 14 December 1965 at the venue unknown*
+*Original musical · opened 14 December 1965 at the 54th Street Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1965-12-14 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1965-12-02 |
+| Previews | 12 |
+| Closed | 1965-12-18 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
-| Status | open-ended |
+| Broadway theatre | 54th Street Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -365,14 +495,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Scout | George Tregre |
+| 1st Scout; Other | George Tregre |
 | Andre | Jean Michel Mole |
 | Antoine | Michael Modo |
 | Baby | Joyce Jillson |
 | Baby's Maid | Maureen Byrnes |
+| Baby's Maid; Other | Maureen Byrnes |
 | Chief d'Etat | Max Vialle |
+| Chief of customs; Pedralini | John Maxim |
 | DeWalleyne | Sybil Bartrop |
 | Jean-Loup Roussel | Ronald Fraser |
 | La Fouillette | Tony Doonan |
+| La Fouillette; Berthozeau | Tony Doonan |
 | La Nana | France Arnell |
 | Mireille | Mireille Chazal |
 | Nicolas | Brigitte Valadin |
@@ -384,14 +518,21 @@ No pre-Broadway engagement recorded.
 | Other | Mary Zahn |
 | Other | Pat Gosling |
 | Other | Ronn Forella |
+| Other | Diana Brill |
+| Other | Patricia Gosling |
 | Pedralini | John Maxim |
 | Pepito | Guy Grosso |
 | Photographer | Bernard Gauthron |
+| Photographer; Bald Man | Bernard Gauthron |
+| Photographer; Chief d'Etat | Max Vialle |
 | Raoul | Barry L Martin |
 | Spanish Tourist | Diane Coupé |
 | Spanish Tourist | Marcelo Gamboa |
+| Spanish Tourist; Other | Marcelo Gamboa |
+| Spanish Tourist; Other | Diane Coup&eacute; |
 | Svatsou the Clown (M. Cheri) | Victor Spinetti |
 | The Little Porter | Bert Michaels |
+| The Little Porter; Other | Bert Michaels |
 | Traveler to Bordeaux | Jacques Ebner |
 | Vlaminsky | Guy Bertil |
 
@@ -401,10 +542,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Karen Gustafson |
+| Music Orchestrations | Gerard Calvi |
+| Musical Director | Lehman Engel |
 | associate conductor | Karen Gustafson |
 | composer | Gerard Calvi |
 | lyricist | Harold J Rome |
@@ -414,6 +562,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Tom Panko |
+| Choreographer | Colette Brosset |
+| Director | Robert Dhéry |
 | associate choreographer | Tom Panko |
 | choreographer | Colette Brosset |
 | director | Robert Dhéry |
@@ -422,6 +573,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jacques Dupont |
+| Lighting Design | John Gleason |
+| Scenic Design | Jacques Dupont |
 | lighting designer | John Gleason |
 | scenic designer | Jacques Dupont |
 
@@ -429,6 +583,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Arthur Cantor |
+| Company Manager | Sam Handelsman |
+| General Manager | Philip Adler |
+| Press Representative | Arthur Cantor, Arthur Solomon |
+| Producer | Arthur Lesser, Joseph Kipness |
 | press representative | Arthur Solomon |
 | producer | Arthur Lesser |
 
@@ -436,6 +595,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bob Burland |
+| Stage Manager | Pierre Billon |
 | production stage manager | Bob Burland |
 
 ## Orchestra
@@ -446,6 +607,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Robert Dhéry |
+| Lyrics | Harold J Rome |
+| Music | Gerard Calvi |
 | bookwriter | Robert Dhéry |
 
 ## Box Office
@@ -466,9 +630,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -477,7 +638,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

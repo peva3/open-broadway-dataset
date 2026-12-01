@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Phoenix Theatre"
+    - name: "Alvin Theatre"
       city: "New York"
       start: "1959-05-11"
       end: "1960-07-02"
@@ -248,7 +248,217 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ann B. Davis"
+      person_id: "pbp-annbdavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Dauntless"
+      performer: "Joseph Bova"
+      person_id: "59436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Harry"
+      performer: "Allen Case"
+      person_id: "3747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dan Resin"
+      person_id: "20733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The King Sextimus"
+      performer: "Jack Gilford"
+      person_id: "50271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Larken"
+      performer: "Anne Jones"
+      person_id: "pbp-annejones"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jester"
+      performer: "Matt Mattox"
+      person_id: "76606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Newby"
+      person_id: "54996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Rowena"
+      performer: "Dorothy Aull"
+      person_id: "24844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Christopher"
+      performer: "Christopher Edwards"
+      person_id: "pbp-christopheredwards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Lucille"
+      performer: "Luce Ennis"
+      person_id: "69748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Dora"
+      performer: "Dorothy Frank"
+      person_id: "25089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Mabelle; Princess"
+      performer: "Chris Karner"
+      person_id: "17725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Merrill"
+      performer: "Patsi King"
+      person_id: "87289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince"
+      performer: "James Maher"
+      person_id: "51856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Luce"
+      performer: "Tom Mixon"
+      person_id: "105518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Studley"
+      performer: "Jerry Newby"
+      person_id: "54996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Howard"
+      performer: "Howard Parker"
+      person_id: "47503"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Patrick"
+      performer: "Julian Patrick"
+      person_id: "61103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Nightingale of Samarkand"
+      performer: "Ginny Perlowin"
+      person_id: "40636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Daniel"
+      performer: "Dan Resin"
+      person_id: "20733"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Beatrice; Queen"
+      performer: "Gloria Stevens"
+      person_id: "41139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Steven"
+      performer: "Jim Stevenson"
+      person_id: "55568"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The King Sextimus"
+      performer: "Will Lee"
+      person_id: "109996"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess Winnifred"
+      performer: "Dorothy Aull"
+      person_id: "24844"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen"
+      performer: "Patsi King"
+      person_id: "87289"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Dauntless"
+      performer: "Tom Mixon"
+      person_id: "105518"
+      covers: null
+      start: null
+      end: null
+    - character: "Jester; Wizard"
+      performer: "Jerry Newby"
+      person_id: "54996"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Larken"
+      performer: "Mary Stanton"
+      person_id: "76264"
+      covers: null
+      start: null
+      end: null
+    - character: "Minstrel"
+      performer: "Jim Stevenson"
+      person_id: "55568"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -276,6 +486,38 @@ people:
       role: "dance music arranger"
       name: "Roger Adams"
       person_id: "95337"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joseph Lewis"
+      person_id: "59769"
+    - department: "music"
+      role: "Musical Director"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - department: "music"
+      role: "Conductor"
+      name: "Don Plumby"
+      person_id: "24070"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jacques Rabiroff"
+      person_id: "51036"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Arthur Beck"
+      person_id: "pbp-arthurbeck"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Carroll Huxley"
+      person_id: "pbp-carrollhuxley"
     - department: "direction"
       role: "publicity director"
       name: "Ben Kornzweig"
@@ -296,8 +538,36 @@ people:
       role: "assistant to the choreographer"
       name: "John Smolko"
       person_id: "58572"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Ben Kornzweig"
+      person_id: "9235"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Karl N Bernstein"
+      person_id: "61920"
     - department: "design"
       role: "lighting designer"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Lighting Design"
       name: "Tharon Musser"
       person_id: "103653"
   producers:
@@ -307,12 +577,137 @@ people:
     - role: "assistant to the producer"
       name: "Pete Feller"
       person_id: "88970"
+    - role: "Producer"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - role: "Producer"
+      name: "T Edward Hambleton"
+      person_id: "102772"
+    - role: "Producer"
+      name: "Norris Houghton"
+      person_id: "85540"
   crew:
     - role: "production stage manager"
       name: "John Allen"
       person_id: "56762"
+    - role: "Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "Stage Manager"
+      name: "George Quick"
+      person_id: "39271"
+    - role: "Production Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
+    - role: "Stage Manager"
+      name: "Jack Sydow"
+      person_id: "50695"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dorothy Frank"
+      person_id: "25089"
+      character: "Lady Beatrice; Queen"
+    - role: "Replacement Performer"
+      name: "Beth Howland"
+      person_id: "10309"
+      character: "Lady Beth"
+    - role: "Replacement Performer"
+      name: "Jean Mattox"
+      person_id: "53656"
+      character: "Lady Dora"
+    - role: "Replacement Performer"
+      name: "Betty Linton"
+      person_id: "pbp-bettylinton"
+      character: "Lady Elizabeth"
+    - role: "Replacement Performer"
+      name: "Jerane Michel"
+      person_id: "54688"
+      character: "Lady Jerane"
+    - role: "Replacement Performer"
+      name: "Ellie Zalon"
+      person_id: "pbp-elliezalon"
+      character: "Lady Lucille"
+    - role: "Replacement Performer"
+      name: "Marjorie Pragon"
+      person_id: "74474"
+      character: "Lady Mabelle; Lady Merrill; Princess"
+    - role: "Replacement Performer"
+      name: "Carla Huston"
+      person_id: "14427"
+      character: "Lady Merrill; Lady Larken"
+    - role: "Replacement Performer"
+      name: "Anne Fielding"
+      person_id: "5816"
+      character: "Lady Merrill; Lady Larken"
+    - role: "Replacement Performer"
+      name: "Dorothy Aull"
+      person_id: "24844"
+      character: "Lady Rowena; Princess Winnifred"
+    - role: "Replacement Performer"
+      name: "Patti Karr"
+      person_id: "87352"
+      character: "Lady Rowena; Princess Winnifred; The Queen Aggravain"
+    - role: "Replacement Performer"
+      name: "Casper Roos"
+      person_id: "15258"
+      character: "Lord Casper; Sir Harry"
+    - role: "Replacement Performer"
+      name: "Eugene Kelton"
+      person_id: "pbp-eugenekelton"
+      character: "Lord Howard; Prince"
+    - role: "Replacement Performer"
+      name: "Cheryl Kilgren"
+      person_id: "17504"
+      character: "Princess Number Twelve"
+    - role: "Replacement Performer"
+      name: "Anthony Rossi"
+      person_id: "pbp-anthonyrossi"
+      character: "Sir Anthony; Minstrel"
+    - role: "Replacement Performer"
+      name: "Edmund Balin"
+      person_id: "27276"
+      character: "Sir Edmund"
+    - role: "Replacement Performer"
+      name: "Joseph Carow"
+      person_id: "59476"
+      character: "Sir Joseph"
+    - role: "Replacement Performer"
+      name: "John Baylis"
+      person_id: "56867"
+      character: "Sir Luce; Prince Dauntless"
+    - role: "Replacement Performer"
+      name: "Stuart Hodes"
+      person_id: "101836"
+      character: "Sir Luce; Sir Studley; Jester"
+    - role: "Replacement Performer"
+      name: "Peter Holmes"
+      person_id: "89228"
+      character: "Sir Nicholas"
+    - role: "Replacement Performer"
+      name: "Paul David Richards"
+      person_id: "88109"
+      character: "Sir Paul; Minstrel"
+    - role: "Replacement Performer"
+      name: "Jack Schwartz"
+      person_id: "50640"
+      character: "Sir Steven"
+    - role: "Replacement Performer"
+      name: "Tom Mixon"
+      person_id: "105518"
+      character: "Sir Studley"
+    - role: "Replacement Performer"
+      name: "Jack Sydow"
+      person_id: "50695"
+      character: "The King Sextimus; Wizard"
+    - role: "Replacement Performer"
+      name: "Gina Viglione"
+      person_id: "40608"
+      character: "The Nightingale of Samarkand; The Queen Aggravain"
+    - role: "Replacement Performer"
+      name: "Luce Ennis"
+      person_id: "69748"
+      character: "The Queen Aggravain"
 box_office:
   source: null
   first_week: null
@@ -372,11 +767,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -401,7 +794,7 @@ sources:
 
 # Once Upon a Mattress
 
-*Original musical · opened 11 May 1959 at the Phoenix Theatre, New York*
+*Original musical · opened 11 May 1959 at the Alvin Theatre, New York*
 
 ## Summary
 
@@ -414,11 +807,12 @@ Once Upon a Mattress was written as a shorter play at the Tamiment adult summer 
 | --- | --- |
 | Opened | 1959-05-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-07-02 |
 | Performances | 244 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Phoenix Theatre, New York |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -430,47 +824,114 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Jester | Jerry Newby |
+| Jester | Matt Mattox |
+| Lady Beatrice; Queen | Gloria Stevens |
+| Lady Dora | Dorothy Frank |
 | Lady Dorothy | Dorothy D'Honau |
 | Lady Jerane | Jerane Michel |
 | Lady Larken | Anne Fielding |
 | Lady Larken | "i" Anne Jones |
+| Lady Larken | Anne Jones |
 | Lady Lucille | Dorothy Aull |
+| Lady Lucille | Luce Ennis |
 | Lady Mabelle | Marjorie Pragon |
+| Lady Mabelle; Princess | Chris Karner |
 | Lady Merrill | Cheryl Kilgren |
+| Lady Merrill | Patsi King |
+| Lady Rowena | Dorothy Aull |
 | Lady Rowena | Patti Karr |
 | Lord Casper | Casper Roos |
 | Lord Howard | Gene Kelton |
+| Lord Howard | Howard Parker |
+| Lord Patrick | Julian Patrick |
 | Minstrel | Harry Snow |
+| Prince | James Maher |
 | Prince Dauntless | Joe Bova |
+| Prince Dauntless | Joseph Bova |
 | Princess | Chris Karner |
 | Princess Number Twelve | Mary Stanton |
 | Princess Winnifred | Carol Burnett |
 | Queen (Prologue) | Dorothy Frank |
+| Sir Christopher | Christopher Edwards |
+| Sir Daniel | Dan Resin |
 | Sir Harold | David Neuman |
 | Sir Harry | Dan Resin |
+| Sir Harry | Allen Case |
 | Sir Joseph | Joseph Carow |
 | Sir Luce | Stuart Hodes |
+| Sir Luce | Tom Mixon |
 | Sir Nicholas | Peter Holmes |
 | Sir Paul | Paul Richards |
 | Sir Paul | Paul David Richards |
 | Sir Steven | Jack Schwartz |
+| Sir Steven | Jim Stevenson |
 | Sir Studley | Tom Mixon |
+| Sir Studley | Jerry Newby |
 | The King Sextimus | Will Lee |
+| The King Sextimus | Jack Gilford |
 | The King Sextimus | Jack Sydow |
 | The Nightingale of Samarkand | Gina Viglione |
+| The Nightingale of Samarkand | Ginny Perlowin |
 | The Queen Aggravain | Jane White |
+| Unnamed role | Will Lee |
+| Unnamed role | Dan Resin |
+| Unnamed role | Jerry Newby |
+| Unnamed role | Ann B. Davis |
 | Wizard | Robert Weil |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Jester; Wizard | Jerry Newby | Understudy/Swing |
+| Lady Larken | Mary Stanton | Understudy/Swing |
+| Minstrel | Jim Stevenson | Understudy/Swing |
+| Prince Dauntless | Tom Mixon | Understudy/Swing |
+| Princess Winnifred | Dorothy Aull | Understudy/Swing |
+| Queen | Patsi King | Understudy/Swing |
+| The King Sextimus | Will Lee | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lady Beatrice; Queen | Dorothy Frank | Replacement Performer |
+| Lady Beth | Beth Howland | Replacement Performer |
+| Lady Dora | Jean Mattox | Replacement Performer |
+| Lady Elizabeth | Betty Linton | Replacement Performer |
+| Lady Jerane | Jerane Michel | Replacement Performer |
+| Lady Lucille | Ellie Zalon | Replacement Performer |
+| Lady Mabelle; Lady Merrill; Princess | Marjorie Pragon | Replacement Performer |
+| Lady Merrill; Lady Larken | Carla Huston | Replacement Performer |
+| Lady Merrill; Lady Larken | Anne Fielding | Replacement Performer |
+| Lady Rowena; Princess Winnifred | Dorothy Aull | Replacement Performer |
+| Lady Rowena; Princess Winnifred; The Queen Aggravain | Patti Karr | Replacement Performer |
+| Lord Casper; Sir Harry | Casper Roos | Replacement Performer |
+| Lord Howard; Prince | Eugene Kelton | Replacement Performer |
+| Princess Number Twelve | Cheryl Kilgren | Replacement Performer |
+| Sir Anthony; Minstrel | Anthony Rossi | Replacement Performer |
+| Sir Edmund | Edmund Balin | Replacement Performer |
+| Sir Joseph | Joseph Carow | Replacement Performer |
+| Sir Luce; Prince Dauntless | John Baylis | Replacement Performer |
+| Sir Luce; Sir Studley; Jester | Stuart Hodes | Replacement Performer |
+| Sir Nicholas | Peter Holmes | Replacement Performer |
+| Sir Paul; Minstrel | Paul David Richards | Replacement Performer |
+| Sir Steven | Jack Schwartz | Replacement Performer |
+| Sir Studley | Tom Mixon | Replacement Performer |
+| The King Sextimus; Wizard | Jack Sydow | Replacement Performer |
+| The Nightingale of Samarkand; The Queen Aggravain | Gina Viglione | Replacement Performer |
+| The Queen Aggravain | Luce Ennis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Jacques Rabiroff, Joseph Lewis |
+| Conductor | Don Plumby |
+| Musical Director | Arthur Wagner, Harold Hastings |
+| Orchestrator | Arthur Beck, Carroll Huxley, Hershy Kay |
 | assistant conductor | Jacques Rabiroff |
 | composer | Mary Rodgers |
 | conductor | Don Plumby |
@@ -482,6 +943,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
+| Musical Staging | Joe Layton |
+| Publicity Director | Ben Kornzweig, Karl N Bernstein |
 | assistant to the choreographer | John Smolko |
 | assistant to the director | Jack Sydow |
 | choreographer (musical staging) | Joe Layton |
@@ -492,12 +956,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William and Jean Eckart |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William and Jean Eckart |
 | lighting designer | Tharon Musser |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Press Representative | Eugene Secunda, Lawrence Witchel |
+| Casting | Judith Abbott |
+| Company Manager | Harry Essex, Nathan Parnes |
+| General Manager | Carl Fisher |
+| Press Associate | Robert E Feinberg |
+| Press Representative | Robert Ganshaw |
+| Producer | Norris Houghton, T Edward Hambleton, William and Jean Eckart |
 | assistant press representative | Lawrence Witchel |
 | assistant to the producer | Pete Feller |
 | casting | Judith Abbott |
@@ -510,6 +984,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Allen |
+| Stage Manager | George Quick, Jack Sydow, John Allen |
 | production stage manager | John Allen |
 
 ## Orchestra
@@ -520,6 +996,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Dean Fuller, Jay Thompson, Marshall Barer |
+| Dance Arrangements | Roger Adams |
+| Dance Captain | David Neuman, Gloria Stevens |
+| Lyrics | Marshall Barer |
+| Music | Mary Rodgers |
 | assistant to the eckarts (costumes) | Hazel Roy |
 | assistant to the eckarts (scenery) | Peter Harvey |
 | assistant to the manager | Paul B Berkowsky |
@@ -560,13 +1041,12 @@ The King, the Minstrel and the Jester catch Larken trying to run away, and they 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

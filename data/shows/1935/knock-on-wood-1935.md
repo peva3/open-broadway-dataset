@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-05-28"
-  closing: null
+  closing: "1935-06-01"
 counts:
   previews: null
   performances: 11
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1935-05-28"
-      end: null
+      end: "1935-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Potts Jackson"
+      performer: "Horace McMahon"
+      person_id: "47292"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stuart Schuyler"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +185,23 @@ people:
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Elias Weinstock"
+      person_id: "29313"
+    - role: "Producer"
       name: "Elias Weinstock"
       person_id: "29313"
   crew: []
@@ -215,7 +240,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -237,7 +261,7 @@ sources:
 
 # Knock on Wood
 
-*Original play · opened 28 May 1935 at the Cort Theatre (Broadway), New York*
+*Original play · opened 28 May 1935 at the Cort Theatre, New York*
 
 ## Run
 
@@ -245,12 +269,13 @@ sources:
 | --- | --- |
 | Opened | 1935-05-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-06-01 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -277,6 +302,8 @@ No pre-Broadway engagement recorded.
 | Pat Moran | Lee Patrick |
 | Pink Wilson | James Spottswood |
 | Potts Jackson | Horace MacMahon |
+| Potts Jackson | Horace McMahon |
+| Stuart Schuyler | Albert Dekker |
 | Stuart Schuyler | Albert Van Dekker |
 | The Major | Nicholas Joy |
 
@@ -286,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,18 +325,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Hayden |
 | director (staging) | John Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Elias Weinstock |
 | producer | Elias Weinstock |
 
 ## Stage Crew
@@ -320,6 +354,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allen Rivkin |
 | playwright | Allen Rivkin |
 
 ## Box Office
@@ -340,7 +375,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

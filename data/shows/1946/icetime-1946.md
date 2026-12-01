@@ -184,6 +184,307 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Skippy Baxter"
+      person_id: "100393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Millikan"
+      person_id: "pbp-jackmillikan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Grace Church"
+      person_id: "pbp-gracechurch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Monte Stott"
+      person_id: "81744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Geoffe Stevens"
+      person_id: "38178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Sid Spalding"
+      person_id: "100045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Helga Brandt"
+      person_id: "45851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Inge Brandt"
+      person_id: "48280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Florence Ballard"
+      person_id: "33924"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Robert Ballard"
+      person_id: "93736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Buster Grace"
+      person_id: "13599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Charlie Slagle"
+      person_id: "17238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "Evelyn Kenny"
+      person_id: "pbp-evelynkenny"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bruises"
+      performer: "James Kenny"
+      person_id: "51748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Carter"
+      person_id: "45059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Carter"
+      person_id: "51319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Charles Cavanaugh"
+      person_id: "16066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Grace Church"
+      person_id: "pbp-gracechurch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jinx Clark"
+      person_id: "55730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kay Corcoran"
+      person_id: "62822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Helen Dutcher"
+      person_id: "45153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Walli Hackman"
+      person_id: "108862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Kasper"
+      person_id: "57862"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Marion Lulling"
+      person_id: "74129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ed McDonald"
+      person_id: "pbp-edmcdonald"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ann Michel"
+      person_id: "pbp-annmichel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sharlee Munster"
+      person_id: "99510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Berenice Odell"
+      person_id: "pbp-bereniceodell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Buck Pennington"
+      person_id: "13360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ragna Ray"
+      person_id: "90963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jerry Rehfield"
+      person_id: "pbp-jerryrehfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lucille Risch"
+      person_id: "69944"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jean Sakovich"
+      person_id: "53737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Joe Shillen"
+      person_id: "56507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Jimmy Sisk"
+      person_id: "55704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Sally Tepley"
+      person_id: "97993"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eileen Thompson"
+      person_id: "28815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Cissy Trenholm"
+      person_id: "18300"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "John Walsh"
+      person_id: "58778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Jay Martin"
+      person_id: "53319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Denise Briault"
+      person_id: "22951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Shirley Weber"
+      person_id: "99969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Richard Craig"
+      person_id: "92627"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -200,6 +501,10 @@ people:
       role: "music arranger"
       name: "Paul Van Loan"
       person_id: "88061"
+    - department: "music"
+      role: "Conductor"
+      name: "David Mendoza"
+      person_id: "22056"
     - department: "direction"
       role: "director"
       name: "Arthur M Wirtz"
@@ -216,6 +521,22 @@ people:
       role: "assistant choreographer"
       name: "Dorothie Littlefield"
       person_id: "24829"
+    - department: "direction"
+      role: "Production Director"
+      name: "William H Burke"
+      person_id: "110730"
+    - department: "direction"
+      role: "Staging"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Dorothie Littlefield"
+      person_id: "24829"
     - department: "design"
       role: "costume designer"
       name: "Billy Livingston"
@@ -228,8 +549,33 @@ people:
       role: "lighting designer"
       name: "Eugene Braun"
       person_id: "32321"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
+    - department: "design"
+      role: "Costume Design"
+      name: "Billy Livingston"
+      person_id: "11564"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eugene Braun"
+      person_id: "32321"
+  producers:
+    - role: "Producer"
+      name: "Sonja Henie"
+      person_id: "pbp-sonjahenie"
+    - role: "Producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+  crew:
+    - role: "Stage Manager"
+      name: "Burton McEvilly"
+      person_id: "13582"
   orchestra: []
   replacements: []
 box_office:
@@ -268,7 +614,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -294,6 +639,7 @@ sources:
 | --- | --- |
 | Opened | 1946-06-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-04-12 |
 | Performances | 405 |
 | Intermissions | 0 |
@@ -310,27 +656,70 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Sid Spalding |
+| Performer | Walli Hackman |
 | Performer | Bing Stott |
+| Performer | Buck Pennington |
 | Performer | Buster Grace |
+| Performer | Charles Cavanaugh |
 | Performer | Charlie Slagle |
+| Performer | Cissy Trenholm |
 | Performer | Claire Dalton |
 | Performer | Denise Briault |
+| Performer | Eileen Thompson |
 | Performer | Florence Ballard |
 | Performer | Freddie Trenkler |
 | Performer | Fritz Dietl |
 | Performer | Geoffe Stevens |
+| Performer | Helen Carter |
+| Performer | Helen Dutcher |
 | Performer | Helga Brandt |
 | Performer | Inge Brandt |
 | Performer | Jack Reese |
 | Performer | James Caesar |
+| Performer | James Carter |
 | Performer | Jay Martin |
+| Performer | Jean Sakovich |
+| Performer | Jimmy Sisk |
+| Performer | Jinx Clark |
 | Performer | Joan Hyldoft |
+| Performer | Joe Shillen |
+| Performer | John Kasper |
+| Performer | John Walsh |
+| Performer | Kay Corcoran |
+| Performer | Lucille Risch |
+| Performer | Marion Lulling |
 | Performer | Monte Stott |
 | Performer | Patrick Kazda |
 | Performer | Paul Castle |
+| Performer | Ragna Ray |
 | Performer | Richard Craig |
 | Performer | Robert Ballard |
+| Performer | Sally Tepley |
+| Performer | Sharlee Munster |
 | Performer | Shirley Weber |
+| Performer | Ann Michel |
+| Performer | Berenice Odell |
+| Performer | Ed McDonald |
+| Performer | Grace Church |
+| Performer | Jerry Rehfield |
+| The Bruises | Sid Spalding |
+| The Bruises | Buster Grace |
+| The Bruises | Charlie Slagle |
+| The Bruises | Florence Ballard |
+| The Bruises | Geoffe Stevens |
+| The Bruises | Helga Brandt |
+| The Bruises | Inge Brandt |
+| The Bruises | James Kenny |
+| The Bruises | Monte Stott |
+| The Bruises | Robert Ballard |
+| The Bruises | Evelyn Kenny |
+| Unnamed role | Skippy Baxter |
+| Unnamed role | Grace Church |
+| Unnamed role | Jack Millikan |
+| Vocals | Denise Briault |
+| Vocals | Jay Martin |
+| Vocals | Richard Craig |
+| Vocals | Shirley Weber |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -338,10 +727,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | David Mendoza |
 | conductor | David Mendoza |
 | lyricist | James Littlefield |
 | music arranger | Paul Van Loan |
@@ -350,6 +744,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Dorothie Littlefield |
+| Choreographer | Catherine Littlefield |
+| Production Director | William H Burke |
+| Staging | Catherine Littlefield |
 | assistant choreographer | Dorothie Littlefield |
 | choreographer | Catherine Littlefield |
 | director | Arthur M Wirtz |
@@ -359,17 +757,26 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Billy Livingston, Lou Eisele |
+| Lighting Design | Eugene Braun |
+| Scenic Design | Edward Gilbert |
 | costume designer | Billy Livingston |
 | lighting designer | Eugene Braun |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Company Manager | John Berger |
+| Press Representative | J. L. Roberts, S. J. Brody |
+| Producer | Arthur M Wirtz, Sonja Henie |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Burton McEvilly |
 
 ## Orchestra
 
@@ -377,7 +784,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | James Littlefield, John Fortis |
+| Music | James Littlefield, John Fortis |
+| Musical Arrangements | Paul Van Loan |
+| Production by | Sonart Productions Inc. |
+| Skating Direction | May Judels |
 
 ## Box Office
 
@@ -400,7 +813,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

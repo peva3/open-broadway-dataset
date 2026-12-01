@@ -8,11 +8,11 @@ aliases:
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-09"
-  closing: null
+  closing: "1928-04-30"
 counts:
   previews: null
   performances: 16
@@ -23,7 +23,7 @@ venues:
     - name: "Century Theatre"
       city: "New York"
       start: "1928-04-09"
-      end: null
+      end: "1928-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -136,6 +136,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Anna Balton"
+      person_id: "pbp-annabalton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Tassilo Endrody"
+      performer: "Leonard Ceeley"
+      person_id: "66357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tscheko"
+      performer: "Hugh Chilvers"
+      person_id: "47646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princess Bozena Klopensheim"
+      performer: "Alexandra Dagmar"
+      person_id: "2742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lazlo"
+      performer: "Arthur Geary"
+      person_id: "7013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Freda"
+      performer: "Mitzi Kish"
+      person_id: "81236"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bela Torek"
+      performer: "Louise Miller"
+      person_id: "69557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zingo"
+      performer: "James C Morton"
+      person_id: "51290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lisa"
+      performer: "Marjorie Peterson"
+      person_id: "pbp-marjoriepeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Officer; Nepomuk"
+      performer: "Robert Roltner"
+      person_id: "94750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Jules Waldeck"
+      person_id: "60894"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -148,14 +225,28 @@ people:
       role: "lyricist"
       name: "Harry B Smith"
       person_id: "43738"
+    - department: "music"
+      role: "Composer"
+      name: "Emmerich Kalman"
+      person_id: "30940"
     - department: "direction"
       role: "director (staging)"
       name: "J C Huffman"
       person_id: "49297"
+    - department: "direction"
+      role: "Director"
+      name: "JC Huffman"
+      person_id: "49872"
   producers:
     - role: "producer"
       name: "Messrs Shubert"
       person_id: "78339"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -192,7 +283,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -222,12 +312,13 @@ sources:
 | --- | --- |
 | Opened | 1928-04-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-04-30 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -239,8 +330,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Baron Koloman Szupan | George Dobbs |
 | Bela Torek | Louis E Miller |
+| Bela Torek | Louise Miller |
+| Count Tassilo Endrody | Leonard Ceeley |
 | Countess Maritza | Gladys Baxter |
+| First Officer; Nepomuk | Robert Roltner |
+| Freda | Mitzi Kish |
+| Lazlo | Arthur Geary |
 | Lisa | Julianne Boyd |
+| Lisa | Marjorie Peterson |
 | Manja | Odette Myrtil |
 | Performer | Alexandra Dagmar |
 | Performer | Hugh Chilvers |
@@ -250,8 +347,13 @@ No pre-Broadway engagement recorded.
 | Performer | Arthur Geary |
 | Performer | Mitzi Kish |
 | Performer | Robert Roltner |
+| Performer | Anna Balton |
 | Prince Populescu | Robert Greig |
+| Princess Bozena Klopensheim | Alexandra Dagmar |
+| Servant | Jules Waldeck |
 | Stefan | Clarence Tolman |
+| Tscheko | Hugh Chilvers |
+| Zingo | James C Morton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -259,10 +361,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Emmerich Kalman |
 | composer | Emmerich Kalman |
 | lyricist | Harry B Smith |
 
@@ -270,6 +377,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | JC Huffman |
 | director (staging) | J C Huffman |
 
 ## Design
@@ -280,6 +388,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Messrs Shubert |
 
 ## Stage Crew
@@ -294,6 +403,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Alfred Grunwald, Julius Brammer |
+| Lyrics | Alfred Grunwald, Julius Brammer |
+| Lyrics Adaptation | Harry B Smith |
 | book revisions | Nigel Douglas |
 | translation | Harry B Smith |
 
@@ -315,7 +427,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

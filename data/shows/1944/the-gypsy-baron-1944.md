@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1944-11-14"
-  closing: null
+  closing: "1944-12-03"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "City Center"
       city: "New York"
       start: "1944-11-14"
-      end: null
+      end: "1944-12-03"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Arsena; Saffi"
+      performer: "Marguerite Piazza"
+      person_id: "73000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carnero; Zsupan"
+      performer: "Emile Renan"
+      person_id: "30617"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Tashamira"
+      person_id: "pbp-tashamira"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,6 +157,14 @@ people:
       role: "musical director"
       name: "Thomas Martin"
       person_id: "104632"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Martin"
+      person_id: "104632"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
     - department: "direction"
       role: "choreographer"
       name: "Helen Playova"
@@ -148,14 +177,29 @@ people:
       role: "director (staging)"
       name: "William Wymetal"
       person_id: "111734"
+    - department: "direction"
+      role: "Staging"
+      name: "William Wymetal"
+      person_id: "111734"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Playova"
+      person_id: "45524"
     - department: "design"
       role: "scenic designer"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Scenic Design"
       name: "HA Condell"
       person_id: "42755"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Opera"
+      person_id: "pbp-newyorkcityopera"
   crew: []
   orchestra: []
   replacements: []
@@ -192,7 +236,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -222,12 +265,13 @@ sources:
 | --- | --- |
 | Opened | 1944-11-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1944-12-03 |
 | Performances | 11 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | City Center, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,9 +282,11 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Arsena | Marjorie King |
+| Arsena; Saffi | Marguerite Piazza |
 | Barinkay | William Horne |
 | Carnero | Emile Renan |
 | Carnero | Paul Dennis |
+| Carnero; Zsupan | Emile Renan |
 | Count Homonnay | Carlton Gauld |
 | Czipra | Elizabeth Wysor |
 | Czipra | Alice Howland |
@@ -250,6 +296,7 @@ No pre-Broadway engagement recorded.
 | Saffi | Polyna Stoska |
 | Solo Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Solo Dancer | Ruth Harris |
+| Solo Dancer | Tashamira |
 | Zsupan | Stanley Carlson |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -258,16 +305,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Laszlo Halasz, Thomas Martin |
 | musical director | Thomas Martin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Playova |
+| Staging | William Wymetal |
 | choreographer | Helen Playova |
 | director (dialogue director) | Jessie Royce Landis |
 | director (staging) | William Wymetal |
@@ -276,12 +330,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | HA Condell |
 | scenic designer | HA Condell |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | New York City Opera |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -294,7 +350,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation of Book | George Mead |
+| Based on the Story "Saffi" | Mor Jokai |
+| Direction of Dialogue | Jessie Royce Landis |
+| First American Adapatation | Sydney Rosenfeld |
+| Music | Johann Strauss Jr. |
+| Original Viennese Libretto to "Der Ziegeunerbaron" | Ignaz Schnitzer |
 
 ## Box Office
 
@@ -314,7 +377,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

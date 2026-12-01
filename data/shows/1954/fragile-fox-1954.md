@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Lieut. Harry Woodruff"
+      performer: "Don Taylor"
+      person_id: "90497"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,8 +143,20 @@ people:
       role: "director (staging)"
       name: "Herbert Swope Jr."
       person_id: "46737"
+    - department: "direction"
+      role: "Staging"
+      name: "Herbert Swope Jr."
+      person_id: "46737"
     - department: "design"
       role: "scenic designer"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
       name: "Ralph Alswang"
       person_id: "90994"
   producers:
@@ -147,8 +166,14 @@ people:
     - role: "producer"
       name: "Paul Vroom"
       person_id: "88067"
+    - role: "Producer"
+      name: "Paul Vroom"
+      person_id: "88067"
   crew:
     - role: "production stage manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Production Stage Manager"
       name: "Herman Shapiro"
       person_id: "46844"
   orchestra: []
@@ -214,6 +239,7 @@ sources:
 | --- | --- |
 | Opened | 1954-10-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-11-27 |
 | Performances | 55 |
 | Intermissions | 0 |
@@ -233,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Captain Gerstad | Addison Powell |
 | Corporal Jackson | Lionel Wilson |
 | First Lieut. Harry Woodruff | Don Taylor |
+| First Lieut. Harry Woodruff | Don Taylor |
 | First Lieut. Joseph Costa | Dane Clark |
 | Lieut. Col. Clyde Bartlett | James Gregory |
 | Pfc. Bernstein | Clement Fowler |
@@ -250,6 +277,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,18 +289,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herbert Swope Jr. |
 | director (staging) | Herbert Swope Jr. |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | scenic designer | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Vroom |
 | producer | Paul Vroom |
 | producer (in association with) | Barnard S Straus |
 
@@ -277,6 +312,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
 | production stage manager | Herman Shapiro |
 
 ## Orchestra
@@ -287,6 +323,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Barnard S Straus |
+| Writer | Norman A Brooks |
 | playwright | Norman A Brooks |
 
 ## Box Office

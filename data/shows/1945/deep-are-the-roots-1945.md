@@ -115,6 +115,10 @@ people:
       role: "director"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "costume designer"
       name: "Emeline C Roche"
@@ -123,8 +127,22 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
   producers:
     - role: "producer"
+      name: "George Heller"
+      person_id: "38881"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "George Heller"
       person_id: "38881"
   crew:
@@ -134,8 +152,26 @@ people:
     - role: "assistant stage manager"
       name: "Joel Fluellen"
       person_id: "56576"
+    - role: "Stage Manager"
+      name: "Esther Snowden"
+      person_id: "31889"
+    - role: "Assistant Stage Manager"
+      name: "Joel Fluellen"
+      person_id: "56576"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Barbara O'Neil"
+      person_id: "8345"
+      character: "Alice Langdon"
+    - role: "Replacement Performer"
+      name: "Donald MacDonald"
+      person_id: "24308"
+      character: "Roy Maxwell"
+    - role: "Replacement Performer"
+      name: "Edwin Jerome"
+      person_id: "28516"
+      character: "Senator Ellsworth Langdon"
 box_office:
   source: null
   first_week: null
@@ -204,6 +240,7 @@ Deep Are the Roots is a 1945 play by Arnaud d'Usseau and James Gow about a decor
 | --- | --- |
 | Opened | 1945-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-11-16 |
 | Performances | 477 |
 | Intermissions | 0 |
@@ -237,6 +274,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice Langdon | Barbara O'Neil | Replacement Performer |
+| Roy Maxwell | Donald MacDonald | Replacement Performer |
+| Senator Ellsworth Langdon | Edwin Jerome | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -245,12 +290,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Howard Bay |
 | costume designer | Emeline C Roche |
 | scenic designer | Howard Bay |
 
@@ -258,6 +306,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Consultant | Jane Broder |
+| Company Manager | Max Allentuck |
+| Press Representative | James D Proctor, Lewis Harmon |
+| Producer | George Heller, Kermit Bloomgarden |
 | casting consultant | Jane Broder |
 | company manager | Max Allentuck |
 | press representative | James D Proctor |
@@ -267,6 +319,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joel Fluellen |
+| Stage Manager | Esther Snowden |
 | assistant stage manager | Joel Fluellen |
 | stage manager | Esther Snowden |
 
@@ -278,6 +332,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Assistant | Coby Ruskin |
+| Writer | Arnaud D'Usseau, James Gow |
 | playwright | James Gow |
 | production assistant | Coby Ruskin |
 

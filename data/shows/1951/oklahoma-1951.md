@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1951-05-29"
       end: "1951-07-28"
@@ -353,6 +353,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Slim"
+      performer: "John Addis"
+      person_id: "56739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dream Child"
+      performer: "Muriel Ives"
+      person_id: "82948"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dream Laurey"
+      performer: "Claire Pasch"
+      person_id: "18403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fred"
+      performer: "Warren Schmoll"
+      person_id: "109548"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -369,6 +397,10 @@ people:
       role: "orchestrator"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Music orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -381,6 +413,14 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
@@ -389,12 +429,26 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "stage manager"
+      name: "David Sidney Weinstein"
+      person_id: "22286"
+    - role: "Stage Manager"
       name: "David Sidney Weinstein"
       person_id: "22286"
   orchestra: []
@@ -455,7 +509,7 @@ sources:
 
 # Oklahoma!
 
-*Revival musical · opened 29 May 1951 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 29 May 1951 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -469,11 +523,12 @@ This musical, building on the innovations of the earlier Show Boat, epitomized t
 | --- | --- |
 | Opened | 1951-05-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-07-28 |
 | Performances | 100 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -510,8 +565,11 @@ No pre-Broadway engagement recorded.
 | Dancer | Patricia Brooks |
 | Dancer | Peyton Townes |
 | Dream Child | Audree Wilson |
+| Dream Child | Muriel Ives |
 | Dream Curley | Roy Milton |
 | Dream Jud | Valentin Froman |
+| Dream Laurey | Claire Pasch |
+| Fred | Warren Schmoll |
 | Gertie Cummings | Patricia Johnson |
 | Jess | Robert Early |
 | Jud Fry | Henry Clarke |
@@ -529,6 +587,7 @@ No pre-Broadway engagement recorded.
 | Singer | Jeannine Cowles |
 | Singer | John Addis |
 | Singer | Sara Jane Wilson |
+| Slim | John Addis |
 | Will Parker | Walter Donahue |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -537,10 +596,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music orchestrator | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | orchestrator | Russell Bennett |
@@ -549,6 +613,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | Rouben Mamoulian |
 | choreographer | Agnes De Mille |
 | director | Rouben Mamoulian |
 | director/choreographer (recreation) | Jerome Whyte |
@@ -557,6 +623,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
 
@@ -564,12 +632,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | David Sidney Weinstein |
 | stage manager | David Sidney Weinstein |
 
 ## Orchestra
@@ -580,6 +650,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Green Grow the Lilacs" by | Lynn Riggs |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
 | source material (based on play) | Lynn Riggs |
 
 ## Box Office

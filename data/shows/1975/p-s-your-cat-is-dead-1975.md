@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-04-03"
   opening: "1975-04-07"
   closing: "1975-04-20"
 counts:
-  previews: null
+  previews: 5
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Vito"
+      performer: "Antony Ponzini"
+      person_id: "6393"
+      covers: null
+      start: null
+      end: null
+    - character: "Jimmy"
+      performer: "Peter White"
+      person_id: "89476"
+      covers: null
+      start: null
+      end: null
+    - character: "Janie; Kate"
+      performer: "Sharon De Bord"
+      person_id: "99522"
+      covers: null
+      start: null
+      end: null
+    - character: "Carmine; Fred; Wendell"
+      performer: "Duncan Hoxworth"
+      person_id: "25929"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "direction"
+      role: "Director"
       name: "Vivian Matalon"
       person_id: "108185"
     - department: "design"
@@ -109,6 +137,18 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank J Boros"
+      person_id: "35593"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -119,6 +159,18 @@ people:
     - role: "associate producer"
       name: "Neal Du Brock"
       person_id: "84008"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "Charles Woodward"
+      person_id: "17177"
+    - role: "Producer"
+      name: "Terry Spiegel"
+      person_id: "pbp-terryspiegel"
+    - role: "Associate Producer"
+      name: "Neal Du Brock"
+      person_id: "84008"
   crew:
     - role: "assistant stage manager"
       name: "Duncan Hoxworth"
@@ -126,6 +178,12 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Assistant Stage Manager"
+      name: "Duncan Hoxworth"
+      person_id: "25929"
   orchestra: []
   replacements: []
 box_office:
@@ -157,11 +215,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -195,7 +250,8 @@ P.S. Your Cat Is Dead is a novel by James Kirkwood Jr., originally published in 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-04-07 |
-| Previewed from | — |
+| Previewed from | 1975-04-03 |
+| Previews | 5 |
 | Closed | 1975-04-20 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -225,7 +281,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carmine; Fred; Wendell | Duncan Hoxworth | Understudy/Swing |
+| Janie; Kate | Sharon De Bord | Understudy/Swing |
+| Jimmy | Peter White | Understudy/Swing |
+| Vito | Antony Ponzini | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -235,12 +300,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vivian Matalon |
 | director | Vivian Matalon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank J Boros |
+| Lighting Design | William Ritman |
+| Scenic Design | William Ritman |
 | costume designer | Frank J Boros |
 | scenic designer | William Ritman |
 
@@ -248,6 +317,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Associate Producer | Neal Du Brock |
+| General Manager | Michael Kasdan |
+| General Press Representative | Betty Lee Hunt Associates, Inc. |
+| Producer | Charles Woodward, Richard Barr, Terry Spiegel |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Neal Du Brock |
 | general manager | Michael Kasdan |
@@ -259,6 +333,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Duncan Hoxworth |
+| Production Stage Manager | Mark Wright |
 | assistant stage manager | Duncan Hoxworth |
 | production stage manager | Mark Wright |
 
@@ -270,6 +346,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Special Fight Consultant | Alex Stevens |
+| Technical Consultant | John Maher |
+| Writer | James Kirkwood |
 | playwright | James Kirkwood |
 | technical consultant | John Maher |
 
@@ -291,15 +370,13 @@ Abandoned by his girlfriend on New Year's Eve, and still unaware that his belove
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

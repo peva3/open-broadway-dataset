@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -116,14 +120,38 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
   producers:
     - role: "producer"
+      name: "Henry M Margolis"
+      person_id: "46256"
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
       name: "Henry M Margolis"
       person_id: "46256"
   crew:
     - role: "stage manager"
       name: "John Barry Ryan"
       person_id: "56855"
+    - role: "Stage Manager"
+      name: "John Barry Ryan"
+      person_id: "56855"
+    - role: "Stage Manager"
+      name: "Alan Shayne"
+      person_id: "1930"
   orchestra: []
   replacements: []
 box_office:
@@ -187,6 +215,7 @@ sources:
 | --- | --- |
 | Opened | 1957-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-03-16 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -219,6 +248,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -227,12 +260,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | director | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Stewart Chaney |
 
@@ -240,6 +277,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Siegel |
+| Press Representative | Lila Glaser King, Martin Shwartz, Michel Mok, Richard Maney |
+| Producer | Henry M Margolis, Martin Gabel |
 | press representative | Michel Mok |
 | producer | Henry M Margolis |
 
@@ -247,6 +287,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Alan Shayne, John Barry Ryan |
 | stage manager | John Barry Ryan |
 
 ## Orchestra
@@ -257,6 +298,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Storm Jameson |
+| Writer | Augustus Goetz, Ruth Goetz |
 | playwright | Ruth Goetz |
 
 ## Box Office

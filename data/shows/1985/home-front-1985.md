@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-12-25"
   opening: "1985-01-02"
   closing: "1985-01-12"
 counts:
-  previews: null
+  previews: 11
   performances: 13
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Maurine"
+      performer: "Estelle Kemler"
+      person_id: "31779"
+      covers: null
+      start: null
+      end: null
+    - character: "Bob"
+      performer: "David Leary"
+      person_id: "21972"
+      covers: null
+      start: null
+      end: null
+    - character: "Karen"
+      performer: "Debbie Silver"
+      person_id: "22644"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeremy"
+      performer: "Steven Weber"
+      person_id: "101730"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Attenborough"
+      person_id: "78428"
+    - department: "direction"
+      role: "Director"
       name: "Michael Attenborough"
       person_id: "78428"
     - department: "design"
@@ -106,6 +134,22 @@ people:
       role: "sound designer"
       name: "Richie Siegel"
       person_id: "93299"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "James Brosseau"
+      person_id: "pbp-jamesbrosseau"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richie Siegel"
+      person_id: "93299"
   producers:
     - role: "producer"
       name: "Charles Woodward"
@@ -116,6 +160,21 @@ people:
     - role: "associate producer"
       name: "Peter Jedlin"
       person_id: "89248"
+    - role: "Producer"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Producer"
+      name: "Charles Woodward"
+      person_id: "17177"
+    - role: "Producer"
+      name: "David Bixler"
+      person_id: "pbp-davidbixler"
+    - role: "Associate Producer"
+      name: "Peter Jedlin"
+      person_id: "89248"
+    - role: "Original Producer"
+      name: "The Hampstead Theatre"
+      person_id: "pbp-thehampsteadtheatre"
   crew:
     - role: "stage manager"
       name: "Charles Kindl"
@@ -123,6 +182,12 @@ people:
     - role: "production stage manager"
       name: "Donald Walters"
       person_id: "24397"
+    - role: "Production Stage Manager"
+      name: "Donald Walters"
+      person_id: "24397"
+    - role: "Stage Manager"
+      name: "Charles Kindl"
+      person_id: "16567"
   orchestra: []
   replacements: []
 box_office:
@@ -154,11 +219,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -193,7 +255,8 @@ Home Front is a play by Warren Leight. It tells the story of an interracial coup
 | Field | Value |
 | --- | --- |
 | Opened | 1985-01-02 |
-| Previewed from | — |
+| Previewed from | 1984-12-25 |
+| Previews | 11 |
 | Closed | 1985-01-12 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -222,7 +285,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bob | David Leary | Understudy/Swing |
+| Jeremy | Steven Weber | Understudy/Swing |
+| Karen | Debbie Silver | Understudy/Swing |
+| Maurine | Estelle Kemler | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -232,12 +304,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Attenborough |
 | director | Michael Attenborough |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Falabella |
+| Lighting Design | Ken Billington |
+| Sound Design | James Brosseau, Richie Siegel |
 | costume designer | John Falabella |
 | lighting designer | Ken Billington |
 | sound designer | Richie Siegel |
@@ -246,6 +322,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash / LeDonne / Fisher |
+| Associate Producer | Peter Jedlin |
+| General Manager | Michael Kasdan |
+| General Press Representative | Shirley Herz |
+| Original Producer | The Hampstead Theatre |
+| Producer | Charles Woodward, David Bixler, Richard Barr |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Peter Jedlin |
 | general manager | Michael Kasdan |
@@ -258,6 +340,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Donald Walters |
+| Stage Manager | Charles Kindl |
 | production stage manager | Donald Walters |
 | stage manager | Charles Kindl |
 
@@ -269,6 +353,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Barry Heins |
+| Photographer | Martha Swope |
+| Writer | James Duff |
 | assistant to mr. fallabella | Richard Schurkamp |
 | dialect coach | Barrett Heins |
 | playwright | James Duff |
@@ -293,8 +380,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -302,7 +387,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

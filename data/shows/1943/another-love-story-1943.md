@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Maggie Sykes"
+      performer: "Jayne Meadows"
+      person_id: "53391"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,12 +122,23 @@ people:
       role: "director"
       name: "Frederick Lonsdale"
       person_id: "36976"
+    - department: "direction"
+      role: "Director"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Louis A Lotito"
+      person_id: "68977"
+    - role: "Producer"
       name: "Louis A Lotito"
       person_id: "68977"
   crew: []
@@ -188,6 +206,7 @@ sources:
 | --- | --- |
 | Opened | 1943-10-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-01-08 |
 | Performances | 104 |
 | Intermissions | 0 |
@@ -209,6 +228,7 @@ No pre-Broadway engagement recorded.
 | George Wayne | Roland Young |
 | John Asprey | Arthur Margetson |
 | Maggie Sykes | Jayne Cotter |
+| Maggie Sykes | Jayne Meadows |
 | Michael Foxx | Philip Ober |
 | Molly Asprey | Augusta Dabney |
 | Mortimer | Henry Mowbray |
@@ -221,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frederick Lonsdale |
 | director | Frederick Lonsdale |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Louis A Lotito |
 | producer | Louis A Lotito |
 
 ## Stage Crew
@@ -255,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Lonsdale |
 | playwright | Frederick Lonsdale |
 
 ## Box Office

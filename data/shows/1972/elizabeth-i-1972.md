@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-03-28"
   opening: "1972-04-05"
   closing: "1972-04-08"
 counts:
-  previews: null
+  previews: 11
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1972-04-05"
       end: "1972-04-08"
@@ -114,7 +114,83 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "God; Headsman; King Philip; Pipesmoker"
+      performer: "Jeff Chandler"
+      person_id: "54154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adelantade-Admiral; Burghley; Cambridge Dean; Muscovite; Nostradamus"
+      performer: "Jerry Cunliffe"
+      person_id: "54912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cambridge Don; Crest Keeper; Dauphin; Earth; Feria; Hatton; Martin-Admiral; Paulet"
+      performer: "Tom Everett"
+      person_id: "105378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis Bacon; Pope Gregory XIII; Whitgift-Archbishop of Canterbury"
+      performer: "Donald Forrest"
+      person_id: "24241"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leicester; Lord Mayor; Pipesmoker 2; d'Aubigny"
+      performer: "Jerry Glover"
+      person_id: "54930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bowyer; Lazarus Tucker; Stubbes; Sun; Walsingham"
+      performer: "Charles Haid"
+      person_id: "16427"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Queen Catherine; Queen Elizabeth I"
+      performer: "Jeanette Landis"
+      person_id: "53887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Laundress; Mary of Scotland; Pipesmoker 3; Sky"
+      performer: "Ruby Lynn Reyner"
+      person_id: "96742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Moon; Mousorsky; Pipesmoker 4; Witch"
+      performer: "Dawn Siebel"
+      person_id: "22494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cecil; Dwarf; Spanish Cardinal; Warsavite"
+      performer: "Herve Villechaize"
+      person_id: "46908"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby"
+      performer: "James Richardson"
+      person_id: "52089"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,8 +198,16 @@ people:
       role: "composer (incidental music)"
       name: "David Sheridan Spangler"
       person_id: "22278"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Sheridan Spangler"
+      person_id: "22278"
     - department: "direction"
       role: "director"
+      name: "John Michael Tebelak"
+      person_id: "58887"
+    - department: "direction"
+      role: "Director"
       name: "John Michael Tebelak"
       person_id: "58887"
     - department: "design"
@@ -142,6 +226,22 @@ people:
       role: "costume designer"
       name: "Susan Tsu"
       person_id: "102211"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robbie Anton"
+      person_id: "93643"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Tsu"
+      person_id: "102211"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
   producers:
     - role: "producer"
       name: "Edgar Lansbury"
@@ -149,10 +249,28 @@ people:
     - role: "associate producer"
       name: "Edwin Gifford"
       person_id: "28486"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Stuart Duncan"
+      person_id: "pbp-stuartduncan"
+    - role: "Producer"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "Associate Producer"
+      name: "Edwin Gifford"
+      person_id: "28486"
+    - role: "Associate Producer"
+      name: "Michael Gifford"
+      person_id: "78696"
   crew:
     - role: "production stage manager"
       name: "Gail Galvani Bell"
       person_id: "37517"
+    - role: "Production Stage Manager"
+      name: "Gail Bell"
+      person_id: "pbp-gailbell"
   orchestra: []
   replacements: []
 box_office:
@@ -199,12 +317,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -225,19 +340,20 @@ sources:
 
 # Elizabeth I
 
-*Original play · opened 05 April 1972 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 05 April 1972 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-05 |
-| Previewed from | — |
+| Previewed from | 1972-03-28 |
+| Previews | 11 |
 | Closed | 1972-04-08 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -248,41 +364,63 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adelantade-Admiral; Burghley; Cambridge Dean; Muscovite; Nostradamus | Jerry Cunliffe |
+| Bowyer; Lazarus Tucker; Stubbes; Sun; Walsingham | Charles Haid |
 | Burghley | Jerry Cunliffe |
+| Cambridge Don; Crest Keeper; Dauphin; Earth; Feria; Hatton; Martin-Admiral; Paulet | Tom Everett |
+| Cecil; Dwarf; Spanish Cardinal; Warsavite | Herve Villechaize |
 | d'Aubigny | Jerry Glover |
 | Dwarf | Herve Villechaize |
 | Elizabeth the Player Queen | Penelope Windust |
+| Francis Bacon; Pope Gregory XIII; Whitgift-Archbishop of Canterbury | Donald Forrest |
+| God; Headsman; King Philip; Pipesmoker | Jeff Chandler |
 | Headsman | Jeff Chandler |
 | Laundress | Ruby Lynn Reyner |
+| Laundress; Mary of Scotland; Pipesmoker 3; Sky | Ruby Lynn Reyner |
+| Leicester; Lord Mayor; Pipesmoker 2; d'Aubigny | Jerry Glover |
+| Moon; Mousorsky; Pipesmoker 4; Witch | Dawn Siebel |
 | Mousorsky | Dawn Siebel |
 | Paulet | Tom Everett |
 | Performer | James Richardson |
 | Pope Gregory XIII | Donald Forrest |
 | Queen Catherine | Jeanette Landis |
+| Queen Catherine; Queen Elizabeth I | Jeanette Landis |
 | Walsingham | Charles Haid |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | James Richardson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Sheridan Spangler |
 | composer (incidental music) | David Sheridan Spangler |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Michael Tebelak |
 | director | John Michael Tebelak |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Susan Tsu |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Robbie Anton |
+| Sound Design | Jack Shearing |
 | costume designer | Susan Tsu |
 | lighting designer | Roger Morgan |
 | scenic designer | Robbie Anton |
@@ -292,6 +430,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Edwin Gifford, Michael Gifford |
+| Press Representative | Max Eisen, Milly Schoenbaum |
+| Producer | Edgar Lansbury, Joseph Beruh, Stuart Duncan |
 | associate producer | Edwin Gifford |
 | press representative | Milly Schoenbaum |
 | producer | Edgar Lansbury |
@@ -300,6 +441,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Gail Bell |
 | production stage manager | Gail Galvani Bell |
 
 ## Orchestra
@@ -310,6 +452,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Charles Macety, David Sheridan Spangler, Michael Myers, Tom Everett |
+| Writer | Paul Foster |
 | playwright | Paul Foster |
 
 ## Box Office
@@ -336,15 +480,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

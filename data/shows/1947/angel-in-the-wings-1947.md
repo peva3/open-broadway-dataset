@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Coronet Theatre"
+      city: "New York"
+      start: "1947-12-11"
+      end: "1948-09-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Coronet Theatre"
-        city: "Los Angeles"
-        start: "1947-12-11"
-        end: "1948-09-04"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -122,6 +122,111 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Blodgett; Mrs. Hutchinson; Nettie; Ruth"
+      performer: "Grace Hartman"
+      person_id: "41549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Hutchinson, W.T.; George; Horace; Mr. Blodgett; The Stranger"
+      performer: "Paul Hartman"
+      person_id: "87675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Singer; The Killer"
+      performer: "Hank Ladd"
+      person_id: "43051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Eugenie Baird"
+      person_id: "32492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Dancer; The Kid; Waiter"
+      performer: "Johnny Barnes"
+      person_id: "58905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Pagent"
+      person_id: "94634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Florence"
+      performer: "Nadine Gae"
+      person_id: "83304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Peter Hamilton"
+      person_id: "89205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter; Joe; Singer"
+      performer: "Bill McGraw"
+      person_id: "11207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gone Cat; Mrs. Schultz; Mrs. Tidworth"
+      performer: "Viola Roache"
+      person_id: "107596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dulcie Cooper"
+      person_id: "25914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lefty; Lt. Jackson; Mr. Tidworth, III; Wilford"
+      performer: "Robert Stanton"
+      person_id: "94836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Larry Semon"
+      person_id: "pbp-larrysemon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phil Stanton"
+      person_id: "pbp-philstanton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ingabord; Little Nettie; Lula Belle; Milly; Singer"
+      performer: "Elaine Stritch"
+      person_id: "28929"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -138,6 +243,10 @@ people:
       role: "musical director"
       name: "Phil Ingalls"
       person_id: "89583"
+    - department: "music"
+      role: "Musical Director"
+      name: "Phil Ingalls"
+      person_id: "89583"
     - department: "direction"
       role: "choreographer"
       name: "Edward Noll"
@@ -150,6 +259,14 @@ people:
       role: "director (staging)"
       name: "John Kennedy"
       person_id: "57874"
+    - department: "direction"
+      role: "Director"
+      name: "John Kennedy"
+      person_id: "57874"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Edward Noll"
+      person_id: "28176"
     - department: "design"
       role: "lighting designer"
       name: "Donald Oenslager"
@@ -158,8 +275,26 @@ people:
       role: "costume designer"
       name: "Julia Sze"
       person_id: "61037"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Julia Sze"
+      person_id: "61037"
   producers:
     - role: "producer"
+      name: "Sherman Ewing"
+      person_id: "99787"
+    - role: "Producer"
+      name: "Marjorie Ewing"
+      person_id: "74375"
+    - role: "Producer"
       name: "Sherman Ewing"
       person_id: "99787"
   crew:
@@ -167,6 +302,12 @@ people:
       name: "Herman Glazer"
       person_id: "46786"
     - role: "assistant stage manager"
+      name: "Ralph Douglas"
+      person_id: "91045"
+    - role: "Stage Manager"
+      name: "Herman Glazer"
+      person_id: "46786"
+    - role: "Assistant Stage Manager"
       name: "Ralph Douglas"
       person_id: "91045"
   orchestra: []
@@ -230,19 +371,16 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -263,7 +401,7 @@ sources:
 
 # Angel in the Wings
 
-*Original revue · opened 11 December 1947 at the Coronet Theatre, Los Angeles*
+*Original revue · opened 11 December 1947 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -275,38 +413,50 @@ Angel in the Wings is a 1947 musical revue with songs by Bob Hilliard and Carl S
 | --- | --- |
 | Opened | 1947-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-04 |
 | Performances | 308 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Coronet Theatre | Los Angeles | 1947-12-11 | 1948-09-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Charlie | Johnny Barnes |
+| Charlie; Dancer; The Kid; Waiter | Johnny Barnes |
+| Dancer | Peter Hamilton |
+| Dancer; Florence | Nadine Gae |
+| Dr. Hutchinson, W.T.; George; Horace; Mr. Blodgett; The Stranger | Paul Hartman |
 | Gone Cat | Viola Roache |
 | Gone Cat | Alan Green |
 | Gone Cat | Janet Gaylord |
+| Gone Cat; Mrs. Schultz; Mrs. Tidworth | Viola Roache |
+| Headwaiter; Joe; Singer | Bill McGraw |
 | Horace | Paul Hartman |
+| Ingabord; Little Nettie; Lula Belle; Milly; Singer | Elaine Stritch |
+| Lefty; Lt. Jackson; Mr. Tidworth, III; Wilford | Robert Stanton |
 | Lt. Jackson | "ii" Robert Stanton |
 | Milly | Elaine Stritch |
+| Mrs. Blodgett; Mrs. Hutchinson; Nettie; Ruth | Grace Hartman |
 | Performer | Eugenie Baird |
 | Performer | Nadine Gae |
 | Performer | Peter Hamilton |
+| Performer; Singer; The Killer | Hank Ladd |
 | Ruth | Grace Hartman |
 | Singer | Bill McGraw |
+| Singer | Eugenie Baird |
 | Singer | Hank Ladd |
+| Unnamed role | Dulcie Cooper |
+| Unnamed role | Robert Pagent |
+| Unnamed role | Larry Semon |
+| Unnamed role | Phil Stanton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -314,10 +464,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Phil Ingalls |
 | lyricist | Carl Sigman |
 | music arranger | David Mann |
 | musical director | Phil Ingalls |
@@ -326,6 +481,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Edward Noll |
+| Director | John Kennedy |
 | choreographer | Edward Noll |
 | director | John F Kennedy |
 | director (staging) | John Kennedy |
@@ -334,6 +491,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Julia Sze |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Julia Sze |
 | lighting designer | Donald Oenslager |
 
@@ -341,6 +501,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Warren P. Munsell, Jr. |
+| General Manager | William Herz |
+| General Press Representative | Bill Doll |
+| Press Representative | Dick Williams, Michael O'Shea |
+| Producer | Marjorie Ewing, Sherman Ewing |
 | company manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | William Herz Jr. |
 | general press representative | Bill Doll |
@@ -351,6 +516,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ralph Douglas |
+| Stage Manager | Herman Glazer |
 | assistant stage manager | Ralph Douglas |
 | stage manager | Herman Glazer |
 
@@ -362,6 +529,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Bob Hilliard, Carl Sigman |
+| Music | Bob Hilliard, Carl Sigman |
+| Music Arrangements | David Mann, Fred Barovick |
+| Musical Contractor | Murray Shusterman |
+| Sketches | Grace Hartman, Hank Ladd, Paul Hartman, Ted Luce |
 | music arrangements | David Mann |
 | music contractor | Murray Shusterman |
 | sketches | Ted Luce |
@@ -393,16 +565,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

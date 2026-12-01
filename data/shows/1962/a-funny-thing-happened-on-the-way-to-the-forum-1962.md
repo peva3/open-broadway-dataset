@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-05-01"
   opening: "1962-05-08"
   closing: "1964-08-29"
 counts:
@@ -185,7 +185,112 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Prologus; Pseudolus"
+      performer: "Zero Mostel"
+      person_id: "112582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richy Shawn"
+      person_id: "93306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Lester"
+      person_id: "54965"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zero Mostel"
+      person_id: "112582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank McHugh"
+      person_id: "35758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Carradine"
+      person_id: "57087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danny Dayton"
+      person_id: "21158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erik Rhodes"
+      person_id: "31349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Protean"
+      performer: "David Evans"
+      person_id: "21713"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gymnasia"
+      performer: "Lucienne Bridou"
+      person_id: "69809"
+      covers: null
+      start: null
+      end: null
+    - character: "Hero"
+      performer: "David Evans"
+      person_id: "21713"
+      covers: null
+      start: null
+      end: null
+    - character: "Courtesan"
+      performer: "Roberta Keith"
+      person_id: "95062"
+      covers: null
+      start: null
+      end: null
+    - character: "Miles Gloriosus"
+      performer: "George Reeder"
+      person_id: "39301"
+      covers: null
+      start: null
+      end: null
+    - character: "Domina"
+      performer: "Julia Ross"
+      person_id: "61022"
+      covers: null
+      start: null
+      end: null
+    - character: "Philia"
+      performer: "Marie Santell"
+      person_id: "73687"
+      covers: null
+      start: null
+      end: null
+    - character: "Erronius; Hysterium; Prologus; Pseudolus; Senex"
+      performer: "Coley Worth"
+      person_id: "19294"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -217,6 +322,30 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Conductor"
+      name: "Arthur Wagner"
+      person_id: "7374"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Herb Schutz"
+      person_id: "46500"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Irwin Kostal"
+      person_id: "48834"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Additional Dance Music"
+      name: "Betty Walberg"
+      person_id: "10844"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -227,6 +356,18 @@ people:
       person_id: "39096"
     - department: "direction"
       role: "choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Cole"
+      person_id: "50150"
+    - department: "direction"
+      role: "Uncredited staging and choreography"
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "design"
@@ -245,8 +386,31 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bob Kelly"
+      person_id: "12050"
   producers:
     - role: "producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Producer"
       name: "Harold Prince"
       person_id: "43400"
   crew:
@@ -256,8 +420,54 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "James Bronson"
+      person_id: "51256"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mary Burr"
+      person_id: "75637"
+      character: "Courtesan"
+    - role: "Replacement Performer"
+      name: "Diane Coup&eacute;"
+      person_id: "pbp-dianecoupeacute"
+      character: "Courtesan"
+    - role: "Replacement Performer"
+      name: "Denise McLaglen"
+      person_id: "22972"
+      character: "Gymnasia"
+    - role: "Replacement Performer"
+      name: "Julia Ross"
+      person_id: "61022"
+      character: "Gymnasia"
+    - role: "Replacement Performer"
+      name: "Eddie Phillips"
+      person_id: "26799"
+      character: "Hysterium"
+    - role: "Replacement Performer"
+      name: "Coley Worth"
+      person_id: "19294"
+      character: "Lycus"
+    - role: "Replacement Performer"
+      name: "Linda Donovan"
+      person_id: "67736"
+      character: "Philia"
+    - role: "Replacement Performer"
+      name: "Danny Dayton"
+      person_id: "21158"
+      character: "Prologus; Pseudolus"
+    - role: "Replacement Performer"
+      name: "George Martin"
+      person_id: "39096"
+      character: "Protean"
+    - role: "Replacement Performer"
+      name: "Diana Eden"
+      person_id: "pbp-dianaeden"
+      character: "Understudy"
 box_office:
   source: null
   first_week: null
@@ -407,11 +617,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -449,7 +657,8 @@ The musical's original 1962 Broadway run won several Tony Awards, including Best
 | Field | Value |
 | --- | --- |
 | Opened | 1962-05-08 |
-| Previewed from | — |
+| Previewed from | 1962-05-01 |
+| Previews | unknown |
 | Closed | 1964-08-29 |
 | Performances | 964 |
 | Intermissions | 1 |
@@ -479,6 +688,8 @@ No pre-Broadway engagement recorded.
 | Panacea | Lucienne Bridou |
 | Philia | Marie Santell |
 | Philia | Preshy Marker |
+| Prologus; Pseudolus | Zero Mostel |
+| Protean | David Evans |
 | Protean | "ii" David Evans |
 | Protean | Eddie Phillips |
 | Protean | George Martin |
@@ -486,18 +697,53 @@ No pre-Broadway engagement recorded.
 | Pseudolus | Zero Mostel |
 | Senex | David Burns |
 | Tintinabula | Roberta Keith |
+| Unnamed role | Zero Mostel |
+| Unnamed role | Danny Dayton |
+| Unnamed role | Erik Rhodes |
+| Unnamed role | Frank McHugh |
+| Unnamed role | Jerry Lester |
+| Unnamed role | John Carradine |
+| Unnamed role | Richy Shawn |
 | Vibrata | Myrna White |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Courtesan | Roberta Keith | Understudy/Swing |
+| Domina | Julia Ross | Understudy/Swing |
+| Erronius; Hysterium; Prologus; Pseudolus; Senex | Coley Worth | Understudy/Swing |
+| Gymnasia | Lucienne Bridou | Understudy/Swing |
+| Hero | David Evans | Understudy/Swing |
+| Miles Gloriosus | George Reeder | Understudy/Swing |
+| Philia | Marie Santell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Courtesan | Mary Burr | Replacement Performer |
+| Courtesan | Diane Coup&eacute; | Replacement Performer |
+| Gymnasia | Denise McLaglen | Replacement Performer |
+| Gymnasia | Julia Ross | Replacement Performer |
+| Hysterium | Eddie Phillips | Replacement Performer |
+| Lycus | Coley Worth | Replacement Performer |
+| Philia | Linda Donovan | Replacement Performer |
+| Prologus; Pseudolus | Danny Dayton | Replacement Performer |
+| Protean | George Martin | Replacement Performer |
+| Understudy | Diana Eden | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Dance Music | Betty Walberg |
+| Assistant Conductor | Herb Schutz |
+| Conductor | Arthur Wagner |
+| Music Orchestrations | Irwin Kostal, Sid Ramin |
+| Musical Director | Harold Hastings |
 | assistant conductor | Herb Schutz |
 | composer | Stephen Sondheim |
 | conductor | Arthur Wagner |
@@ -510,6 +756,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Cole |
+| Director | George Abbott |
+| Uncredited staging and choreography | Jerome Robbins |
 | assistant to the choreographer | George Martin |
 | choreographer | Jerome Robbins |
 | director | George Abbott |
@@ -518,6 +767,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Hair Design | D Rusty Bonaccorso |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Tony Walton |
+| Wig Design | Bob Kelly |
 | hair designer | D Rusty Bonaccorso |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Tony Walton |
@@ -527,6 +781,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Judith Abbott |
+| Company Manager | Clarence Jacobson |
+| General Manager | Carl Fisher |
+| Press Representative | Lewis Harmon, Mary Bryant, Sol Jacobson |
+| Producer | Harold Prince |
 | advertising | Ingram Ash |
 | casting | Judith Abbott |
 | general manager | Carl Fisher |
@@ -537,6 +797,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | James Bronson |
 | production stage manager | Ruth Mitchell |
 | stage manager | James Bronson |
 
@@ -548,6 +810,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the plays of | Plautus |
+| Book | Burt Shevelove, Larry Gelbart |
+| Dance Arrangements | Hal Schaefer |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Preparation Supervisor | Mathilde Pincus |
 | assistant to mr. prince | Annette Brafman Meyers |
 | bookwriter | Burt Shevelove |
 | music preparation supervisor | Mathilde Pincus |
@@ -589,14 +857,13 @@ Domina also returns from her trip early, suspicious that Senex is "up to …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

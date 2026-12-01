@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Moy"
+      performer: "Joe De Santis"
+      person_id: "56289"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,23 @@ people:
       role: "director"
       name: "Roy Hargrave"
       person_id: "96546"
+    - department: "direction"
+      role: "Director"
+      name: "Roy Hargrave"
+      person_id: "96546"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew: []
@@ -195,6 +213,7 @@ sources:
 | --- | --- |
 | Opened | 1943-03-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-03-27 |
 | Performances | 21 |
 | Intermissions | 0 |
@@ -220,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Kenny | Everett Sloane |
 | Lew | Roy Hargrave |
 | Mordan | Dean Harens |
+| Moy | Joe De Santis |
 | Moy | Joseph De Santis |
 | Polly | Francis De Sales |
 
@@ -229,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +261,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Roy Hargrave |
 | director | Roy Hargrave |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -263,6 +290,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Hayley Bell |
 | playwright | Mary Hayley Bell |
 
 ## Box Office

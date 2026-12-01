@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "C K Alexander"
+      person_id: "13772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Warren Berlinger"
+      person_id: "109474"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,6 +136,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
@@ -130,10 +148,24 @@ people:
       role: "costume designer"
       name: "Aline Bernstein"
       person_id: "3554"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
       name: "Richard Rodgers"
       person_id: "93093"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
   crew:
     - role: "assistant stage manager"
       name: "Philip Mathias"
@@ -141,6 +173,15 @@ people:
     - role: "stage manager"
       name: "Tom Turner"
       person_id: "105654"
+    - role: "Stage Manager"
+      name: "Tom Turner"
+      person_id: "105654"
+    - role: "Stage Manager"
+      name: "Jules Racine"
+      person_id: "60884"
+    - role: "Assistant Stage Manager"
+      name: "Philip Mathias"
+      person_id: "89789"
   orchestra: []
   replacements: []
 box_office:
@@ -212,6 +253,7 @@ The script is based on the 1945 novel of the same name by Robert Fontaine that S
 | --- | --- |
 | Opened | 1950-01-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-07-14 |
 | Performances | 614 |
 | Intermissions | 0 |
@@ -239,12 +281,18 @@ No pre-Broadway engagement recorded.
 | Sally | Marlene Cameron |
 | Uncle Desmonde | Richard Hart |
 | Uncle Louis | Kurt Kasznar |
+| Unnamed role | Warren Berlinger |
+| Unnamed role | C K Alexander |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -254,12 +302,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | director | Robert Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Aline Bernstein |
 | costume designer | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
@@ -267,6 +318,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | John Fearnley |
+| Company Manager | Rube Bernstein |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Press Representative | Helen Hoerle |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | advertising | Lawrence Weiner |
 | casting | John Fearnley |
 | company manager | Rube Bernstein |
@@ -279,6 +337,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Philip Mathias |
+| Stage Manager | Jules Racine, Tom Turner |
 | assistant stage manager | Philip Mathias |
 | stage manager | Tom Turner |
 
@@ -290,6 +350,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant To Aline Bernstein | Herbert Andrews |
+| Based On The Novel By | Robert Fontaine |
+| Writer | Samuel Taylor |
 | assistant to aline bernstein | Herbert Andrews |
 | playwright | Samuel Taylor |
 | theatre operator | Select Operating Corporation |

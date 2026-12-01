@@ -541,6 +541,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Jamison"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Usherette"
+      performer: "Amy Rhodes"
+      person_id: "pbp-amyrhodes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel Barrymore; Eva Le Galilienne"
+      performer: "Dora Sayers"
+      person_id: "24550"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -553,6 +574,10 @@ people:
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -561,8 +586,19 @@ people:
       role: "costume designer"
       name: "John Hambleton"
       person_id: "57643"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Hambleton"
+      person_id: "57643"
   producers:
     - role: "producer"
+      name: "Sam H Harris"
+      person_id: "98098"
+    - role: "Producer"
       name: "Sam H Harris"
       person_id: "98098"
   crew: []
@@ -638,6 +674,7 @@ The Fabulous Invalid is a 1938 stage play by George S. Kaufman and Moss Hart fol
 | --- | --- |
 | Opened | 1938-10-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-12-03 |
 | Performances | 65 |
 | Intermissions | 0 |
@@ -700,12 +737,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Roy Johnson |
 | Ensemble | Ruth Strome |
 | Ethel Barrymore | Dora Sayers |
+| Ethel Barrymore; Eva Le Galilienne | Dora Sayers |
 | George Haskell | William E Blake |
 | Goldie | Ruth Clayton |
 | Jessie | Jeanne Wardley |
 | John W. Carleton | Richard Gordon |
 | Laurence Brooks | Stephen Courtleigh |
 | Mr. Jamison | "ii" James Macdonald |
+| Mr. Jamison | James Macdonald |
 | Newsboy | Alec Courtney |
 | Newsboy | Jerome Thor |
 | Paula Kingsley | Doris Dalton |
@@ -726,12 +765,17 @@ No pre-Broadway engagement recorded.
 | Usherette | Virginia Burke |
 | Usherette | Amy Revere |
 | Usherette | Joy Hathaway |
+| Usherette | Amy Rhodes |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -743,12 +787,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Hambleton |
+| Scenic Design | Donald Oenslager |
 | costume designer | John Hambleton |
 | scenic designer | Donald Oenslager |
 
@@ -756,6 +803,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Sam H Harris |
 | producer | Sam H Harris |
 
 ## Stage Crew
@@ -770,6 +818,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conducted | Harry S Levant, Oscar Levant |
+| Writer | George S Kaufman, Moss Hart |
 | playwright | George S Kaufman |
 
 ## Box Office

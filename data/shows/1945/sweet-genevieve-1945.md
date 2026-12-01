@@ -29,7 +29,14 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Unnamed role"
+      performer: "Sam Banham"
+      person_id: "98031"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -38,7 +45,23 @@ people:
       role: "director"
       name: "Mina Cole"
       person_id: "80206"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Mina Cole"
+      person_id: "80206"
+  producers:
+    - role: "Producer"
+      name: "MG Chute"
+      person_id: "70874"
+    - role: "Producer"
+      name: "Marchette Chute"
+      person_id: "pbp-marchettechute"
+    - role: "Producer"
+      name: "Mina Cole"
+      person_id: "80206"
+    - role: "Producer"
+      name: "Joy Chute"
+      person_id: "pbp-joychute"
   crew: []
   orchestra: []
   replacements: []
@@ -71,13 +94,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -106,6 +127,7 @@ sources:
 | --- | --- |
 | Opened | 1945-03-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-03-20 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -119,11 +141,19 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Unnamed role | Sam Banham |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -133,6 +163,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mina Cole |
 | director | Mina Cole |
 
 ## Design
@@ -141,7 +172,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Joy Chute, MG Chute, Marchette Chute, Mina Cole |
 
 ## Stage Crew
 
@@ -155,6 +188,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | MG Chute, Marchette Chute |
 | playwright | MG Chute |
 
 ## Box Office
@@ -176,7 +210,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -186,7 +219,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

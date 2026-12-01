@@ -108,16 +108,38 @@ people:
       role: "director"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "costume designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
     - role: "producer"
       name: "Albert H Rosen"
       person_id: "2095"
+    - role: "Producer"
+      name: "Albert H Rosen"
+      person_id: "2095"
   crew:
     - role: "stage manager"
+      name: "Felix Jacoves"
+      person_id: "33622"
+    - role: "Stage Manager"
       name: "Felix Jacoves"
       person_id: "33622"
   orchestra: []
@@ -183,6 +205,7 @@ sources:
 | --- | --- |
 | Opened | 1951-02-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-03-10 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -215,6 +238,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,24 +250,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Clark |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Peggy Clark |
 | costume designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert H Rosen |
 | producer | Albert H Rosen |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Felix Jacoves |
 | stage manager | Felix Jacoves |
 
 ## Orchestra
@@ -251,6 +284,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charlotte Hastings |
 | playwright | Charlotte Hastings |
 
 ## Box Office

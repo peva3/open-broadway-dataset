@@ -7,11 +7,11 @@ aliases: []
 show_type: "opera"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1941-11-05"
-  closing: null
+  closing: "1941-11-11"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1941-11-05"
-      end: null
+      end: "1941-11-11"
       note: null
   pre_broadway:
     flagged: false
@@ -436,6 +436,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gaston"
+      performer: "Leon Lischiner"
+      person_id: "pbp-leonlischiner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baron Bobinet"
+      performer: "John Tyers"
+      person_id: "90522"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -452,6 +466,10 @@ people:
       role: "lyricist"
       name: "Marion Farquhar"
       person_id: "74043"
+    - department: "music"
+      role: "Conductor"
+      name: "Antal Dorati"
+      person_id: "6109"
     - department: "direction"
       role: "director"
       name: "Felix Brentano"
@@ -460,14 +478,33 @@ people:
       role: "choreographer"
       name: "Igor Schwezoff"
       person_id: "48107"
+    - department: "direction"
+      role: "Director"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "direction"
+      role: "Choreography"
+      name: "Igor Schwezoff"
+      person_id: "48107"
     - department: "design"
       role: "scenic designer"
+      name: "Marco Montedoro"
+      person_id: "72204"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marco Montedoro"
+      person_id: "72204"
+    - department: "design"
+      role: "Costume Design"
       name: "Marco Montedoro"
       person_id: "72204"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The New Opera Company"
+      person_id: "pbp-thenewoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -504,7 +541,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -534,12 +570,13 @@ sources:
 | --- | --- |
 | Opened | 1941-11-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1941-11-11 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -565,6 +602,7 @@ No pre-Broadway engagement recorded.
 | Ballet | Phyllis Le Gassie |
 | Ballet | Remington Olmstead |
 | Ballet | Serge Ismailoff |
+| Baron Bobinet | John Tyers |
 | Baron Bobinet | John Tyers |
 | Chorus | Bertram Briess |
 | Chorus | Virginia Syms |
@@ -602,6 +640,7 @@ No pre-Broadway engagement recorded.
 | Evelyn | Ruby Mercer |
 | Gabrielle | Ann Lipton |
 | Gaston | Leon Lishner |
+| Gaston | Leon Lischiner |
 | Georges | Norman Roland |
 | Gontran | Hugh Thompson |
 | Jackson | George Rasely |
@@ -614,10 +653,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Antal Dorati |
 | composer | Jacques Offenbach |
 | conductor | Antal Dorati |
 | lyricist | Marion Farquhar |
@@ -626,6 +670,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Igor Schwezoff |
+| Director | Felix Brentano |
 | choreographer | Igor Schwezoff |
 | director | Felix Brentano |
 
@@ -633,12 +679,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marco Montedoro |
+| Scenic Design | Marco Montedoro |
 | scenic designer | Marco Montedoro |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The New Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -653,6 +702,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chorus Master | Herbert Winkler |
+| French Original Book | Henri Meilhac, Ludovic Halévy |
+| Lyrics | Marion Farquhar |
+| Music | Jacques Offenbach |
+| New English Book | Felix Brentano, Louis Verneuil |
 | bookwriter | Frank Torloff |
 
 ## Box Office
@@ -673,7 +727,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

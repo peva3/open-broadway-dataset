@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-10-19"
   opening: "1976-10-21"
   closing: "1976-10-30"
 counts:
-  previews: null
+  previews: 2
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Flora"
+      performer: "Shelley Bruce"
+      person_id: "99710"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter Quint"
+      performer: "Paul Forste"
+      person_id: "87609"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Jessel; Mrs. Grose"
+      performer: "Jane Groves"
+      person_id: "52596"
+      covers: null
+      start: null
+      end: null
+    - character: "Miles"
+      performer: "Timothy Britten Parker"
+      person_id: "105037"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,8 +132,16 @@ people:
       role: "composer (incidental music)"
       name: "Harrison Birtwistle"
       person_id: "43668"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Harrison Birtwistle"
+      person_id: "43668"
     - department: "direction"
       role: "director"
+      name: "Harold Pinter"
+      person_id: "43398"
+    - department: "direction"
+      role: "Director"
       name: "Harold Pinter"
       person_id: "43398"
     - department: "design"
@@ -128,8 +160,30 @@ people:
       role: "lighting designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Deirdre Clancy"
+      person_id: "22799"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jane Reisman"
+      person_id: "52726"
   producers:
     - role: "producer"
+      name: "Rose Teed"
+      person_id: "96232"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
       name: "Rose Teed"
       person_id: "96232"
   crew:
@@ -142,6 +196,18 @@ people:
     - role: "production manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Assistant Stage Manager"
+      name: "Paul Forste"
+      person_id: "87609"
+    - role: "Assistant Stage Manager"
+      name: "Dino Laudicina"
+      person_id: "23614"
   orchestra: []
   replacements: []
 box_office:
@@ -188,12 +254,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -221,7 +284,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1976-10-21 |
-| Previewed from | — |
+| Previewed from | 1976-10-19 |
+| Previews | 2 |
 | Closed | 1976-10-30 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -252,24 +316,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Flora | Shelley Bruce | Understudy/Swing |
+| Miles | Timothy Britten Parker | Understudy/Swing |
+| Miss Jessel; Mrs. Grose | Jane Groves | Understudy/Swing |
+| Peter Quint | Paul Forste | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Harrison Birtwistle |
 | composer (incidental music) | Harrison Birtwistle |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Pinter |
 | director | Harold Pinter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jane Reisman |
+| Costume Design | Deirdre Clancy |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | John Lee Beatty |
 | associate lighting designer | Jane Reisman |
 | costume designer | Deirdre Clancy |
 | lighting designer | Neil Peter Jampolis |
@@ -279,6 +358,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Mike Mones, The Blaine Thompson Agency |
+| Casting | Dick Miller, John Handy |
+| Company Manager | Maurice Schaded |
+| Press Representative | C George Willard |
+| Producer | Arthur Cantor, Rose Teed |
 | advertising | Mike Mones |
 | casting | Dick Miller |
 | company manager | Maurice Schaded |
@@ -289,6 +373,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dino Laudicina, Paul Forste |
+| Production Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | assistant stage manager | Dino Laudicina |
 | production manager | Mitchell Erickson |
 | stage manager | John Handy |
@@ -301,6 +388,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "The Turn of the Screw" | Henry James |
+| Costume Supervisor | Mary McKinley |
+| Music Contractor | Abba Bogin |
+| Photographer | Sy Friedman |
+| Production Soundman | Jack Mann |
+| Writer | William Archibald |
 | costume supervisor | Mary McKinley |
 | music contractor | Abba Bogin |
 | playwright | William Archibald |
@@ -331,15 +424,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

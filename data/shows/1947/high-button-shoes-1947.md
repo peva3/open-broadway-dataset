@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "New Century Theatre"
+      city: "New York"
+      start: "1947-10-09"
+      end: "1949-07-02"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1947-10-09"
-        end: "1949-07-02"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -464,7 +464,160 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Joan Roberts"
+      person_id: "56012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joey Faye"
+      person_id: "56655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hubert Ogglethorpe; Hubert Ogglethorpe"
+      performer: "Mark Dawson"
+      person_id: "74610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fran; Fran"
+      performer: "Lois Lee"
+      person_id: "68349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Jean Mattox"
+      person_id: "53656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Longstreet"
+      performer: "John McCauley"
+      person_id: "58096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Popular Gril's Friend; Corps de Ballet"
+      performer: "Raul Celada"
+      person_id: "91446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shirley Simpkins; Singer"
+      performer: "Carole Coleman"
+      person_id: "14860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Popular Girl; Corps de Ballet"
+      performer: "Jacqueline Dodge"
+      person_id: "50945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer Simpkins; Singer"
+      performer: "Nathaniel Frey"
+      person_id: "83963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coach; Singer"
+      performer: "Tom Glennon"
+      person_id: "105407"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Betty Linton"
+      person_id: "pbp-bettylinton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet; Playmate of the Boy at the Picnic"
+      performer: "Sondra Lee"
+      person_id: "100513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boy at the Picnic; Corps de Ballet"
+      performer: "Arthur Partington"
+      person_id: "7227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Corps de Ballet"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Fran"
+      performer: "Gloria Casper"
+      person_id: "41034"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Longstreet"
+      performer: "Evans Davis"
+      person_id: "32747"
+      covers: null
+      start: null
+      end: null
+    - character: "Stevie Longstreet"
+      performer: "Donald Harris"
+      person_id: "24263"
+      covers: null
+      start: null
+      end: null
+    - character: "A Boy at the Picnic"
+      performer: "Ray Kirchner"
+      person_id: "91555"
+      covers: null
+      start: null
+      end: null
+    - character: "A Popular Girl"
+      performer: "Elena Lane"
+      person_id: "29248"
+      covers: null
+      start: null
+      end: null
+    - character: "Hubert Ogglethorpe"
+      performer: "Ben Murphy"
+      person_id: "9262"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Audrey Peters"
+      person_id: "7639"
+      covers: null
+      start: null
+      end: null
+    - character: "Playmate of the Boy at the Picnic"
+      performer: "Eleonore Treiber"
+      person_id: "29276"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -488,6 +641,18 @@ people:
       role: "orchestrator"
       name: "Philip Lang"
       person_id: "89765"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Bob Martin"
+      person_id: "12082"
     - department: "direction"
       role: "director"
       name: "George Abbott"
@@ -504,14 +669,40 @@ people:
       role: "assistant to the director"
       name: "Robert Griffith"
       person_id: "94178"
+    - department: "direction"
+      role: "Director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
     - department: "design"
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Monte Proser"
       person_id: "81743"
+    - role: "Producer"
+      name: "Monte Proser"
+      person_id: "81743"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
   crew:
     - role: "production manager"
       name: "Archie Thomson"
@@ -522,8 +713,61 @@ people:
     - role: "assistant stage manager"
       name: "Howard Lenters"
       person_id: "47467"
+    - role: "Production Manager"
+      name: "Archie Thomson"
+      person_id: "6488"
+    - role: "Stage Manager"
+      name: "George Hunter"
+      person_id: "38918"
+    - role: "Assistant Stage Manager"
+      name: "Howard Lenters"
+      person_id: "47467"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David E. Dubble"
+      person_id: "pbp-davidedubble"
+      character: "Another Betting Man"
+    - role: "Replacement Performer"
+      name: "Sue Scott"
+      person_id: "101949"
+      character: "Corps de Ballet"
+    - role: "Replacement Performer"
+      name: "Chris Karner"
+      person_id: "17725"
+      character: "Corps de Ballet"
+    - role: "Replacement Performer"
+      name: "George Bockman"
+      person_id: "38395"
+      character: "Corps de Ballet"
+    - role: "Replacement Performer"
+      name: "Rex Cooper"
+      person_id: "92311"
+      character: "Corps de Ballet"
+    - role: "Replacement Performer"
+      name: "Howard Lenters"
+      person_id: "47467"
+      character: "Mr. Anderson"
+    - role: "Replacement Performer"
+      name: "Jack Diamond"
+      person_id: "50194"
+      character: "Mr. Pontdue"
+    - role: "Replacement Performer"
+      name: "Nathaniel Frey"
+      person_id: "83963"
+      character: "Mr. Pontdue"
+    - role: "Replacement Performer"
+      name: "Carole Coleman"
+      person_id: "14860"
+      character: "Sara Longstreet"
+    - role: "Replacement Performer"
+      name: "Donald Saddler"
+      person_id: "24365"
+      character: "Uncle Willie"
+    - role: "Replacement Performer"
+      name: "Fred Hearn"
+      person_id: "36440"
+      character: "Uncle Willie"
 box_office:
   source: null
   first_week: null
@@ -568,18 +812,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -600,7 +839,7 @@ sources:
 
 # High Button Shoes
 
-*Original musical · opened 09 October 1947 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 09 October 1947 at the New Century Theatre, New York*
 
 ## Summary
 
@@ -613,30 +852,31 @@ The musical opened on Broadway in 1947 (running for 727 performances), and in Lo
 | --- | --- |
 | Opened | 1947-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-07-02 |
 | Performances | 727 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | New Century Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1947-10-09 | 1949-07-02 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | A Betting Man | George Spelvin |
+| A Boy at the Picnic; Corps de Ballet | Arthur Partington |
 | A Popular Girl | Jacqueline Dodge |
+| A Popular Girl; Corps de Ballet | Jacqueline Dodge |
 | A Popular Gril's Friend | Raul Celada |
+| A Popular Gril's Friend; Corps de Ballet | Raul Celada |
 | Another Betting Man | Howard Lenters |
 | Coach | Tom Glennon |
+| Coach; Singer | Tom Glennon |
 | Corps de Ballet | Tommy Morton |
 | Corps de Ballet | Toni Stuart |
 | Corps de Ballet | Betty Hyatt |
@@ -646,6 +886,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Corps de Ballet | William Sumner |
 | Corps de Ballet | Christine Karner |
 | Corps de Ballet | Don Weissmuller |
+| Corps de Ballet | Donald Weissmuller |
 | Corps de Ballet | Elena Lane |
 | Corps de Ballet | Eleonore Treiber |
 | Corps de Ballet | Evans Davis |
@@ -653,6 +894,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Corps de Ballet | Fred Hearn |
 | Corps de Ballet | Gloria Smith |
 | Corps de Ballet | Jean Marie Caples |
+| Corps de Ballet | Jean Mattox |
 | Corps de Ballet | June Graham |
 | Corps de Ballet | Kay Lewis |
 | Corps de Ballet | Kenneth Spaulding |
@@ -662,18 +904,25 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Corps de Ballet | Audrey Peters |
 | Corps de Ballet | Ray Kirchner |
 | Corps de Ballet | Roy Tobias |
+| Corps de Ballet | Betty Linton |
+| Corps de Ballet; Playmate of the Boy at the Picnic | Sondra Lee |
 | Elmer Simpkins, Jr. | Donald Harris |
+| Elmer Simpkins; Singer | Nathaniel Frey |
 | Fran | Lois Lee |
+| Fran; Fran | Lois Lee |
 | General Longstreet | Clay Clement |
 | Harrison Floy | Phil Silvers |
 | Henry Longstreet | Jack McCauley |
+| Henry Longstreet | John McCauley |
 | Hubert Ogglethorpe | Mark Dawson |
+| Hubert Ogglethorpe; Hubert Ogglethorpe | Mark Dawson |
 | Mr. Anderson | William David |
 | Mr. Pontdue | Joey Faye |
 | Nancy | Helen Gallagher |
 | Playmate of the Boy at the Picnic | Sondra Lee |
 | Sara Longstreet | Nanette Fabray |
 | Shirley Simpkins | Carole Coleman |
+| Shirley Simpkins; Singer | Carole Coleman |
 | Singer | Dorothy Karrol |
 | Singer | Edward Cole |
 | Singer | Edward Hayes |
@@ -694,17 +943,47 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Ronnie Hartman |
 | Stevie Longstreet | Johnny Stewart |
 | Uncle Willie | Paul Godkin |
+| Unnamed role | Joan Roberts |
+| Unnamed role | Joey Faye |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Boy at the Picnic | Ray Kirchner | Understudy/Swing |
+| A Popular Girl | Elena Lane | Understudy/Swing |
+| Fran | Gloria Casper | Understudy/Swing |
+| Henry Longstreet | Evans Davis | Understudy/Swing |
+| Hubert Ogglethorpe | Ben Murphy | Understudy/Swing |
+| Nancy | Audrey Peters | Understudy/Swing |
+| Playmate of the Boy at the Picnic | Eleonore Treiber | Understudy/Swing |
+| Stevie Longstreet | Donald Harris | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Another Betting Man | David E. Dubble | Replacement Performer |
+| Corps de Ballet | Sue Scott | Replacement Performer |
+| Corps de Ballet | Chris Karner | Replacement Performer |
+| Corps de Ballet | George Bockman | Replacement Performer |
+| Corps de Ballet | Rex Cooper | Replacement Performer |
+| Mr. Anderson | Howard Lenters | Replacement Performer |
+| Mr. Pontdue | Jack Diamond | Replacement Performer |
+| Mr. Pontdue | Nathaniel Frey | Replacement Performer |
+| Sara Longstreet | Carole Coleman | Replacement Performer |
+| Uncle Willie | Donald Saddler | Replacement Performer |
+| Uncle Willie | Fred Hearn | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Milton Rosenstock |
+| Orchestrations | Philip J Lang |
+| Vocal Arrangements | Bob Martin |
 | dance music arranger | Genevieve Pitot |
 | lyricist | Jule Styne |
 | musical director | Milton Rosenstock |
@@ -715,6 +994,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Director | George Abbott |
 | assistant to the choreographer | Gluck Sandor |
 | assistant to the director | Robert Griffith |
 | choreographer | Jerome Robbins |
@@ -724,12 +1005,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Miles White |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Howard Hoyt |
+| Company Manager | Jesse Long |
+| General Manager | Jack Small |
+| Producer | Joseph Kipness, Monte Proser |
 | casting | Howard Hoyt |
 | company manager | Jesse Long |
 | general manager | Jack Small |
@@ -740,6 +1028,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Lenters |
+| Production Manager | Archie Thomson |
+| Stage Manager | George Hunter |
 | assistant stage manager | Howard Lenters |
 | production manager | Archie Thomson |
 | stage manager | George Hunter |
@@ -752,6 +1043,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On "The Sisters Liked Them Handsome" | Stephen Longstreet |
+| Book | Stephen Longstreet |
+| Dance Arrangements | Genevieve Pitot |
+| Lyrics | Sammy Cahn |
+| Music | Jule Styne |
+| Orchestra Personnel Manager | Philip Palmer |
+| Technical Supervisor | Peggy Clark |
 | assistant to mr. white | Frank Thompson |
 | bookwriter | Stephen Longstreet |
 | orchestra personnel manager | Philip Palmer |
@@ -784,15 +1082,12 @@ As the con men Floy and Pontdue are pursued to the Atlantic City beach while car
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

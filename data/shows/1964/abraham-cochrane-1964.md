@@ -107,12 +107,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Brock Holliday; Roger Balcon"
+      performer: "Ian Cameron"
+      person_id: "47903"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Thomas Barrett; Gregory Lawton; Samuel Holliday"
+      performer: "Edwin Cooper"
+      person_id: "28460"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen Balcon"
+      performer: "Olympia Dukakis"
+      person_id: "86053"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Anne Dowling"
+      performer: "Lois Markle"
+      person_id: "68354"
+      covers: null
+      start: null
+      end: null
+    - character: "Myra Holliday"
+      performer: "Audrey Ward"
+      person_id: "7656"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Harold Stone"
+      person_id: "43444"
+    - department: "direction"
+      role: "Director"
       name: "Harold Stone"
       person_id: "43444"
     - department: "design"
@@ -123,8 +157,26 @@ people:
       role: "scenic designer"
       name: "Robert O'Hearn"
       person_id: "94613"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert O'Hearn"
+      person_id: "94613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Domingo A Rodriguez"
+      person_id: "23864"
   producers:
     - role: "producer"
+      name: "Helen Jacobson"
+      person_id: "45306"
+    - role: "Producer"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Producer"
       name: "Helen Jacobson"
       person_id: "45306"
   crew:
@@ -134,6 +186,12 @@ people:
     - role: "production stage manager"
       name: "Richard Evans"
       person_id: "92697"
+    - role: "Production Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
+    - role: "Stage Manager"
+      name: "Ian Cameron"
+      person_id: "47903"
   orchestra: []
   replacements: []
 box_office:
@@ -165,12 +223,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -197,6 +253,7 @@ sources:
 | --- | --- |
 | Opened | 1964-02-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-02-17 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -228,7 +285,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Anne Dowling | Lois Markle | Understudy/Swing |
+| Brock Holliday; Roger Balcon | Ian Cameron | Understudy/Swing |
+| Dr. Thomas Barrett; Gregory Lawton; Samuel Holliday | Edwin Cooper | Understudy/Swing |
+| Helen Balcon | Olympia Dukakis | Understudy/Swing |
+| Myra Holliday | Audrey Ward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -238,12 +305,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Stone |
 | director | Harold Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Domingo A Rodriguez |
+| Lighting Design | Robert O'Hearn |
+| Scenic Design | Robert O'Hearn |
 | costume designer | Domingo Rodriguez |
 | scenic designer | Robert O'Hearn |
 
@@ -251,6 +322,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Robert Kamlot |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Helen Jacobson, Walter Fried |
 | press representative | Seymour Krawitz |
 | producer | Helen Jacobson |
 
@@ -258,6 +332,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Richard Evans |
+| Stage Manager | Ian Cameron |
 | production stage manager | Richard Evans |
 | stage manager | Ian Cameron |
 
@@ -269,6 +345,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Sherry |
 | playwright | John Sherry |
 
 ## Box Office
@@ -290,7 +367,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -298,7 +374,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1948-01-12"
       end: "1948-01-24"
@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "Arthur J Beckhard"
       person_id: "7085"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
     - department: "design"
       role: "costume designer"
       name: "Peggy Morrison"
@@ -109,7 +113,18 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peggy Morrison"
+      person_id: "88638"
+  producers:
+    - role: "Producer"
+      name: "Arthur Beckhard"
+      person_id: "pbp-arthurbeckhard"
   crew: []
   orchestra: []
   replacements: []
@@ -167,7 +182,7 @@ sources:
 
 # Harvest of Years
 
-*Original play · opened 12 January 1948 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 12 January 1948 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -175,11 +190,12 @@ sources:
 | --- | --- |
 | Opened | 1948-01-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-24 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -206,6 +222,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,18 +234,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Beckhard |
 | director (staging) | Arthur J Beckhard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peggy Morrison |
+| Scenic Design | Raymond Sovey |
 | costume designer | Peggy Morrison |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Beckhard |
 
 ## Stage Crew
 
@@ -239,6 +264,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | DeWitt Bodeen |
 | playwright | DeWitt Bodeen |
 
 ## Box Office

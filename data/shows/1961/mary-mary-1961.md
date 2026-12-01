@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-03-06"
   opening: "1961-03-08"
   closing: "1964-12-12"
 counts:
-  previews: null
+  previews: 2
   performances: 1572
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1961-03-08"
       end: "1964-12-12"
@@ -65,12 +65,205 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Diana Lynn"
+      person_id: "23297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mindy Carson"
+      person_id: "80225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julia Meade"
+      person_id: "60995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Inger Stevens"
+      person_id: "48291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nancy Olson"
+      person_id: "83557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob McKellaway"
+      performer: "Barry Nelson"
+      person_id: "90489"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Prince"
+      person_id: "111336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Grizzard"
+      person_id: "38820"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Murray Hamilton"
+      person_id: "83037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Poston"
+      person_id: "105568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott McKay"
+      person_id: "99022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Wayne Carson"
+      person_id: "109591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard Morton"
+      person_id: "47491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Mulhare"
+      person_id: "28159"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Wilding"
+      person_id: "pbp-michaelwilding"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Helmore"
+      person_id: "105438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Evans"
+      person_id: "78642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard St John"
+      person_id: "47543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clinton Sundberg"
+      person_id: "19176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Bunce"
+      person_id: "1775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hiram Sherman"
+      person_id: "47087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judy Lewis"
+      person_id: "pbp-judylewis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellen Weston"
+      person_id: "30025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth St. Clair"
+      person_id: "pbp-elizabethstclair"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Katherine Hays"
+      person_id: "62278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carrie Nye"
+      person_id: "15131"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -89,6 +282,22 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Design"
+      name: "Kenneth"
+      person_id: "pbp-kenneth"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Collin Productions"
@@ -99,6 +308,12 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
@@ -106,8 +321,27 @@ people:
     - role: "stage manager"
       name: "John Drew Devereaux"
       person_id: "57310"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Production Stage Manager"
+      name: "John Drew Devereaux"
+      person_id: "57310"
+    - role: "Stage Manager"
+      name: "Pirie MacDonald"
+      person_id: "90235"
+    - role: "Stage Manager"
+      name: "Wayne Carson"
+      person_id: "109591"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Elizabeth Ashley"
+      person_id: "29488"
+      character: "Mary McKellaway"
 box_office:
   source: null
   first_week: null
@@ -155,7 +389,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -181,7 +414,7 @@ sources:
 
 # Mary, Mary
 
-*Original play · opened 08 March 1961 at the Hayes Theatre, New York*
+*Original play · opened 08 March 1961 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -192,12 +425,13 @@ Mary, Mary is a play by Jean Kerr.   After two previews, the Broadway production
 | Field | Value |
 | --- | --- |
 | Opened | 1961-03-08 |
-| Previewed from | — |
+| Previewed from | 1961-03-06 |
+| Previews | 2 |
 | Closed | 1964-12-12 |
 | Performances | 1,572 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -209,16 +443,49 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bob McKellaway | Barry Nelson |
+| Bob McKellaway | Barry Nelson |
 | Dirk Winsten | Michael Rennie |
 | Mary McKellaway | Barbara Bel Geddes |
 | Oscar Nelson | John Cromwell |
 | Tiffany Richards | Betsy von Furstenberg |
+| Unnamed role | Tom Helmore |
+| Unnamed role | Tom Poston |
+| Unnamed role | Wayne Carson |
+| Unnamed role | William Biff McGuire |
+| Unnamed role | William Prince |
+| Unnamed role | Carrie Nye |
+| Unnamed role | Alan Bunce |
+| Unnamed role | Clinton Sundberg |
+| Unnamed role | Diana Lynn |
+| Unnamed role | Edward Mulhare |
+| Unnamed role | Ellen Weston |
+| Unnamed role | George Grizzard |
+| Unnamed role | Hiram Sherman |
+| Unnamed role | Howard Morton |
+| Unnamed role | Howard St John |
+| Unnamed role | Inger Stevens |
+| Unnamed role | Julia Meade |
+| Unnamed role | Katherine Hays |
+| Unnamed role | Michael Evans |
+| Unnamed role | Mindy Carson |
+| Unnamed role | Murray Hamilton |
+| Unnamed role | Nancy Olson |
+| Unnamed role | Scott McKay |
+| Unnamed role | Elizabeth St. Clair |
+| Unnamed role | Judy Lewis |
+| Unnamed role | Michael Wilding |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mary McKellaway | Elizabeth Ashley | Replacement Performer |
 
 ## Music
 
@@ -228,12 +495,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Kenneth |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | costume designer | Theoni V Aldredge |
 | hair designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
@@ -243,6 +515,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin |
+| Casting | Terry Fay |
+| Company Manager | Ben Rosenberg |
+| General Manager | Victor Samrock |
+| General Press Representative | Samuel Lurie |
+| Press Representative | Merle Debuskey, Seymour Krawitz, Shirley Herz |
+| Producer | Roger L Stevens |
 | associate producer | Lyn Austin |
 | casting | Terry Fay |
 | company manager | Ben Rosenberg |
@@ -256,6 +535,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross, John Drew Devereaux |
+| Stage Manager | John Drew Devereaux, Pirie MacDonald, Wayne Carson |
 | production stage manager | Bill Ross |
 | stage manager | John Drew Devereaux |
 
@@ -267,6 +548,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Collin Productions, Inc. |
+| Writer | Jean Kerr |
 | assistant to miss aldredge | Margot Williamson |
 | playwright | Jean Kerr |
 
@@ -294,7 +577,6 @@ The plot focuses on wisecracking cynic Mary and infuriatingly-sensible Bob, who 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

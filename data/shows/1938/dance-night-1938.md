@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-10-14"
-  closing: null
+  closing: "1938-10-31"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1938-10-14"
-      end: null
+      end: "1938-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -240,6 +240,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Art Manson"
+      performer: "Harry Cooke"
+      person_id: "43856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frances Hight"
+      performer: "Judith Parrish"
+      person_id: "60724"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -248,12 +262,23 @@ people:
       role: "director (staging)"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Staging"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Robert Rockmore"
+      person_id: "94745"
+    - role: "Producer"
       name: "Robert Rockmore"
       person_id: "94745"
   crew: []
@@ -292,7 +317,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -322,12 +346,13 @@ sources:
 | --- | --- |
 | Opened | 1938-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-10-31 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -339,6 +364,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Albie Kline | Robert Mayors |
 | Arlene Hooper | Marian Leach |
+| Art Manson | Harry Cooke |
 | Art Manson | Harry M Cooke |
 | Blanche Hendricks | Mary Servoss |
 | Buzz Johnson | Del Cleveland |
@@ -347,6 +373,7 @@ No pre-Broadway engagement recorded.
 | Dora Roach | June Curtis |
 | Earl Hendricks | Fred Herrick |
 | Ella Gantz | Maida Reade |
+| Frances Hight | Judith Parrish |
 | Frances Hight | Judy Parrish |
 | Grover Paxton | Charles Mendick |
 | Harvey Bodine | David Wayne |
@@ -374,6 +401,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -382,18 +413,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lee Strasberg |
 | director (staging) | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Rockmore |
 | producer | Robert Rockmore |
 
 ## Stage Crew
@@ -408,6 +442,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenyon Nicholson |
 | playwright | Kenyon Nicholson |
 
 ## Box Office
@@ -428,7 +463,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

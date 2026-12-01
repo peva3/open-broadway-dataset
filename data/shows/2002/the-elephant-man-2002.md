@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-03-26"
   opening: "2002-04-14"
   closing: "2002-06-02"
 counts:
-  previews: null
+  previews: 23
   performances: 57
   intermissions: 0
 runtime_minutes: null
@@ -114,7 +114,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Kendal; Pinhead"
+      performer: "Kate Burton"
+      person_id: "62001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgian Policeman; Conductor; Countess; Snork"
+      performer: "Christopher Duva"
+      person_id: "18061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "London Policeman; Lord John; Pinhead Manager; Will"
+      performer: "James Riordan"
+      person_id: "52091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess; Miss Sandwich; Pinhead; Princess Alexandra"
+      performer: "Jenna Stern"
+      person_id: "54421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belgian Policeman; Carr Gomm"
+      performer: "Edmond Genest"
+      person_id: "27253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop Walsham How; Ross"
+      performer: "Jack Gilpin"
+      person_id: "50273"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Frederick Treves"
+      performer: "Stevie Ray Dallimore"
+      person_id: "101739"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Kendal; Pinhead"
+      performer: "Jenna Stern"
+      person_id: "54421"
+      covers: null
+      start: null
+      end: null
+    - character: "Belgian Policeman; Conductor; Countess; John Merrick; London Policeman; Lord John; Pinhead Manager; Snork; Will"
+      performer: "Nick Toren"
+      person_id: "84721"
+      covers: null
+      start: null
+      end: null
+    - character: "Belgian Policeman; Bishop Walsham How; Carr Gomm; London Policeman; Pinhead; Ross"
+      performer: "Joe Vincent"
+      person_id: "56534"
+      covers: null
+      start: null
+      end: null
+    - character: "Duchess; Miss Sandwich; Pinhead; Princess Alexandra"
+      performer: "Lynn Wright"
+      person_id: "70484"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -126,6 +198,14 @@ people:
       role: "director"
       name: "Sean Mathias"
       person_id: "99150"
+    - department: "direction"
+      role: "Director"
+      name: "Sean Mathias"
+      person_id: "99150"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
     - department: "design"
       role: "associate costume designer"
       name: "Cherie Trotter"
@@ -154,6 +234,50 @@ people:
       role: "costume designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Sound Design"
+      name: "David F Shapiro"
+      person_id: "21719"
+    - department: "design"
+      role: "Sound Design"
+      name: "ADI Group"
+      person_id: "pbp-adigroup"
+    - department: "design"
+      role: "Projection Design"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Robert Charles Vallance"
+      person_id: "95034"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "David Swayze"
+      person_id: "pbp-davidswayze"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Cherie Trotter"
+      person_id: "17478"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Penny Jacobus"
+      person_id: "88784"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Duncan Edwards"
+      person_id: "25927"
   producers:
     - role: "associate producer"
       name: "Alexander Fraser"
@@ -164,11 +288,44 @@ people:
     - role: "producer"
       name: "Joan Stein"
       person_id: "56028"
+    - role: "Producer"
+      name: "David Aukin"
+      person_id: "pbp-davidaukin"
+    - role: "Producer"
+      name: "ACT Productions"
+      person_id: "445"
+    - role: "Producer"
+      name: "Waxman Williams Entertainment"
+      person_id: "pbp-waxmanwilliamsentertainment"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Steve Martin"
+      person_id: "101549"
+    - role: "Producer"
+      name: "Joan Stein"
+      person_id: "56028"
+    - role: "Associate Producer"
+      name: "Alexander Fraser"
+      person_id: "2620"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
       person_id: "7008"
     - role: "stage manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "David Sugarman"
       person_id: "22327"
   orchestra: []
@@ -281,11 +438,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -324,7 +478,8 @@ The story is based on the life of Joseph Merrick, referred to in the script as J
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-14 |
-| Previewed from | â€” |
+| Previewed from | 2002-03-26 |
+| Previews | 23 |
 | Closed | 2002-06-02 |
 | Performances | 57 |
 | Intermissions | 0 |
@@ -343,11 +498,17 @@ No pre-Broadway engagement recorded.
 | Belgian Policeman | Christopher Duva |
 | Belgian Policeman | Edmond Genest |
 | Belgian Policeman | Joe Vincent |
+| Belgian Policeman; Carr Gomm | Edmond Genest |
+| Belgian Policeman; Conductor; Countess; Snork | Christopher Duva |
+| Bishop Walsham How; Ross | Jack Gilpin |
 | Duchess | Jenna Stern |
+| Duchess; Miss Sandwich; Pinhead; Princess Alexandra | Jenna Stern |
 | Frederick Treves | Stevie Ray Dallimore |
 | Frederick Treves | Rupert Graves |
 | John Merrick | Billy Crudup |
 | London Policeman | Nick Toren |
+| London Policeman; Lord John; Pinhead Manager; Will | James Riordan |
+| Mrs. Kendal; Pinhead | Kate Burton |
 | Pinhead | Kate Burton |
 | Pinhead | Lynn Wright |
 | Pinhead Manager | James Riordan |
@@ -357,7 +518,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belgian Policeman; Bishop Walsham How; Carr Gomm; London Policeman; Pinhead; Ross | Joe Vincent | Understudy/Swing |
+| Belgian Policeman; Conductor; Countess; John Merrick; London Policeman; Lord John; Pinhead Manager; Snork; Will | Nick Toren | Understudy/Swing |
+| Duchess; Miss Sandwich; Pinhead; Princess Alexandra | Lynn Wright | Understudy/Swing |
+| Frederick Treves | Stevie Ray Dallimore | Understudy/Swing |
+| Mrs. Kendal; Pinhead | Jenna Stern | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -369,12 +540,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Sean Mathias |
+| MTC Artistic Director | Lynne Meadow |
 | director | Sean Mathias |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Penny Jacobus |
+| Assistant Sound Designer | Duncan Edwards |
+| Associate Costume Designer | Cherie Trotter |
+| Associate Scenic Designer | David Swayze |
+| Costume Design | Santo Loquasto |
+| Hair and Wig Design | Robert Charles Vallance |
+| Lighting Design | James F Ingalls |
+| Projection Design | Michael Clark |
+| Scenic Design | Santo Loquasto |
+| Sound Design | ADI Group, David F Shapiro |
 | associate costume designer | Cherie Trotter |
 | associate scenic designer | George Cardin |
 | costume designer | Santo Loquasto |
@@ -387,6 +570,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Stuart Levy |
+| Associate Company Manager | Heidi Neven |
+| Associate General Manager | David Auster |
+| Associate Producer | Alexander Fraser |
+| Casting | Ilene Starger |
+| Company Manager | Elie Landau |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Susanne Tighe |
+| Producer | ACT Productions, Bob Boyett, David Aukin, Joan Stein, Manhattan+Theatre+Club, Steve Martin, Waxman Williams Entertainment |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Stuart Levy |
 | associate company manager | Heidi Neven |
@@ -403,6 +598,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | David Sugarman |
 | production stage manager | Arthur Gaffin |
 | stage manager | David Sugarman |
 
@@ -414,6 +611,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Drector | Barbara Rubin |
+| Dialect Coach | Elizabeth Smith |
+| In Association with | Boston Court Theatre, Daniel H. Cohen, Eileen T'Kaye, Helen Ward, Hot Springs Ventures, Inc., June Curtis |
+| Original Music | Philip Glass |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Tech Production Services, Inc. |
+| Writer | Bernard Pomerance |
 | assistant to mr. aukin | Kelly McGrath |
 | dialect coach | Elizabeth A Smith |
 | playwright | Bernard Pomerance |
@@ -467,13 +671,9 @@ Merrick tells Mrs. Kendal that he needs a mistress and suggests that he would â€
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

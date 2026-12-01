@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-09"
   opening: "1967-10-16"
   closing: "1968-10-19"
 counts:
-  previews: null
+  previews: 8
   performances: 420
   intermissions: 1
 runtime_minutes: null
@@ -247,7 +247,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Guildenstern"
+      performer: "John Wood"
+      person_id: "82765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Frank Georgianna"
+      person_id: "pbp-frankgeorgianna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spy (Tragedian)"
+      performer: "BJ DeSimone"
+      person_id: "7999"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The King (Tragedian, aka \"The Player King\")"
+      performer: "Roger Kemp"
+      person_id: "95405"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Poisoner (Tragedian)"
+      performer: "Dino Laudicina"
+      person_id: "23614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Spy (Tragedian)"
+      performer: "Roy Lozano"
+      person_id: "96573"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Eis"
+      person_id: "29556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mae Marmy"
+      person_id: "pbp-maemarmy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alfred (Tragedian)"
+      performer: "Douglas Norwick"
+      person_id: "25722"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Player"
+      performer: "William Countryman"
+      person_id: "110432"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosencrantz"
+      performer: "Jonathan Reynolds"
+      person_id: "59182"
+      covers: null
+      start: null
+      end: null
+    - character: "Guildenstern"
+      performer: "Garnett Smith"
+      person_id: "37620"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -259,6 +340,14 @@ people:
       role: "musical supervisor"
       name: "Robert Mandell"
       person_id: "94487"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Marc Wilkinson"
+      person_id: "72069"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Robert Mandell"
+      person_id: "94487"
     - department: "direction"
       role: "associate director"
       name: "Claude Chagrin"
@@ -267,12 +356,32 @@ people:
       role: "director"
       name: "Derek Goldby"
       person_id: "23118"
+    - department: "direction"
+      role: "Director"
+      name: "Derek Goldby"
+      person_id: "23118"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Claude Chagrin"
+      person_id: "81357"
     - department: "design"
       role: "scenic designer"
       name: "Desmond Heeley"
       person_id: "23182"
     - department: "design"
       role: "lighting designer"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Costume Design"
+      name: "Desmond Heeley"
+      person_id: "23182"
+    - department: "design"
+      role: "Lighting Design"
       name: "Richard Pilbrow"
       person_id: "93041"
   producers:
@@ -285,6 +394,12 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
   crew:
     - role: "stage manager"
       name: "Andre St John"
@@ -295,8 +410,68 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Andre St John"
+      person_id: "4556"
+    - role: "Assistant Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Stage Manager"
+      name: "Charles Blackwell"
+      person_id: "15985"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Bernstein"
+      person_id: "101201"
+      character: "A Spy (Tragedian)"
+    - role: "Replacement Performer"
+      name: "Edward Marshall"
+      person_id: "28115"
+      character: "A Spy (Tragedian)"
+    - role: "Replacement Performer"
+      name: "Michael Holmes"
+      person_id: "78774"
+      character: "A Spy (Tragedian); Hamlet"
+    - role: "Replacement Performer"
+      name: "Gaetano Bongiovanni"
+      person_id: "37492"
+      character: "Alfred (Tragedian)"
+    - role: "Replacement Performer"
+      name: "Linda Kampley"
+      person_id: "pbp-lindakampley"
+      character: "Courtier, Ambassador, Soldier, Attendant; Ophelia"
+    - role: "Replacement Performer"
+      name: "Margaret Braidwood"
+      person_id: "72310"
+      character: "Gertrude"
+    - role: "Replacement Performer"
+      name: "Elizabeth Eis"
+      person_id: "29556"
+      character: "Ophelia"
+    - role: "Replacement Performer"
+      name: "Ted Pezzulo"
+      person_id: "103263"
+      character: "Polonius"
+    - role: "Replacement Performer"
+      name: "William Grannell"
+      person_id: "110702"
+      character: "Polonius"
+    - role: "Replacement Performer"
+      name: "Roger Kemp"
+      person_id: "95405"
+      character: "Rosencrantz"
+    - role: "Replacement Performer"
+      name: "Walter Beery"
+      person_id: "108931"
+      character: "The King (Tragedian, aka \"The Player King\")"
+    - role: "Replacement Performer"
+      name: "Frank Georgianna"
+      person_id: "pbp-frankgeorgianna"
+      character: "The Poisoner (Tragedian)"
 box_office:
   source: null
   first_week: null
@@ -357,7 +532,7 @@ awards:
     result: "nominated"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "58856"
+    person_id: null
     productions:
       - "Rosencrantz and Guildenstern Are Dead"
     production_ids:
@@ -417,7 +592,7 @@ awards:
     result: "won"
     recipient: "David Merrick Arts Foundation"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-davidmerrickartsfoundation"
     productions:
       - "Rosencrantz and Guildenstern Are Dead"
     production_ids:
@@ -446,11 +621,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -489,7 +661,8 @@ for the presence of two central characters who almost appear to be two halves of
 | Field | Value |
 | --- | --- |
 | Opened | 1967-10-16 |
-| Previewed from | — |
+| Previewed from | 1967-10-09 |
+| Previews | 8 |
 | Closed | 1968-10-19 |
 | Performances | 420 |
 | Intermissions | 1 |
@@ -507,7 +680,10 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | A Spy | BJ DeSimone |
 | A Spy | Roy Lozano |
+| A Spy (Tragedian) | BJ DeSimone |
+| A Spy (Tragedian) | Roy Lozano |
 | Alfred | Douglas Norwick |
+| Alfred (Tragedian) | Douglas Norwick |
 | Ambassador | Carl Jacobs |
 | Claudius | Roger Hamilton |
 | Courtier, Ambassador, Soldier, Attendant | Stephen Bernstein |
@@ -525,6 +701,7 @@ No pre-Broadway engagement recorded.
 | Gertrude | Anne Meacham |
 | Guildenstern | Garnett Smith |
 | Guildenstern | John Wood |
+| Guildenstern | John Wood |
 | Hamlet | Noel Craig |
 | Horatio | Michael Holmes |
 | Ophelia | Patricia McAneny |
@@ -533,20 +710,48 @@ No pre-Broadway engagement recorded.
 | Rosencrantz | Jonathan Reynolds |
 | Soldier | Alexander Courtney |
 | The King | Roger Kemp |
+| The King (Tragedian, aka "The Player King") | Roger Kemp |
 | The Player | William Countryman |
 | The Player | Paul Hecht |
 | The Poisoner | Dino Laudicina |
+| The Poisoner (Tragedian) | Dino Laudicina |
+| Unnamed role | Elizabeth Eis |
+| Unnamed role | Frank Georgianna |
+| Unnamed role | Mae Marmy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Guildenstern | Garnett Smith | Understudy/Swing |
+| Rosencrantz | Jonathan Reynolds | Understudy/Swing |
+| The Player | William Countryman | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Spy (Tragedian) | Stephen Bernstein | Replacement Performer |
+| A Spy (Tragedian) | Edward Marshall | Replacement Performer |
+| A Spy (Tragedian); Hamlet | Michael Holmes | Replacement Performer |
+| Alfred (Tragedian) | Gaetano Bongiovanni | Replacement Performer |
+| Courtier, Ambassador, Soldier, Attendant; Ophelia | Linda Kampley | Replacement Performer |
+| Gertrude | Margaret Braidwood | Replacement Performer |
+| Ophelia | Elizabeth Eis | Replacement Performer |
+| Polonius | Ted Pezzulo | Replacement Performer |
+| Polonius | William Grannell | Replacement Performer |
+| Rosencrantz | Roger Kemp | Replacement Performer |
+| The King (Tragedian, aka "The Player King") | Walter Beery | Replacement Performer |
+| The Poisoner (Tragedian) | Frank Georgianna | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Marc Wilkinson |
+| Musical Supervisor | Robert Mandell |
 | composer (incidental music) | Marc Wilkinson |
 | musical supervisor | Robert Mandell |
 
@@ -554,6 +759,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Claude Chagrin |
+| Director | Derek Goldby |
 | associate director | Claude Chagrin |
 | director | Derek Goldby |
 
@@ -561,6 +768,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Desmond Heeley |
+| Lighting Design | Richard Pilbrow |
+| Scenic Design | Desmond Heeley |
 | lighting designer | Richard Pilbrow |
 | scenic designer | Desmond Heeley |
 
@@ -568,6 +778,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| Associate Producer | Samuel Liff |
+| Casting | Michael Shurtleff |
+| Company Manager | Hugh McGauley, Richard Osorio |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harvey B Sabinson, Lee Solters, Leo Stern, Robert Larkin |
+| Producer | David Merrick Arts Foundation |
 | advertising | Fred Golden |
 | associate producer | Samuel Liff |
 | casting | Michael Shurtleff |
@@ -581,6 +799,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Handy |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Andre St John, Charles Blackwell |
 | assistant stage manager | John Handy |
 | production stage manager | Mitchell Erickson |
 | stage manager | Andre St John |
@@ -593,6 +814,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musician | Bernard Karl, Bruce Levine, Don Arol, Jack Knitzer |
+| Produced by arrangement with | National Theatre |
+| Production Sound | Robert Maybaum |
+| Tragedians Masks | Randy Echols |
+| Writer | Tom Stoppard |
 | assistant to mr. merrick | Helen Nickerson |
 | musician | Bruce Levine |
 | playwright | Tom Stoppard |
@@ -640,14 +866,12 @@ Rosencrantz and Guildenstern find themselves on a ship that has already set sail
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

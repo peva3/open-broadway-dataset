@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Sybil Levenson"
+      person_id: "pbp-sybillevenson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +206,16 @@ people:
       role: "composer (incidental music)"
       name: "David Diamond"
       person_id: "21671"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Diamond"
+      person_id: "21671"
     - department: "direction"
       role: "director (staging)"
+      name: "Daniel Mann"
+      person_id: "20996"
+    - department: "direction"
+      role: "Staging"
       name: "Daniel Mann"
       person_id: "20996"
     - department: "design"
@@ -215,16 +230,41 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
   crew:
     - role: "stage manager"
       name: "Albert Lipton"
       person_id: "2148"
+    - role: "Stage Manager"
+      name: "Ralph De Launey"
+      person_id: "pbp-ralphdelauney"
+    - role: "Stage Manager"
+      name: "Albert Lipton"
+      person_id: "2148"
   orchestra:
     - instrument: "conductor and harpist"
+      performer: "Nettie Druzinsky"
+      person_id: "84443"
+      chair: null
+    - instrument: "Conductor and harpist"
       performer: "Nettie Druzinsky"
       person_id: "84443"
       chair: null
@@ -379,6 +419,7 @@ The setting is a place in proximity to Biloxi. Jacob Adler stated that the story
 | --- | --- |
 | Opened | 1951-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-10-27 |
 | Performances | 306 |
 | Intermissions | 0 |
@@ -415,6 +456,7 @@ No pre-Broadway engagement recorded.
 | Serafina Delle Rose | Maureen Stapleton |
 | Teresa | Nancy Franklin |
 | The Strega | Daisy Belmore |
+| Unnamed role | Sybil Levenson |
 | Violetta | Vivian Nathan |
 | Vivi | Judy Ratner |
 
@@ -424,22 +466,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Diamond |
 | composer (incidental music) | David Diamond |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Daniel Mann |
 | director (staging) | Daniel Mann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Lighting Design | Charles Elson |
+| Scenic Design | Boris Aronson |
 | costume designer | Rose Bogdanoff |
 | lighting designer | Charles Elson |
 | scenic designer | Boris Aronson |
@@ -448,6 +499,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| Press Assistant | Merle Debuskey |
+| Press Representative | Wolfe Kaufman |
+| Producer | Cheryl Crawford |
 | general manager | John Yorke |
 | press assistant | Merle Debuskey |
 | press representative | Wolfe Kaufman |
@@ -457,18 +512,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Albert Lipton, Ralph De Launey |
 | stage manager | Albert Lipton |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Conductor and harpist | Nettie Druzinsky |
 | conductor and harpist | Nettie Druzinsky |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Musician | Frank Kutak, Jack Linx, Michael Danzi |
+| Writer | Tennessee Williams |
 | musician | Jack Linx |
 | playwright | Tennessee Williams |
 | production assistant | Paul Bigelow |

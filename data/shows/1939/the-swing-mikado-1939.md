@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-03-01"
-  closing: null
+  closing: "1939-05-20"
 counts:
   previews: null
   performances: 86
@@ -22,7 +22,7 @@ venues:
     - name: "New Yorker Theatre"
       city: "New York"
       start: "1939-03-01"
-      end: null
+      end: "1939-05-20"
       note: null
   pre_broadway:
     flagged: false
@@ -506,7 +506,202 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Chorus; Dancer"
+      performer: "Deloise Alexander"
+      person_id: "22884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Oarsman; Quintet"
+      performer: "James Arnold"
+      person_id: "51164"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Asa Barnes"
+      person_id: "7446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Body-Guard; Chorus; Quintet"
+      performer: "George Bateman"
+      person_id: "38351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Alice Biddix"
+      person_id: "3157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Wilma Bowen"
+      person_id: "111837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Paul Bradney"
+      person_id: "87474"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Alice Brooks"
+      person_id: "3174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Marion Brooks"
+      person_id: "73975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Fan-Bearer; Quintet"
+      performer: "William Burns"
+      person_id: "110316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Fan-Bearer; Quintet"
+      performer: "William Carr"
+      person_id: "110365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Geraldine Clark"
+      person_id: "39969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Oarsman"
+      performer: "Joseph Clark"
+      person_id: "59490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Oarsman"
+      performer: "Samuel Clark"
+      person_id: "98322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanki-Poo"
+      performer: "Maurice Cooper"
+      person_id: "pbp-mauricecooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Body-Guard; Chorus; Quintet"
+      performer: "Ashton Gorham"
+      person_id: "7499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Percy Grace"
+      person_id: "88856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "James Harris"
+      person_id: "51623"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Oarsman"
+      performer: "John Hughes"
+      person_id: "57765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Martin Logan"
+      person_id: "75306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Oarsman"
+      performer: "Raymond Lowe"
+      person_id: "91754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Oarsman"
+      performer: "Scott Manning"
+      person_id: "99018"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Lulubelle Mosby"
+      person_id: "70223"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Clara Strickland"
+      person_id: "18537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Woody Wilson"
+      person_id: "112119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Jack Wright"
+      person_id: "50768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus; Dancer"
+      performer: "Beatrice Yancy"
+      person_id: "8921"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing Arrangements"
+      performer: "Gentry Warden"
+      person_id: "pbp-gentrywarden"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -522,6 +717,18 @@ people:
       role: "lyricist"
       name: "W S Gilbert"
       person_id: "108590"
+    - department: "music"
+      role: "Musical Director"
+      name: "Viola Hill"
+      person_id: "pbp-violahill"
+    - department: "music"
+      role: "Conductor"
+      name: "Edward Wurtzebach"
+      person_id: "28403"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Charles Levy"
+      person_id: "pbp-charleslevy"
     - department: "direction"
       role: "director (staging)"
       name: "Harry Minturn"
@@ -534,6 +741,22 @@ people:
       role: "choreographer"
       name: "Sammy Dyer"
       person_id: "98275"
+    - department: "direction"
+      role: "Director"
+      name: "Harry Minturn"
+      person_id: "44247"
+    - department: "direction"
+      role: "Staging"
+      name: "Harry Minturn"
+      person_id: "44247"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sammy Dyer"
+      person_id: "98275"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hazel Davis"
+      person_id: "44739"
     - department: "design"
       role: "scenic designer"
       name: "Clive A Rickabaugh"
@@ -546,12 +769,33 @@ people:
       role: "lighting designer"
       name: "Oscar Ryan"
       person_id: "86263"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clive A Rickabaugh"
+      person_id: "19181"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Pratt"
+      person_id: "58360"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Oscar Ryan"
+      person_id: "86263"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
+    - role: "Producer"
+      name: "The Marolin Corporation"
+      person_id: "pbp-themarolincorporation"
   crew:
     - role: "stage manager"
+      name: "Dan Seymour"
+      person_id: "20745"
+    - role: "Stage Manager"
       name: "Dan Seymour"
       person_id: "20745"
   orchestra: []
@@ -585,12 +829,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -626,12 +867,13 @@ The Swing Mikado is a musical theatre adaptation, in two acts, of Gilbert and Su
 | --- | --- |
 | Opened | 1939-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-20 |
 | Performances | 86 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Yorker Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -643,6 +885,8 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Body-Guard | George Bateman |
 | Body-Guard | Ashton Gorham |
+| Body-Guard; Chorus; Quintet | George Bateman |
+| Body-Guard; Chorus; Quintet | Ashton Gorham |
 | Chorus | Theodore Ward |
 | Chorus | Tillie Johnson |
 | Chorus | Vivian Morrison |
@@ -687,6 +931,29 @@ No pre-Broadway engagement recorded.
 | Chorus | Samuel Clark |
 | Chorus | Scott Manning |
 | Chorus | Shelby Nichols |
+| Chorus; Dancer | Wilma Bowen |
+| Chorus; Dancer | Woody Wilson |
+| Chorus; Dancer | Clara Strickland |
+| Chorus; Dancer | Deloise Alexander |
+| Chorus; Dancer | Alice Biddix |
+| Chorus; Dancer | Alice Brooks |
+| Chorus; Dancer | Geraldine Clark |
+| Chorus; Dancer | Jack Wright |
+| Chorus; Dancer | James Harris |
+| Chorus; Dancer | Lulubelle Mosby |
+| Chorus; Dancer | Marion Brooks |
+| Chorus; Dancer | Asa Barnes |
+| Chorus; Dancer | Martin Logan |
+| Chorus; Dancer | Paul Bradney |
+| Chorus; Dancer | Percy Grace |
+| Chorus; Dancer | Beatrice Yancy |
+| Chorus; Fan-Bearer; Quintet | William Burns |
+| Chorus; Fan-Bearer; Quintet | William Carr |
+| Chorus; Oarsman | John Hughes |
+| Chorus; Oarsman | Joseph Clark |
+| Chorus; Oarsman | Raymond Lowe |
+| Chorus; Oarsman | Samuel Clark |
+| Chorus; Oarsman | Scott Manning |
 | Dancer | Clara Strickland |
 | Dancer | Eddie Mae Nance |
 | Dancer | Alfred Bean |
@@ -699,10 +966,12 @@ No pre-Broadway engagement recorded.
 | Fan-Bearer | William Carr |
 | Katisha | Mabel Walker |
 | Ko-Ko | Herman Greene |
+| Nanki-Poo | Maurice Cooper |
 | Oarsman | James Arnold |
 | Oarsman | John Hughes |
 | Oarsman | Joseph Clark |
 | Oarsman | Raymond Lowe |
+| Oarsman; Quintet | James Arnold |
 | Peep-Bo | Mabel Carter |
 | Pish-Tush | Lewis White |
 | Pitti-Sing | Frankie Fambro |
@@ -714,12 +983,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing Arrangements | Gentry Warden | Swing Arrangements |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Edward Wurtzebach |
+| Musical Director | Viola Hill |
+| Orchestrations | Charles Levy |
 | composer | Arthur Sullivan |
 | conductor | Edward Wurtzebach |
 | lyricist | W S Gilbert |
@@ -728,6 +1006,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hazel Davis, Sammy Dyer |
+| Director | Harry Minturn |
+| Staging | Harry Minturn |
 | assistant choreographer | Hazel Davis |
 | choreographer | Sammy Dyer |
 | director (staging) | Harry Minturn |
@@ -736,6 +1017,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Pratt |
+| Lighting Design | Oscar Ryan |
+| Scenic Design | Clive A Rickabaugh |
 | costume designer | John Pratt |
 | lighting designer | Oscar Ryan |
 | scenic designer | Clive A Rickabaugh |
@@ -744,6 +1028,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | George Morley |
+| Press Representative | Campbell B Casad |
+| Producer | Federal Theatre Project of The WPA, The Marolin Corporation |
 | company manager | George Morley |
 | press representative | Campbell B Casad |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -752,6 +1039,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Dan Seymour |
 | stage manager | Dan Seymour |
 
 ## Orchestra
@@ -760,7 +1048,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on "The Mikado" by | W S Gilbert |
+| Book | W S Gilbert |
+| Conception | Harry Minturn |
+| Lyrics | W S Gilbert |
+| Lyrics Adaptation | Harry Minturn |
+| Music | Sir Arthur Sullivan |
 
 ## Box Office
 
@@ -780,9 +1075,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -790,7 +1083,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

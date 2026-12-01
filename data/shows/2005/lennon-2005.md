@@ -10,24 +10,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-07-07"
   opening: "2005-08-14"
   closing: "2005-09-24"
 counts:
-  previews: null
+  previews: 42
   performances: 49
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Broadhurst Theatre"
+      city: "New York"
+      start: "2005-08-14"
+      end: "2005-09-24"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Curran Theatre"
-        city: "San Francisco"
-        start: "2005-08-14"
-        end: "2005-09-24"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -122,7 +122,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Performer"
+      performer: "Julie Danao Salkin"
+      person_id: "pbp-juliedanaosalkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby for Julia and Mandy"
+      performer: "Rona Figueroa"
+      person_id: "95709"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for Chuck, Terrence and Michael"
+      performer: "Mark Richard Ford"
+      person_id: "74773"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for Marcy and Julia"
+      performer: "Nicole Lewis"
+      person_id: "84786"
+      covers: null
+      start: null
+      end: null
+    - character: "Standby for Will, Chad and Terrence"
+      performer: "Darin Murphy"
+      person_id: "21269"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -142,6 +173,26 @@ people:
       role: "composer"
       name: "John Lennon"
       person_id: "57971"
+    - department: "music"
+      role: "Music Director"
+      name: "Jeffrey Klitz"
+      person_id: "54313"
+    - department: "music"
+      role: "Associate Music Director"
+      name: "Dave Keyes"
+      person_id: "21413"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Music Arranger"
+      name: "Lon Hoyt"
+      person_id: "68464"
     - department: "direction"
       role: "assistant choreographer"
       name: "Allison Leo"
@@ -158,6 +209,22 @@ people:
       role: "choreographer"
       name: "Joe Malone"
       person_id: "56397"
+    - department: "direction"
+      role: "Director"
+      name: "Don Scardino"
+      person_id: "24099"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joe Malone"
+      person_id: "56397"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dianne Trulock"
+      person_id: "23429"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Allison Leo"
+      person_id: "3872"
     - department: "design"
       role: "associate scenic designer"
       name: "Brian Webb"
@@ -202,6 +269,66 @@ people:
       role: "associate lighting designer"
       name: "Yael Lubetzky"
       person_id: "112207"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Projection Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bobby Aitken"
+      person_id: "12236"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Wade Laboissonniere"
+      person_id: "108752"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Yael Lubetzky"
+      person_id: "112207"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Michael Clark"
+      person_id: "78539"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Jessica Ford"
+      person_id: "55161"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Jennifer Kievit"
+      person_id: "54553"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Jason Thompson"
+      person_id: "53202"
+    - department: "design"
+      role: "Make-Up Consultant"
+      name: "Angelina Avallone"
+      person_id: "5008"
   producers:
     - role: "producer"
       name: "Jeffrey Sine"
@@ -212,6 +339,24 @@ people:
     - role: "executive producer"
       name: "Nina Lannan"
       person_id: "84947"
+    - role: "Producer"
+      name: "Allan McKeown"
+      person_id: "pbp-allanmckeown"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "Jeffrey A. Sine"
+      person_id: "pbp-jeffreyasine"
+    - role: "Executive Producer"
+      name: "Nina Lannan"
+      person_id: "84947"
+    - role: "Associate Producer"
+      name: "Louise Forlenza"
+      person_id: "69446"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -225,6 +370,18 @@ people:
     - role: "stage manager"
       name: "Laurie Goldfeder"
       person_id: "65188"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Laurie Goldfeder"
+      person_id: "65188"
+    - role: "Assistant Stage Manager"
+      name: "Justin Scribner"
+      person_id: "61599"
   orchestra:
     - instrument: "percussion"
       performer: "Dave Yee"
@@ -249,6 +406,46 @@ people:
     - instrument: "drums"
       performer: "Warren Odze"
       person_id: "109541"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jeffrey Klitz"
+      person_id: "54313"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Dave Keyes"
+      person_id: "21413"
+      chair: null
+    - instrument: "Bass"
+      performer: "David Anderson"
+      person_id: "21493"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jack Cavari"
+      person_id: "50133"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Benthal"
+      person_id: "56892"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Yee"
+      person_id: "22441"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Larry Farrell"
+      person_id: "64691"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Tony Kadleck"
+      person_id: "105910"
       chair: null
   replacements: []
 box_office:
@@ -339,18 +536,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -371,7 +562,7 @@ sources:
 
 # Lennon
 
-*Original revue · opened 14 August 2005 at the Curran Theatre, San Francisco*
+*Original revue · opened 14 August 2005 at the Broadhurst Theatre, New York*
 
 ## Summary
 
@@ -384,21 +575,18 @@ Yoko Ono was actively involved in the production, retaining final script approva
 | Field | Value |
 | --- | --- |
 | Opened | 2005-08-14 |
-| Previewed from | — |
+| Previewed from | 2005-07-07 |
+| Previews | 42 |
 | Closed | 2005-09-24 |
 | Performances | 49 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Broadhurst Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Curran Theatre | San Francisco | 2005-08-14 | 2005-09-24 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -416,18 +604,33 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Mandy Gonzalez |
 | Performer | Marcy Harriell |
 | Performer | Michael Potts |
+| Performer | Julie Danao Salkin |
 | Terrence | Darin Murphy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby for Chuck, Terrence and Michael | Mark Richard Ford | Understudy/Swing |
+| Standby for Julia and Mandy | Rona Figueroa | Understudy/Swing |
+| Standby for Marcy and Julia | Nicole Lewis | Understudy/Swing |
+| Standby for Will, Chad and Terrence | Darin Murphy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Music Director | Dave Keyes |
+| Music Arranger | Lon Hoyt |
+| Music Director | Jeffrey Klitz |
+| Music Supervisor | Lon Hoyt |
+| Orchestrations | Harold Wheeler |
 | associate conductor | Dave Keyes |
 | composer | John Lennon |
 | composer (additional music) | Herbert Russell |
@@ -437,6 +640,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Allison Leo |
+| Associate Director | Dianne Trulock |
+| Choreographer | Joe Malone |
+| Director | Don Scardino |
 | assistant choreographer | Allison Leo |
 | associate director | Dianne Trulock |
 | choreographer | Joe Malone |
@@ -446,6 +653,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Jessica Ford |
+| Assistant Lighting Designer | Daniel L. Walker |
+| Assistant Projection Designer | Jason Thompson, Jennifer Kievit |
+| Associate Costume Designer | MaryAnn D Smith, Wade Laboissonniere |
+| Associate Lighting Designer | Yael Lubetzky |
+| Associate Projection Designer | Michael Clark |
+| Associate Sound Designer | Tony Smolenski IV |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Natasha Katz |
+| Make-Up Consultant | Angelina Avallone |
+| Projection Design | John Arnone |
+| Scenic Design | John Arnone |
+| Sound Design | Bobby Aitken |
 | assistant costume designer | Jessica Ford |
 | assistant projection designer | Jason Thompson |
 | associate costume designer | MaryAnn D Smith |
@@ -462,6 +682,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Shaun Moorman |
+| Associate Producer | Louise Forlenza |
+| Casting | Janet Foster |
+| Company Manager | Chris Morey |
+| Executive Producer | Nina Lannan |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Chris Boneau, Juliana Hannett, Susanne Tighe |
+| Producer | Allan McKeown, Clear Channel Entertainment, Edgar Lansbury, Jeffrey A. Sine |
+| Web Design and Online Marketing Strategy | Situation Interactive |
 | advertising | Inc. Spotco |
 | associate company manager | Shaun W Moorman |
 | associate producer | Louise Forlenza |
@@ -478,6 +709,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Justin Scribner |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Laurie Goldfeder |
 | assistant stage manager | Justin Scribner |
 | production manager | Arthur Siccardi |
 | production stage manager | Arthur Gaffin |
@@ -487,6 +722,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | David Anderson |
+| Drums | Warren Odze |
+| Guitar | Jack Cavari, John Benthal |
+| Keyboards | Dave Keyes, Jeffrey Klitz |
+| Percussion | David Yee |
+| Reeds | Tom Murray |
+| Trombone | Larry Farrell |
+| Trumpet | Tony Kadleck |
 | drums | Warren Odze |
 | guitar | Jack Cavari |
 | percussion | Dave Yee |
@@ -498,6 +741,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Don Scardino |
+| Conception | Don Scardino |
+| Creative Consultant | Bob Eaton, Brian Hendel |
+| Dance Captain | Marcy Harriell |
+| Dialect Coach | Stephen Gabis |
+| General Management | Maggie Edelman, Nina Lannan Associates |
+| Lyrics | John Lennon |
+| Music | John Lennon |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Joan Marcus |
+| Scenic Associate | Brian Webb |
+| Special Effects | Chic Silber |
+| Special Effects Associate | Aaron Waitz |
+| Special Thanks to | Yoko Ono Lennon |
+| Synthesizer Programmer | Justin A Malakhow |
 | assistant special effects | Aaron Waitz |
 | book/conceiver | Don Scardino |
 | creative consultant | Brian Hendel |
@@ -541,16 +800,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

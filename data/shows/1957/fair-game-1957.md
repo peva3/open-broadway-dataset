@@ -128,12 +128,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Susan Hammarlee"
+      performer: "Ellen Burstyn"
+      person_id: "29906"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Paul Robert"
+      person_id: "87945"
+    - department: "direction"
+      role: "Director"
       name: "Paul Robert"
       person_id: "87945"
     - department: "design"
@@ -144,14 +155,34 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+    - role: "Producer"
       name: "Joseph M Hyman"
       person_id: "59794"
   crew:
     - role: "production stage manager"
       name: "Sterling Mace"
       person_id: "101455"
+    - role: "Production Stage Manager"
+      name: "Sterling Mace"
+      person_id: "101455"
+    - role: "Stage Manager"
+      name: "Martha Handley"
+      person_id: "pbp-marthahandley"
+    - role: "Stage Manager"
+      name: "Paul Marin"
+      person_id: "87811"
   orchestra: []
   replacements: []
 box_office:
@@ -215,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1957-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-05-10 |
 | Performances | 217 |
 | Intermissions | 0 |
@@ -243,6 +275,7 @@ No pre-Broadway engagement recorded.
 | Professor Spencer Thornton | Hugh Reilly |
 | Rush Potter | Earl George |
 | Speed Meyers | Joseph Leon |
+| Susan Hammarlee | Ellen Burstyn |
 | Susan Hammarlee | Ellen McRae |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -250,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -259,12 +296,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Robert |
 | director | Paul Robert |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Scenic Design | Frederick Fox |
 | costume designer | "ii" Robert Mackintosh |
 | scenic designer | Frederick Fox |
 
@@ -272,6 +312,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Joseph M Hyman |
 | press representative | Irvin Dorfman |
 | producer | Joseph M Hyman |
 
@@ -279,6 +322,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Sterling Mace |
+| Stage Manager | Martha Handley, Paul Marin |
 | production stage manager | Sterling Mace |
 
 ## Orchestra
@@ -289,6 +334,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sam Locke |
 | playwright | Sam Locke |
 
 ## Box Office

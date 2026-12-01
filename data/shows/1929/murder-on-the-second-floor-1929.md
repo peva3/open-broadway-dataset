@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-11"
-  closing: null
+  closing: "1929-10-01"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Eltinge 42nd Street Theatre"
       city: "New York"
       start: "1929-09-11"
-      end: null
+      end: "1929-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joseph Reynolds"
+      performer: "Charles D Brown"
+      person_id: "16136"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +115,15 @@ people:
       role: "director"
       name: "William Mollison"
       person_id: "111192"
+    - department: "direction"
+      role: "Director"
+      name: "William Mollison"
+      person_id: "111192"
   producers:
     - role: "producer"
+      name: "A H Woods"
+      person_id: "211"
+    - role: "Producer"
       name: "A H Woods"
       person_id: "211"
   crew: []
@@ -147,7 +161,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ Murder on the Second Floor is a play by Frank Vosper. The 1929 Broadway play was
 | --- | --- |
 | Opened | 1929-09-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-10-01 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Eltinge 42nd Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -206,6 +220,7 @@ No pre-Broadway engagement recorded.
 | Hugh Bromilow | Laurence Olivier |
 | Jam Singh | George Probert |
 | Joseph Reynolds | Charles Brown |
+| Joseph Reynolds | Charles D Brown |
 | Lucy Timson | Viola Lyel |
 | Miss Snell | Dursilla Wills |
 | Mrs. Rose Armitage | Florence Edney |
@@ -217,6 +232,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,6 +244,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Mollison |
 | director | William Mollison |
 
 ## Design
@@ -235,6 +255,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | A H Woods |
 | producer | A H Woods |
 
 ## Stage Crew
@@ -249,6 +270,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frank Vosper |
 | playwright | Frank Vosper |
 
 ## Box Office
@@ -269,7 +291,6 @@ Murder on the Second Floor is a three-act play written by British actor and play
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

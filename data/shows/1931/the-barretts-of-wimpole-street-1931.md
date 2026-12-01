@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-02-09"
-  closing: null
+  closing: "1932-02-13"
 counts:
   previews: null
   performances: 370
@@ -22,7 +22,7 @@ venues:
     - name: "Empire Theatre"
       city: "New York"
       start: "1931-02-09"
-      end: null
+      end: "1932-02-13"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flush"
+      performer: "Flush"
+      person_id: "pbp-flush"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Margalo Gillmore"
+      person_id: "72266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Bevan"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ian Wolfe"
+      person_id: "47971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Lambart"
+      person_id: "92900"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +192,27 @@ people:
       role: "director"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Director"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "costume designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew:
@@ -172,6 +222,12 @@ people:
     - role: "stage manager"
       name: "Gertrude Macy"
       person_id: "40294"
+    - role: "Stage Manager"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Assistant Stage Manager"
+      name: "Frederick Voight"
+      person_id: "37080"
   orchestra: []
   replacements: []
 box_office:
@@ -206,7 +262,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -244,12 +299,13 @@ The play caused some protests from the descendants of one of the central charact
 | --- | --- |
 | Opened | 1931-02-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-02-13 |
 | Performances | 370 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Empire Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -268,13 +324,18 @@ No pre-Broadway engagement recorded.
 | Doctor Ford-Waterlow | Oswald Marshall |
 | Edward Moulton-Barrett | Charles Waldron |
 | Elizabeth Barrett Moulton-Barrett | Katharine Cornell |
+| Flush | Flush |
 | George Moulton-Barrett | Leslie Denison |
 | Henrietta Moulton-Barrett | Margaret Barker |
 | Henry Bevan | John D Seymour |
+| Henry Bevan | John Davenport Seymour |
 | Henry Moulton-Barrett | Basil Harvey |
 | Octavius Moulton-Barrett | John Halloran |
 | Robert Browning | Brian Aherne |
 | Septimus Moulton-Barrett | William Whitehead |
+| Unnamed role | Ian Wolfe |
+| Unnamed role | Margalo Gillmore |
+| Unnamed role | Richard Lambart |
 | Wilson | Brenda Forbes |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -282,6 +343,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -291,18 +356,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Guthrie McClintic |
 | director | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Alan Attwater |
+| Company Manager | Alan Attwater |
+| Press Representative | Ruth Benedict |
+| Producer | Katharine Cornell |
 | business manager | Alan Attwater |
 | press representative | Ruth Benedict |
 | producer | Katharine Cornell |
@@ -311,6 +383,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frederick Voight |
+| Stage Manager | Gertrude Macy |
 | assistant stage manager | Frederick Voight |
 | stage manager | Gertrude Macy |
 
@@ -322,6 +396,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rudolf Besier |
 | playwright | Rudolf Besier |
 | theatre owner / operator | Inc. Charles Frohman |
 
@@ -345,7 +420,6 @@ Some months later, Elizabeth is so much better that she is planning a trip to It
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

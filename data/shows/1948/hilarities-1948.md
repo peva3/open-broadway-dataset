@@ -156,6 +156,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Gerald Austen"
+      person_id: "pbp-geraldausten"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mazzone and the Holloway Sisters"
+      person_id: "pbp-mazzoneandthehollowaysisters"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Nancy Andrews"
+      person_id: "83413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Abbott Dancers"
+      person_id: "pbp-abbottdancers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Harold and Lola"
+      person_id: "pbp-haroldandlola"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mitzi Norvello"
+      person_id: "pbp-mitzinorvello"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,15 +206,32 @@ people:
       role: "lyricist"
       name: "Carl Lampl"
       person_id: "14323"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ruby Zwerling"
+      person_id: "pbp-rubyzwerling"
     - department: "direction"
       role: "choreographer"
       name: "George Tapps"
       person_id: "39468"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Crayon"
+      person_id: "pbp-crayon"
   producers:
     - role: "producer"
       name: "Stan Zucker"
       person_id: "100817"
-  crew: []
+    - role: "Producer"
+      name: "Ken Robey"
+      person_id: "pbp-kenrobey"
+    - role: "Producer"
+      name: "Stan Zucker"
+      person_id: "100817"
+  crew:
+    - role: "Stage Manager"
+      name: "David Kanter"
+      person_id: "21898"
   orchestra: []
   replacements: []
 box_office:
@@ -211,7 +270,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -237,6 +295,7 @@ sources:
 | --- | --- |
 | Opened | 1948-09-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-18 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -269,7 +328,13 @@ No pre-Broadway engagement recorded.
 | Performer | Larry Douglas |
 | Performer | Moreland Kortkam |
 | Performer | Morey Amsterdam |
+| Performer | Nancy Andrews |
 | Performer | Raul Reyes |
+| Performer | Abbott Dancers |
+| Performer | Gerald Austen |
+| Performer | Harold and Lola |
+| Performer | Mazzone and the Holloway Sisters |
+| Performer | Mitzi Norvello |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -277,10 +342,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ruby Zwerling |
 | lyricist | Carl Lampl |
 
 ## Direction and Choreography
@@ -291,17 +361,24 @@ No understudies, standbys or swings recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Crayon |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Paul Groll |
+| Press Representative | George Ross |
+| Producer | Ken Robey, Stan Zucker |
 | producer | Stan Zucker |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | David Kanter |
 
 ## Orchestra
 
@@ -311,6 +388,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Conception | Ken Robey |
+| Dance Arrangements | George Tapps |
+| Lyrics | Buddy Kaye, Carl Lampl, Stanley Arnold |
+| Music | Buddy Kaye, Carl Lampl, Stanley Arnold |
+| Production Supervisor | Mervyn Nelson |
+| Sketches | Howard Harris, Ken Robey, Sidney Zelinka |
+| Special Music Arrangements | Elliott Jacoby |
+| Writer | Howard Harris, Morey Amsterdam, Sidney Zelinka |
 | playwright | Sidney Zelinka |
 
 ## Box Office
@@ -334,7 +419,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

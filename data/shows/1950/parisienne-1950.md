@@ -69,12 +69,24 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Wanamaker"
+      person_id: "98223"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
       role: "costume designer"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
       name: "Paul Du+Pont"
       person_id: "87569"
   producers:
@@ -84,8 +96,23 @@ people:
     - role: "producer"
       name: "Sam Wanamaker"
       person_id: "98223"
+    - role: "Producer"
+      name: "Sam Wanamaker"
+      person_id: "98223"
+    - role: "Producer"
+      name: "Festival Theatre"
+      person_id: "pbp-festivaltheatre"
+    - role: "Producer"
+      name: "Terese Hayden"
+      person_id: "103463"
   crew:
     - role: "stage manager"
+      name: "William Sater Jr."
+      person_id: "111453"
+    - role: "Stage Manager"
+      name: "George Habib"
+      person_id: "pbp-georgehabib"
+    - role: "Stage Manager"
       name: "William Sater Jr."
       person_id: "111453"
   orchestra: []
@@ -151,6 +178,7 @@ sources:
 | --- | --- |
 | Opened | 1950-07-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-08-05 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -178,18 +206,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Sam Wanamaker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Howard Bay |
 | costume designer | Paul Du+Pont |
 | scenic designer | Howard Bay |
 
@@ -197,6 +233,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Festival Theatre, Sam Wanamaker, Terese Hayden |
 | producer | Sam Wanamaker |
 | producer (in association with) | Harriett Ames |
 
@@ -204,6 +241,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Habib, William Sater Jr. |
 | stage manager | William Sater Jr. |
 
 ## Orchestra
@@ -214,6 +252,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Harriett Ames |
+| Writer | Ashley Dukes |
+| from the French of | Henri Becque |
 | playwright | Ashley Dukes |
 
 ## Box Office

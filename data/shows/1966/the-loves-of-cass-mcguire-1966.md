@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-05"
   opening: "1966-10-06"
   closing: "1966-10-22"
 counts:
-  previews: null
+  previews: 1
   performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1966-10-06"
       end: "1966-10-22"
@@ -128,12 +128,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mother"
+      performer: "Frances E Brandt"
+      person_id: "34607"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dom"
+      performer: "Gary Barton"
+      person_id: "37672"
+      covers: null
+      start: null
+      end: null
+    - character: "Tessa"
+      performer: "Lesley Hunt"
+      person_id: "66623"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Mr. Ingram; Pat Quinn"
+      performer: "Tom McDermott"
+      person_id: "105505"
+      covers: null
+      start: null
+      end: null
+    - character: "Cass; Mrs. Butcher; Trilbe Costello"
+      performer: "Eleanor Phelps"
+      person_id: "29131"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Hilton Edwards"
+      person_id: "47075"
+    - department: "direction"
+      role: "Director"
       name: "Hilton Edwards"
       person_id: "47075"
     - department: "design"
@@ -144,11 +179,25 @@ people:
       role: "costume designer"
       name: "Noel Taylor"
       person_id: "85110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lloyd Burlingame"
+      person_id: "68218"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "associate producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick Arts Foundation"
+      person_id: "pbp-davidmerrickartsfoundation"
+    - role: "Associate Producer"
       name: "Samuel Liff"
       person_id: "98381"
   crew:
@@ -158,6 +207,12 @@ people:
     - role: "production stage manager"
       name: "Mitchell Erickson"
       person_id: "81190"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Lesley Hunt"
+      person_id: "66623"
   orchestra: []
   replacements: []
 box_office:
@@ -204,12 +259,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -230,19 +282,20 @@ sources:
 
 # The Loves of Cass McGuire
 
-*Original play · opened 06 October 1966 at the Hayes Theatre, New York*
+*Original play · opened 06 October 1966 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-06 |
-| Previewed from | — |
+| Previewed from | 1966-10-05 |
+| Previews | 1 |
 | Closed | 1966-10-22 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -260,6 +313,7 @@ No pre-Broadway engagement recorded.
 | Dom | Gary Barton |
 | Harry | Liam Redmond |
 | Mother | Frances Brandt |
+| Mother | Frances E Brandt |
 | Mr. Ingram | Tom McDermott |
 | Mr. Ingram | Dennis King |
 | Mrs. Butcher | Dorothy Blackburn |
@@ -272,7 +326,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cass; Mrs. Butcher; Trilbe Costello | Eleanor Phelps | Understudy/Swing |
+| Dom | Gary Barton | Understudy/Swing |
+| Harry; Mr. Ingram; Pat Quinn | Tom McDermott | Understudy/Swing |
+| Tessa | Lesley Hunt | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,12 +345,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Hilton Edwards |
 | director | Hilton Edwards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Scenic Design | Lloyd Burlingame |
 | costume designer | Noel Taylor |
 | scenic designer | Lloyd Burlingame |
 
@@ -295,6 +361,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Liff |
+| Press Representative | Harvey B Sabinson, Jay Russell, Lee Solters |
+| Producer | David Merrick Arts Foundation |
 | associate producer | Samuel Liff |
 | press representative | Lee Solters |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -303,6 +372,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | Lesley Hunt |
 | production stage manager | Mitchell Erickson |
 | stage manager | Lesley Hunt |
 
@@ -314,6 +385,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Brian Friel |
 | playwright | Brian Friel |
 
 ## Box Office
@@ -340,15 +412,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

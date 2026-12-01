@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-12-24"
   opening: "1987-01-11"
   closing: "1987-03-15"
 counts:
-  previews: null
+  previews: 21
   performances: 73
   intermissions: 0
 runtime_minutes: null
@@ -142,7 +142,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mrs. Fraser"
+      performer: "Roo Brown"
+      person_id: "95886"
+      covers: null
+      start: null
+      end: null
+    - character: "Maxine; Sylvia; Vera"
+      performer: "Nancy Callman"
+      person_id: "83437"
+      covers: null
+      start: null
+      end: null
+    - character: "Geoffrey"
+      performer: "David Doty"
+      person_id: "21676"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy; Lynne"
+      performer: "Susanna Frazer"
+      person_id: "102230"
+      covers: null
+      start: null
+      end: null
+    - character: "Rose"
+      performer: "Gwen Shepherd"
+      person_id: "42417"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy; Mavis"
+      performer: "Candace Tovar"
+      person_id: "14124"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -150,10 +186,26 @@ people:
       role: "music arranger"
       name: "Peter Howard"
       person_id: "89231"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Peter Howard"
+      person_id: "89231"
     - department: "direction"
       role: "director"
       name: "Tommy Tune"
       person_id: "105772"
+    - department: "direction"
+      role: "Director"
+      name: "Tommy Tune"
+      person_id: "105772"
+    - department: "direction"
+      role: "Directorial Associate"
+      name: "Bruce Lumpkin"
+      person_id: "13209"
+    - department: "direction"
+      role: "Choreographic Associate"
+      name: "Marge Champion"
+      person_id: "72749"
     - department: "design"
       role: "lighting designer"
       name: "Beverly Emmons"
@@ -182,6 +234,34 @@ people:
       role: "sound designer"
       name: "Otts Munderloh"
       person_id: "86389"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Jenkins"
+      person_id: "21887"
+    - department: "design"
+      role: "Costume Design"
+      name: "Neil Spisak"
+      person_id: "84167"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beverly Emmons"
+      person_id: "10931"
+    - department: "design"
+      role: "Sound Design"
+      name: "Otts Munderloh"
+      person_id: "86389"
+    - department: "design"
+      role: "Hair Design"
+      name: "Kelvin R Trahan"
+      person_id: "63126"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Kelvin R Trahan"
+      person_id: "63126"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Craig Miller"
+      person_id: "19981"
   producers:
     - role: "producer"
       name: "James M Nederlander"
@@ -189,11 +269,35 @@ people:
     - role: "associate producer"
       name: "Stanley A Glickman"
       person_id: "100831"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+    - role: "Producer"
+      name: "Elizabeth I McCann"
+      person_id: "29619"
+    - role: "Producer"
+      name: "Bill Kenwright"
+      person_id: "11177"
+    - role: "Associate Producer"
+      name: "Stanley A Glickman"
+      person_id: "100831"
   crew:
     - role: "production stage manager"
       name: "Bruce Lumpkin"
       person_id: "13209"
     - role: "stage manager"
+      name: "David Wolfe"
+      person_id: "22432"
+    - role: "Production Stage Manager"
+      name: "Bruce Lumpkin"
+      person_id: "13209"
+    - role: "Stage Manager"
       name: "David Wolfe"
       person_id: "22432"
   orchestra: []
@@ -301,11 +405,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -343,7 +444,8 @@ Stepping Out is a play written by Richard Harris in 1984. It was produced in the
 | Field | Value |
 | --- | --- |
 | Opened | 1987-01-11 |
-| Previewed from | — |
+| Previewed from | 1986-12-24 |
+| Previews | 21 |
 | Closed | 1987-03-15 |
 | Performances | 73 |
 | Intermissions | 0 |
@@ -380,24 +482,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andy; Mavis | Candace Tovar | Understudy/Swing |
+| Dorothy; Lynne | Susanna Frazer | Understudy/Swing |
+| Geoffrey | David Doty | Understudy/Swing |
+| Maxine; Sylvia; Vera | Nancy Callman | Understudy/Swing |
+| Mrs. Fraser | Roo Brown | Understudy/Swing |
+| Rose | Gwen Shepherd | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Peter Howard |
 | music arranger | Peter Howard |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographic Associate | Marge Champion |
+| Director | Tommy Tune |
+| Directorial Associate | Bruce Lumpkin |
 | director | Tommy Tune |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Craig Miller |
+| Costume Design | Neil Spisak |
+| Hair Design | Kelvin R Trahan |
+| Lighting Design | Beverly Emmons |
+| Make-Up Design | Kelvin R Trahan |
+| Scenic Design | David Jenkins |
+| Sound Design | Otts Munderloh |
 | associate lighting designer | Craig Miller |
 | costume designer | Neil Spisak |
 | hair designer | Kelvin R Trahan |
@@ -410,6 +534,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Stanley A Glickman |
+| Casting | Lyons/ Isaacson |
+| General Manager | Next Wave Management |
+| General Press Representative | The Jacksina Company, Inc. |
+| Producer | Bill Kenwright, Elizabeth I McCann, James M Nederlander, Jerome Minskoff, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Stanley A Glickman |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -421,6 +551,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bruce Lumpkin |
+| Stage Manager | David Wolfe |
 | production stage manager | Bruce Lumpkin |
 | stage manager | David Wolfe |
 
@@ -432,6 +564,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Peter Howard |
+| Special Effects | Chic Silber |
+| Writer | Richard Harris |
 | dialect consultant | Elizabeth Smith |
 | playwright | Richard Harris |
 
@@ -472,13 +607,9 @@ The play concerns eight individuals from disparate backgrounds and with differin
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

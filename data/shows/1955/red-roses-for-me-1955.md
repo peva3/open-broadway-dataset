@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1955-12-28"
       end: "1956-01-21"
@@ -233,12 +233,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lonely Man"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brennan o' the Moor"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ayamonn Breydon"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammy; Third Railwayman"
+      performer: "David McDaniel"
+      person_id: "22050"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Edwin Finckel"
+      person_id: "28473"
+    - department: "music"
+      role: "Incidental Music"
       name: "Edwin Finckel"
       person_id: "28473"
     - department: "direction"
@@ -249,6 +281,14 @@ people:
       role: "director"
       name: "John O'Shaughnessy"
       person_id: "58264"
+    - department: "direction"
+      role: "Director"
+      name: "John O'Shaughnessy"
+      person_id: "58264"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anna Sokolow"
+      person_id: "5696"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -257,8 +297,19 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
   producers:
     - role: "producer"
+      name: "Gordon W Pollock"
+      person_id: "41364"
+    - role: "Producer"
       name: "Gordon W Pollock"
       person_id: "41364"
   crew:
@@ -268,6 +319,15 @@ people:
     - role: "general stage manager"
       name: "William Weaver"
       person_id: "111687"
+    - role: "General Stage Manager"
+      name: "William Weaver"
+      person_id: "111687"
+    - role: "Stage Manager"
+      name: "Arthur Barkow"
+      person_id: "6840"
+    - role: "Stage Manager"
+      name: "Lew Shoskes"
+      person_id: "pbp-lewshoskes"
   orchestra: []
   replacements: []
 box_office:
@@ -344,7 +404,7 @@ sources:
 
 # Red Roses for Me
 
-*Original play · opened 28 December 1955 at the Booth Theatre (Broadway), New York*
+*Original play · opened 28 December 1955 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -356,11 +416,12 @@ Red Roses for Me is a four-act play written by Irish playwright Seán O'Casey wh
 | --- | --- |
 | Opened | 1955-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-01-21 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -374,7 +435,9 @@ No pre-Broadway engagement recorded.
 | Another Girl | Eve Beck |
 | Another Lounger | Jeff Duncan |
 | Ayamonn Breydon | Kevin McCarthy |
+| Ayamonn Breydon | Kevin Mccarthy |
 | Brennan o' the Moor | E G Marshall |
+| Brennan o' the Moor | EG Marshall |
 | Dowzard | Jock McGraw |
 | Drifter | Jack Moore |
 | Dympna | Katherine Hynes |
@@ -388,6 +451,7 @@ No pre-Broadway engagement recorded.
 | Inspector Finglas | Shamus Locke |
 | Lamplighter | David Ryan |
 | Lonely Man | David Goldstein |
+| Lonely Man | David Gold |
 | Lounger | Paul Sanasardo |
 | Mrs. Breydon | Eileen Crowe |
 | Mulcanny | Casey Walters |
@@ -395,6 +459,7 @@ No pre-Broadway engagement recorded.
 | Rev. E. Clinton | Michael Clarke Laurence |
 | Roory O'Balacaun | Eamon Flynn |
 | Sammy | David McDaniel |
+| Sammy; Third Railwayman | David McDaniel |
 | Samuel | Whitford Kane |
 | Second Neighbor | Page Johnson |
 | Second Railwayman | Lou Frizzell |
@@ -407,16 +472,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Edwin Finckel |
 | composer (incidental music) | Edwin Finckel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Anna Sokolow |
+| Director | John O'Shaughnessy |
 | choreographer | Anna Sokolow |
 | director | John O'Shaughnessy |
 
@@ -424,6 +496,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Howard Bay |
 
@@ -431,12 +505,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Jack Weiser |
+| General Press Representative | David Lipsky, David Shearer, Phillip Bloom |
+| Producer | Gordon W Pollock |
 | producer | Gordon W Pollock |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | William Weaver |
+| Stage Manager | Arthur Barkow, Lew Shoskes |
 | general stage manager | William Weaver |
 | stage manager | Arthur Barkow |
 
@@ -448,6 +527,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sean O'Casey |
 | playwright | Sean O'Casey |
 
 ## Box Office

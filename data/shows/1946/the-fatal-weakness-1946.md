@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "George Kelly"
       person_id: "38959"
+    - department: "direction"
+      role: "Director"
+      name: "George Kelly"
+      person_id: "38959"
     - department: "design"
       role: "costume designer"
       name: "Bianca Stroock"
@@ -88,10 +92,25 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -157,6 +176,7 @@ sources:
 | --- | --- |
 | Opened | 1946-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-01 |
 | Performances | 119 |
 | Intermissions | 0 |
@@ -185,6 +205,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -193,12 +217,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Kelly |
 | director | George Kelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Bianca Stroock |
 | scenic designer | Donald Oenslager |
 
@@ -206,6 +234,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -220,6 +249,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Writer | George Kelly |
 | playwright | George Kelly |
 | production supervisor | Lawrence Langner |
 

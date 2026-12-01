@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-05"
-  closing: null
+  closing: "1928-03-17"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Cosmopolitan Theatre"
       city: "New York"
       start: "1928-03-05"
-      end: null
+      end: "1928-03-17"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Smithson"
+      performer: "Edward E Rose"
+      person_id: "27835"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,10 +185,21 @@ people:
       role: "director (staging)"
       name: "Mabel Brownell"
       person_id: "70936"
+    - department: "direction"
+      role: "Staging"
+      name: "Clifford Brooke"
+      person_id: "19059"
+    - department: "direction"
+      role: "Staging"
+      name: "Mabel Brownell"
+      person_id: "70936"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Chamberlain Brown Cosmopolitan Artists"
+      person_id: "pbp-chamberlainbrowncosmopolitanartists"
   crew: []
   orchestra: []
   replacements: []
@@ -217,7 +235,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -256,12 +273,13 @@ Veiller used his experience as a crime reporter to develop the play, but he was 
 | --- | --- |
 | Opened | 1928-03-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-17 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Cosmopolitan Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -285,6 +303,7 @@ No pre-Broadway engagement recorded.
 | Mary Turner | Violet Heming |
 | Richard Gilder | Charles Ray |
 | Sarah | Julia Hoyt |
+| Smithson | Edward E Rose |
 | Smithson | Edward Rose |
 | Thomas | Robert Linden |
 | Thompson | George Hoag |
@@ -298,6 +317,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -306,6 +329,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clifford Brooke, Mabel Brownell |
 | director (staging) | Mabel Brownell |
 
 ## Design
@@ -316,6 +340,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chamberlain Brown Cosmopolitan Artists |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -330,6 +355,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bayard Veiller |
 | playwright | Bayard Veiller |
 
 ## Box Office
@@ -351,7 +377,6 @@ After being released from prison, Turner sets up a gang that engages in shady ac
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

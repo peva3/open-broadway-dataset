@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gwynneth"
+      performer: "Jayne Meadows"
+      person_id: "53391"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,14 +178,28 @@ people:
       role: "director"
       name: "Herman Shumlin"
       person_id: "46845"
+    - department: "direction"
+      role: "Director"
+      name: "Herman Shumlin"
+      person_id: "46845"
     - department: "design"
       role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
     - role: "producer"
       name: "John H Moses"
       person_id: "57623"
+    - role: "Producer"
+      name: "John H Moses"
+      person_id: "57623"
+    - role: "Producer"
+      name: "Mark Hanna"
+      person_id: "pbp-markhanna"
   crew: []
   orchestra: []
   replacements: []
@@ -251,6 +272,7 @@ Kiss Them for Me is a play by Luther Davis. It was staged on Broadway in 1945 an
 | --- | --- |
 | Opened | 1945-03-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-23 |
 | Performances | 110 |
 | Intermissions | 0 |
@@ -275,6 +297,7 @@ No pre-Broadway engagement recorded.
 | F. Neilson | John McGovern |
 | Gunner | George Mathews |
 | Gwynneth | Jayne Cotter |
+| Gwynneth | Jayne Meadows |
 | Hedrick | Dudley Sadler |
 | Lt. Commander Wallace | Edward Crandall |
 | Mac | Richard Davis |
@@ -292,6 +315,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -300,18 +327,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John H Moses, Mark Hanna |
 | producer | John H Moses |
 
 ## Stage Crew
@@ -326,6 +356,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Shore Leave" | Frederic Wakeman |
+| Writer | Luther Davis |
 | playwright | Luther Davis |
 
 ## Box Office

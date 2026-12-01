@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-02"
-  closing: null
+  closing: "1931-03-07"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Liberty Theatre"
       city: "New York"
       start: "1931-03-02"
-      end: null
+      end: "1931-03-07"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Oliver Cornish"
+      performer: "Douglas Gilmore"
+      person_id: "25675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colin Cornish"
+      performer: "Frederick Sullivan"
+      person_id: "37062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +115,15 @@ people:
       role: "director (staging)"
       name: "Gabriel Beer Hoffman"
       person_id: "37426"
+    - department: "direction"
+      role: "Staging"
+      name: "Gabriel Beer Hoffman"
+      person_id: "37426"
   producers:
     - role: "producer"
+      name: "Martin Jones"
+      person_id: "75287"
+    - role: "Producer"
       name: "Martin Jones"
       person_id: "75287"
   crew: []
@@ -141,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -171,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1931-03-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-07 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Liberty Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -188,10 +209,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Clara | Muriel Stone |
 | Colin Cornish | Fred Sullivan |
+| Colin Cornish | Frederick Sullivan |
 | Cynthia Wiman | Brenda Dahlen |
 | Glen Cornish | Edith Meiser |
 | Holden Simms | Jack McKee |
 | Oliver Cornish | Douglas Gillmore |
+| Oliver Cornish | Douglas Gilmore |
 | Pamela Cornish | Catherine Proctor |
 | Peter Cornish | Mary Hay |
 | Stephen Gordon | John Breeden |
@@ -202,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -210,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gabriel Beer Hoffman |
 | director (staging) | Gabriel Beer Hoffman |
 
 ## Design
@@ -220,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Martin Jones |
 | producer | Martin Jones |
 
 ## Stage Crew
@@ -234,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Anthony Baird, Bruce Spaulding, Mary Hay, Nella Steward |
 | playwright | Nella Steward |
 
 ## Box Office
@@ -254,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -114,7 +114,27 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Vanessa Brown"
+      person_id: "106711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bodo Muller"
+      performer: "Eric Roberts"
+      person_id: "31236"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Babette Muller"
+      performer: "Vanessa Brown"
+      person_id: "106711"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -122,8 +142,20 @@ people:
       role: "composer (incidental music)"
       name: "Paul Bowles"
       person_id: "87470"
+    - department: "music"
+      role: "Music Director"
+      name: "Alexander Haas"
+      person_id: "2634"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Paul Bowles"
+      person_id: "87470"
     - department: "direction"
       role: "director"
+      name: "Herman Shumlin"
+      person_id: "46845"
+    - department: "direction"
+      role: "Director"
       name: "Herman Shumlin"
       person_id: "46845"
     - department: "design"
@@ -134,9 +166,23 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+  producers:
+    - role: "Producer"
+      name: "Herman Shumlin"
+      person_id: "46845"
   crew:
     - role: "stage manager"
+      name: "Felix Jacoves"
+      person_id: "33622"
+    - role: "Stage Manager"
       name: "Felix Jacoves"
       person_id: "33622"
   orchestra: []
@@ -170,11 +216,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -209,6 +253,7 @@ Watch on the Rhine is a 1941 American play by Lillian Hellman.  In an essay on W
 | --- | --- |
 | Opened | 1941-04-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-21 |
 | Performances | 378 |
 | Intermissions | 0 |
@@ -228,6 +273,7 @@ No pre-Broadway engagement recorded.
 | Babette Muller | Vanessa Brown |
 | Babette Muller | Anne Blyth |
 | Bodo Muller | Eric Roberts |
+| Bodo Muller | Eric Roberts |
 | David Farrelly | John Lodge |
 | Fanny Farrelly | Lucile Watson |
 | Joseph | Frank Wilson |
@@ -236,29 +282,41 @@ No pre-Broadway engagement recorded.
 | Marthe de Brancovis | Helen Trenholme |
 | Sara Muller | Mady Christians |
 | Teck de Brancovis | George Coulouris |
+| Unnamed role | Vanessa Brown |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Babette Muller | Vanessa Brown | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Paul Bowles |
+| Music Director | Alexander Haas |
 | composer (incidental music) | Paul Bowles |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Herman Shumlin |
 | director | Herman Shumlin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Jo Mielziner |
 | costume designer | Helene Pons |
 | scenic designer | Jo Mielziner |
 
@@ -266,6 +324,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kermit Bloomgarden |
+| Press Representative | Richard Maney, Sol Jacobson |
+| Producer | Herman Shumlin |
 | general manager | Kermit Bloomgarden |
 | press representative | Richard Maney |
 
@@ -273,6 +334,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Felix Jacoves |
 | stage manager | Felix Jacoves |
 
 ## Orchestra
@@ -283,6 +345,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lillian Hellman |
 | assistant to jo mielziner | George Jenkins |
 | playwright | Lillian Hellman |
 
@@ -308,14 +371,13 @@ Teck threatens to expose Kurt's plans to the Nazis unless they pay him $10,000 t
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

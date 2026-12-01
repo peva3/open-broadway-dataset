@@ -101,8 +101,16 @@ people:
       role: "composer (incidental music)"
       name: "Zvi Rosen"
       person_id: "112655"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Zvi Rosen"
+      person_id: "112655"
     - department: "direction"
       role: "director"
+      name: "Israel Becker"
+      person_id: "49058"
+    - department: "direction"
+      role: "Director"
       name: "Israel Becker"
       person_id: "49058"
     - department: "design"
@@ -113,6 +121,14 @@ people:
       role: "lighting designer"
       name: "Michael Lieberman"
       person_id: "78901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Sharir"
+      person_id: "22270"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Lieberman"
+      person_id: "78901"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -120,6 +136,12 @@ people:
     - role: "producer"
       name: "Little Theater Inc"
       person_id: "68111"
+    - role: "Producer"
+      name: "Little Theater Inc"
+      person_id: "68111"
+    - role: "Original Producer"
+      name: "The National Theatre of Israel"
+      person_id: "pbp-thenationaltheatreofisrael"
   crew: []
   orchestra: []
   replacements: []
@@ -185,6 +207,7 @@ sources:
 | --- | --- |
 | Opened | 1964-02-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-03-22 |
 | Performances | 17 |
 | Intermissions | 0 |
@@ -216,22 +239,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Zvi Rosen |
 | composer (incidental music) | Zvi Rosen |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Israel Becker |
 | director | Israel Becker |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael Lieberman |
+| Scenic Design | David Sharir |
 | lighting designer | Michael Lieberman |
 | scenic designer | David Sharir |
 
@@ -239,6 +270,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Benjamin Rothman |
+| Original Producer | The National Theatre of Israel |
+| Press Representative | David Lipsky, Lawrence Witchel |
+| Producer | Little Theater Inc |
 | producer | Little Theater Inc |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -254,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Zio Tomer |
 | playwright | Ben Zio Tomer |
 
 ## Box Office

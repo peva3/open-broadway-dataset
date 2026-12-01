@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-17"
   opening: "1996-03-24"
   closing: "1997-01-05"
 counts:
-  previews: null
+  previews: 5
   performances: 234
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1996-03-24"
       end: "1997-01-05"
@@ -45,11 +45,28 @@ people:
       role: "scenic designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Sound Design"
+      name: "Charles McIntyre"
+      person_id: "pbp-charlesmcintyre"
   producers:
     - role: "producer"
       name: "Jyll Rosenfeld"
       person_id: "61634"
-  crew: []
+    - role: "Producer"
+      name: "Abe Hirschfeld"
+      person_id: "pbp-abehirschfeld"
+    - role: "Executive Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+  crew:
+    - role: "Stage Manager"
+      name: "Don Myers"
+      person_id: "24053"
   orchestra: []
   replacements: []
 box_office:
@@ -289,10 +306,8 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -312,19 +327,20 @@ sources:
 
 # Love Thy Neighbor
 
-*Original musical · opened 24 March 1996 at the Booth Theatre (Broadway), New York*
+*Original musical · opened 24 March 1996 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-03-24 |
-| Previewed from | — |
+| Previewed from | 1996-03-17 |
+| Previews | 5 |
 | Closed | 1997-01-05 |
 | Performances | 234 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -343,6 +359,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -355,18 +375,29 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Neil Peter Jampolis |
+| Sound Design | Charles McIntyre |
 | scenic designer | Neil Peter Jampolis |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Veronica Claypool |
+| Executive Producer | Jyll Rosenfeld |
+| General Manager | Joseph Harris |
+| General Press Representative | Rubenstein Public Relations Company, Inc. |
+| Press Representative | Mitchell Zamarin |
+| Producer | Abe Hirschfeld |
 | general manager | Joseph Harris |
 | producer | Jyll Rosenfeld |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Don Myers |
 
 ## Orchestra
 
@@ -376,6 +407,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Neil Peter Jampolis |
+| Technical Supervision | Harris Production Services |
+| Writer | Jackie Mason |
 | playwright | Jackie Mason |
 
 ## Box Office
@@ -409,10 +443,8 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

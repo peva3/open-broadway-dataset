@@ -101,8 +101,20 @@ people:
       role: "director (staging)"
       name: "Hilton Edwards"
       person_id: "47075"
+    - department: "direction"
+      role: "Staging"
+      name: "Hilton Edwards"
+      person_id: "47075"
     - department: "design"
       role: "scenic designer"
+      name: "Molly MacEwen"
+      person_id: "81543"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hilton Edwards"
+      person_id: "47075"
+    - department: "design"
+      role: "Scenic Design"
       name: "Molly MacEwen"
       person_id: "81543"
   producers:
@@ -112,6 +124,15 @@ people:
     - role: "producer"
       name: "Dublin Gate Theatre"
       person_id: "25873"
+    - role: "Producer"
+      name: "Richard Aldrich"
+      person_id: "92464"
+    - role: "Producer"
+      name: "Richard Meyers"
+      person_id: "92984"
+    - role: "Producer"
+      name: "The Dublin Gate Theatre"
+      person_id: "pbp-thedublingatetheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -177,6 +198,7 @@ sources:
 | --- | --- |
 | Opened | 1948-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-03-06 |
 | Performances | 14 |
 | Intermissions | 0 |
@@ -208,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -216,18 +242,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hilton Edwards |
 | director (staging) | Hilton Edwards |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Hilton Edwards |
+| Scenic Design | Molly MacEwen |
 | scenic designer | Molly MacEwen |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Aldrich, Richard Meyers, The Dublin Gate Theatre |
 | producer | Dublin Gate Theatre |
 | producer (in association with) | Brian Doherty |
 
@@ -243,6 +273,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Brian Doherty |
+| Writer | Michéal MacLiammóir |
 | playwright | Michéal MacLiammóir |
 
 ## Box Office

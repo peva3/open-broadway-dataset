@@ -7,13 +7,13 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-10-28"
   opening: "1997-11-24"
-  closing: null
+  closing: "1998-02-01"
 counts:
-  previews: null
+  previews: 25
   performances: 79
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Brooks Atkinson Theatre"
       city: "New York"
       start: "1997-11-24"
-      end: null
+      end: "1998-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,7 +100,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Cynthia; The Narrator"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "C. J."
+      performer: "CE Smith"
+      person_id: "13900"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. Cynthia; The Narrator"
+      performer: "Toni SeaWright"
+      person_id: "105809"
+      covers: null
+      start: null
+      end: null
+    - character: "Debbie; Sukki; Susan"
+      performer: "CJay Philip"
+      person_id: "pbp-cjayphilip"
+      covers: null
+      start: null
+      end: null
+    - character: "C. J.; Chip; Clarence; Jessie-Lee"
+      performer: "Jamie Patterson"
+      person_id: "52358"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -124,8 +156,44 @@ people:
       role: "associate conductor"
       name: "Ronald Metcalfe"
       person_id: "95784"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Conductor"
+      name: "Lon Hoyt"
+      person_id: "68464"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ronald Metcalfe"
+      person_id: "95784"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Michael McElroy"
+      person_id: "78963"
     - department: "direction"
       role: "director (staging)"
+      name: "Marion J Caffey"
+      person_id: "74100"
+    - department: "direction"
+      role: "Director"
+      name: "Marion J Caffey"
+      person_id: "74100"
+    - department: "direction"
+      role: "Choreographer"
       name: "Marion J Caffey"
       person_id: "74100"
     - department: "design"
@@ -152,11 +220,60 @@ people:
       role: "make-up designer"
       name: "Sandy Linter"
       person_id: "98550"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jonathan Bixby"
+      person_id: "59098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Design"
+      name: "Maury Hopson"
+      person_id: "77273"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Sandy Linter"
+      person_id: "98550"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Kurt Fischer"
+      person_id: "64212"
+    - department: "design"
+      role: "Associate Hair Design/Wigmaker"
+      name: "Bettie Rogers"
+      person_id: "10435"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
   producers:
     - role: "producer"
       name: "Kenneth Waissman"
       person_id: "63471"
     - role: "associate producer"
+      name: "Sharleen Cooper Cohen"
+      person_id: "99511"
+    - role: "Producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "Producer"
+      name: "Bryan Bantry"
+      person_id: "pbp-bryanbantry"
+    - role: "Associate Producer"
       name: "Sharleen Cooper Cohen"
       person_id: "99511"
   crew:
@@ -169,7 +286,40 @@ people:
     - role: "production stage manager"
       name: "Robert Mark Kalfin"
       person_id: "94496"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Robert Mark Kalfin"
+      person_id: "94496"
+    - role: "Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Assistant Stage Manager"
+      name: "CJay Philip"
+      person_id: "pbp-cjayphilip"
+  orchestra:
+    - instrument: "Bass"
+      performer: "Konrad Adderley"
+      person_id: "64097"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Percussion"
+      performer: "A. Aguilar"
+      person_id: "pbp-aaguilar"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Craig Johnson"
+      person_id: "19972"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jimmy Cozier"
+      person_id: "55649"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -270,13 +420,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -303,13 +448,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1997-11-24 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1997-10-28 |
+| Previews | 25 |
+| Closed | 1998-02-01 |
 | Performances | 79 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -320,11 +466,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | C. J. | C E Smith |
+| C. J. | CE Smith |
 | Chip | Victor Trent Cook |
 | Clarence | Eugene Fleming |
 | Debbie | Debra Walton |
 | Jessie-Lee | Jose Llana |
 | Mrs. Cynthia | Toni SeaWright |
+| Mrs. Cynthia; The Narrator | Carol Dennis |
 | Sukki | CJay Hardy |
 | Sukki | Catherine Morin |
 | Susan | Stacy Francis |
@@ -334,12 +482,27 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| C. J.; Chip; Clarence; Jessie-Lee | Jamie Patterson | Understudy/Swing |
+| Debbie; Sukki; Susan | CJay Philip | Understudy/Swing |
+| Mrs. Cynthia; The Narrator | Toni SeaWright | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ronald Metcalfe |
+| Conductor | Lon Hoyt |
+| Dance Music Arrangements | Daryl Waters |
+| Musical Director | Lon Hoyt |
+| Musical Supervisor | Daryl Waters |
+| Orchestrations | Daryl Waters |
+| Vocal Arrangements | Michael McElroy |
 | associate conductor | Ronald Metcalfe |
 | composer | Neil Young |
 | conductor | Lon Hoyt |
@@ -350,12 +513,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Marion J Caffey |
+| Director | Marion J Caffey |
 | director (staging) | Marion J Caffey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | David Lander |
+| Associate Costume Design | Gregory Gale |
+| Associate Hair Design/Wigmaker | Bettie Rogers |
+| Associate Sound Design | Kurt Fischer |
+| Costume Design | Jonathan Bixby |
+| Hair Design | Maury Hopson |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Make-Up Design | Sandy Linter |
+| Sound Design | Jonathan Deans |
 | costume designer | Jonathan Bixby |
 | hair designer | Maury Hopson |
 | lighting designer | Jules Fisher |
@@ -367,6 +541,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Sharleen Cooper Cohen |
+| Casting | Peter Wise |
+| Company Manager | Dave Harris |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | Nancy Richards |
+| Press Representative | Helene Davis, Pete Sanders |
+| Producer | Bryan Bantry, Kenneth Waissman |
 | advertising | Inc. Serino Coyne |
 | associate producer | Sharleen Cooper Cohen |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -380,18 +563,39 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | CJay Philip |
+| Production Stage Manager | Robert Mark Kalfin |
+| Stage Manager | Jimmie Lee Smith |
 | assistant stage manager | CJay Hardy |
 | production stage manager | Robert Mark Kalfin |
 | stage manager | Jimmie Lee Smith |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Konrad Adderley |
+| Drums | Clint de Ganon |
+| Guitar | Steve Bargonetti |
+| Percussion | A. Aguilar |
+| Trumpet | Craig Johnson |
+| Woodwinds | Jimmy Cozier |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Carole Lee Carroll |
+| Conception | Marion J Caffey |
+| Dance Captain | Debra Walton |
+| Featured Songs | Alan Bergman, Alex North, Alonzo Tucker, Antonio Reid, Barney Perkins, Barrett Strong, Bill Withers, Brian Holland, Cary Gilbert, Daryl Simmons, David Porter, Don McLean, Edward Holland, Jr., Eugene Record, Frederick J. Perren, Gerald Goldstein, Greg Perry, Hal Davis, Harvey Schmidt, Herman Griffith, Hy Zaret, Isaac Hayes, Ivy Joe Hunter, Jackie Wilson, James Brown, James D. Weatherly, Jimi Hendrix, Jimmy Campbell, John Fogerty, Johnny Terry, Kenneth Gamble, Kenneth St. Lewis, Kenny "Babyface" Edmonds, Lamont Dozier, Leon Huff, Les Carter, Linda Creed, Marilyn Bergman, Marvin Gaye, Marvin Hamlisch, Marvin Tarplin, Neil Young, Norman J. Whitfield, Norman Johnson, Reg Connelly, Robert Feldman, Rudy Clark, Stevie Wonder, Susan Carter, Sylvester Stewart, Thomas Bell, Tom Jones, Warren Moore, William Stevenson |
+| Music Preparation | Miller Music Services |
+| Musical Coordinator | Seymour Red Press |
+| Set Design | Neil Peter Jampolis |
+| Special Photography | Patrick Demarchelier |
+| Synthesizer | Lon Hoyt, Ronald Metcalfe |
+| Synthesizer Programmer | Zane Mark |
+| Technical Supervision | Arthur P Siccardi, Neil A Mazzella |
 | dance captain | Debra Walton |
 | musical coordinator | "Red" Seymour Press |
 | technical supervisor | Arthur Siccardi |
@@ -428,16 +632,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

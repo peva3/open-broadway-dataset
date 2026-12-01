@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-03-13"
   opening: "1997-03-27"
   closing: "1997-06-08"
 counts:
-  previews: null
+  previews: 17
   performances: 84
   intermissions: 0
 runtime_minutes: null
@@ -93,10 +93,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Clara; Etta Doris Meneffree"
+      performer: "Phyllis Bash"
+      person_id: "90006"
+      covers: null
+      start: null
+      end: null
+    - character: "Pete Davenport"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily Dale Kidder; Miss Lacey"
+      performer: "Nada Rowand"
+      person_id: "83288"
+      covers: null
+      start: null
+      end: null
+    - character: "Will Kidder"
+      performer: "Edward Seamon"
+      person_id: "28280"
+      covers: null
+      start: null
+      end: null
+    - character: "Carson; Ted Cleveland, Jr; Tom Jackson"
+      performer: "Tim Williams"
+      person_id: "pbp-timwilliams"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Composer"
+      name: "Richard Woodbury"
+      person_id: "93270"
     - department: "direction"
       role: "assistant to the director"
       name: "Abigail Deser"
@@ -105,6 +139,18 @@ people:
       role: "director"
       name: "Robert Falls"
       person_id: "94085"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Falls"
+      person_id: "94085"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Abigail Deser"
+      person_id: "589"
+    - department: "direction"
+      role: "Goodman Theatre Executive Director"
+      name: "Roche E. Schulfer"
+      person_id: "pbp-rocheeschulfer"
     - department: "design"
       role: "costume designer"
       name: "David C Woolard"
@@ -121,6 +167,30 @@ people:
       role: "scenic designer"
       name: "Thomas Lynch"
       person_id: "104615"
+    - department: "design"
+      role: "Sound Design"
+      name: "Richard Woodbury"
+      person_id: "93270"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Thomas Lynch"
+      person_id: "104615"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James F Ingalls"
+      person_id: "51493"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Matthew Bliss"
+      person_id: "pbp-matthewbliss"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "Peter West"
+      person_id: "89473"
   producers:
     - role: "producer"
       name: "Anita Waxman"
@@ -131,6 +201,30 @@ people:
     - role: "producer (in association with)"
       name: "\"i\" Robert Cole"
       person_id: "93896"
+    - role: "Producer"
+      name: "David Richenthal"
+      person_id: "22200"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Associate Producer"
+      name: "The Goodman Theatre"
+      person_id: "pbp-thegoodmantheatre"
+    - role: "Associate Producer"
+      name: "Robert Cole"
+      person_id: "pbp-robertcole"
+    - role: "Associate Producer"
+      name: "Neil J. Colvin"
+      person_id: "pbp-neiljcolvin"
+    - role: "Associate Producer"
+      name: "Orpheum Theatre"
+      person_id: "pbp-orpheumtheatre"
+    - role: "Associate Producer"
+      name: "Joan Finkelstein"
+      person_id: "55902"
   crew:
     - role: "stage manager"
       name: "John Handy"
@@ -138,6 +232,12 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
   orchestra: []
   replacements: []
 box_office:
@@ -278,11 +378,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -320,7 +417,8 @@ The Young Man from Atlanta is a drama written by American dramatist Horton Foote
 | Field | Value |
 | --- | --- |
 | Opened | 1997-03-27 |
-| Previewed from | — |
+| Previewed from | 1997-03-13 |
+| Previews | 17 |
 | Closed | 1997-06-08 |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -350,16 +448,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carson; Ted Cleveland, Jr; Tom Jackson | Tim Williams | Understudy/Swing |
+| Clara; Etta Doris Meneffree | Phyllis Bash | Understudy/Swing |
+| Lily Dale Kidder; Miss Lacey | Nada Rowand | Understudy/Swing |
+| Pete Davenport | William Cain | Understudy/Swing |
+| Will Kidder | Edward Seamon | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Composer | Richard Woodbury |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Abigail Deser |
+| Director | Robert Falls |
+| Goodman Theatre Executive Director | Roche E. Schulfer |
 | assistant to the director | Abigail Deser |
 | director | Robert Falls |
 
@@ -367,6 +480,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Lighting Designer | Peter West |
+| Assistant to Scenic Designer | Matthew Bliss |
+| Costume Design | David C Woolard |
+| Lighting Design | James F Ingalls |
+| Scenic Design | Thomas Lynch |
+| Sound Design | Richard Woodbury |
 | costume designer | David C Woolard |
 | lighting designer | James F Ingalls |
 | scenic designer | Thomas Lynch |
@@ -376,6 +495,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Joan Finkelstein, Neil J. Colvin, Orpheum Theatre, Robert Cole, The Goodman Theatre |
+| Casting | Telsey + Company |
+| Company Manager | Nick Kaledin |
+| General Manager | Robert Cole Productions, Inc. |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | FourFront, Inc. |
+| Press Representative | Irene Gandy, Roger Bean |
+| Producer | Anita Waxman, David Richenthal, Jujamcyn Theaters |
 | advertising | Grey Entertainment & Media |
 | associate producer | Joan Levy Finkelstein |
 | casting | Inc. Bernard Telsey Casting |
@@ -390,6 +518,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | John Handy |
 | production stage manager | Susie Cordon |
 | stage manager | John Handy |
 
@@ -401,6 +531,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Liz Lauren |
+| Playwright | Horton Foote |
+| Produced in Chicago in January 1997 | The Goodman Theatre |
+| Second Production in October 1995 | Huntington Theatre Company |
+| Technical Supervisor | Gene O'Donovan |
+| World Premiere Originally Produced by | Signature Theatre Company |
 | playwright | Horton Foote |
 | technical supervisor | Gene O'Donovan |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -445,13 +581,9 @@ Will talks about his only son, Bill, who had moved to Atlanta. Bill drowned six 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

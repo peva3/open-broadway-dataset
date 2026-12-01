@@ -101,6 +101,10 @@ people:
       role: "director"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Director"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "costume designer"
       name: "Mary Percy Schenck"
@@ -109,11 +113,28 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Percy Schenck"
+      person_id: "76173"
   producers:
     - role: "producer"
       name: "Fred F Finklehoffe"
       person_id: "36396"
-  crew: []
+    - role: "Producer"
+      name: "Fred F Finklehoffe"
+      person_id: "36396"
+  crew:
+    - role: "Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Associate Stage Manager"
+      name: "Richard Saunders"
+      person_id: "93121"
   orchestra: []
   replacements: []
 box_office:
@@ -181,7 +202,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -217,6 +237,7 @@ The Heiress is a 1947 play by American playwrights Ruth and Augustus Goetz adapt
 | --- | --- |
 | Opened | 1947-09-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-09-18 |
 | Performances | 410 |
 | Intermissions | 0 |
@@ -248,6 +269,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -256,12 +281,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jed Harris |
 | director | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Percy Schenck |
+| Scenic Design | Raymond Sovey |
 | costume designer | Mary Percy Schenck |
 | scenic designer | Raymond Sovey |
 
@@ -269,11 +297,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
+| Producer | Fred F Finklehoffe |
 | producer | Fred F Finklehoffe |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Stage Manager | Richard Saunders |
+| Stage Manager | Herman Shapiro |
 
 ## Orchestra
 
@@ -283,6 +316,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive in Charge | Shirley Berick |
+| Manager | Rube Bernstein |
+| Suggested by the novel <i>Washington Square</i> | Henry James |
+| Writer | Augustus Goetz, Ruth Goetz |
 | playwright | Ruth Goetz |
 
 ## Box Office
@@ -318,7 +355,6 @@ A few years later, Morris returns from California having made nothing of himself
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

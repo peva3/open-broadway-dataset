@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1972-06-22"
       end: "1972-10-21"
@@ -212,7 +212,142 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "The Barber; The Horse"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Quixote (Cervantes) [Alternate]"
+      performer: "David Atkinson"
+      person_id: "21508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Man of The Inquisition"
+      performer: "Robert Cromwell"
+      person_id: "93933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Horse; Tenorio"
+      performer: "Fernando Grahal"
+      person_id: "33706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Man of The Inquisition"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Horse; Jose"
+      performer: "Hechter Ubarry"
+      person_id: "44897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aldonza (Dulcinea) [Alternate]"
+      performer: "Gerrianne Raphael"
+      person_id: "40088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro; The Horse"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Man of The Inquisition"
+      performer: "David Wasson"
+      person_id: "22405"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Padre"
+      performer: "Ronn Carroll"
+      person_id: "95839"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing Dancer"
+      performer: "Joe Lorden"
+      person_id: "56387"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Quixote (Cervantes); Dr. Carrasco"
+      performer: "Renato Cibelli"
+      person_id: "92137"
+      covers: null
+      start: null
+      end: null
+    - character: "The Barber; The Horse"
+      performer: "Ted Forlow"
+      person_id: "103205"
+      covers: null
+      start: null
+      end: null
+    - character: "Aldonza (Dulcinea); Maria"
+      performer: "Laura Kenyon"
+      person_id: "64946"
+      covers: null
+      start: null
+      end: null
+    - character: "Pedro; The Horse"
+      performer: "Jeff Killion"
+      person_id: "54189"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Carrasco; The Barber; The Horse"
+      performer: "Alfred Leberfeld"
+      person_id: "3001"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonia; Fermina"
+      performer: "Joyce McDonald"
+      person_id: "60537"
+      covers: null
+      start: null
+      end: null
+    - character: "The Housekeeper"
+      performer: "Rita Metzger"
+      person_id: "93509"
+      covers: null
+      start: null
+      end: null
+    - character: "The Innkeeper"
+      performer: "Shev Rodgers"
+      person_id: "99853"
+      covers: null
+      start: null
+      end: null
+    - character: "Sancho Panza"
+      performer: "Edmond Varrato"
+      person_id: "27266"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain of the Inquisition"
+      performer: "David Wasson"
+      person_id: "22405"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -224,12 +359,36 @@ people:
       role: "choreographer"
       name: "Jack Cole"
       person_id: "50150"
+    - department: "direction"
+      role: "Director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jack Cole"
+      person_id: "50150"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
     - department: "design"
       role: "costume designer"
+      name: "Patton Campbell"
+      person_id: "87378"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
       name: "Patton Campbell"
       person_id: "87378"
   producers:
@@ -239,6 +398,12 @@ people:
     - role: "producer"
       name: "Albert W Selden"
       person_id: "2276"
+    - role: "Producer"
+      name: "Albert Selden"
+      person_id: "2236"
+    - role: "Producer"
+      name: "Hal James"
+      person_id: "42905"
   crew:
     - role: "production stage manager"
       name: "James Gelb"
@@ -246,8 +411,18 @@ people:
     - role: "stage manager"
       name: "Patrick Horrigan"
       person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
   orchestra:
     - instrument: "guitarist"
+      performer: "Stephen Sahlein"
+      person_id: "101393"
+      chair: null
+    - instrument: "Guitarist"
       performer: "Stephen Sahlein"
       person_id: "101393"
       chair: null
@@ -281,11 +456,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -307,7 +480,7 @@ sources:
 
 # Man of La Mancha
 
-*Revival musical · opened 22 June 1972 at the Vivian Beaumont Theatre, New York*
+*Revival musical · opened 22 June 1972 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -322,11 +495,12 @@ The original 1965 Broadway production ran for 2,328 performances and won five To
 | --- | --- |
 | Opened | 1972-06-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1972-10-21 |
 | Performances | 140 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -339,24 +513,33 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Aldonza (Dulcinea) | Gerrianne Raphael |
 | Aldonza (Dulcinea) | Joan Diener |
+| Aldonza (Dulcinea) [Alternate] | Gerrianne Raphael |
 | Anselmo | Ted Forlow |
 | Antonia | Dianne Barton |
 | Antonia | Joyce McDonald |
 | Captain of the Inquisition | Renato Cibelli |
 | Dancing Horse | Fernando Grahal |
+| Dancing Horse; Jose | Hechter Ubarry |
+| Dancing Horse; Tenorio | Fernando Grahal |
 | Don Quixote (Cervantes) | Richard Kiley |
+| Don Quixote (Cervantes) [Alternate] | David Atkinson |
 | Dr. Carrasco | Alfred Leberfeld |
 | Dr. Carrasco | Lee Bergere |
 | Fermina | Laura Kenyon |
 | Guard/Man of the Inquisition | Jeff Killion |
+| Guard; Man of The Inquisition | David Wasson |
+| Guard; Man of The Inquisition | Jeff Killion |
+| Guard; Man of The Inquisition | Robert Cromwell |
 | Jose | Héctor Mercado |
 | Juan | John Aristides |
 | Man of The Inquisition | David Wasson |
 | Man of The Inquisition | Robert Cromwell |
 | Maria | Rita Metzger |
 | Paco | Bill Stanton |
+| Pedro; The Horse | Shev Rodgers |
 | Sancho Panza | Irving Jacobson |
 | Swing Dancer | Joe Lorden |
+| The Barber; The Horse | Edmond Varrato |
 | The Horse | Edmond Varrato |
 | The Horse | Shev Rodgers |
 | The Housekeeper | Eleanore Knapp |
@@ -368,7 +551,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aldonza (Dulcinea); Maria | Laura Kenyon | Understudy/Swing |
+| Antonia; Fermina | Joyce McDonald | Understudy/Swing |
+| Captain of the Inquisition | David Wasson | Understudy/Swing |
+| Don Quixote (Cervantes); Dr. Carrasco | Renato Cibelli | Understudy/Swing |
+| Dr. Carrasco; The Barber; The Horse | Alfred Leberfeld | Understudy/Swing |
+| Pedro; The Horse | Jeff Killion | Understudy/Swing |
+| Sancho Panza | Edmond Varrato | Understudy/Swing |
+| Swing Dancer | Joe Lorden | Understudy/Swing |
+| The Barber; The Horse | Ted Forlow | Understudy/Swing |
+| The Housekeeper | Rita Metzger | Understudy/Swing |
+| The Innkeeper | Shev Rodgers | Understudy/Swing |
+| The Padre | Ronn Carroll | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -378,6 +578,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jack Cole |
+| Director | Albert Marre |
 | choreographer | Jack Cole |
 | director | Albert Marre |
 
@@ -385,6 +587,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Howard Bay, Patton Campbell |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | Patton Campbell |
 | scenic designer | Howard Bay |
 
@@ -392,6 +597,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Gifford / Wallace, Inc., Violet Welles |
+| Producer | Albert Selden, Hal James |
 | press representative | Violet Welles |
 | producer | Albert W Selden |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -400,6 +607,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Patrick Horrigan |
 | production stage manager | James Gelb |
 | stage manager | Patrick Horrigan |
 
@@ -407,12 +616,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Guitarist | Stephen Sahlein |
 | guitarist | Stephen Sahlein |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Dance Arrangements | Neil Warner |
+| Lyrics | Joe Darion |
+| Music | Mitch Leigh |
+| Music Arrangements | Music Makers, Inc. |
+| Produced by arrangement with | Lincoln Center Theater |
+| Suggested by the life and works of | Miguel de Cervantes |
+| Writer | Dale Wasserman |
 | music arrangements | Inc. Music Makers |
 | source material (suggested by life and works) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -443,13 +660,12 @@ The priest and Dr. Carrasco arrive, but cannot reason with Don Quixote. Quixote 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

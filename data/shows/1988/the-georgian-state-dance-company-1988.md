@@ -437,8 +437,28 @@ people:
       role: "choreographer"
       name: "Tengiz Sukhishvili"
       person_id: "103401"
+    - department: "direction"
+      role: "Chief Choreographer"
+      name: "Nina Ramishvili"
+      person_id: "pbp-ninaramishvili"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Tengiz Sukhishvili"
+      person_id: "103401"
+    - department: "direction"
+      role: "Artistic Director of The Georgian State Dance Company"
+      name: "Tengiz Sukhishvili"
+      person_id: "103401"
+    - department: "direction"
+      role: "Director of the School of The Georgian State Dance Company"
+      name: "Tamaz Gogoteshvili"
+      person_id: "pbp-tamazgogoteshvili"
     - department: "design"
       role: "costume designer"
+      name: "Simon Virsaladze"
+      person_id: "100308"
+    - department: "design"
+      role: "Costume Design"
       name: "Simon Virsaladze"
       person_id: "100308"
   producers:
@@ -448,11 +468,21 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
   crew:
     - role: "production stage manager"
       name: "Roger Franklin"
       person_id: "95380"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "Roger Franklin"
+      person_id: "95380"
+  orchestra:
+    - instrument: "Executive Producer for the Nederlander Organization"
+      performer: "Peter H Russell"
+      person_id: "89199"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -489,7 +519,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -515,6 +544,7 @@ sources:
 | --- | --- |
 | Opened | 1988-08-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1988-09-04 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -594,6 +624,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -602,18 +636,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director of The Georgian State Dance Company | Tengiz Sukhishvili |
+| Chief Choreographer | Nina Ramishvili |
+| Choreographer | Tengiz Sukhishvili |
+| Director of the School of The Georgian State Dance Company | Tamaz Gogoteshvili |
 | choreographer | Tengiz Sukhishvili |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Simon Virsaladze |
 | costume designer | Simon Virsaladze |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Company Manager | Mark Napoletano |
+| New York Press Representative | Cromarty and Company |
+| Producer | James M Nederlander |
 | assistant company manager | Mark Napoletano |
 | producer | James M Nederlander |
 | producer (in association with) | Artists International |
@@ -622,16 +664,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roger Franklin |
 | production stage manager | Roger Franklin |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Executive Producer for the Nederlander Organization | Peter H Russell |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Administrator, Georgian Ministry of Culture | Teimuraz Davitashvili |
+| Founder of The Georgian State Dance Company | Iliko Sukhishvili, Nina Ramishvili |
+| Head of Production | Pyotr Dgvepadze |
+| Interpreter | Natasha Ivanova, Zakhariy Megreshvili |
+| Musician | Anzor Aslanishvili, Bakhsho Yagutov, Dzhumber Aslamazashvili, Georgiy Shengeliya, Koba Papiashvili, Revaz Nachkebiya, Tamaz Talakhadze, Tristan Tandiashvili, Ushangi Filauri |
+| Produced in Association with | Classical Artists International |
+| Tour Manager | Natasha Ivanova |
 | costume supervisor | Emzari Gabeliya |
 | musician | Bakhsho Yagutov |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -656,7 +708,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

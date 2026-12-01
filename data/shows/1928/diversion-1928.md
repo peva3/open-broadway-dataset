@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-01-11"
-  closing: null
+  closing: "1928-03-01"
 counts:
   previews: null
   performances: 62
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1928-01-11"
-      end: null
+      end: "1928-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,8 +115,15 @@ people:
       role: "director"
       name: "Jane Cowl"
       person_id: "52523"
+    - department: "direction"
+      role: "Director"
+      name: "Jane Cowl"
+      person_id: "52523"
   producers:
     - role: "producer"
+      name: "Adolph Klauber"
+      person_id: "1124"
+    - role: "Producer"
       name: "Adolph Klauber"
       person_id: "1124"
   crew: []
@@ -155,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1928-01-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-01 |
 | Performances | 62 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,6 +225,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jane Cowl |
 | director | Jane Cowl |
 
 ## Design
@@ -236,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Adolph Klauber |
 | producer | Adolph Klauber |
 
 ## Stage Crew
@@ -250,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 
 ## Box Office
@@ -270,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

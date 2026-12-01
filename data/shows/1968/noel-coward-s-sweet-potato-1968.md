@@ -14,7 +14,7 @@ dates:
   opening: "1968-09-29"
   closing: "1968-11-23"
 counts:
-  previews: null
+  previews: 19
   performances: 44
   intermissions: 1
 runtime_minutes: null
@@ -115,7 +115,20 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Mary Louise Wilson"
+      person_id: "76021"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby for Mr. Mitchell"
+      performer: "Judd Jones"
+      person_id: "60645"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -131,12 +144,32 @@ people:
       role: "lyricist"
       name: "Noel Coward"
       person_id: "85087"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Schneider"
+      person_id: "16957"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Fred Werner"
+      person_id: "36710"
     - department: "direction"
       role: "director"
       name: "Lee Theodore"
       person_id: "65748"
     - department: "direction"
       role: "choreographer (co-choreographer)"
+      name: "Robert Tucker"
+      person_id: "94909"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Theodore"
+      person_id: "65748"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lee Theodore"
+      person_id: "65748"
+    - department: "direction"
+      role: "Co-Choreographer"
       name: "Robert Tucker"
       person_id: "94909"
     - department: "design"
@@ -151,14 +184,36 @@ people:
       role: "lighting designer"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Helen Pond"
+      person_id: "45525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Senn"
+      person_id: "46718"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Hunt"
+      person_id: "89233"
   producers:
     - role: "producer"
+      name: "Robert L Steele"
+      person_id: "94371"
+    - role: "Producer"
       name: "Robert L Steele"
       person_id: "94371"
   crew:
     - role: "production stage manager"
       name: "Charlie Gray"
       person_id: "17214"
+    - role: "Production Stage Manager"
+      name: "Charles Gray"
+      person_id: "16370"
   orchestra: []
   replacements: []
 box_office:
@@ -190,12 +245,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -222,6 +275,7 @@ sources:
 | --- | --- |
 | Opened | 1968-09-29 |
 | Previewed from | — |
+| Previews | 19 |
 | Closed | 1968-11-23 |
 | Performances | 44 |
 | Intermissions | 1 |
@@ -249,17 +303,26 @@ No pre-Broadway engagement recorded.
 | Performer | Judd Jones |
 | Performer | Arthur Mitchell |
 | Performer | Robert LuPone |
+| Unnamed role | Mary Louise Wilson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby for Mr. Mitchell | Judd Jones | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles Schneider |
+| Musical Supervisor | Fred Werner |
 | lyricist | Noel Coward |
 | music arranger | Fred Werner |
 | musical director | Charles Schneider |
@@ -268,6 +331,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lee Theodore |
+| Co-Choreographer | Robert Tucker |
+| Director | Lee Theodore |
 | choreographer (co-choreographer) | Robert Tucker |
 | director | Lee Theodore |
 
@@ -275,6 +341,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Lighting Design | Peter Hunt |
+| Scenic Design | Helen Pond, Herbert Senn |
 | costume designer | David Toser |
 | lighting designer | Peter Hunt |
 | scenic designer | Herbert Senn |
@@ -283,6 +352,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | John Springer Associates |
+| Producer | Robert L Steele |
 | press representative | John Springer Associates |
 | producer | Robert L Steele |
 
@@ -290,6 +361,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Gray |
 | production stage manager | Charlie Gray |
 
 ## Orchestra
@@ -298,7 +370,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Noel Coward |
+| Haute Couture | Baba |
+| Lyrics | Noel Coward |
+| Music | Noel Coward |
+| Music Arrangements | Fred Werner |
+| Production Supervisor | Robert Linden |
 
 ## Box Office
 
@@ -319,7 +398,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -327,7 +405,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

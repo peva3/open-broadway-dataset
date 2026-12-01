@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-10-25"
   opening: "1988-12-26"
   closing: "1989-02-19"
 counts:
-  previews: null
+  previews: 72
   performances: 64
   intermissions: 1
 runtime_minutes: null
@@ -282,7 +282,187 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Boy from Bay Ridge; Convict; Latin Dancer; Member of A. R.'s Gang"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Gangster; Member of A. R.'s Gang"
+      performer: "Quinn Baird"
+      person_id: "90603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Champagne Girl; Hotsy Totsy Girl"
+      performer: "Carol Ann Baxter"
+      person_id: "14664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gangster; Member of Jack's Gang; Prison Guard; Tuxedo Dancer"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "F. B. I. Man; Gangster; Tropicabana Announcer"
+      performer: "James Brandt"
+      person_id: "51249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Latin Dancer; Member of Jack's Gang; Taxi Dancer"
+      performer: "Frank Cava"
+      person_id: "35291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gangster; Member of A. R.'s Gang; Tuxedo Dancer"
+      performer: "Jonathan Cerullo"
+      person_id: "pbp-jonathancerullo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hotsy Totsy Girl; Showgirl"
+      performer: "Colleen Dunn"
+      person_id: "19354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cigarette Girl; Hotsy Totsy Girl"
+      performer: "Deanna Dys"
+      person_id: "22616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of Jack's Gang; Taxi Dancer; Tuxedo Dancer"
+      performer: "K Craig Innes"
+      person_id: "61647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chinese Waiter; Convict; Latin Dancer; Member of Jack's Gang"
+      performer: "Norman Wendall Kauahi"
+      person_id: "85521"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy from Bay Ridge; F. B. I. Man; Gangster; Member of A. R.'s Gang; Prison Guard"
+      performer: "Rick Negron"
+      person_id: "pbp-ricknegron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burlesque Woman; Champagne Girl; Hotsy Totsy Girl"
+      performer: "Gwendolyn Miller"
+      person_id: "42445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy from Bay Ridge; Convict; Gangster; Latin Dancer; Member of A. R.'s Gang; Taxi Dancer"
+      performer: "Bobby Moya"
+      person_id: "12310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Gangster; Latin Dancer; Member of Jack's Gang; Policeman"
+      performer: "Paul Nunes"
+      person_id: "87879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barber; Gangster; Hotsy Totsy Announcer"
+      performer: "Mike O'Carroll"
+      person_id: "79627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Convict; Latin Dancer; Member of Jack's Gang"
+      performer: "Keith Tyrone"
+      person_id: "63030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burlesque Woman; Hotsy Totsy Girl; Showgirl"
+      performer: "Wendy Waring"
+      person_id: "109716"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack Diamond"
+      performer: "Larry Kert"
+      person_id: "64733"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Dan O'Grady"
+      person_id: "20717"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jennifer Rymer"
+      person_id: "54598"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Steven Scionti"
+      person_id: "101706"
+      covers: null
+      start: null
+      end: null
+    - character: "Bones"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      covers: null
+      start: null
+      end: null
+    - character: "Moran"
+      performer: "Frank Cava"
+      person_id: "35291"
+      covers: null
+      start: null
+      end: null
+    - character: "Kiki Roberts"
+      performer: "Colleen Dunn"
+      person_id: "19354"
+      covers: null
+      start: null
+      end: null
+    - character: "Flo"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      covers: null
+      start: null
+      end: null
+    - character: "Arnold Rothstein; Devane"
+      performer: "Mike O'Carroll"
+      person_id: "79627"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -306,10 +486,38 @@ people:
       role: "composer"
       name: "Peter Allen"
       person_id: "88997"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Tim Stella"
+      person_id: "105001"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Michael Starobin"
+      person_id: "79203"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Eric Stern"
+      person_id: "31258"
     - department: "direction"
       role: "director"
       name: "Robert Allan Ackerman"
       person_id: "93684"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Allan Ackerman"
+      person_id: "93684"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alan Johnson"
+      person_id: "1852"
     - department: "design"
       role: "scenic designer"
       name: "David Mitchell"
@@ -346,6 +554,46 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Mitchell"
+      person_id: "22071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jonathan L Quitt"
+      person_id: "59158"
+    - department: "design"
+      role: "Associate Producer for Projections"
+      name: "Wendy Ehrlich"
+      person_id: "pbp-wendyehrlich"
+    - department: "design"
+      role: "Hair Design"
+      name: "Howard Leonard"
+      person_id: "47468"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Richard Schurkamp"
+      person_id: "93127"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "David Roberts"
+      person_id: "pbp-davidroberts"
   producers:
     - role: "producer"
       name: "George M. Steinbrenner III"
@@ -359,6 +607,27 @@ people:
     - role: "executive producer"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Producer"
+      name: "The Entertainment Group"
+      person_id: "103752"
+    - role: "Producer"
+      name: "George M. Steinbrenner III"
+      person_id: "39070"
+    - role: "Associate Producer"
+      name: "Kathleen Raitt"
+      person_id: "62546"
+    - role: "Executive Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
   crew:
     - role: "stage manager"
       name: "Gary M Zabinski"
@@ -367,6 +636,15 @@ people:
       name: "Peter B Mumford"
       person_id: "89005"
     - role: "assistant stage manager"
+      name: "Robert B Gould"
+      person_id: "93713"
+    - role: "Production Stage Manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "Stage Manager"
+      name: "Gary M Zabinski"
+      person_id: "37736"
+    - role: "Assistant Stage Manager"
       name: "Robert B Gould"
       person_id: "93713"
   orchestra:
@@ -421,6 +699,94 @@ people:
     - instrument: "viola"
       performer: "Susan Follari"
       person_id: "102086"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Bernard Zeller"
+      person_id: "9713"
+      chair: null
+    - instrument: "Baritone Saxophone"
+      performer: "Joseph Grimaldi"
+      person_id: "pbp-josephgrimaldi"
+      chair: null
+    - instrument: "Bass"
+      performer: "Mark Berger"
+      person_id: "74581"
+      chair: null
+    - instrument: "Cello"
+      performer: "Marisol Espada"
+      person_id: "74273"
+      chair: null
+    - instrument: "Cello"
+      performer: "Bruce Wang"
+      person_id: "13261"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "John Purcell"
+      person_id: "58367"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Charles Millard"
+      person_id: "16752"
+      chair: null
+    - instrument: "Drums"
+      performer: "Glenn Rhian"
+      person_id: "40990"
+      chair: null
+    - instrument: "Drums"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Flute"
+      performer: "Louis Cortelezzi"
+      person_id: "69025"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Peter Angelo"
+      person_id: "88999"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Porter Poindexter"
+      person_id: "90350"
+      chair: null
+    - instrument: "Trombone"
+      performer: "James Miller"
+      person_id: "51920"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "James Hynes"
+      person_id: "51678"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Viola"
+      performer: "Susan Follari"
+      person_id: "102086"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Alfonso Cavaliere"
+      person_id: "2838"
+      chair: null
+    - instrument: "Violin"
+      performer: "Frank Wang"
+      person_id: "36070"
       chair: null
   replacements: []
 box_office:
@@ -553,7 +919,7 @@ awards:
     result: "nominated"
     recipient: "Alan Johnson"
     recipient_type: "person"
-    person_id: null
+    person_id: "1852"
     productions:
       - "Legs Diamond"
     production_ids:
@@ -581,11 +947,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -624,7 +987,8 @@ The "Almost Totally Fictitious Musical Hystery" [sic] of Legs Diamond follows th
 | Field | Value |
 | --- | --- |
 | Opened | 1988-12-26 |
-| Previewed from | — |
+| Previewed from | 1988-10-25 |
+| Previews | 72 |
 | Closed | 1989-02-19 |
 | Performances | 64 |
 | Intermissions | 1 |
@@ -644,19 +1008,36 @@ No pre-Broadway engagement recorded.
 | Alice | Christine Andreas |
 | Arnold Rothstein | Joe Silver |
 | Augie | Raymond Serra |
+| Barber; Gangster; Hotsy Totsy Announcer | Mike O'Carroll |
 | Bones | Christian Kauffmann |
+| Boy from Bay Ridge; Convict; Gangster; Latin Dancer; Member of A. R.'s Gang; Taxi Dancer | Bobby Moya |
+| Boy from Bay Ridge; Convict; Latin Dancer; Member of A. R.'s Gang | Adrian Bailey |
+| Boy from Bay Ridge; F. B. I. Man; Gangster; Member of A. R.'s Gang; Prison Guard | Rick Negron |
+| Burlesque Woman; Champagne Girl; Hotsy Totsy Girl | Gwendolyn Miller |
+| Burlesque Woman; Hotsy Totsy Girl; Showgirl | Wendy Waring |
 | Champagne Girl | Carol Ann Baxter |
+| Champagne Girl; Hotsy Totsy Girl | Carol Ann Baxter |
+| Chinese Waiter; Convict; Latin Dancer; Member of Jack's Gang | Norman Wendall Kauahi |
+| Cigarette Girl; Hotsy Totsy Girl | Deanna Dys |
 | Convict | Adrian Bailey |
 | Convict | Frank Cava |
 | Convict | Quin Baird |
 | Convict | Quinn Baird |
+| Convict; Gangster; Latin Dancer; Member of Jack's Gang; Policeman | Paul Nunes |
+| Convict; Gangster; Member of A. R.'s Gang | Quinn Baird |
+| Convict; Latin Dancer; Member of Jack's Gang | Keith Tyrone |
+| Convict; Latin Dancer; Member of Jack's Gang; Taxi Dancer | Frank Cava |
 | Devane | Pat McNamara |
 | F. B. I. Man | James Brandt |
+| F. B. I. Man; Gangster; Tropicabana Announcer | James Brandt |
 | Flo | Julie Wilson |
+| Gangster; Member of A. R.'s Gang; Tuxedo Dancer | Jonathan Cerullo |
+| Gangster; Member of Jack's Gang; Prison Guard; Tuxedo Dancer | Stephen Bourneuf |
 | Hotsy Totsy Announcer | Mike O'Carroll |
 | Hotsy Totsy Girl | Colleen Dunn |
 | Hotsy Totsy Girl | Deanna Dys |
 | Hotsy Totsy Girl | Gwendolyn Miller |
+| Hotsy Totsy Girl; Showgirl | Colleen Dunn |
 | Jack Diamond | Larry Kert |
 | Jack Diamond | Peter Allen |
 | Jack Diamond's Secretary | Shelley Wald |
@@ -667,6 +1048,7 @@ No pre-Broadway engagement recorded.
 | Madge | Brenda Braxton |
 | Member of A. R.'s Gang | Bobby Moya |
 | Member of A. R.'s Gang | Jonathan Stuart Cerullo |
+| Member of Jack's Gang; Taxi Dancer; Tuxedo Dancer | K Craig Innes |
 | Moran | Jim Fyfe |
 | Mourner | Ruth Gottschall |
 | Performer | Steven Scionti |
@@ -681,12 +1063,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arnold Rothstein; Devane | Mike O'Carroll | Understudy/Swing |
+| Bones | Adrian Bailey | Understudy/Swing |
+| Flo | Ruth Gottschall | Understudy/Swing |
+| Jack Diamond | Larry Kert | Understudy/Swing |
+| Kiki Roberts | Colleen Dunn | Understudy/Swing |
+| Moran | Frank Cava | Understudy/Swing |
+| Swing | Steven Scionti | Understudy/Swing |
+| Swing | Dan O'Grady | Understudy/Swing |
+| Swing | Jennifer Rymer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Danny Troob |
+| Assistant Conductor | Tim Stella |
+| Music Orchestrations | Michael Starobin |
+| Musical Director | Eric Stern |
+| Vocal Arrangements | Eric Stern |
 | composer | Peter Allen |
 | dance music arranger | Mark Hummel |
 | musical director | Eric Stern |
@@ -697,12 +1098,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alan Johnson |
+| Director | Robert Allan Ackerman |
 | director | Robert Allan Ackerman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | David Roberts, Richard Schurkamp |
+| Associate Lighting Design | Peggy Eisenhauer |
+| Associate Producer for Projections | Wendy Ehrlich |
+| Costume Design | Willa Kim |
+| Hair Design | Howard Leonard |
+| Lighting Design | Jules Fisher |
+| Projection Design | Jonathan L Quitt |
+| Scenic Design | David Mitchell |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | Richard Schurkamp |
 | associate lighting designer | Peggy Eisenhauer |
 | costume designer | Willa Kim |
@@ -717,6 +1129,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Associate Producer | Kathleen Raitt |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Nina Skriloff |
+| Executive Producer | Marvin A Krauss |
+| General Manager | Gary Gunas, Joey Parnes |
+| General Press Representative | Shirley+Herz+Associates |
+| Producer | Arthur Rubin, George M. Steinbrenner III, James L Nederlander, James M Nederlander, The Entertainment Group |
 | advertising | LeDonne  Wilner |
 | associate producer | Kathleen Raitt |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -731,6 +1151,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert B Gould |
+| Production Stage Manager | Peter B Mumford |
+| Stage Manager | Gary M Zabinski |
 | assistant stage manager | Robert B Gould |
 | production stage manager | Peter B Mumford |
 | stage manager | Gary M Zabinski |
@@ -739,6 +1162,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Baritone Saxophone | Joseph Grimaldi |
+| Bass | Mark Berger |
+| Cello | Bruce Wang, Marisol Espada |
+| Clarinet | Charles Millard, John Purcell |
+| Concertmaster | Bernard Zeller |
+| Drums | Bruce Doctor, Glenn Rhian |
+| Flute | Louis Cortelezzi |
+| French Horn | Russell Rizner |
+| Guitar | Larry Saltzman |
+| Oboe | Peter Angelo |
+| Trombone | James Miller, Porter Poindexter |
+| Trumpet | James Hynes, Phil Granger |
+| Viola | Richard Spencer, Susan Follari |
+| Violin | Alfonso Cavaliere, Frank Wang, Katherine Livolsi-Landau |
 | bass | Mark Berger |
 | cello | Bruce Wang |
 | clarinet | John Purcell |
@@ -757,6 +1194,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the movie "The Rise and Fall of Legs Diamond" | Warner Brothers Theatre Ventures |
+| Book | Charles Suppon, Harvey Fierstein |
+| Dance Arrangements | Mark Hummel |
+| Dance Captain | Jennifer Rymer |
+| In Association with | Jonathan Farkas |
+| Lyrics | Peter Allen |
+| Music | Peter Allen |
+| Musical Coordinator | John Monaco |
+| Photographer | Martha Swope and Associates |
+| Stunt Coordinator | J.P. Romano, S.A.M.P. |
+| Stunts | Kevin Weldon |
+| Synthesizer | Ron Melrose, Tim Stella |
+| Vocal Coach | Ron Melrose |
 | bookwriter | Charles Suppon |
 | dance captain | Jennifer Rymer |
 | musical coordinator | John Monaco |
@@ -805,13 +1255,9 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

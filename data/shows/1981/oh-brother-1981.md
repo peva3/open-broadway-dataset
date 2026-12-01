@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-30"
   opening: "1981-11-10"
   closing: "1981-11-11"
 counts:
-  previews: null
+  previews: 13
   performances: 3
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1981-11-10"
       end: "1981-11-11"
@@ -212,7 +212,143 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Revolutionary"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eastern Mousada"
+      performer: "David Carroll"
+      person_id: "21604"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Revolutionary"
+      performer: "Michael Pierre Dean"
+      person_id: "79316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lillian; Revolutionary Woman"
+      performer: "Geraldine Hanning"
+      person_id: "39986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ayatollah; Revolutionary"
+      performer: "Thomas LoMonaco"
+      person_id: "104611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Revolutionary"
+      performer: "Mark Martino"
+      person_id: "74721"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musica"
+      performer: "Mary Elizabeth Mastrantonio"
+      person_id: "75727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fatatatatatima; Revolutionary Woman"
+      performer: "Alyson Reed"
+      person_id: "4154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Camel; Revolutionary"
+      performer: "Eric Scheps"
+      person_id: "31246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Camel; Revolutionary"
+      performer: "Steve Sterner"
+      person_id: "101600"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "David Michael Lang"
+      person_id: "22064"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Nancy Meadows"
+      person_id: "83542"
+      covers: null
+      start: null
+      end: null
+    - character: "Bugler"
+      performer: "Stephen Bourneuf"
+      person_id: "101208"
+      covers: null
+      start: null
+      end: null
+    - character: "Eastern Habim; Western Habim"
+      performer: "Michael Pierre Dean"
+      person_id: "79316"
+      covers: null
+      start: null
+      end: null
+    - character: "Musica"
+      performer: "Pamela Khoury"
+      person_id: "86654"
+      covers: null
+      start: null
+      end: null
+    - character: "Saroyana"
+      performer: "Kathleen Mahony Bennett"
+      person_id: "62516"
+      covers: null
+      start: null
+      end: null
+    - character: "Eastern Mousada; Revolutionary Leader; Western Mousada"
+      performer: "Mark Martino"
+      person_id: "74721"
+      covers: null
+      start: null
+      end: null
+    - character: "Balthazar"
+      performer: "Sal Provenza"
+      person_id: "97836"
+      covers: null
+      start: null
+      end: null
+    - character: "Ayatollah"
+      performer: "Eric Scheps"
+      person_id: "31246"
+      covers: null
+      start: null
+      end: null
+    - character: "Lillian"
+      performer: "Karen Teti"
+      person_id: "61843"
+      covers: null
+      start: null
+      end: null
+    - character: "Fatatatatatima"
+      performer: "Suzanne Walker"
+      person_id: "102397"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -232,6 +368,22 @@ people:
       role: "composer"
       name: "Michael Valenti"
       person_id: "79256"
+    - department: "music"
+      role: "Musical Director"
+      name: "Marvin Laird"
+      person_id: "75475"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Dennis Buck"
+      person_id: "23008"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jim Tyler"
+      person_id: "55579"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Marvin Laird"
+      person_id: "75475"
     - department: "direction"
       role: "assistant choreographer"
       name: "Ahmed Hussien"
@@ -244,6 +396,18 @@ people:
       role: "director (staging)"
       name: "Donald Driver"
       person_id: "24226"
+    - department: "direction"
+      role: "Director"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "direction"
+      role: "Staging"
+      name: "Donald Driver"
+      person_id: "24226"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Ahmed Hussien"
+      person_id: "1410"
     - department: "design"
       role: "costume designer"
       name: "Ann Emonts"
@@ -256,6 +420,30 @@ people:
       role: "sound designer"
       name: "Richard Fitzgerald"
       person_id: "92720"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael J Hotopp"
+      person_id: "78792"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Paul dePass"
+      person_id: "pbp-pauldepass"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Emonts"
+      person_id: "5261"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles LoPresto"
+      person_id: "16654"
   producers:
     - role: "producer (in association with)"
       name: "Fisher Theatre Foundation"
@@ -266,6 +454,12 @@ people:
     - role: "producer"
       name: "Zev Bufman"
       person_id: "112585"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
   crew:
     - role: "assistant stage manager"
       name: "Eric Scheps"
@@ -276,6 +470,15 @@ people:
     - role: "stage manager"
       name: "Robert O'Rourke"
       person_id: "94616"
+    - role: "Production Stage Manager"
+      name: "Nicholas Russiyan"
+      person_id: "84610"
+    - role: "Stage Manager"
+      name: "Robert O'Rourke"
+      person_id: "94616"
+    - role: "Assistant Stage Manager"
+      name: "Eric Scheps"
+      person_id: "31246"
   orchestra: []
   replacements: []
 box_office:
@@ -307,12 +510,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -331,19 +531,20 @@ sources:
 
 # Oh, Brother!
 
-*Original musical · opened 10 November 1981 at the ANTA Washington Square Theatre, New York*
+*Original musical · opened 10 November 1981 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-10 |
-| Previewed from | — |
+| Previewed from | 1981-10-30 |
+| Previews | 13 |
 | Closed | 1981-11-11 |
 | Performances | 3 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -354,21 +555,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Camel; Revolutionary | Steve Sterner |
+| A Camel; Revolutionary | Eric Scheps |
 | Ayatollah | Thomas LoMonaco |
+| Ayatollah; Revolutionary | Thomas LoMonaco |
 | Balthazar | Bruce Adler |
 | Bugler | Sal Provenza |
 | Camel | Steve Sterner |
 | Camel | Eric Scheps |
 | Eastern Habim | Joe Morton |
+| Eastern Mousada | David Carroll |
 | Eastern Mousada | David James Carroll |
 | Fatatatatatima | Alyson Reed |
+| Fatatatatatima; Revolutionary Woman | Alyson Reed |
 | Female Swing | Nancy Meadows |
 | Lew | Richard B Shull |
+| Lillian; Revolutionary Woman | Geraldine Hanning |
 | Male Swing | David Michael Lang |
+| Musica | Mary Elizabeth Mastrantonio |
 | Musica | Mary Mastrantonio |
 | Performer | Michael Valenti |
+| Revolutionary | Stephen Bourneuf |
 | Revolutionary | Steve Bourneuf |
 | Revolutionary | Thomas Lo Monaco |
+| Revolutionary | Mark Martino |
+| Revolutionary | Michael Pierre Dean |
 | Revolutionary Leader | Larry Marshall |
 | Revolutionary Man | Mark Martino |
 | Revolutionary Man | Michael Pierre Dean |
@@ -385,12 +596,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ayatollah | Eric Scheps | Understudy/Swing |
+| Balthazar | Sal Provenza | Understudy/Swing |
+| Bugler | Stephen Bourneuf | Understudy/Swing |
+| Eastern Habim; Western Habim | Michael Pierre Dean | Understudy/Swing |
+| Eastern Mousada; Revolutionary Leader; Western Mousada | Mark Martino | Understudy/Swing |
+| Fatatatatatima | Suzanne Walker | Understudy/Swing |
+| Lillian | Karen Teti | Understudy/Swing |
+| Musica | Pamela Khoury | Understudy/Swing |
+| Saroyana | Kathleen Mahony Bennett | Understudy/Swing |
+| Swing | David Michael Lang | Understudy/Swing |
+| Swing | Nancy Meadows | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Dennis Buck |
+| Music Orchestrations | Jim Tyler |
+| Musical Director | Marvin Laird |
+| Vocal Arrangements | Marvin Laird |
 | associate musical director | Dennis Buck |
 | composer | Michael Valenti |
 | orchestrator | Jim Tyler |
@@ -400,6 +631,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Ahmed Hussien |
+| Director | Donald Driver |
+| Staging | Donald Driver |
 | assistant choreographer | Ahmed Hussien |
 | assistant to the director | David Michael Lang |
 | director (staging) | Donald Driver |
@@ -408,6 +642,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Emonts |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Michael J Hotopp, Paul dePass |
+| Sound Design | T Richard Fitzgerald |
+| Wig Design | Charles LoPresto |
 | costume designer | Ann Emonts |
 | sound designer | Richard Fitzgerald |
 | wig designer | Charles LoPresto |
@@ -416,6 +655,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Associate General Manager | Charlotte W Wilcox |
+| Casting | Barry Moss, Julie Hughes |
+| Company Manager | Robb Lady |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | The John F. Kennedy Center for the Performing Arts, Zev Buffman |
 | advertising | Jon Wilner |
 | associate general manager | Charlotte W Wilcox |
 | casting | Barry Moss |
@@ -429,6 +675,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Eric Scheps |
+| Production Stage Manager | Nicholas Russiyan |
+| Stage Manager | Robert O'Rourke |
 | assistant stage manager | Eric Scheps |
 | production stage manager | Nicholas Russiyan |
 | stage manager | Robert O'Rourke |
@@ -441,6 +690,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Donald Driver |
+| Dance Arrangements | Marvin Laird |
+| Dance Captain | Stephen Bourneuf |
+| Lyrics | Donald Driver |
+| Music | Michael Valenti |
+| Orchestra Personnel Manager | Earl Shendell |
+| Photographer | Jack Buxbaum, Martha Swope |
+| Produced in Association with | Joan Cullman, Sidney Shlenker, The Fisher Theatre Foundation |
+| Suggested by <i>The Comedy of Errors</i> | William Shakespeare |
+| Suggested by the plays of | Plautus |
+| Technical Supervisor | Jeremiah J Harris |
 | bookwriter | Donald Driver |
 | dance captain | Steve Bourneuf |
 | orchestra personnel manager | Earl Shendell |
@@ -467,8 +727,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -476,7 +734,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

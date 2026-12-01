@@ -10,17 +10,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-18"
   opening: "1996-04-18"
   closing: "1998-01-04"
 counts:
-  previews: null
+  previews: 35
   performances: 715
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1996-04-18"
       end: "1998-01-04"
@@ -220,7 +220,136 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Prologus; Pseudolus"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Alan Grier"
+      person_id: "21485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Whoopi Goldberg"
+      person_id: "109812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ross Lehman"
+      person_id: "96401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Fitch"
+      person_id: "94102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Stitt"
+      person_id: "24113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philia"
+      performer: "Jessica Bogart"
+      person_id: "pbp-jessicabogart"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Prologus; Pseudolus; Hysterium; Lycus"
+      performer: "Bob Amaral"
+      person_id: "11917"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kristin Willits"
+      person_id: "64171"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Hero"
+      performer: "Kevin Kraft"
+      person_id: "63657"
+      covers: null
+      start: null
+      end: null
+    - character: "Erronius; Senex"
+      performer: "MacIntyre Dixon"
+      person_id: "71171"
+      covers: null
+      start: null
+      end: null
+    - character: "Hero"
+      performer: "Cory English"
+      person_id: "19854"
+      covers: null
+      start: null
+      end: null
+    - character: "Erronius; Hysterium; Lycus"
+      performer: "Patrick Garner"
+      person_id: "87180"
+      covers: null
+      start: null
+      end: null
+    - character: "Domina"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      covers: null
+      start: null
+      end: null
+    - character: "Lycus; Miles Gloriosus; Pseudolus; Senex"
+      performer: "Kenneth Kantor"
+      person_id: "63371"
+      covers: null
+      start: null
+      end: null
+    - character: "Philia"
+      performer: "Jennifer Rosin"
+      person_id: "54595"
+      covers: null
+      start: null
+      end: null
+    - character: "Gymnasia"
+      performer: "Leigh Zimmerman"
+      person_id: "65815"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -240,6 +369,26 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "Conductor"
+      name: "Edward Strauss"
+      person_id: "28320"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Edward Strauss"
+      person_id: "28320"
     - department: "direction"
       role: "assistant director"
       name: "BT McNicholl"
@@ -256,6 +405,22 @@ people:
       role: "associate choreographer"
       name: "Sarah Miles"
       person_id: "98774"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Sarah Miles"
+      person_id: "98774"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "BT McNicholl"
+      person_id: "8013"
     - department: "design"
       role: "hair designer"
       name: "David H Lawrence"
@@ -300,6 +465,58 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Hair Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Larry Gruber"
+      person_id: "64710"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sharon Sprague"
+      person_id: "99550"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Weiner"
+      person_id: "22412"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Marie Renee Foucher"
+      person_id: "73672"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Fagin"
+      person_id: "78648"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mirena Rada"
+      person_id: "80366"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Nan Young"
+      person_id: "83384"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Julie Duro"
+      person_id: "61166"
   producers:
     - role: "associate producer"
       name: "Marc Routh"
@@ -307,6 +524,33 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Producer"
+      name: "David, Strong, Warner, Inc."
+      person_id: "pbp-davidstrongwarnerinc"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Associate Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Associate Producer"
+      name: "Perseus Productions"
+      person_id: "88954"
+    - role: "Associate Producer"
+      name: "TV Asahi"
+      person_id: "102914"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -320,6 +564,18 @@ people:
     - role: "production manager"
       name: "Peter Fulbright"
       person_id: "89162"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Michael Pule"
+      person_id: "79082"
+    - role: "Assistant Stage Manager"
+      name: "John F Sullivan"
+      person_id: "57424"
   orchestra:
     - instrument: "violin"
       performer: "Alexander Vselensky"
@@ -361,7 +617,143 @@ people:
       performer: "Stu Satalof"
       person_id: "101802"
       chair: null
-  replacements: []
+    - instrument: "Woodwind"
+      performer: "Seymour Red Press"
+      person_id: "99389"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "Bass"
+      performer: "Louis Bruno"
+      person_id: "69008"
+      chair: null
+    - instrument: "Cello"
+      performer: "Jeffrey Szabo"
+      person_id: "54360"
+      chair: null
+    - instrument: "Cello"
+      performer: "Scott Ballantyne"
+      person_id: "98930"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Paul Riggio"
+      person_id: "87942"
+      chair: null
+    - instrument: "Harp"
+      performer: "Beth Robinson"
+      person_id: "10338"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Glenn Rhian"
+      person_id: "40990"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Eric Kivnick"
+      person_id: "31182"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Bruce Bonvissuto"
+      person_id: "13132"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Stu Satalof"
+      person_id: "101802"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Larry Lunetta"
+      person_id: "64746"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ron Oakland"
+      person_id: "95665"
+      chair: null
+    - instrument: "Violin"
+      performer: "Sasha Vselensky"
+      person_id: "98857"
+      chair: null
+    - instrument: "Violin"
+      performer: "Melanie Baker"
+      person_id: "pbp-melaniebaker"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maura Giannini"
+      person_id: "pbp-mauragiannini"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katsuko Esaki"
+      person_id: "pbp-katsukoesaki"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Edward Zuhlke"
+      person_id: "28408"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Virgil Blackwell"
+      person_id: "pbp-virgilblackwell"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "John Winder"
+      person_id: "58848"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Rogers"
+      person_id: "22205"
+      character: "Erronius; Senex"
+    - role: "Replacement Performer"
+      name: "Robert Fitch"
+      person_id: "94102"
+      character: "Erronius; Senex"
+    - role: "Replacement Performer"
+      name: "Tara Nicole"
+      person_id: "pbp-taranicole"
+      character: "Geminae"
+    - role: "Replacement Performer"
+      name: "Kristin Willits"
+      person_id: "64171"
+      character: "Geminae; Vibrata"
+    - role: "Replacement Performer"
+      name: "Kena Tangi Dorsey"
+      person_id: "pbp-kenatangidorsey"
+      character: "Gymnasia"
+    - role: "Replacement Performer"
+      name: "Holly Ireland"
+      person_id: "pbp-hollyireland"
+      character: "Panacea; Gymnasia"
+    - role: "Replacement Performer"
+      name: "Jessica Snow Wilson"
+      person_id: "55218"
+      character: "Philia"
+    - role: "Replacement Performer"
+      name: "Amiee Turner"
+      person_id: "4310"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Shannon Hammons"
+      person_id: "99492"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+      character: "Vibrata"
+    - role: "Replacement Performer"
+      name: "Pascale Faye"
+      person_id: "86753"
+      character: "Vibrata"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-03-24"
@@ -920,11 +1312,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -950,7 +1339,7 @@ sources:
 
 # A Funny Thing Happened on the Way to the Forum
 
-*Revival musical · opened 18 April 1996 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 18 April 1996 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -963,12 +1352,13 @@ The musical's original 1962 Broadway run won several Tony Awards, including Best
 | Field | Value |
 | --- | --- |
 | Opened | 1996-04-18 |
-| Previewed from | — |
+| Previewed from | 1996-03-18 |
+| Previews | 35 |
 | Closed | 1998-01-04 |
 | Performances | 715 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -997,7 +1387,9 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Arnold |
 | Philia | Jennifer Rosin |
 | Philia | Jessica Boevers |
+| Philia | Jessica Bogart |
 | Prologus | Bob Amaral |
+| Prologus; Pseudolus | Nathan Lane |
 | Protean | Brad Aspel |
 | Protean | Cory English |
 | Protean | Ray Roderick |
@@ -1005,18 +1397,58 @@ No pre-Broadway engagement recorded.
 | Senex | Kenneth Kantor |
 | Senex | Lewis J Stadlen |
 | Tintinabula | Pamela Everett |
+| Unnamed role | Whoopi Goldberg |
+| Unnamed role | David Alan Grier |
+| Unnamed role | Dick Latessa |
+| Unnamed role | Don Stitt |
+| Unnamed role | Gina Ferrall |
+| Unnamed role | Robert Fitch |
+| Unnamed role | Ross Lehman |
 | Vibrata | Mary Ann Lamb |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Domina | Ruth Gottschall | Understudy/Swing |
+| Erronius; Hysterium; Lycus | Patrick Garner | Understudy/Swing |
+| Erronius; Senex | MacIntyre Dixon | Understudy/Swing |
+| Gymnasia | Leigh Zimmerman | Understudy/Swing |
+| Hero | Cory English | Understudy/Swing |
+| Lycus; Miles Gloriosus; Pseudolus; Senex | Kenneth Kantor | Understudy/Swing |
+| Philia | Jennifer Rosin | Understudy/Swing |
+| Prologus; Pseudolus; Hysterium; Lycus | Bob Amaral | Understudy/Swing |
+| Swing | Kristin Willits | Understudy/Swing |
+| Swing | Michael Arnold | Understudy/Swing |
+| Swing; Hero | Kevin Kraft | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Erronius; Senex | David Rogers | Replacement Performer |
+| Erronius; Senex | Robert Fitch | Replacement Performer |
+| Geminae | Tara Nicole | Replacement Performer |
+| Geminae; Vibrata | Kristin Willits | Replacement Performer |
+| Gymnasia | Kena Tangi Dorsey | Replacement Performer |
+| Panacea; Gymnasia | Holly Ireland | Replacement Performer |
+| Philia | Jessica Snow Wilson | Replacement Performer |
+| Swing | Amiee Turner | Replacement Performer |
+| Swing | Shannon Hammons | Replacement Performer |
+| Vibrata | JoAnn M Hunter | Replacement Performer |
+| Vibrata | Pascale Faye | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Lawrence Yurman |
+| Conductor | Edward Strauss |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Edward Strauss |
+| Musical Supervisor | Edward Strauss |
 | composer | Stephen Sondheim |
 | conductor | Edward Strauss |
 | dance music arranger | David Chase |
@@ -1026,6 +1458,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | BT McNicholl |
+| Associate Choreographer | Sarah Miles |
+| Choreographer | Rob Marshall |
+| Director | Jerry Zaks |
 | assistant director | BT McNicholl |
 | associate choreographer | Sarah Miles |
 | choreographer | Rob Marshall |
@@ -1035,6 +1471,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mirena Rada, Nan Young |
+| Assistant Lighting Design | Julie Duro |
+| Assistant Scenic Design | Michael Fagin |
+| Associate Costume Design | Sharon Sprague |
+| Associate Lighting Design | David Weiner |
+| Associate Scenic Design | Larry Gruber |
+| Associate Sound Design | Marie Renee Foucher |
+| Costume Design | Tony Walton |
+| Hair Design | David H Lawrence |
+| Lighting Design | Paul Gallo |
+| Scenic Design | Tony Walton |
+| Sound Design | Tony Meola |
 | assistant costume designer | Nan Young |
 | assistant lighting designer | Julie Duro |
 | assistant scenic designer | Mike Fagin |
@@ -1051,6 +1499,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Kimberly Kelley |
+| Associate General Manager | Joshua Rosenblum |
+| Associate Producer | Marc Routh, Perseus Productions, TV Asahi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Marcia Goldberg |
+| General Manager | David, Strong, Warner, Inc. |
+| Marketing Consultant | Margery Singer |
+| Press Representative | Amy Jacobs, Aperture Public Relations, Chris Boneau, Jackie Green, Jim Sapp, Stefanie Kastel, Stephen Pitalo |
+| Producer | David, Strong, Warner, Inc., Jujamcyn Theaters, Paramount Pictures Corporation, Roger Berlind, Scott Rudin, The RFBV Group |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Kimberly Kelley |
 | associate general manager | Joshua Rosenblum |
@@ -1067,6 +1525,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John F Sullivan |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Michael Pule |
 | assistant stage manager | John F Sullivan |
 | production manager | Peter Fulbright |
 | production stage manager | Arthur Gaffin |
@@ -1076,6 +1538,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Louis Bruno |
+| Cello | Jeffrey Szabo, Scott Ballantyne |
+| French Horn | Paul Riggio |
+| Harp | Beth Robinson |
+| Keyboard | Lawrence Yurman |
+| Percussion | Eric Kivnick, Glenn Rhian |
+| Trombone | Bruce Bonvissuto, Jack Schatz |
+| Trumpet | Kamau Adilifu, Larry Lunetta, Stu Satalof |
+| Violin | Katsuko Esaki, Maura Giannini, Melanie Baker, Ron Oakland, Sasha Vselensky |
+| Woodwind | Edward Zuhlke, John Winder, Les Scott, Seymour Red Press, Virgil Blackwell |
 | bass | Lou Bruno |
 | cello | Jeffrey Szabo |
 | french horn | Paul Riggio |
@@ -1091,6 +1563,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Walton | Ann Keehbauch |
+| Book | Burt Shevelove, Larry Gelbart |
+| Dance Arrangements | David Chase |
+| Dance Captain | Michael Arnold |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Musical Coordinator | Seymour Red Press |
+| Rehearsal Pianist | David Chase, Lawrence Yurman |
+| Synthesizer Programming | Bruce Samuels |
 | assistant to mr. walton | Ann Keehbaugh |
 | bookwriter | Burt Shevelove |
 | dance captain | Michael Arnold |
@@ -1141,12 +1623,8 @@ Domina also returns from her trip early, suspicious that Senex is "up to …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

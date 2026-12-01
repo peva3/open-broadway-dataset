@@ -13,8 +13,8 @@ dates:
   opening: "2008-10-16"
   closing: "2009-01-11"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 101
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -135,7 +135,37 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Jim Bayliss; Joe Keller"
+      performer: "Sherman Howard"
+      person_id: "99791"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris Keller; Dr. Jim Bayliss; Frank Lubey; George Deever"
+      performer: "Clark Jackson"
+      person_id: "18715"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Keller; Sue Bayliss"
+      performer: "Lizbeth MacKay"
+      person_id: "68167"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert"
+      performer: "Christopher Grey Misa"
+      person_id: "18084"
+      covers: null
+      start: null
+      end: null
+    - character: "Ann Deever; Lydia Lubey"
+      performer: "Danielle Skraastad"
+      person_id: "21130"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -151,6 +181,18 @@ people:
       role: "director"
       name: "Simon McBurney"
       person_id: "100290"
+    - department: "direction"
+      role: "Director"
+      name: "Simon McBurney"
+      person_id: "100290"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Drew Barr"
+      person_id: "25813"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Cindy Tolan"
+      person_id: "18270"
     - department: "design"
       role: "associate costume designer"
       name: "Amy Clark"
@@ -187,6 +229,50 @@ people:
       role: "costume designer"
       name: "Tom Pye"
       person_id: "105571"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tom Pye"
+      person_id: "105571"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Anderson"
+      person_id: "87424"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Shutt"
+      person_id: "18150"
+    - department: "design"
+      role: "Sound Design"
+      name: "Carolyn Downing"
+      person_id: "15001"
+    - department: "design"
+      role: "Projection Design"
+      name: "Finn Ross"
+      person_id: "33771"
+    - department: "design"
+      role: "Projection Design"
+      name: "Mesmer"
+      person_id: "78333"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Lauren Phillips"
+      person_id: "65089"
+    - department: "design"
+      role: "Associate Projection Design"
+      name: "Brian Beasley"
+      person_id: "12801"
   producers:
     - role: "associate producer"
       name: "Adam Zotovich"
@@ -197,6 +283,60 @@ people:
     - role: "producer"
       name: "Ostar Productions"
       person_id: "86294"
+    - role: "Associate Producer"
+      name: "Cindy Tolan"
+      person_id: "18270"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Ostar Productions"
+      person_id: "86294"
+    - role: "Producer"
+      name: "Blue Spruce Productions"
+      person_id: "pbp-bluespruceproductions"
+    - role: "Producer"
+      name: "Barbara Freitag"
+      person_id: "8222"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Associate Producer"
+      name: "Hal Luftig"
+      person_id: "42913"
+    - role: "Associate Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Associate Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Associate Producer"
+      name: "Marianne Mills"
+      person_id: "pbp-mariannemills"
+    - role: "Associate Producer"
+      name: "Lauren Stevens"
+      person_id: "65099"
+    - role: "Associate Producer"
+      name: "Adam Zotovich"
+      person_id: "841"
+    - role: "Associate Producer"
+      name: "Andrew Asnes"
+      person_id: "4639"
+    - role: "Associate Producer"
+      name: "Scott Kluge"
+      person_id: "pbp-scottkluge"
+    - role: "Associate Producer"
+      name: "Nicholas Sopkin"
+      person_id: "pbp-nicholassopkin"
   crew:
     - role: "stage manager"
       name: "Alex Lyu Volckhausen"
@@ -204,6 +344,18 @@ people:
     - role: "production stage manager"
       name: "\"Spook\" Andrea Testani"
       person_id: "4561"
+    - role: "Production Manager"
+      name: "Nick Schwartz Hall"
+      person_id: "84713"
+    - role: "Production Stage Manager"
+      name: "Andrea J Testani"
+      person_id: "4585"
+    - role: "Stage Manager"
+      name: "Alex Lyu Volckhausen"
+      person_id: "2514"
+    - role: "Stage Manager"
+      name: "Dan Shaheen"
+      person_id: "20746"
   orchestra: []
   replacements: []
 box_office:
@@ -319,10 +471,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -359,8 +509,9 @@ All My Sons is a three-act play written in 1946 by Arthur Miller. It opened on B
 | --- | --- |
 | Opened | 2008-10-16 |
 | Previewed from | 2008-09-18 |
+| Previews | 32 |
 | Closed | 2009-01-11 |
-| Performances | unknown |
+| Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -394,7 +545,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ann Deever; Lydia Lubey | Danielle Skraastad | Understudy/Swing |
+| Bert | Christopher Grey Misa | Understudy/Swing |
+| Chris Keller; Dr. Jim Bayliss; Frank Lubey; George Deever | Clark Jackson | Understudy/Swing |
+| Dr. Jim Bayliss; Joe Keller | Sherman Howard | Understudy/Swing |
+| Kate Keller; Sue Bayliss | Lizbeth MacKay | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -404,6 +565,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Drew Barr |
+| Casting Director | Cindy Tolan |
+| Director | Simon McBurney |
 | associate director | "i" Drew Barr |
 | casting director | Cindy Tolan |
 | director | Simon McBurney |
@@ -412,6 +576,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Design | Amy Clark |
+| Associate Lighting Design | Lauren Phillips |
+| Associate Projection Design | Brian Beasley |
+| Costume Design | Tom Pye |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Paul Anderson |
+| Projection Design | Finn Ross, Mesmer |
+| Scenic Design | Tom Pye |
+| Sound Design | Carolyn Downing, Christopher Shutt |
 | assistant projection designer | Brian Beasley |
 | associate costume designer | Amy Clark |
 | associate lighting designer | Lauren Phillips |
@@ -426,6 +599,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | John E Gendron |
+| Associate Producer | Adam Zotovich, Andrew Asnes, Cindy Tolan, Hal Luftig, Jamie deRoy, Jane Bergère, Lauren Stevens, Marianne Mills, Nicholas Sopkin, Scott Kluge |
+| Company Manager | Kimberly Kelley |
+| General Manager | RichardsCliman Inc |
+| Marketing | Type A Marketing |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jackie Green, Kelly Guiod |
+| Producer | Barbara Freitag, Blue Spruce Productions, Eric Falkenstein, Ostar Productions, Roy Furman, Ruth Hendel, Scott M. Delman, Stephanie P McClelland |
 | advertising | Inc. Spotco |
 | associate company manager | John E Gendron |
 | associate producer | Adam Zotovich |
@@ -441,6 +622,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Nick Schwartz Hall |
+| Production Stage Manager | Andrea J Testani |
+| Stage Manager | Alex Lyu Volckhausen, Dan Shaheen |
 | production stage manager | "Spook" Andrea Testani |
 | stage manager | Alex Lyu Volckhausen |
 
@@ -452,6 +636,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Set Design | Frank McCullough, Lauren Alvarez |
+| Fight Captain | Clark Jackson |
+| Playwright | Arthur Miller |
+| Production Photographer | Joan Marcus |
+| Technical Supervisor | Nick Schwartz Hall |
+| UK Associate Set Design | James Humphrey |
 | playwright | Arthur Miller |
 | production photographer | Joan Marcus |
 | technical supervisor | Nick Schwartz Hall |
@@ -495,13 +685,10 @@ Joe returns and excuses his guilt on account of the abundance of profiteers in t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

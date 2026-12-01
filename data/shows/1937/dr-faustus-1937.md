@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-01-08"
-  closing: null
+  closing: "1937-05-29"
 counts:
   previews: null
   performances: 128
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1937-01-08"
-      end: null
+      end: "1937-05-29"
       note: null
   pre_broadway:
     flagged: false
@@ -226,6 +226,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Envy"
+      performer: "Cora Baird"
+      person_id: "19673"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -238,8 +245,20 @@ people:
       role: "conductor"
       name: "Joseph Klein"
       person_id: "59735"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Klein"
+      person_id: "59735"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Edward Bowles"
+      person_id: "27719"
     - department: "direction"
       role: "director (staging)"
+      name: "Orson Welles"
+      person_id: "86176"
+    - department: "direction"
+      role: "Staging"
       name: "Orson Welles"
       person_id: "86176"
     - department: "design"
@@ -254,12 +273,26 @@ people:
       role: "production designer"
       name: "Kirk Glover"
       person_id: "63925"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kirk Glover"
+      person_id: "63925"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project 891"
+      person_id: "pbp-federaltheatreproject891"
   crew:
     - role: "general stage manager"
+      name: "William L Greenbaum"
+      person_id: "111020"
+    - role: "Stage Manager"
       name: "William L Greenbaum"
       person_id: "111020"
   orchestra: []
@@ -297,7 +330,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -326,12 +358,13 @@ sources:
 | --- | --- |
 | Opened | 1937-01-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-05-29 |
 | Performances | 128 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -347,6 +380,7 @@ No pre-Broadway engagement recorded.
 | Clown | Harry McKee |
 | Cornelius | Myron Paulson |
 | Covetousness | Jane Hale |
+| Envy | Cora Baird |
 | Envy | Cora Burlar |
 | Evil Angel | Blanche Collins |
 | Faustus | Orson Welles |
@@ -376,10 +410,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Joseph Klein |
+| Incidental Music | Edward Bowles |
 | composer (incidental music) | Edward Bowles |
 | conductor | Joseph Klein |
 
@@ -387,12 +427,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Orson Welles |
 | director (staging) | Orson Welles |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Feder |
+| Scenic Design | Kirk Glover |
 | mask designer | James Cochrane |
 | production designer | Kirk Glover |
 | puppet designer | Bil Baird |
@@ -401,12 +444,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project 891 |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | William L Greenbaum |
 | general stage manager | William L Greenbaum |
 
 ## Orchestra
@@ -417,6 +462,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Mask Design | James Cochrane |
+| Puppet Design | Bil Baird |
+| Writer | Christopher Marlowe |
 | playwright | Christopher Marlowe |
 
 ## Box Office
@@ -437,7 +485,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

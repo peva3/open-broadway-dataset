@@ -38,6 +38,10 @@ people:
       role: "choreographer"
       name: "Martha Graham"
       person_id: "75091"
+    - department: "direction"
+      role: "Choreography"
+      name: "Martha Graham"
+      person_id: "75091"
   producers: []
   crew: []
   orchestra: []
@@ -106,6 +110,7 @@ sources:
 | --- | --- |
 | Opened | 1944-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-14 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -125,6 +130,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -133,6 +142,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Martha Graham |
 | choreographer | Martha Graham |
 
 ## Design

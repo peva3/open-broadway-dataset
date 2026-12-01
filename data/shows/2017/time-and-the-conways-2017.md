@@ -13,8 +13,8 @@ dates:
   opening: "2017-10-10"
   closing: "2017-11-26"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 56
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -135,7 +135,100 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ernest Beevers"
+      performer: "Steven Boyer"
+      person_id: "101630"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel Conway"
+      performer: "Anna Camp"
+      person_id: "5512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Conway"
+      performer: "Gabriel Ebert"
+      person_id: "37432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kay Conway"
+      performer: "Charlotte Parry"
+      person_id: "17363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robin Conway"
+      performer: "Matthew James Thomas"
+      person_id: "76717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carol Conway"
+      performer: "Anna Baryshnikov"
+      person_id: "pbp-annabaryshnikov"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge Conway"
+      performer: "Brooke Bloom"
+      person_id: "13066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gerald Thornton"
+      performer: "Alfredo Narciso"
+      person_id: "3094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joan Helford"
+      performer: "Cara Ricketts"
+      person_id: "14175"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kay Conway; Madge Conway"
+      performer: "Amanda Leigh Cobb"
+      person_id: "4187"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Conway; Ernest Beevers"
+      performer: "Ben Diskant"
+      person_id: "9166"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Conway"
+      performer: "Kim Martin Cotten"
+      person_id: "63805"
+      covers: null
+      start: null
+      end: null
+    - character: "Hazel Conway; Carol Conway; Joan Helford"
+      performer: "Kate McGonigle"
+      person_id: "62083"
+      covers: null
+      start: null
+      end: null
+    - character: "Robin Conway; Gerald Thornton"
+      performer: "Stuart Ward"
+      person_id: "101879"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -155,6 +248,42 @@ people:
       role: "producer (artistic director/ceo, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Rebecca Taichman"
+      person_id: "91902"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Katie Lindsay"
+      person_id: "pbp-katielindsay"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "lighting designer"
       name: "Christopher Akerlind"
@@ -175,6 +304,54 @@ people:
       role: "costume designer"
       name: "Paloma Young"
       person_id: "86588"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paloma Young"
+      person_id: "86588"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matthew Hubbs"
+      person_id: "76708"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Catherine A. McCrea"
+      person_id: "pbp-catherineamccrea"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Caleb Levengood"
+      person_id: "13994"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amy Price"
+      person_id: "pbp-amyprice"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Brandon Baker"
+      person_id: "12644"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jacob Chasman-Beck"
+      person_id: "pbp-jacobchasmanbeck"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Stephen Dee"
+      person_id: "pbp-stephendee"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Kaitlyn Adams"
+      person_id: "pbp-kaitlynadams"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -185,11 +362,20 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "James Latus"
       person_id: "51788"
     - role: "assistant stage manager"
+      name: "Stephen Milosevich"
+      person_id: "101349"
+    - role: "Production Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "Assistant Stage Manager"
       name: "Stephen Milosevich"
       person_id: "101349"
   orchestra: []
@@ -277,10 +463,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -318,8 +502,9 @@ In 1947 the script was re-published in a Pan Books paperback titled Three Time-P
 | --- | --- |
 | Opened | 2017-10-10 |
 | Previewed from | 2017-09-14 |
+| Previews | 27 |
 | Closed | 2017-11-26 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -334,26 +519,45 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alan | Gabriel Ebert |
+| Alan Conway | Gabriel Ebert |
 | Carol | Anna Katerina Baryshnikov |
 | Carol | Kate McGonigle |
+| Carol Conway | Anna Baryshnikov |
 | Ernest | Steven Boyer |
 | Ernest | Ben Diskant |
+| Ernest Beevers | Steven Boyer |
 | Gerald | Stuart Ward |
 | Gerald | Alfredo Narciso |
+| Gerald Thornton | Alfredo Narciso |
 | Hazel | Anna Camp |
+| Hazel Conway | Anna Camp |
 | Joan | Cara Ricketts |
+| Joan Helford | Cara Ricketts |
 | Kay | Charlotte Parry |
 | Kay | Amanda Leigh Cobb |
+| Kay Conway | Charlotte Parry |
 | Madge | Brooke Bloom |
+| Madge Conway | Brooke Bloom |
 | Mrs. Conway | Elizabeth McGovern |
 | Mrs. Conway | Kim Martin Cotten |
 | Robin | Matthew James Thomas |
+| Robin Conway | Matthew James Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Conway; Ernest Beevers | Ben Diskant | Understudy/Swing |
+| Hazel Conway; Carol Conway; Joan Helford | Kate McGonigle | Understudy/Swing |
+| Kay Conway; Madge Conway | Amanda Leigh Cobb | Understudy/Swing |
+| Mrs. Conway | Kim Martin Cotten | Understudy/Swing |
+| Robin Conway; Gerald Thornton | Stuart Ward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -363,6 +567,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Katie Lindsay |
+| Director | Rebecca Taichman |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Fight Director | Thomas Schall |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | Rebecca Taichman |
 | fight director | Thomas Schall |
 | producer (artistic director/ceo, roundabout theatre company) | Todd Haimes |
@@ -372,6 +585,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Jacob Chasman-Beck |
+| Assistant Set Designer | Caleb Levengood, Catherine A. McCrea |
+| Associate Costume Designer | Amy Price |
+| Associate Hair Designer | Kaitlyn Adams |
+| Associate Lighting Designer | Brandon Baker |
+| Associate Sound Designer | Stephen Dee |
+| Costume Design | Paloma Young |
+| Hair and Wig Design | Leah J Loukas |
+| Lighting Design | Christopher Akerlind |
+| Makeup Designer | Leah J Loukas |
+| Sound Design | Matthew Hubbs |
 | costume designer | Paloma Young |
 | hair and wig design | Leah J Loukas |
 | lighting designer | Christopher Akerlind |
@@ -382,6 +606,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Jillian Cimini, Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | general manager | Denise Cooper |
 | producer | Roundabout Theatre Company |
 | producer (chief administrative officer, roundabout theatre company) | Steve Dow |
@@ -391,6 +622,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stephen Milosevich |
+| Production Stage Manager | James Latus |
 | assistant stage manager | Stephen Milosevich |
 | production stage manager | James Latus |
 
@@ -402,6 +635,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dialect Consultant | Deborah Hecht |
+| Etiquette and Period Movement | Frank Ventura |
+| Playwright | JB Priestley |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Kathy FabianPropstar |
+| Set Design | Neil Patel |
 | dialect consultant | Deborah Hecht |
 | etiquette and period movement | Frank Ventura |
 | playwright | JB Priestley |
@@ -441,13 +682,10 @@ Act Three returns us to 1919 and we see how the seeds of the downfall of the Con
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

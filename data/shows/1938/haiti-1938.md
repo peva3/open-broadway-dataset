@@ -254,6 +254,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Third Woman"
+      performer: "Lulu B King"
+      person_id: "70187"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,8 +269,16 @@ people:
       role: "composer (incidental music)"
       name: "Leonard De Paur"
       person_id: "87"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Leonard De Paur"
+      person_id: "87"
     - department: "direction"
       role: "director (staging)"
+      name: "Maurice Clark"
+      person_id: "77119"
+    - department: "direction"
+      role: "Staging"
       name: "Maurice Clark"
       person_id: "77119"
     - department: "design"
@@ -274,10 +289,24 @@ people:
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Cochran"
+      person_id: "51340"
   producers:
     - role: "producer"
       name: "James R Ullman"
       person_id: "52056"
+    - role: "Producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -343,6 +372,7 @@ sources:
 | --- | --- |
 | Opened | 1938-03-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-09-24 |
 | Performances | 168 |
 | Intermissions | 0 |
@@ -388,6 +418,7 @@ No pre-Broadway engagement recorded.
 | Roche | Lou Polan |
 | Second Servant | James Wright |
 | Second Woman | Susie Sutton |
+| Third Woman | Lulu B King |
 | Third Woman | Lulu King |
 | Toussaint L'Overture | Louis Sharp |
 
@@ -397,22 +428,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Leonard De Paur |
 | composer (incidental music) | Leonard De Paur |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Maurice Clark |
 | director (staging) | Maurice Clark |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Cochran |
+| Scenic Design | Perry Watkins |
 | costume designer | James Cochran |
 | scenic designer | Perry Watkins |
 
@@ -420,6 +459,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA, James R Ullman |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -434,6 +474,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Du Bois |
 | playwright | William Du Bois |
 
 ## Box Office

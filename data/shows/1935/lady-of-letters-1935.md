@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-03-28"
-  closing: null
+  closing: "1935-04-01"
 counts:
   previews: null
   performances: 20
@@ -22,7 +22,7 @@ venues:
     - name: "Mansfield Theatre"
       city: "New York"
       start: "1935-03-28"
-      end: null
+      end: "1935-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -122,6 +122,10 @@ people:
       role: "director (staging)"
       name: "Dmitri Ostrov"
       person_id: "23673"
+    - department: "direction"
+      role: "Staging"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
     - department: "design"
       role: "scenic designer"
       name: "Studio"
@@ -130,7 +134,18 @@ people:
       role: "costume designer"
       name: "Mildred Manning"
       person_id: "79819"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Metropolitan Studio"
+      person_id: "pbp-metropolitanstudio"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Mildred Manning"
+      person_id: "79819"
+  producers:
+    - role: "Producer"
+      name: "Dmitri Ostrov"
+      person_id: "23673"
   crew: []
   orchestra: []
   replacements: []
@@ -167,7 +182,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -197,12 +211,13 @@ sources:
 | --- | --- |
 | Opened | 1935-03-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-04-01 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -231,6 +246,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -239,18 +258,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Dmitri Ostrov |
 | director (staging) | Dmitri Ostrov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Designer | Mildred Manning |
+| Scenic Designer | Metropolitan Studio |
 | costume designer | Mildred Manning |
 | scenic designer | Studio |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Dmitri Ostrov |
 
 ## Stage Crew
 
@@ -264,6 +288,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Turner Bullock |
 | playwright | Turner Bullock |
 
 ## Box Office
@@ -284,7 +309,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

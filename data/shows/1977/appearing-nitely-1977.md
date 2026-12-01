@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-03-22"
   opening: "1977-03-24"
   closing: "1977-06-12"
 counts:
-  previews: null
+  previews: 10
   performances: 96
   intermissions: 0
 runtime_minutes: null
@@ -44,7 +44,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Standby"
+      performer: "Zinka Milanov"
+      person_id: "112599"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -56,6 +62,18 @@ people:
       role: "director"
       name: "Jane Wagner"
       person_id: "52792"
+    - department: "direction"
+      role: "Director"
+      name: "Jane Wagner"
+      person_id: "52792"
+    - department: "direction"
+      role: "Director"
+      name: "Lily Tomlin"
+      person_id: "67671"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Boyd"
+      person_id: "38409"
     - department: "design"
       role: "lighting designer"
       name: "Daniel Edwin Adams"
@@ -64,12 +82,26 @@ people:
       role: "costume designer"
       name: "J Allen Highfill"
       person_id: "49244"
+    - department: "design"
+      role: "Costume Design"
+      name: "J Allen Highfill"
+      person_id: "49244"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Daniel Adams"
+      person_id: "pbp-danieladams"
   producers:
     - role: "producer"
       name: "Ron Delsener"
       person_id: "95614"
+    - role: "Producer"
+      name: "Ron Delsener"
+      person_id: "95614"
   crew:
     - role: "production stage manager"
+      name: "Brian Meister"
+      person_id: "12913"
+    - role: "Production Stage Manager"
       name: "Brian Meister"
       person_id: "12913"
   orchestra: []
@@ -103,12 +135,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -134,7 +163,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1977-03-24 |
-| Previewed from | — |
+| Previewed from | 1977-03-22 |
+| Previews | 10 |
 | Closed | 1977-06-12 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -157,7 +187,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Zinka Milanov | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -167,6 +203,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Boyd |
+| Director | Jane Wagner, Lily Tomlin |
 | choreographer | George Boyd |
 | director | Jane Wagner |
 
@@ -174,6 +212,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | J Allen Highfill |
+| Lighting Design | Daniel Adams |
 | costume designer | J Allen Highfill |
 | lighting designer | Daniel Edwin Adams |
 
@@ -181,6 +221,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | The Merlin Group, Ltd. |
+| Producer | Ron Delsener |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Ron Delsener |
 
@@ -188,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Brian Meister |
 | production stage manager | Brian Meister |
 
 ## Orchestra
@@ -198,6 +241,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jane Wagner, Lily Tomlin |
 | playwright | Jane Wagner |
 
 ## Box Office
@@ -218,8 +262,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -227,7 +269,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

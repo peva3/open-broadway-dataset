@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-12-09"
   opening: "1981-01-04"
   closing: "1981-01-04"
 counts:
-  previews: null
+  previews: 29
   performances: 1
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1981-01-04"
       end: "1981-01-04"
@@ -163,7 +163,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Alphonse Frankenstein; DeLacey; Lionel Mueller"
+      performer: "Leslie Barrett"
+      person_id: "66651"
+      covers: null
+      start: null
+      end: null
+    - character: "William Frankenstein"
+      performer: "Michael Davidson"
+      person_id: "78589"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Lavenza; Justine Moritz"
+      performer: "Anne Kerry Ford"
+      person_id: "5850"
+      covers: null
+      start: null
+      end: null
+    - character: "Frau Mueller"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      covers: null
+      start: null
+      end: null
+    - character: "Hans Metz; Peter Schmidt"
+      performer: "Eric Uhler"
+      person_id: "31274"
+      covers: null
+      start: null
+      end: null
+    - character: "The Creature"
+      performer: "Stephen Van Benschoten"
+      person_id: "101424"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Clerval; Victor Frankenstein"
+      performer: "Mark Winkworth"
+      person_id: "74843"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -175,10 +217,26 @@ people:
       role: "composer (incidental music)"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "director"
       name: "Tom Moore"
       person_id: "105521"
+    - department: "direction"
+      role: "Director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "direction"
+      role: "Special Effects Director"
+      name: "William McDonough"
+      person_id: "pbp-williammcdonough"
     - department: "design"
       role: "sound designer"
       name: "Bran Ferren"
@@ -203,6 +261,30 @@ people:
       role: "lighting designer"
       name: "Robby Monk"
       person_id: "93655"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robby Monk"
+      person_id: "93655"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bran Ferren"
+      person_id: "12635"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "John Caglione Jr."
+      person_id: "57057"
   producers:
     - role: "producer (in association with)"
       name: "20th Century Fox"
@@ -213,6 +295,21 @@ people:
     - role: "associate producer"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Stewart F Lane"
+      person_id: "101750"
+    - role: "Associate Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
   crew:
     - role: "stage manager"
       name: "John Fennessy"
@@ -221,6 +318,15 @@ people:
       name: "Michael Martorella"
       person_id: "78941"
     - role: "assistant stage manager"
+      name: "Stephen Van Benschoten"
+      person_id: "101424"
+    - role: "Production Stage Manager"
+      name: "Michael Martorella"
+      person_id: "78941"
+    - role: "Stage Manager"
+      name: "John Fennessy"
+      person_id: "57440"
+    - role: "Assistant Stage Manager"
       name: "Stephen Van Benschoten"
       person_id: "101424"
   orchestra: []
@@ -254,12 +360,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -278,19 +381,20 @@ sources:
 
 # Frankenstein
 
-*Original play · opened 04 January 1981 at the Palace Theatre (Broadway), New York*
+*Original play · opened 04 January 1981 at the Palace Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-01-04 |
-| Previewed from | — |
+| Previewed from | 1980-12-09 |
+| Previews | 29 |
 | Closed | 1981-01-04 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -325,12 +429,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alphonse Frankenstein; DeLacey; Lionel Mueller | Leslie Barrett | Understudy/Swing |
+| Elizabeth Lavenza; Justine Moritz | Anne Kerry Ford | Understudy/Swing |
+| Frau Mueller | Barbara Lester | Understudy/Swing |
+| Hans Metz; Peter Schmidt | Eric Uhler | Understudy/Swing |
+| Henry Clerval; Victor Frankenstein | Mark Winkworth | Understudy/Swing |
+| The Creature | Stephen Van Benschoten | Understudy/Swing |
+| William Frankenstein | Michael Davidson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Peaslee |
+| Musical Supervisor | Bruce Coughlin |
 | composer (incidental music) | Richard Peaslee |
 | musical supervisor | Bruce Coughlin |
 
@@ -338,12 +456,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom Moore |
+| Special Effects Director | William McDonough |
 | director | Tom Moore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Jules Fisher, Robby Monk |
+| Make-Up Design | John Caglione Jr. |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Bran Ferren |
 | costume designer | Carrie F Robbins |
 | lighting designer | Robby Monk |
 | make-up designer | John Caglione Jr. |
@@ -355,6 +480,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Marvin A Krauss |
+| Casting | Johnson Liff Associates |
+| General Manager | Eric M. Angelson, Gary Gunas, Marvin A. Krauss Associates, Steven C Callahan |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Leo Stern |
+| Producer | James M Nederlander, Joseph Kipness, Stewart F Lane, Terry Allen Kramer |
 | advertising | Ash  LeDonne |
 | associate producer | Marvin A Krauss |
 | casting | Johnson Liff Associates |
@@ -368,6 +500,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Stephen Van Benschoten |
+| Production Stage Manager | Michael Martorella |
+| Stage Manager | John Fennessy |
 | assistant stage manager | Stephen Van Benschoten |
 | production stage manager | Michael Martorella |
 | stage manager | John Fennessy |
@@ -380,6 +515,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arctic Sequence Puppets | Bil Baird |
+| Dog Owner and Trainer | Bill Berloni |
+| Fight Coordinator | BH Barry |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Martha Swope |
+| Poster Design | Gilbert Lesser |
+| Produced in Association with | 20th Century Fox |
+| Puppet Conception | Carrie F Robbins |
+| Puppet Master | Peter Baird |
+| Special Effects | Bran Ferren |
+| Writer | Victor Gialanella |
 | musical coordinator | Earl Shendell |
 | playwright | Victor Gialanella |
 | production photographer | Martha Swope |
@@ -403,8 +549,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -412,7 +556,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

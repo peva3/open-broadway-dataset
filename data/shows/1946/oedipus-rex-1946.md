@@ -349,8 +349,20 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Incidental music"
+      name: "Norman Feasey"
+      person_id: "pbp-normanfeasey"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Anthony Hopkins"
+      person_id: "6182"
     - department: "direction"
       role: "director"
+      name: "Michel Saint Denis"
+      person_id: "79363"
+    - department: "direction"
+      role: "Director"
       name: "Michel Saint Denis"
       person_id: "79363"
     - department: "design"
@@ -365,10 +377,28 @@ people:
       role: "costume designer"
       name: "Marie Hélène Dasté"
       person_id: "73774"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Piper"
+      person_id: "58351"
+    - department: "design"
+      role: "Costume Design"
+      name: "Marie-Hélène Dasté Dasté"
+      person_id: "pbp-mariehelenedastedaste"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -443,6 +473,7 @@ Prior to the start of Oedipus Rex, Oedipus has become the king of Thebes while u
 | --- | --- |
 | Opened | 1946-05-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-22 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -510,20 +541,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Incidental Music | Anthony Hopkins |
+| Incidental music | Norman Feasey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Michel Saint Denis |
 | director | Michel Saint Denis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marie-Hélène Dasté Dasté |
+| Lighting Design | John Sullivan |
+| Scenic Design | John Piper |
 | costume designer | Marie Hélène Dasté |
 | lighting designer | John Sullivan |
 | scenic designer | John Piper |
@@ -532,6 +574,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -546,6 +589,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | William Butler Yeats |
+| Writer | Sophocles |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

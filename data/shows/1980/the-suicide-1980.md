@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-09-22"
   opening: "1980-10-09"
   closing: "1980-11-30"
 counts:
-  previews: null
+  previews: 20
   performances: 60
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1980-10-09"
       end: "1980-11-30"
@@ -184,7 +184,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Aristarkh Dominikovich Grand-Skubik"
+      performer: "John Heffernan"
+      person_id: "pbp-johnheffernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Boy; Pervy"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pervaya; Woman with young boy"
+      performer: "Leda Siskind"
+      person_id: "65540"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Semyon Semyonovich Podsekalnikov"
+      performer: "Russell Horton"
+      person_id: "96964"
+      covers: null
+      start: null
+      end: null
+    - character: "Raisa Filippovna"
+      performer: "Susan Edwards"
+      person_id: "102078"
+      covers: null
+      start: null
+      end: null
+    - character: "Cleopatra Maximovna; Serafima Ilyinishna"
+      performer: "Cheryl Giannini"
+      person_id: "17502"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexander Petrovich Kalabushkin; Father Yelpidy; Waldemar Arsenyevich Pugachov"
+      performer: "Christopher Loomis"
+      person_id: "18110"
+      covers: null
+      start: null
+      end: null
+    - character: "Victor Victorovich"
+      performer: "Derek Meader"
+      person_id: "23125"
+      covers: null
+      start: null
+      end: null
+    - character: "Margarita Ivanovna; Pervaya; Tretya; Vtoraya; Woman with young boy"
+      performer: "Polly Pen"
+      person_id: "90302"
+      covers: null
+      start: null
+      end: null
+    - character: "A Young Boy; Pervy; Trety; Vtoroy; Yegor Timofeevich"
+      performer: "John Seeman"
+      person_id: "58528"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria Lukyanovna"
+      performer: "Leda Siskind"
+      person_id: "65540"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -192,8 +261,16 @@ people:
       role: "composer (incidental music)"
       name: "Richard Weinstock"
       person_id: "93251"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Weinstock"
+      person_id: "93251"
     - department: "direction"
       role: "director"
+      name: "Jonas Jurasas"
+      person_id: "59087"
+    - department: "direction"
+      role: "Director"
       name: "Jonas Jurasas"
       person_id: "59087"
     - department: "design"
@@ -216,6 +293,30 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Shearing"
+      person_id: "50650"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -229,6 +330,30 @@ people:
     - role: "associate producer"
       name: "Peter Neufeld"
       person_id: "89354"
+    - role: "Producer"
+      name: "Bill Dyer"
+      person_id: "11111"
+    - role: "Original Producer"
+      name: "Trinity Square Repertory Company"
+      person_id: "pbp-trinitysquarerepertorycompany"
+    - role: "Producer"
+      name: "The Aurora StageWing, Inc."
+      person_id: "pbp-theaurorastagewinginc"
+    - role: "Producer"
+      name: "Richard De+Benidictis"
+      person_id: "92647"
+    - role: "Associate Producer"
+      name: "R. Tyler Gatchell, Jr."
+      person_id: "pbp-rtylergatchelljr"
+    - role: "Associate Producer"
+      name: "Peter Neufeld"
+      person_id: "89354"
+    - role: "Executive Producer"
+      name: "James L Stewart"
+      person_id: "51773"
+    - role: "Executive Producer"
+      name: "Rich Irvine"
+      person_id: "pbp-richirvine"
   crew:
     - role: "stage manager"
       name: "Jim Woolley"
@@ -237,6 +362,15 @@ people:
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "assistant stage manager"
+      name: "Sarah Whitham"
+      person_id: "98824"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Assistant Stage Manager"
       name: "Sarah Whitham"
       person_id: "98824"
   orchestra: []
@@ -285,11 +419,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -314,7 +445,7 @@ sources:
 
 # The Suicide
 
-*Original play · opened 09 October 1980 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 09 October 1980 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -325,12 +456,13 @@ The Suicide is a 1928 play by the Russian playwright Nikolai Erdman. Its perform
 | Field | Value |
 | --- | --- |
 | Opened | 1980-10-09 |
-| Previewed from | — |
+| Previewed from | 1980-09-22 |
+| Previews | 20 |
 | Closed | 1980-11-30 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -342,14 +474,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Young Boy | David Patrick Kelly |
+| A Young Boy; Pervy | David Patrick Kelly |
 | Alexander Petrovich Kalabushkin | Clarence Felder |
 | Aristarkh Dominikovich Grand-Skubik | "i" John Heffernan |
+| Aristarkh Dominikovich Grand-Skubik | John Heffernan |
 | Cleopatra Maximovna | Laura Esterman |
 | Father Yelpidy | William Myers |
 | Margarita Ivanovna | Carol Mayo Jenkins |
 | Maria Lukyanovna | Angela Pietropinto |
 | Pervaya | Leda Siskind |
 | Pervaya | Polly Pen |
+| Pervaya; Woman with young boy | Leda Siskind |
 | Raisa Filippovna | Mary Lou Rosato |
 | Semyon Semyonovich Podsekalnikov | Derek Jacobi |
 | Semyon Semyonovich Podsekalnikov | Russell Horton |
@@ -368,24 +503,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Young Boy; Pervy; Trety; Vtoroy; Yegor Timofeevich | John Seeman | Understudy/Swing |
+| Alexander Petrovich Kalabushkin; Father Yelpidy; Waldemar Arsenyevich Pugachov | Christopher Loomis | Understudy/Swing |
+| Cleopatra Maximovna; Serafima Ilyinishna | Cheryl Giannini | Understudy/Swing |
+| Margarita Ivanovna; Pervaya; Tretya; Vtoraya; Woman with young boy | Polly Pen | Understudy/Swing |
+| Maria Lukyanovna | Leda Siskind | Understudy/Swing |
+| Raisa Filippovna | Susan Edwards | Understudy/Swing |
+| Semyon Semyonovich Podsekalnikov | Russell Horton | Understudy/Swing |
+| Victor Victorovich | Derek Meader | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Weinstock |
 | composer (incidental music) | Richard Weinstock |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jonas Jurasas |
 | director | Jonas Jurasas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Santo Loquasto |
+| Hair Design | J Roy Helland |
+| Lighting Design | F Mitchell Dana |
+| Make-Up Design | J Roy Helland |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Jack Shearing |
 | lighting designer | F Mitchell Dana |
 | make-up designer | J Roy Helland |
 | poster designer | Gilbert Lesser |
@@ -396,6 +552,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate General Manager | Douglas C Baker |
+| Associate Producer | Peter Neufeld, R. Tyler Gatchell, Jr. |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Mark Andrews |
+| Executive Producer | James L Stewart, Rich Irvine |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | Trinity Square Repertory Company |
+| Producer | Bill Dyer, Richard De+Benidictis, The Aurora StageWing, Inc. |
 | advertising | Ash  LeDonne |
 | associate general manager | Douglas C Baker |
 | associate producer | Peter Neufeld |
@@ -411,6 +577,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sarah Whitham |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Jim Woolley |
 | assistant stage manager | Sarah Whitham |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
@@ -423,6 +592,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Jonas Jurasas, Trinity Square Repertory Company |
+| Featured Songs with Lyrics | Bill Dyer |
+| Literary Consultant | Michael Henry Heim |
+| Movement | Ara Fitzgerald |
+| Music Contractor | John Monaco |
+| Musical Consultant | Roman Romanov |
+| Musician | Andy Seligson, Bill Moersch |
+| Photographer | Peter Cunningham |
+| Poster Design | Gilbert Lesser |
+| Technical Coordinator | Arthur P Siccardi |
+| Translator | George Genereux, Jr., Jacob Volkov |
+| Writer | Nikolai Erdman |
 | music contractor | John Monaco |
 | musician | Andy Seligson |
 | playwright | Nikolai Erdman |
@@ -453,14 +634,12 @@ A young, unemployed man, Semyon, believes the answer to his problems is to learn
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

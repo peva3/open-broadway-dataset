@@ -108,16 +108,30 @@ people:
       role: "director (staging)"
       name: "Samson Raphelson"
       person_id: "98292"
+    - department: "direction"
+      role: "Staging"
+      name: "Samson Raphelson"
+      person_id: "98292"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew:
     - role: "stage manager"
+      name: "Buford Armitage"
+      person_id: "13456"
+    - role: "Stage Manager"
       name: "Buford Armitage"
       person_id: "13456"
   orchestra: []
@@ -183,6 +197,7 @@ sources:
 | --- | --- |
 | Opened | 1939-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-05-25 |
 | Performances | 256 |
 | Intermissions | 0 |
@@ -215,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -223,18 +242,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Samson Raphelson |
 | director (staging) | Samson Raphelson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Edward G Cooke |
+| General Manager | Richard E French |
+| Press Representative | Emmanuel Eisenberg |
+| Producer | John Golden |
 | company manager | Edward G Cooke |
 | general manager | Richard E French |
 | press representative | Emmanuel Eisenberg |
@@ -244,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Buford Armitage |
 | stage manager | Buford Armitage |
 
 ## Orchestra
@@ -254,6 +280,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samson Raphelson |
 | assistant to mr. oenslager | Isaac Benesch |
 | playwright | Samson Raphelson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

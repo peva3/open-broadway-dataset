@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-10-09"
   opening: "1971-11-11"
   closing: "1973-09-29"
 counts:
-  previews: null
+  previews: 4
   performances: 798
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Harry Edison"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      covers: null
+      start: null
+      end: null
+    - character: "Jessie; Pauline; Pearl"
+      performer: "Carol Morley"
+      person_id: "14785"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -107,6 +119,22 @@ people:
       person_id: "79625"
     - department: "direction"
       role: "assistant to the director"
+      name: "Tom Porter"
+      person_id: "105566"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Harvey B Sabinson"
+      person_id: "44551"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Lee Solters"
+      person_id: "65735"
+    - department: "direction"
+      role: "Assistant to the Director"
       name: "Tom Porter"
       person_id: "105566"
     - department: "design"
@@ -125,16 +153,99 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Richard Sylbert"
+      person_id: "93185"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anthea Sylbert"
+      person_id: "6110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "producer"
       name: "Subber"
       person_id: "97825"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
+    - role: "Producer"
+      name: "Nancy Enterprises, Inc."
+      person_id: "pbp-nancyenterprisesinc"
   crew:
     - role: "stage manager"
       name: "Wisner Washam"
       person_id: "112058"
+    - role: "Production Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "Wisner Washam"
+      person_id: "112058"
+    - role: "Stage Manager"
+      name: "George Rondo"
+      person_id: "39327"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Barbara Barrie"
+      person_id: "8126"
+      character: "Edna Edison"
+    - role: "Replacement Performer"
+      name: "Phyllis Newman"
+      person_id: "90088"
+      character: "Edna Edison"
+    - role: "Replacement Performer"
+      name: "Rosemary Prinz"
+      person_id: "96299"
+      character: "Edna Edison"
+    - role: "Replacement Performer"
+      name: "Harry Goz"
+      person_id: "44000"
+      character: "Harry Edison"
+    - role: "Replacement Performer"
+      name: "Henry Sutton"
+      person_id: "46407"
+      character: "Harry Edison"
+    - role: "Replacement Performer"
+      name: "Jack Somack"
+      person_id: "50666"
+      character: "Harry Edison"
+    - role: "Replacement Performer"
+      name: "Gabriel Dell"
+      person_id: "37431"
+      character: "Mel Edison"
+    - role: "Replacement Performer"
+      name: "Hector Elizondo"
+      person_id: "44903"
+      character: "Mel Edison"
+    - role: "Replacement Performer"
+      name: "Art Carney"
+      person_id: "6780"
+      character: "Mel Edison"
+    - role: "Replacement Performer"
+      name: "Ludi Claire"
+      person_id: "70071"
+      character: "Pauline"
+    - role: "Replacement Performer"
+      name: "Ruth Manning"
+      person_id: "97292"
+      character: "Pauline"
+    - role: "Replacement Performer"
+      name: "Jennie Ventriss"
+      person_id: "54488"
+      character: "Pearl"
+    - role: "Replacement Performer"
+      name: "Jean Barker"
+      person_id: "53426"
+      character: "Performer"
 box_office:
   source: null
   first_week: null
@@ -209,11 +320,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -249,7 +357,8 @@ The Prisoner of Second Avenue is a 1975 American black comedy film written by Ne
 | Field | Value |
 | --- | --- |
 | Opened | 1971-11-11 |
-| Previewed from | — |
+| Previewed from | 1971-10-09 |
+| Previews | 4 |
 | Closed | 1973-09-29 |
 | Performances | 798 |
 | Intermissions | 0 |
@@ -279,7 +388,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Harry Edison | Mitchell Jason | Understudy/Swing |
+| Jessie; Pauline; Pearl | Carol Morley | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edna Edison | Barbara Barrie | Replacement Performer |
+| Edna Edison | Phyllis Newman | Replacement Performer |
+| Edna Edison | Rosemary Prinz | Replacement Performer |
+| Harry Edison | Harry Goz | Replacement Performer |
+| Harry Edison | Henry Sutton | Replacement Performer |
+| Harry Edison | Jack Somack | Replacement Performer |
+| Mel Edison | Gabriel Dell | Replacement Performer |
+| Mel Edison | Hector Elizondo | Replacement Performer |
+| Mel Edison | Art Carney | Replacement Performer |
+| Pauline | Ludi Claire | Replacement Performer |
+| Pauline | Ruth Manning | Replacement Performer |
+| Pearl | Jennie Ventriss | Replacement Performer |
+| Performer | Jean Barker | Replacement Performer |
 
 ## Music
 
@@ -289,6 +419,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Tom Porter |
+| Director | Mike Nichols |
+| Publicity Director | Harvey B Sabinson, Lee Solters |
 | assistant to the director | Tom Porter |
 | director | Mike Nichols |
 | publicity director | Lee Solters |
@@ -297,6 +430,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anthea Sylbert |
+| Hair Design | John D Quaglia |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Richard Sylbert |
 | costume designer | Anthea Sylbert |
 | hair designer | John Quaglia |
 | lighting designer | Tharon Musser |
@@ -306,6 +443,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, Matthew Serino |
+| Casting | Linda Otto |
+| Company Manager | James Turner |
+| General Manager | C Edwin Knill |
+| Press Representative | Cheryl Sue Dolby |
+| Producer | Arnold Saint Subber, Nancy Enterprises, Inc. |
 | advertising | Matthew Serino |
 | casting | Linda Otto |
 | company manager | James Turner |
@@ -317,6 +460,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Tom Porter |
+| Stage Manager | George Rondo, Wisner Washam |
 | stage manager | Wisner Washam |
 
 ## Orchestra
@@ -327,6 +472,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Supervision | Dennis Maitland |
+| Writer | Neil Simon |
 | assistant to miss musser | Spencer Mosse |
 | playwright | Neil Simon |
 | theatre owner / operator | Inc. Nancy Enterprises |
@@ -357,14 +504,12 @@ The story revolves around the escalating problems of a middle-aged couple living
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2014-10-30"
   closing: "2015-01-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 32
+  performances: 76
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Annie; Charlotte"
+      performer: "Rebecca Brooksher"
+      person_id: "91854"
+      covers: null
+      start: null
+      end: null
+    - character: "Billy; Brodie"
+      performer: "Nick Dillenburg"
+      person_id: "84661"
+      covers: null
+      start: null
+      end: null
+    - character: "Debbie"
+      performer: "Rae Gray"
+      person_id: "90917"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry; Max"
+      performer: "Matthew Greer"
+      person_id: "76699"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,6 +151,46 @@ people:
       role: "producer (artistic director, roundabout theatre company)"
       name: "Todd Haimes"
       person_id: "105230"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Gold"
+      person_id: "98086"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Lee Sunday Evans"
+      person_id: "pbp-leesundayevans"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Audience Development"
+      name: "Tom O'Connor"
+      person_id: "pbp-tomoconnor"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Lynne Gugenheim Gregory"
+      person_id: "70500"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Adams Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "sound design"
       name: "Bray Poor"
@@ -143,6 +207,46 @@ people:
       role: "hair design"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark Barton"
+      person_id: "74573"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Make-up Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Tim McMath"
+      person_id: "pbp-timmcmath"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Amy Jean Wright"
+      person_id: "pbp-amyjeanwright"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Charles Coes"
+      person_id: "16096"
   producers:
     - role: "producer"
       name: "Roundabout Theatre Company"
@@ -150,11 +254,23 @@ people:
     - role: "producer (general manager, roundabout theatre company)"
       name: "Sydney Beers"
       person_id: "102516"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
       name: "Charles Means"
       person_id: "16737"
     - role: "props supervisor"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
+      name: "Samantha Watson"
+      person_id: "98258"
+    - role: "Props Supervisor"
       name: "Kathy FabianPropstar"
       person_id: "62716"
   orchestra: []
@@ -257,10 +373,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -298,8 +412,9 @@ The Real Thing examines the nature of honesty and uses various constructs, inclu
 | --- | --- |
 | Opened | 2014-10-30 |
 | Previewed from | 2014-10-02 |
+| Previews | 32 |
 | Closed | 2015-01-04 |
-| Performances | unknown |
+| Performances | 76 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -329,7 +444,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie; Charlotte | Rebecca Brooksher | Understudy/Swing |
+| Billy; Brodie | Nick Dillenburg | Understudy/Swing |
+| Debbie | Rae Gray | Understudy/Swing |
+| Henry; Max | Matthew Greer | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -339,6 +463,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lee Sunday Evans |
+| Director | Sam Gold |
+| Roundabout Adams Associate Artistic Director | Scott Ellis |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Development | Lynne Gugenheim Gregory |
+| Roundabout Director of Marketing & Audience Development | Tom O'Connor |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | director | Sam Gold |
 | producer (artistic director, roundabout theatre company) | Todd Haimes |
 | producer (executive director, roundabout theatre company) | Julia C Levy |
@@ -348,6 +482,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Amy Jean Wright |
+| Associate Lighting Designer | Tess James |
+| Associate Set Designer | Tim McMath |
+| Associate Sound Designer | Charles Coes |
+| Costume Design | Kaye Voyce |
+| Hair Design | Tom Watson |
+| Lighting Design | Mark Barton |
+| Make-up Design | Dave Bova, J Jared Janas |
+| Sound Design | Bray Poor |
 | costume design | Kaye Voyce |
 | hair design | Tom Watson |
 | lighting design | Mark Barton |
@@ -357,6 +500,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Carrie Gardner, Jim Carnahan |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Denise Cooper |
+| General Press Representative | Polk &amp; Co. |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Alexandra Cutler, Jeffrey Fauver, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | producer | Roundabout Theatre Company |
 | producer (general manager, roundabout theatre company) | Sydney Beers |
 
@@ -364,6 +516,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Charles Means |
+| Props Supervisor | Kathy FabianPropstar |
+| Stage Manager | Samantha Watson |
 | production stage manager | Charles Means |
 | props supervisor | Kathy FabianPropstar |
 
@@ -375,6 +530,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Properties Supervisor | John Estep |
+| Dialect Coach | Kate Wilson |
+| Playwright | Tom Stoppard |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Set Design | David Zinn |
 | dialect coach | Kate Wilson |
 | playwright | Tom Stoppard |
 | set design | David Zinn |
@@ -410,13 +571,10 @@ Setting: London in 1982
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

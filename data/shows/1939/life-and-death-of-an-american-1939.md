@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-05-19"
-  closing: null
+  closing: "1939-06-01"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1939-05-19"
-      end: null
+      end: "1939-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jerry Dorgan (As a Man)"
+      performer: "Arthur Kennedy"
+      person_id: "7110"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -155,6 +162,18 @@ people:
       role: "choreographer"
       name: "Lily Mehlmann"
       person_id: "67664"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles K Freeman"
+      person_id: "16543"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lily Mehlmann"
+      person_id: "67664"
+    - department: "direction"
+      role: "Technical Director"
+      name: "George Crowley"
+      person_id: "38557"
     - department: "design"
       role: "costume designer"
       name: "Alexander Jones"
@@ -167,10 +186,25 @@ people:
       role: "lighting designer"
       name: "Moe Hack"
       person_id: "81456"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexander Jones"
+      person_id: "2645"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Moe Hack"
+      person_id: "81456"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Living Newspaper Unit of the Federal Theatre Project of the WPA"
+      person_id: "pbp-livingnewspaperunitofthefederaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -207,7 +241,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -237,12 +270,13 @@ sources:
 | --- | --- |
 | Opened | 1939-05-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-06-01 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -257,6 +291,7 @@ No pre-Broadway engagement recorded.
 | Doctor | Judson Langill |
 | Jerry Dorgan (As a Boy) | Danny Greene |
 | Jerry Dorgan (As a Man) | J Arthur Kennedy |
+| Jerry Dorgan (As a Man) | Arthur Kennedy |
 | Kathleen Dorgan | Helene C Ambrose |
 | Lieut. Forbes | Robert Lowe |
 | Mary Buckley | Mary Rolfe |
@@ -274,6 +309,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -284,6 +323,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lily Mehlmann |
+| Staging | Charles K Freeman |
+| Technical Director | George Crowley |
 | choreographer | Lily Mehlmann |
 | director (staging) | Charles K Freeman |
 | technical director | George Crowley |
@@ -292,6 +334,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Jones |
+| Lighting Design | Moe Hack |
+| Scenic Design | Howard Bay |
 | costume designer | Alexander Jones |
 | lighting designer | Moe Hack |
 | scenic designer | Howard Bay |
@@ -300,6 +345,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Living Newspaper Unit of the Federal Theatre Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -314,6 +360,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Alex North, Earl Robinson |
+| Writer | George Sklar |
 | playwright | George Sklar |
 
 ## Box Office
@@ -334,7 +382,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

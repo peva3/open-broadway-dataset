@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-20"
   opening: "1975-10-21"
   closing: "1975-10-25"
 counts:
-  previews: null
+  previews: 1
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -184,12 +184,172 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Berkeley; Warwick"
+      performer: "Brooks Baldwin"
+      person_id: "13087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Beggar II; Lady-in-Waiting"
+      performer: "Cynthia Dickason"
+      person_id: "20197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Gaveston"
+      performer: "Peter Dvorsky"
+      person_id: "89122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Lady-in-Waiting"
+      performer: "Sandra Halperin"
+      person_id: "98482"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Baldock"
+      performer: "J W Harper"
+      person_id: "49804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Lady Margaret"
+      performer: "Elaine Hausman"
+      person_id: "28882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lancaster; Lightborn"
+      performer: "Benjamin Hendrickson"
+      person_id: "9404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lancaster; Lightborn"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Beggar I; Gurney"
+      performer: "Anderson Matthews"
+      person_id: "4508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abbott; Attendant; Elder Mortimer"
+      performer: "Richard Ooms"
+      person_id: "93025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Beggar III; Matrevis"
+      performer: "Roy K Stevens"
+      person_id: "96559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attendant; Bishop of Coventry; Leicester"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Attendant; Beggar II; Lady-in-Waiting"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Margaret"
+      performer: "Cynthia Dickason"
+      person_id: "20197"
+      covers: null
+      start: null
+      end: null
+    - character: "Archbishop of Canterbury; Attendant; Beggar I; Bishop of Coventry; Gurney; Leicester; Matrevis"
+      performer: "Gerald Gutierrez"
+      person_id: "39886"
+      covers: null
+      start: null
+      end: null
+    - character: "Prince Edward"
+      performer: "Sandra Halperin"
+      person_id: "98482"
+      covers: null
+      start: null
+      end: null
+    - character: "Lancaster; Lightborn; Young Mortimer"
+      performer: "J W Harper"
+      person_id: "49804"
+      covers: null
+      start: null
+      end: null
+    - character: "Attendant; Gaveston"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      covers: null
+      start: null
+      end: null
+    - character: "Spencer"
+      performer: "Anderson Matthews"
+      person_id: "4508"
+      covers: null
+      start: null
+      end: null
+    - character: "Kent"
+      performer: "Richard Ooms"
+      person_id: "93025"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Isabella"
+      performer: "Mary Lou Rosato"
+      person_id: "76007"
+      covers: null
+      start: null
+      end: null
+    - character: "King Edward II"
+      performer: "David Schramm"
+      person_id: "22256"
+      covers: null
+      start: null
+      end: null
+    - character: "Baldock"
+      performer: "Roy K Stevens"
+      person_id: "96559"
+      covers: null
+      start: null
+      end: null
+    - character: "Abbott; Berkeley; Elder Mortimer; Warwick"
+      performer: "Michael Tolaydo"
+      person_id: "79234"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Bob James"
+      person_id: "12039"
+    - department: "music"
+      role: "Incidental Music"
       name: "Bob James"
       person_id: "12039"
     - department: "direction"
@@ -200,6 +360,26 @@ people:
       role: "technical director"
       name: "Richard Elkow"
       person_id: "92689"
+    - department: "direction"
+      role: "Director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Richard Elkow"
+      person_id: "92689"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "John Houseman"
+      person_id: "57753"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Margot Harley"
+      person_id: "72877"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Porter Van Zandt"
+      person_id: "90351"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -212,10 +392,29 @@ people:
       role: "costume designer"
       name: "Nancy Potts"
       person_id: "83569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Nancy Potts"
+      person_id: "83569"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bob James"
+      person_id: "12039"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Acting Company"
+      person_id: "103661"
   crew:
     - role: "production stage manager"
       name: "Howard Crampton Smith"
@@ -226,6 +425,15 @@ people:
     - role: "stage manager"
       name: "Sam Clester"
       person_id: "98058"
+    - role: "Production Stage Manager"
+      name: "Howard Crampton Smith"
+      person_id: "47384"
+    - role: "Stage Manager"
+      name: "Sam Clester"
+      person_id: "98058"
+    - role: "Assistant Stage Manager"
+      name: "Jo Mayer"
+      person_id: "55768"
   orchestra: []
   replacements: []
 box_office:
@@ -257,11 +465,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -296,7 +501,8 @@ Marlowe found most of his material for this play in the third volume of Raphael 
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-21 |
-| Previewed from | — |
+| Previewed from | 1975-10-20 |
+| Previews | 1 |
 | Closed | 1975-10-25 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -312,13 +518,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abbott; Attendant; Elder Mortimer | Richard Ooms |
 | Archbishop of Canterbury | Nicolas Surovy |
 | Attendant | Gerald Gutierrez |
 | Attendant | Sandra Halperin |
+| Attendant; Baldock | J W Harper |
+| Attendant; Beggar I; Gurney | Anderson Matthews |
+| Attendant; Beggar II; Lady-in-Waiting | Cynthia Dickason |
+| Attendant; Beggar III; Matrevis | Roy K Stevens |
+| Attendant; Bishop of Coventry; Leicester | Michael Tolaydo |
+| Attendant; Gaveston | Peter Dvorsky |
+| Attendant; Lady Margaret | Elaine Hausman |
+| Attendant; Lady-in-Waiting | Sandra Halperin |
 | Baldock | J W Harper |
 | Beggar II | Cynthia Dickason |
 | Beggar III | Roy K Stevens |
 | Berkeley | Brooks Baldwin |
+| Berkeley; Warwick | Brooks Baldwin |
 | Elder Mortimer | Richard Ooms |
 | Gaveston | Peter Dvorsky |
 | Gurney | Anderson Matthews |
@@ -327,6 +543,8 @@ No pre-Broadway engagement recorded.
 | Lady Margaret | Elaine Hausman |
 | Lady-in-Waiting | Glynis Bell |
 | Lancaster | Kevin Kline |
+| Lancaster; Lightborn | Kevin Kline |
+| Lancaster; Lightborn | Benjamin Hendrickson |
 | Leicester | Michael Tolaydo |
 | Lightborn | Benjamin Hendrickson |
 | Prince Edward | Patti LuPone |
@@ -339,18 +557,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abbott; Berkeley; Elder Mortimer; Warwick | Michael Tolaydo | Understudy/Swing |
+| Archbishop of Canterbury; Attendant; Beggar I; Bishop of Coventry; Gurney; Leicester; Matrevis | Gerald Gutierrez | Understudy/Swing |
+| Attendant; Beggar II; Lady-in-Waiting | Glynis Bell | Understudy/Swing |
+| Attendant; Gaveston | Kevin Kline | Understudy/Swing |
+| Baldock | Roy K Stevens | Understudy/Swing |
+| Kent | Richard Ooms | Understudy/Swing |
+| King Edward II | David Schramm | Understudy/Swing |
+| Lady Margaret | Cynthia Dickason | Understudy/Swing |
+| Lancaster; Lightborn; Young Mortimer | J W Harper | Understudy/Swing |
+| Prince Edward | Sandra Halperin | Understudy/Swing |
+| Queen Isabella | Mary Lou Rosato | Understudy/Swing |
+| Spencer | Anderson Matthews | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Bob James |
 | composer (incidental music) | Bob James |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | John Houseman |
+| Director | Ellis Rabb |
+| Executive Director | Porter Van Zandt |
+| Producing Director | Margot Harley |
+| Technical Director | Richard Elkow |
 | director | Ellis Rabb |
 | technical director | Richard Elkow |
 
@@ -358,6 +599,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Nancy Potts |
+| Lighting Design | David F Segal |
+| Scenic Design | Douglas W Schmidt |
+| Sound Design | Bob James |
 | costume designer | Nancy Potts |
 | lighting designer | David F Segal |
 | scenic designer | Douglas W Schmidt |
@@ -366,6 +611,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Michael DeLuise, The Blaine Thompson Agency |
+| Company Manager | Manny Kladitis |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Producer | The Acting Company |
 | advertising | Michael DeLuise |
 | company manager | Manny Kladitis |
 | general press representative | Inc. Gifford / Wallace |
@@ -375,6 +624,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jo Mayer |
+| Production Stage Manager | Howard Crampton Smith |
+| Stage Manager | Sam Clester |
 | assistant stage manager | Jo Mayer |
 | production stage manager | Howard Crampton Smith |
 | stage manager | Sam Clester |
@@ -387,6 +639,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Voice Consultant | Elizabeth Smith |
+| Writer | Christopher Marlowe |
 | playwright | Christopher Marlowe |
 | theatre owner / operator | Rebekah Harkness |
 
@@ -412,15 +666,13 @@ The prisoner king is then taken to Berkeley Castle, where he meets the luxurious
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

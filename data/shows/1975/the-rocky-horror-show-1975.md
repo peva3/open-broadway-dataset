@@ -10,11 +10,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-03-07"
   opening: "1975-03-10"
   closing: "1975-04-05"
 counts:
-  previews: null
+  previews: 4
   performances: 45
   intermissions: 1
 runtime_minutes: null
@@ -115,7 +115,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Magenta; Popcorn Girl"
+      performer: "Jamie Donnelly"
+      person_id: "52341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Scott; Eddie"
+      performer: "Meat Loaf"
+      person_id: "77930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Riff Raff"
+      performer: "Richard O'Brien"
+      person_id: "93015"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Dr. Scott; Eddie"
+      performer: "David Patrick Kelly"
+      person_id: "22122"
+      covers: null
+      start: null
+      end: null
+    - character: "Janet Weiss"
+      performer: "Pamela Palluzzi"
+      person_id: "86666"
+      covers: null
+      start: null
+      end: null
+    - character: "Brad Majors; Rocky"
+      performer: "Robert Rhys"
+      person_id: "94729"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -127,12 +166,24 @@ people:
       role: "music arranger"
       name: "Richard Hartley"
       person_id: "92801"
+    - department: "music"
+      role: "Musical Director"
+      name: "D'Vaughn Pershing"
+      person_id: "20300"
     - department: "direction"
       role: "director"
       name: "Jim Sharman"
       person_id: "55556"
     - department: "direction"
       role: "assistant director"
+      name: "Nina Faso"
+      person_id: "84924"
+    - department: "direction"
+      role: "Director"
+      name: "Jim Sharman"
+      person_id: "55556"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Nina Faso"
       person_id: "84924"
     - department: "design"
@@ -151,6 +202,22 @@ people:
       role: "costume designer"
       name: "Sue Blane"
       person_id: "101909"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Brian Thomson"
+      person_id: "12963"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sue Blane"
+      person_id: "101909"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chipmonck"
+      person_id: "pbp-chipmonck"
+    - department: "design"
+      role: "Sound Design"
+      name: "Abe Jacob"
+      person_id: "562"
   producers:
     - role: "associate producer"
       name: "John Beug"
@@ -161,12 +228,28 @@ people:
     - role: "producer (original producer)"
       name: "Michael White"
       person_id: "79289"
+    - role: "Producer"
+      name: "Lou Adler"
+      person_id: "68862"
+    - role: "Associate Producer"
+      name: "John Beug"
+      person_id: "56903"
+    - role: "Original Producer"
+      name: "Michael White"
+      person_id: "79289"
   crew:
     - role: "production stage manager"
       name: "David H Banks"
       person_id: "21805"
+    - role: "Production Stage Manager"
+      name: "David H Banks"
+      person_id: "21805"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Newman"
+      person_id: "111236"
+      character: "Narrator"
 box_office:
   source: null
   first_week: null
@@ -211,11 +294,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -252,7 +332,8 @@ The show was produced and directed by Jim Sharman. The original London productio
 | Field | Value |
 | --- | --- |
 | Opened | 1975-03-10 |
-| Previewed from | — |
+| Previewed from | 1975-03-07 |
+| Previews | 4 |
 | Closed | 1975-04-05 |
 | Performances | 45 |
 | Intermissions | 1 |
@@ -270,13 +351,16 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Brad Majors | Bill Miller |
 | Columbia | Boni Enten |
+| Dr. Scott; Eddie | Meat Loaf |
 | Eddie | David Patrick Kelly |
 | Eddie | Meat Loaf |
 | Frank 'N' Furter | Tim Curry |
 | Janet Weiss | Abigale Haness |
 | Janet Weiss | Pamela Palluzzi |
 | Magenta | Jamie Donnelly |
+| Magenta; Popcorn Girl | Jamie Donnelly |
 | Narrator | Graham Jarvis |
+| Riff Raff | Richard O'Brien |
 | Riff Raff | Ritz O'Brien |
 | Rocky | Kim Milford |
 | Rocky | Robert Rhys |
@@ -285,12 +369,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brad Majors; Rocky | Robert Rhys | Understudy/Swing |
+| Dr. Scott; Eddie | David Patrick Kelly | Understudy/Swing |
+| Janet Weiss | Pamela Palluzzi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Narrator | William Newman | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | D'Vaughn Pershing |
 | music arranger | Richard Hartley |
 | musical director | D'Vaughn Pershing |
 
@@ -298,6 +393,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Nina Faso |
+| Director | Jim Sharman |
 | assistant director | Nina Faso |
 | director | Jim Sharman |
 
@@ -305,6 +402,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Sue Blane |
+| Lighting Design | Chipmonck |
+| Scenic Design | Brian Thomson |
+| Sound Design | Abe Jacob |
 | costume designer | Sue Blane |
 | lighting designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Brian Thomson |
@@ -314,6 +415,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | John Beug |
+| Casting | Geri Windsor and Associates |
+| Original Producer | Michael White |
+| Press Representative | Anne Obert Weinberg, Ellen Levene, Marilynn LeVine, Michael Alpert Public Relations, Warren Knowlton |
+| Producer | Lou Adler |
 | associate producer | John Beug |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Avnet  Krauss |
@@ -325,6 +431,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David H Banks |
 | production stage manager | David H Banks |
 
 ## Orchestra
@@ -335,6 +442,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Richard O'Brien |
+| Costume Supervisor | Pearl Somner |
+| Lyrics | Richard O'Brien |
+| Music | Richard O'Brien |
+| Music Arrangements | Richard Hartley |
+| Scenic Supervisor | Peter Harvey |
 | bookwriter | Richard O'Brien |
 | costume supervisor | Pearl Somner |
 | scenic supervisor | Peter Harvey |
@@ -368,14 +481,12 @@ Dr. Scott in a wheelchair is brought into the laboratory by Columbia, where Fran
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

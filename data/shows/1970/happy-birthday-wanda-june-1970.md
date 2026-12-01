@@ -121,12 +121,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Harold Ryan"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Wanda June"
+      performer: "Ellen Dano"
+      person_id: "29914"
+      covers: null
+      start: null
+      end: null
+    - character: "Paul Ryan"
+      performer: "Jeffrey Edmund"
+      person_id: "54290"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Norbert Woodly; Herb Shuttle; Looseleaf Harper; Siegfried von Konigswald"
+      performer: "Jess Osuna"
+      person_id: "55083"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold Ryan"
+      performer: "Louis Turenne"
+      person_id: "69291"
+      covers: null
+      start: null
+      end: null
+    - character: "Mildred; Penelope Ryan"
+      performer: "Dianne Wiest"
+      person_id: "23432"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael J Kane"
+      person_id: "78793"
+    - department: "direction"
+      role: "Director"
       name: "Michael J Kane"
       person_id: "78793"
     - department: "design"
@@ -145,6 +186,22 @@ people:
       role: "costume designer"
       name: "Joseph G Aulisi"
       person_id: "59605"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
       name: "Lester M Goldsmith"
@@ -152,8 +209,17 @@ people:
     - role: "associate producer"
       name: "Walter Rosen Scholz"
       person_id: "109289"
+    - role: "Producer"
+      name: "Lester M Goldsmith"
+      person_id: "66847"
+    - role: "Associate Producer"
+      name: "Walter Rosen Scholz"
+      person_id: "109289"
   crew:
     - role: "production stage manager"
+      name: "Paul John Austin"
+      person_id: "87727"
+    - role: "Production Stage Manager"
       name: "Paul John Austin"
       person_id: "87727"
   orchestra: []
@@ -187,11 +253,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -226,6 +290,7 @@ Happy Birthday, Wanda June is a 1971 American comedy-drama film directed by Mark
 | --- | --- |
 | Opened | 1970-12-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1971-03-14 |
 | Performances | 96 |
 | Intermissions | 0 |
@@ -243,6 +308,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Dr. Norbert Woodly | Keith Charles |
 | Harold Ryan | Kevin McCarthy |
+| Harold Ryan | Kevin Mccarthy |
 | Herb Shuttle | Nicolas Coster |
 | Looseleaf Harper | William Hickey |
 | Looseleaf Harper | Jess Osuna |
@@ -259,7 +325,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Norbert Woodly; Herb Shuttle; Looseleaf Harper; Siegfried von Konigswald | Jess Osuna | Understudy/Swing |
+| Harold Ryan | Louis Turenne | Understudy/Swing |
+| Mildred; Penelope Ryan | Dianne Wiest | Understudy/Swing |
+| Paul Ryan | Jeffrey Edmund | Understudy/Swing |
+| Wanda June | Ellen Dano | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -269,12 +345,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael J Kane |
 | director | Michael J Kane |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | David F Segal |
+| Scenic Design | Ed Wittstein |
+| Sound Design | Gary Harris |
 | costume designer | Joseph G Aulisi |
 | lighting designer | David F Segal |
 | scenic designer | Ed Wittstein |
@@ -284,6 +365,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Walter Rosen Scholz |
+| Press Representative | Betty Lee Hunt Associates, Inc., Harriett Trachtenberg, Henry Luhrman |
+| Producer | Lester M Goldsmith |
 | associate producer | Walter Rosen Scholz |
 | press representative | Harriett Trachtenberg |
 | producer | Lester M Goldsmith |
@@ -292,6 +376,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Paul John Austin |
 | production stage manager | Paul John Austin |
 
 ## Orchestra
@@ -302,6 +387,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kurt Vonnegut Jr. |
 | playwright | Kurt Vonnegut Jr. |
 
 ## Box Office
@@ -325,14 +411,13 @@ Wanda June is a young girl who died before she could celebrate her birthday when
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

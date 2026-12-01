@@ -98,8 +98,20 @@ people:
       role: "composer"
       name: "Pietro Mascagni"
       person_id: "90205"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julius Rudel"
+      person_id: "61356"
+    - department: "music"
+      role: "Musical Director"
+      name: "Laszlo Halasz"
+      person_id: "64841"
     - department: "direction"
       role: "director (staging)"
+      name: "Eugene S Bryden"
+      person_id: "32433"
+    - department: "direction"
+      role: "Staging"
       name: "Eugene S Bryden"
       person_id: "32433"
   producers: []
@@ -175,6 +187,7 @@ Cavalleria rusticana (pronounced [kavalleˈriːa rustiˈkaːna]; Italian for 'Ru
 | --- | --- |
 | Opened | 1945-09-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-10-21 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -205,10 +218,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Julius Rudel, Laszlo Halasz |
 | composer | Pietro Mascagni |
 | musical director | Julius Rudel |
 
@@ -216,6 +234,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eugene S Bryden |
 | director (staging) | Eugene S Bryden |
 
 ## Design
@@ -238,6 +257,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Giovanni Targioni Tozzetti, Guido Menasci |
+| Music | Pietro Mascagni |
 | librettist | Giovanni Targioni Tozzetti |
 
 ## Box Office

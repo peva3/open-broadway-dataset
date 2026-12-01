@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-03-29"
-  closing: null
+  closing: "1927-04-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Ritz Theatre"
       city: "New York"
       start: "1927-03-29"
-      end: null
+      end: "1927-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Tovey"
+      performer: "Nellie Malcolm"
+      person_id: "84313"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Foreman of Jury"
+      performer: "James Francis Robertson"
+      person_id: "51527"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,10 +164,17 @@ people:
       role: "director"
       name: "Edward Elsner"
       person_id: "27846"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Elsner"
+      person_id: "27846"
   producers:
     - role: "producer"
       name: "Inc. Charles Frohman"
       person_id: "16315"
+    - role: "Producer"
+      name: "Charles Frohman, Inc."
+      person_id: "pbp-charlesfrohmaninc"
   crew: []
   orchestra: []
   replacements: []
@@ -189,7 +210,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -229,12 +249,13 @@ Grace George played Leonora in a 1927 revival of the play at the Ritz Theatre th
 | --- | --- |
 | Opened | 1927-03-29 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-04-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ritz Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -247,6 +268,7 @@ No pre-Broadway engagement recorded.
 | Captain Rottray, R.N. | Bruce McRae |
 | Clerk | Kenneth Lawton |
 | Foreman of Jury | JF Robertson |
+| Foreman of Jury | James Francis Robertson |
 | Juryman | William Newman |
 | Juryman | George H Wiseman |
 | Lady Peripety | Adele Ronson |
@@ -255,6 +277,7 @@ No pre-Broadway engagement recorded.
 | Mr. Justice Grim Dyke | Moffat Johnston |
 | Mr. Lebetter | Edward Cooper |
 | Mr. Tovey | George Thorpe |
+| Mrs. Tovey | Nellie Malcolm |
 | Mrs. Tovey | Nelly Malcolm |
 | Policeman | Richard Rawson |
 | Railway Guard | Richard Simpson |
@@ -267,6 +290,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -275,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Elsner |
 | director | Edward Elsner |
 
 ## Design
@@ -285,6 +313,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Frohman, Inc. |
 | producer | Inc. Charles Frohman |
 
 ## Stage Crew
@@ -299,6 +328,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James M Barrie |
 | playwright | James M Barrie |
 
 ## Box Office
@@ -319,7 +349,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

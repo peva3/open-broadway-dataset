@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-03-17"
-  closing: null
+  closing: "1931-05-29"
 counts:
   previews: null
   performances: 76
@@ -22,7 +22,7 @@ venues:
     - name: "Nora Bayes Theatre"
       city: "New York"
       start: "1931-03-17"
-      end: null
+      end: "1931-05-29"
       note: null
   pre_broadway:
     flagged: false
@@ -233,6 +233,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Inez"
+      performer: "Trini"
+      person_id: "pbp-trini"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Nikolas Engalitcheff"
+      performer: "Prince Nikolas Engalitcheff"
+      person_id: "pbp-princenikolasengalitcheff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monsieur Al"
+      performer: "Al Jolson"
+      person_id: "pbp-aljolson"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -249,11 +270,24 @@ people:
       role: "director (staging)"
       name: "William Mollison"
       person_id: "111192"
+    - department: "direction"
+      role: "Staging"
+      name: "William Mollison"
+      person_id: "111192"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer (in association with)"
+      name: "Morris Gest"
+      person_id: "81857"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Associated Producer"
       name: "Morris Gest"
       person_id: "81857"
   crew: []
@@ -292,7 +326,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -322,12 +355,13 @@ sources:
 | --- | --- |
 | Opened | 1931-03-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-05-29 |
 | Performances | 76 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Nora Bayes Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -349,17 +383,20 @@ No pre-Broadway engagement recorded.
 | Elmer Evans | C Jay Williams |
 | Francois Vale | Stuart Casey |
 | Helen Brown | Laura Pierpont |
+| Inez | Trini |
 | Liane Duval | Wanda Lyon |
 | Lord Cauldwell | Arthur Treacher |
 | Marcel | Auguste Aramini |
 | Martha | Elvira Trabert |
 | Mary Evans | Jean Newcombe |
+| Monsieur Al | Al Jolson |
 | Monsieur Simon | Adrian Rosely |
 | Mrs. Soloman | Bertha Walden |
 | Oscar Wayne | Clarence Harvey |
 | Pascal | Armand Cortes |
 | Pierre Duval | Vernon Steele |
 | Prince Nikolas Engalitcheff | Nikolas Engalitcheff |
+| Prince Nikolas Engalitcheff | Prince Nikolas Engalitcheff |
 | Ramon Colmano | Rex O'Malley |
 | Richard | Gustave Rolland |
 | Rosette | Adriana Dori |
@@ -373,6 +410,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -384,6 +425,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Mollison |
 | director (staging) | William Mollison |
 
 ## Design
@@ -394,6 +436,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Morris Gest |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Morris Gest |
 
@@ -409,6 +453,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Manuel M Ponce |
+| Additional Music | J. Peterburski, Manuel M Ponce |
+| Lyrics | Irving Caesar |
+| Music | Robert Katscher |
+| Source Material (from the German) | Geza Herczeg, Karl Farkas |
+| Writer | Aben Kandel, Irving Caesar |
 | bookwriter | Aben Kandel |
 
 ## Box Office
@@ -429,7 +479,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

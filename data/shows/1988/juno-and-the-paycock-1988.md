@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-06-14"
   opening: "1988-06-21"
   closing: "1988-07-02"
 counts:
-  previews: null
+  previews: 6
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Joxer Daly"
+      performer: "John P Kavanagh"
+      person_id: "58282"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,10 +157,26 @@ people:
       role: "composer (incidental music)"
       name: "Jim Doherty"
       person_id: "55472"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jim Doherty"
+      person_id: "55472"
     - department: "direction"
       role: "director"
       name: "Joe Dowling"
       person_id: "56302"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Dowling"
+      person_id: "56302"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Consolata Boyle"
@@ -166,6 +189,18 @@ people:
       role: "lighting designer"
       name: "Rupert Murray"
       person_id: "96889"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frank Hallinan Flood"
+      person_id: "35529"
+    - department: "design"
+      role: "Costume Design"
+      name: "Consolata Boyle"
+      person_id: "19518"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rupert Murray"
+      person_id: "96889"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,11 +208,23 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Original Producer"
+      name: "The Dublin Gate Theatre"
+      person_id: "pbp-thedublingatetheatre"
   crew:
     - role: "production stage manager"
       name: "Bill McComb"
       person_id: "11202"
     - role: "stage manager"
+      name: "Lita O'Connell"
+      person_id: "68094"
+    - role: "Production Stage Manager"
+      name: "Bill McComb"
+      person_id: "11202"
+    - role: "Stage Manager"
       name: "Lita O'Connell"
       person_id: "68094"
   orchestra: []
@@ -228,7 +275,6 @@ recordings: []
 flags:
   - "no-understudies"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -266,7 +312,8 @@ It is the second of his "Dublin Trilogy" – the other two plays being The Shado
 | Field | Value |
 | --- | --- |
 | Opened | 1988-06-21 |
-| Previewed from | — |
+| Previewed from | 1988-06-14 |
+| Previews | 6 |
 | Closed | 1988-07-02 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -291,6 +338,7 @@ No pre-Broadway engagement recorded.
 | Jerry Devine | Tony Coleman |
 | Johnny Boyle | Joe Savino |
 | Joxer Daly | John Kavanagh |
+| Joxer Daly | John P Kavanagh |
 | Juno Boyle | Geraldine Plunkett |
 | Maisie Madigan | Maureen Potter |
 | Mary Boyle | Rosemary Fine |
@@ -305,22 +353,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jim Doherty |
 | composer (incidental music) | Jim Doherty |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Joe Dowling |
+| Producing Director | Paul Libin |
 | director | Joe Dowling |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Consolata Boyle |
+| Lighting Design | Rupert Murray |
+| Scenic Design | Frank Hallinan Flood |
 | costume designer | Consolata Boyle |
 | lighting designer | Rupert Murray |
 | scenic designer | Frank Hallinan Flood |
@@ -329,6 +388,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Associate General Manager | Patricia Berry |
+| Company Manager | Susan Elrod |
+| General Manager | George Elmer |
+| Original Producer | The Dublin Gate Theatre |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square |
+| Senior Press Agent | Merle Debuskey |
 | advertising | The Golden Group |
 | associate general manager | Patricia Berry |
 | circle in the square press representative | Leo Stern |
@@ -342,6 +409,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill McComb |
+| Stage Manager | Lita O'Connell |
 | production stage manager | Bill McComb |
 | stage manager | Lita O'Connell |
 
@@ -353,6 +422,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Tom Lawlor |
+| Writer | Sean O'Casey |
 | production photographer | Tom Lawlor |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -391,7 +462,6 @@ Two months later, Bentham abruptly ceases all contact with the family and abando
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.

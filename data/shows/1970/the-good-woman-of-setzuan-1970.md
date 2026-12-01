@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-10-24"
   opening: "1970-11-05"
   closing: "1970-12-13"
 counts:
-  previews: null
+  previews: 13
   performances: 44
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1970-11-05"
       end: "1970-12-13"
@@ -247,7 +247,93 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Shen Te"
+      performer: "Colleen Dewhurst"
+      person_id: "19352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gentleman; Waiter"
+      performer: "Luis Avalos"
+      person_id: "70118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grandfather"
+      performer: "Herb Foster"
+      person_id: "46490"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Wong"
+      performer: "Lou Gilbert"
+      person_id: "68887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Priest; Gentleman"
+      performer: "Jack Harold"
+      person_id: "50309"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carpet Dealer's Wife"
+      performer: "Annie Ives"
+      person_id: "6046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Yang"
+      performer: "Priscilla Pointer"
+      person_id: "90438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Whore"
+      performer: "Florence Tarlow"
+      person_id: "34273"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Brother; Wong"
+      performer: "Luis Avalos"
+      person_id: "70118"
+      covers: null
+      start: null
+      end: null
+    - character: "Third God"
+      performer: "Herb Foster"
+      person_id: "46490"
+      covers: null
+      start: null
+      end: null
+    - character: "Shen Te"
+      performer: "Elizabeth Huddle"
+      person_id: "29616"
+      covers: null
+      start: null
+      end: null
+    - character: "First God; Second God"
+      performer: "Michael Levin"
+      person_id: "78895"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Shin; Mrs. Yang"
+      performer: "Florence Tarlow"
+      person_id: "34273"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -255,10 +341,22 @@ people:
       role: "composer (incidental music)"
       name: "Herbert Pilhofer"
       person_id: "46688"
+    - department: "music"
+      role: "Incidental Music by"
+      name: "Herbert Pilhofer"
+      person_id: "46688"
     - department: "direction"
       role: "director"
       name: "Robert Symonds"
       person_id: "94863"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Symonds"
+      person_id: "94863"
+    - department: "direction"
+      role: "Vocal director"
+      name: "Roland Gagnon"
+      person_id: "95495"
     - department: "design"
       role: "costume designer"
       name: "Carrie Fishbein Robbins"
@@ -271,6 +369,18 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -280,6 +390,15 @@ people:
       name: "Barbara Mae Phillips"
       person_id: "8431"
     - role: "stage manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "Paul Bengston"
+      person_id: "pbp-paulbengston"
+    - role: "Stage Manager"
       name: "Patrick Horrigan"
       person_id: "87201"
   orchestra: []
@@ -313,12 +432,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -337,19 +453,20 @@ sources:
 
 # The Good Woman of Setzuan
 
-*Original play · opened 05 November 1970 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 05 November 1970 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1970-11-05 |
-| Previewed from | — |
+| Previewed from | 1970-10-24 |
+| Previews | 13 |
 | Closed | 1970-12-13 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -364,11 +481,14 @@ No pre-Broadway engagement recorded.
 | Brother | Dan Sullivan |
 | Carpet Dealer | Eugene R Wood |
 | Carpet Dealer's Wfie | Anne Ives |
+| Carpet Dealer's Wife | Annie Ives |
 | Child | Toby Obayashi |
 | Child | Rebecca Symonds |
 | Child | Rico Williams |
 | First God | Philip Bosco |
 | Gentleman | Luis Avalos |
+| Gentleman; Waiter | Luis Avalos |
+| Grandfather | Herb Foster |
 | Grandfather | Herbert Foster |
 | Husband | Maury Cooper |
 | Lin To | Michael Levin |
@@ -376,12 +496,16 @@ No pre-Broadway engagement recorded.
 | Mrs. Mi Tzu | Frances Foster |
 | Mrs. Shin | Elizabeth Wilson |
 | Mrs. Tang | Priscilla Pointer |
+| Mrs. Yang | Priscilla Pointer |
 | Nephew | Robert Phalen |
 | Niece | Tandy Cronyn |
 | Old Prostitute | Florence Tarlow |
+| Old Whore | Florence Tarlow |
 | Policeman | Joseph Mascolo |
 | Priest | Jack Harold |
+| Priest; Gentleman | Jack Harold |
 | Second God | Sydney Walker |
+| Shen Te | Colleen Dewhurst |
 | Shen Teh | Colleen Dewhurst |
 | Sister-in-Law | Elizabeth Huddle |
 | Third God | Ray Fry |
@@ -390,30 +514,47 @@ No pre-Broadway engagement recorded.
 | Unemployed Man | Robert Levine |
 | Wang | Lou Gilbert |
 | Wife | Eda Reiss Merin |
+| Wong | Lou Gilbert |
 | Yang Sun | David Birney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brother; Wong | Luis Avalos | Understudy/Swing |
+| First God; Second God | Michael Levin | Understudy/Swing |
+| Mrs. Shin; Mrs. Yang | Florence Tarlow | Understudy/Swing |
+| Shen Te | Elizabeth Huddle | Understudy/Swing |
+| Third God | Herb Foster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music by | Herbert Pilhofer |
 | composer (incidental music) | Herbert Pilhofer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Symonds |
+| Vocal director | Roland Gagnon |
 | director | Robert Symonds |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Carrie Fishbein Robbins |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -428,6 +569,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Patrick Horrigan, Paul Bengston |
 | production stage manager | Barbara Mae Phillips |
 | stage manager | Patrick Horrigan |
 
@@ -439,6 +582,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Herbert Pilhofer, John Lewin |
+| Produced by | Lincoln Center Theater |
+| Translated by | Ralph Manheim |
+| Writer | Bertolt Brecht |
 | playwright | Bertolt Brecht |
 
 ## Box Office
@@ -459,8 +606,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -468,7 +613,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

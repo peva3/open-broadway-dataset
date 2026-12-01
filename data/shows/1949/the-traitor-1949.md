@@ -164,6 +164,10 @@ people:
       role: "director (staging)"
       name: "Jed Harris"
       person_id: "54127"
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "costume designer"
       name: "Joseph Fretwell III"
@@ -172,7 +176,18 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph Fretwell III"
+      person_id: "59602"
+  producers:
+    - role: "Producer"
+      name: "Jed Harris"
+      person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
@@ -248,6 +263,7 @@ The play was revived during the Restoration era, in November 1660. King Charles 
 | --- | --- |
 | Opened | 1949-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-05-28 |
 | Performances | 67 |
 | Intermissions | 0 |
@@ -288,6 +304,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -296,18 +316,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Jed Harris |
 | director (staging) | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph Fretwell III |
+| Scenic Design | Raymond Sovey |
 | costume designer | Joseph Fretwell III |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Jed Harris |
 
 ## Stage Crew
 
@@ -321,6 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Herman Wouk |
 | playwright | Herman Wouk |
 
 ## Box Office

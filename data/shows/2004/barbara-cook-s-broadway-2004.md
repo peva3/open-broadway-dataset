@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-03-19"
   opening: "2004-03-28"
   closing: "2004-04-18"
 counts:
-  previews: null
+  previews: 5
   performances: 7
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2004-03-28"
       end: "2004-04-18"
@@ -53,6 +53,10 @@ people:
       role: "musical director"
       name: "Wally Harper"
       person_id: "108876"
+    - department: "music"
+      role: "Musical Director"
+      name: "Wally Harper"
+      person_id: "108876"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -61,7 +65,25 @@ people:
       role: "lct director of development"
       name: "Hattie K Jutagir"
       person_id: "44641"
-  producers: []
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
+  producers:
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -69,8 +91,18 @@ people:
     - role: "stage manager"
       name: "Mahlon Kruse"
       person_id: "71668"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Mahlon Kruse"
+      person_id: "71668"
   orchestra:
     - instrument: "bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Bass"
       performer: "Richard Sarpola"
       person_id: "93119"
       chair: null
@@ -127,7 +159,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -148,19 +179,20 @@ sources:
 
 # Barbara Cook's Broadway!
 
-*Original concert · opened 28 March 2004 at the Vivian Beaumont Theatre, New York*
+*Original concert · opened 28 March 2004 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 2004-03-28 |
-| Previewed from | — |
+| Previewed from | 2004-03-19 |
+| Previews | 5 |
 | Closed | 2004-04-18 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -179,10 +211,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Wally Harper |
 | lyricist | Jule Styne |
 | lyricist (additional) | David Zippel |
 | musical director | Wally Harper |
@@ -191,6 +228,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Andrew Flatt |
 | lct director of development | Hattie K Jutagir |
 | lct director of marketing | Andrew Flatt |
 
@@ -202,6 +242,14 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Josh Lowenthal |
+| Company Manager | Gillian Roth |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Josh Lowenthal |
 | company manager | Gillian Roth |
@@ -212,6 +260,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Mahlon Kruse |
 | lct production manager | Jeff Hamlin |
 | stage manager | Mahlon Kruse |
 
@@ -219,12 +269,19 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Richard Sarpola |
 | bass | Richard Sarpola |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Graciela Daniele |
+| Featured Songs | Bob Merrill, Burton Lane, Cy Coleman, Irving Berlin, Jerry Bock, Jerry Herman, Jule Styne, Leonard Bernstein, Richard Rodgers, Stephen Sondheim |
+| Featured Songs with Lyrics | Adolph Green, Alan Jay Lerner, Betty Comden, Dorothy Fields, Fred Ebb, Oscar Hammerstein II, Sheldon Harnick |
+| Musical Arrangements | Wally Harper |
+| Photographer | Rahav Segev |
+| Pianist | Wally Harper |
 | creative consultant | Graciela Daniele |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -259,7 +316,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

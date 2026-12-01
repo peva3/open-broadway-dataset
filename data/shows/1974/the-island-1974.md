@@ -52,6 +52,10 @@ people:
       role: "director"
       name: "Athol Fugard"
       person_id: "7539"
+    - department: "direction"
+      role: "Director"
+      name: "Athol Fugard"
+      person_id: "7539"
     - department: "design"
       role: "costume designer"
       name: "Bill Walker"
@@ -64,12 +68,39 @@ people:
       role: "scenic designer"
       name: "Stuart Wurtzel"
       person_id: "101883"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bill Walker"
+      person_id: "11313"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ronald Wallace"
+      person_id: "95820"
   producers:
     - role: "producer"
       name: "Michael White"
       person_id: "79289"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Producer"
+      name: "Lester Osterman Productions"
+      person_id: "66857"
+    - role: "Producer"
+      name: "Bernard Delfont"
+      person_id: "9581"
+    - role: "Producer"
+      name: "Michael White"
+      person_id: "79289"
   crew:
     - role: "production stage manager"
+      name: "Nina Seely"
+      person_id: "84976"
+    - role: "Production Stage Manager"
       name: "Nina Seely"
       person_id: "84976"
   orchestra: []
@@ -143,6 +174,7 @@ The apartheid-era drama, inspired by a true story, is set in an unnamed prison c
 | --- | --- |
 | Opened | 1974-11-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1975-05-18 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -167,6 +199,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -175,12 +211,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Athol Fugard |
 | director | Athol Fugard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bill Walker |
+| Lighting Design | Ronald Wallace |
+| Scenic Design | Stuart Wurtzel |
 | costume designer | Bill Walker |
 | lighting designer | Ronald Wallace |
 | scenic designer | Stuart Wurtzel |
@@ -189,6 +229,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Solters / Sabinson / Roskin Inc. |
+| Producer | Bernard Delfont, Hillard Elkins, Lester Osterman Productions, Michael White |
 | press representative | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer | Michael White |
 
@@ -196,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nina Seely |
 | production stage manager | Nina Seely |
 
 ## Orchestra
@@ -206,6 +249,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Athol Fugard, John Kani, Winston Ntshona |
 | playwright | Winston Ntshona |
 
 ## Box Office

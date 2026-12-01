@@ -7,22 +7,22 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1970-03-12"
-  closing: null
+  closing: "1970-04-25"
 counts:
-  previews: null
+  previews: 13
   performances: 52
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1970-03-12"
-      end: null
+      end: "1970-04-25"
       note: null
   pre_broadway:
     flagged: false
@@ -86,12 +86,250 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Blade; Indian"
+      performer: "Paul Benjamin"
+      person_id: "87454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billy"
+      performer: "Roberts Blossom"
+      person_id: "95107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Bovine"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carhop"
+      performer: "Catherine Burns"
+      person_id: "15322"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Honey"
+      performer: "Barbara Eda Young"
+      person_id: "8204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doctor Vector"
+      performer: "Ray Fry"
+      person_id: "91512"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Warner"
+      performer: "Joseph Mascolo"
+      person_id: "59824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blood; Indian"
+      performer: "Garrett Morris"
+      person_id: "37636"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dude"
+      performer: "Charles Pegues"
+      person_id: "pbp-charlespegues"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain; Dukie; 2d Desert Tactical Troop"
+      performer: "Robert Phalen"
+      person_id: "94663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mickey Free"
+      performer: "Don Plumley"
+      person_id: "24071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith; Indian"
+      performer: "Joan Pringle"
+      person_id: "56009"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Bowser"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "José Barrera"
+      person_id: "pbp-josebarrera"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Gregory Borst"
+      person_id: "pbp-gregoryborst"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Cohort"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cadet; Indian"
+      performer: "Gus Fleming"
+      person_id: "42181"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Robert Keesler"
+      person_id: "94334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian; Spider Lady"
+      performer: "Michael Levin"
+      person_id: "78895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Clark Luis"
+      person_id: "pbp-clarkluis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Richard Mason"
+      person_id: "92963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Muriel Miguel"
+      person_id: "pbp-murielmiguel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3d Desert Tactical Troop; Mechanic"
+      performer: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Louis Mofsie"
+      person_id: "pbp-louismofsie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Santos Morales"
+      person_id: "98594"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Jean-Daniel Noland"
+      person_id: "pbp-jeandanielnoland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Desert Tactical Troop; Forest Ranger"
+      performer: "Robert Riggs"
+      person_id: "pbp-robertriggs"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Man"
+      performer: "Andy Robinson"
+      person_id: "4898"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2d Cohort"
+      performer: "Arthur Sellers"
+      person_id: "pbp-arthursellers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian"
+      performer: "Barbara Spiegel"
+      person_id: "8393"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "General Bowser; Mickey Free"
+      performer: "Ralph Drischell"
+      person_id: "91046"
+      covers: null
+      start: null
+      end: null
+    - character: "1st Cohort; 2d Cohort; Doctor Vector"
+      performer: "Santos Morales"
+      person_id: "98594"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Man"
+      performer: "Arthur Sellers"
+      person_id: "pbp-arthursellers"
+      covers: null
+      start: null
+      end: null
+    - character: "Carhop; Honey"
+      performer: "Barbara Spiegel"
+      person_id: "8393"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Schultz"
+      person_id: "79149"
+    - department: "direction"
+      role: "Director"
       name: "Michael Schultz"
       person_id: "79149"
     - department: "design"
@@ -106,11 +344,32 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Barbara Mae Phillips"
+      person_id: "8431"
+    - role: "Stage Manager"
+      name: "Patrick Horrigan"
+      person_id: "87201"
   orchestra: []
   replacements: []
 box_office:
@@ -142,14 +401,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -172,7 +427,7 @@ sources:
 
 # Operation Sidewinder
 
-*Original production · opened 12 March 1970 at the Vivian Beaumont Theatre, New York*
+*Original production · opened 12 March 1970 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -187,12 +442,13 @@ Operation Sidewinder (play), by Sam Shepard, 1970
 | --- | --- |
 | Opened | 1970-03-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | 13 |
+| Closed | 1970-04-25 |
 | Performances | 52 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | Vivian Beaumont Theater, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +458,35 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Cohort | Ralph Drischell |
+| 1st Desert Tactical Troop; Forest Ranger | Robert Riggs |
+| 2d Cohort | Arthur Sellers |
+| 3d Desert Tactical Troop; Mechanic | Michael Miller |
+| Billy | Roberts Blossom |
+| Blade; Indian | Paul Benjamin |
+| Blood; Indian | Garrett Morris |
+| Cadet; Indian | Gus Fleming |
+| Captain Bovine | Philip Bosco |
+| Captain; Dukie; 2d Desert Tactical Troop | Robert Phalen |
+| Carhop | Catherine Burns |
+| Colonel Warner | Joseph Mascolo |
+| Doctor Vector | Ray Fry |
+| Dude | Charles Pegues |
+| Edith; Indian | Joan Pringle |
+| General Bowser | Paul Sparer |
+| Honey | Barbara Eda Young |
+| Indian | Barbara Spiegel |
+| Indian | Richard Mason |
+| Indian | Robert Keesler |
+| Indian | Santos Morales |
+| Indian | Clark Luis |
+| Indian | Gregory Borst |
+| Indian | Jean-Daniel Noland |
+| Indian | José Barrera |
+| Indian | Louis Mofsie |
+| Indian | Muriel Miguel |
+| Indian; Spider Lady | Michael Levin |
+| Mickey Free | Don Plumley |
 | Performer | Garrett Morris |
 | Performer | Joan Pringle |
 | Performer | Joseph Mascolo |
@@ -210,12 +495,22 @@ No pre-Broadway engagement recorded.
 | Performer | Ralph Drischell |
 | Performer | Ray Fry |
 | Performer | Robert Phalen |
+| Young Man | Andy Robinson |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 1st Cohort; 2d Cohort; Doctor Vector | Santos Morales | Understudy/Swing |
+| Carhop; Honey | Barbara Spiegel | Understudy/Swing |
+| General Bowser; Mickey Free | Ralph Drischell | Understudy/Swing |
+| Young Man | Arthur Sellers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,12 +520,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Schultz |
 | director | Michael Schultz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Willa Kim |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Willa Kim |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
@@ -239,11 +538,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lincoln Center Theater |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Barbara Mae Phillips |
+| Stage Manager | Patrick Horrigan |
 
 ## Orchestra
 
@@ -253,6 +556,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music composed and performed by | The Holy Modal Rounders |
+| Writer | Sam Shepard |
 | playwright | Sam Shepard |
 
 ## Box Office
@@ -273,18 +578,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

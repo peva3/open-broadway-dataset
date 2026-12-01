@@ -303,7 +303,113 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Local Boy"
+      performer: "Santo Anselmo"
+      person_id: "98590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Girl"
+      performer: "Sara Bettis"
+      person_id: "98605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Girl"
+      performer: "Nelle Fisher"
+      person_id: "84245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Boy"
+      performer: "Bob Gay"
+      person_id: "pbp-bobgay"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Girl"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Girl"
+      performer: "Lois McCauley"
+      person_id: "68357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Girl"
+      performer: "Ann Needham"
+      person_id: "5373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Boy"
+      performer: "Charles Post"
+      person_id: "16846"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Girl"
+      performer: "Jere Stevens"
+      person_id: "54698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local Girl"
+      performer: "Tao Strong"
+      person_id: "103070"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miss Minerva Oliver"
+      performer: "Helen Ahola"
+      person_id: "44964"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Hare"
+      performer: "Sara Bettis"
+      person_id: "98605"
+      covers: null
+      start: null
+      end: null
+    - character: "Penelope"
+      performer: "Janet Hayes"
+      person_id: "52874"
+      covers: null
+      start: null
+      end: null
+    - character: "Paris"
+      performer: "Barton Mumaw"
+      person_id: "8641"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulysses"
+      performer: "Julian Patrick"
+      person_id: "61103"
+      covers: null
+      start: null
+      end: null
+    - character: "Menelaus"
+      performer: "Arthur Schoep"
+      person_id: "7289"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -323,6 +429,34 @@ people:
       role: "assistant musical director"
       name: "Julian Stein"
       person_id: "61109"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hugh Ross"
+      person_id: "pbp-hughross"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Julian Stein"
+      person_id: "61109"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Ben Steinberg"
+      person_id: "9308"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jerome Moross"
+      person_id: "54829"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "direction"
+      role: "Director"
+      name: "Norman Lloyd"
+      person_id: "85439"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
     - department: "design"
       role: "make-up designer"
       name: "Ernest Adler"
@@ -335,6 +469,26 @@ people:
       role: "scenic designer"
       name: "William Eckart"
       person_id: "110556"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William and Jean Eckart"
+      person_id: "pbp-williamandjeaneckart"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -348,6 +502,12 @@ people:
     - role: "producer"
       name: "The Phoenix Theatre"
       person_id: "103864"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "assistant stage manager"
       name: "David Hooks"
@@ -355,8 +515,68 @@ people:
     - role: "production stage manager"
       name: "Robert Woods"
       person_id: "95014"
+    - role: "Production Stage Manager"
+      name: "Robert Woods"
+      person_id: "95014"
+    - role: "Assistant Stage Manager"
+      name: "Dan Brennan"
+      person_id: "20602"
+    - role: "Assistant Stage Manager"
+      name: "Ed Grace"
+      person_id: "pbp-edgrace"
+    - role: "Assistant Stage Manager"
+      name: "David Hooks"
+      person_id: "21857"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Geraldine Viti"
+      person_id: "40017"
+      character: "Helen; Lovey Mars; Mrs. Juniper"
+    - role: "Replacement Performer"
+      name: "William Nuss"
+      person_id: "111251"
+      character: "Local Boy"
+    - role: "Replacement Performer"
+      name: "Robert Bakanic"
+      person_id: "93732"
+      character: "Local Boy"
+    - role: "Replacement Performer"
+      name: "Ed Grace"
+      person_id: "pbp-edgrace"
+      character: "Local Boy; Theron"
+    - role: "Replacement Performer"
+      name: "Annaliese Widman"
+      person_id: "5764"
+      character: "Local Girl"
+    - role: "Replacement Performer"
+      name: "Mitzi Wilson"
+      person_id: "81242"
+      character: "Local Girl"
+    - role: "Replacement Performer"
+      name: "Martha Larrimore"
+      person_id: "pbp-marthalarrimore"
+      character: "Mother Hare"
+    - role: "Replacement Performer"
+      name: "Charlotte Rae"
+      person_id: "17365"
+      character: "Mrs. Juniper"
+    - role: "Replacement Performer"
+      name: "Shannon Bolin"
+      person_id: "99485"
+      character: "Mrs. Juniper"
+    - role: "Replacement Performer"
+      name: "Richard Hermany"
+      person_id: "92814"
+      character: "Patroclus"
+    - role: "Replacement Performer"
+      name: "Virginia Copeland"
+      person_id: "107837"
+      character: "Penelope"
+    - role: "Replacement Performer"
+      name: "Dee Harless"
+      person_id: "22767"
+      character: "The Figurehead"
 box_office:
   source: null
   first_week: null
@@ -386,12 +606,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -418,6 +636,7 @@ sources:
 | --- | --- |
 | Opened | 1954-04-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-08-07 |
 | Performances | 125 |
 | Intermissions | 1 |
@@ -453,11 +672,21 @@ No pre-Broadway engagement recorded.
 | Helen | Kaye Ballard |
 | Homer | Barton Mumaw |
 | Local Boy | "i" Bob Gay |
+| Local Boy | Charles Post |
 | Local Boy | Arthur Schoep |
+| Local Boy | Santo Anselmo |
+| Local Boy | Bob Gay |
+| Local Girl | Tao Strong |
 | Local Girl | Dee Harless |
 | Local Girl | Dorothy Etheridge |
 | Local Girl | Helen Ahola |
+| Local Girl | Janet Hayes |
+| Local Girl | Ann Needham |
+| Local Girl | Jere Stevens |
 | Local Girl | Joli Roberts |
+| Local Girl | Lois McCauley |
+| Local Girl | Nelle Fisher |
+| Local Girl | Sara Bettis |
 | Lovey Mars | Bibi Osterwald |
 | Mayor Juniper | Jerry Stiller |
 | Menelaus | Dean Michener |
@@ -477,12 +706,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Menelaus | Arthur Schoep | Understudy/Swing |
+| Miss Minerva Oliver | Helen Ahola | Understudy/Swing |
+| Mother Hare | Sara Bettis | Understudy/Swing |
+| Paris | Barton Mumaw | Understudy/Swing |
+| Penelope | Janet Hayes | Understudy/Swing |
+| Ulysses | Julian Patrick | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Helen; Lovey Mars; Mrs. Juniper | Geraldine Viti | Replacement Performer |
+| Local Boy | William Nuss | Replacement Performer |
+| Local Boy | Robert Bakanic | Replacement Performer |
+| Local Boy; Theron | Ed Grace | Replacement Performer |
+| Local Girl | Annaliese Widman | Replacement Performer |
+| Local Girl | Mitzi Wilson | Replacement Performer |
+| Mother Hare | Martha Larrimore | Replacement Performer |
+| Mrs. Juniper | Charlotte Rae | Replacement Performer |
+| Mrs. Juniper | Shannon Bolin | Replacement Performer |
+| Patroclus | Richard Hermany | Replacement Performer |
+| Penelope | Virginia Copeland | Replacement Performer |
+| The Figurehead | Dee Harless | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Ben Steinberg |
+| Assistant Musical Director | Julian Stein |
+| Music Orchestrations | Jerome Moross |
+| Music Orchestrator | Hershy Kay |
+| Musical Director | Hugh Ross |
 | assistant conductor | Ben Steinberg |
 | assistant musical director | Julian Stein |
 | bookwriter/lyricist | John Latouche |
@@ -490,12 +748,20 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Choreographer | Hanya Holm |
+| Director | Norman Lloyd |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Klaus Holm |
+| Make-Up Design | Ernest Adler |
+| Scenic Design | William and Jean Eckart |
 | lighting designer | Klaus Holm |
 | make-up designer | Ernest Adler |
 | scenic designer | William Eckart |
@@ -504,6 +770,11 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Thelma Chandler |
+| General Manager | C Edwin Knill |
+| General Manager of the Phoenix Theatre | Carl Fisher |
+| Press Representative | Samuel J Friedman |
+| Producer | Alfred De Liagre, Jr., Roger L Stevens |
 | assistant to the producer | Hope Abelson |
 | company manager | Thelma Chandler |
 | general manager | C Edwin Knill |
@@ -516,6 +787,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Dan Brennan, David Hooks, Ed Grace |
+| Production Stage Manager | Robert Woods |
 | assistant stage manager | David Hooks |
 | production stage manager | Robert Woods |
 
@@ -527,6 +800,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Latouche |
+| Lyrics | John Latouche |
+| Music | Jerome Moross |
+| Musical Coordinator | Max Marlin |
+| Produced in association with | Norris Houghton, T Edward Hambleton |
 | assistant to miss holm | Dorothy Jarnac |
 | assistant to mr. colt | Peter Nelson |
 | musical coordinator | Max Marlin |
@@ -552,7 +830,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -560,7 +837,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

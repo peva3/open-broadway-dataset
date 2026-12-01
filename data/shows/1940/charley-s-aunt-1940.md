@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1940-10-17"
       end: "1941-05-03"
@@ -126,19 +126,43 @@ people:
       role: "orchestra director"
       name: "Morris Stonzek"
       person_id: "81885"
+    - department: "direction"
+      role: "Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
     - department: "design"
       role: "costume designer"
       name: "John Koenig"
       person_id: "57901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Koenig"
+      person_id: "90520"
   producers:
     - role: "producer"
       name: "Day Tuttle"
       person_id: "22504"
+    - role: "Producer"
+      name: "Day Tuttle"
+      person_id: "22504"
+    - role: "Producer"
+      name: "Richard Skinner"
+      person_id: "93155"
   crew:
     - role: "stage manager"
       name: "Pete Barker"
       person_id: "88963"
     - role: "assistant stage manager"
+      name: "Richard Cowdery"
+      person_id: "92625"
+    - role: "Stage Manager"
+      name: "Pete Barker"
+      person_id: "88963"
+    - role: "Assistant Stage Manager"
       name: "Richard Cowdery"
       person_id: "92625"
   orchestra: []
@@ -199,7 +223,7 @@ sources:
 
 # Charley's Aunt
 
-*Revival play · opened 17 October 1940 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 17 October 1940 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -213,11 +237,12 @@ The play was also a success on Broadway in 1893, and in Paris, where it had furt
 | --- | --- |
 | Opened | 1940-10-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-05-03 |
 | Performances | 233 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -247,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -255,6 +284,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Joshua Logan |
 | director (staging) | Joshua Logan |
 | orchestra director | Morris Stonzek |
 
@@ -262,12 +292,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Koenig |
+| Scenic Design | John Koenig |
 | costume designer | John Koenig |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Frank Goodman |
+| Business Manager | Milton Baron |
+| Press Representative | Charles Washburn |
+| Producer | Day Tuttle, Richard Skinner |
 | associate press representative | Frank Goodman |
 | business manager | Milton Baron |
 | press representative | Charles Washburn |
@@ -277,6 +313,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Cowdery |
+| Stage Manager | Pete Barker |
 | assistant stage manager | Richard Cowdery |
 | stage manager | Pete Barker |
 
@@ -288,6 +326,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Logan | Anna Crouse |
+| Orchestra Direction | Morris Stonzek |
+| Writer | Brandon Thomas |
 | assistant to mr. koenig | Mary Percy Schenck |
 | assistant to mr. logan | Anna Erskine |
 | playwright | Brandon Thomas |

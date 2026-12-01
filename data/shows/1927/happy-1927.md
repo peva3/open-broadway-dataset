@@ -296,6 +296,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; Marjorie"
+      performer: "Alice Cochran"
+      person_id: "3204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Helen"
+      performer: "Ann Cochran"
+      person_id: "5221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Milly"
+      performer: "Rosa Lee"
+      person_id: "95918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Harry"
+      performer: "Bob Nelson"
+      person_id: "12104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Grace"
+      performer: "Lucile Reece"
+      person_id: "69830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Gaynor"
+      performer: "Frederick Santley"
+      person_id: "37038"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -312,16 +354,31 @@ people:
       role: "composer"
       name: "Frank H Grey"
       person_id: "35522"
+    - department: "music"
+      role: "Musical Director"
+      name: "Carlton Kelsey"
+      person_id: "14566"
     - department: "direction"
       role: "director (staging)"
+      name: "Walter Brooks"
+      person_id: "108954"
+    - department: "direction"
+      role: "Staging"
       name: "Walter Brooks"
       person_id: "108954"
     - department: "design"
       role: "costume designer"
       name: "Josette"
       person_id: "81391"
+    - department: "design"
+      role: "Costume Design"
+      name: "Josette"
+      person_id: "81391"
   producers:
     - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - role: "Producer"
       name: "Murray Phillips"
       person_id: "83055"
   crew: []
@@ -389,6 +446,7 @@ sources:
 | --- | --- |
 | Opened | 1927-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1928-02-25 |
 | Performances | 80 |
 | Intermissions | 0 |
@@ -431,8 +489,14 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paula Sidman |
 | Ensemble | Richard Sumner |
 | Ensemble | Ruth Simmons |
+| Ensemble; Grace | Lucile Reece |
+| Ensemble; Harry | Bob Nelson |
+| Ensemble; Helen | Ann Cochran |
+| Ensemble; Marjorie | Alice Cochran |
+| Ensemble; Milly | Rosa Lee |
 | Harry | Bob Nelson |
 | Jack Gaynor | Fred Santley |
+| Jack Gaynor | Frederick Santley |
 | Lewis Pollock | Donald Campbell |
 | Lorelei Lynn | Madeleine Fairbanks |
 | Marion Brooker | Virginia Smith |
@@ -449,10 +513,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Carlton Kelsey |
 | composer | Frank H Grey |
 | composer (additional music) | Ethelberta Hasbrook |
 | musical director | Carlton Kelsey |
@@ -461,18 +530,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Walter Brooks |
 | director (staging) | Walter Brooks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Josette |
 | costume designer | Josette |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Murray Phillips |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -487,6 +559,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional dances staged | Jack Heisler |
+| Additional lyrics | Ethelberta Hasbrook, Frank H Grey |
+| Additional music | Ethelberta Hasbrook |
+| Book | McElbert Moore, Vincent Lawrence |
+| Lyrics | Earle Crooker, McElbert Moore |
+| Music | Frank H Grey |
 | bookwriter | McElbert Moore |
 
 ## Box Office

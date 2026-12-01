@@ -212,12 +212,100 @@ people:
       start: null
       end: null
       note: null
+    - character: "American Couple; Guard; Guard at Yalta; Marine Sgt. Loomis; Second K.G.B. Guard"
+      performer: "Dabney Coleman"
+      person_id: "20409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of Jazz Enthusiast; Nina; Singing Girl"
+      performer: "Halyna Harcourt"
+      person_id: "43000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Book Peddler; Head Intourist Clerk"
+      performer: "Rita Karin"
+      person_id: "93492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kvas Vendor; Tourist Couple"
+      performer: "Doreen Kay"
+      person_id: "24578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Intourist Aide; Soviet Policeman"
+      performer: "Victor Merinow"
+      person_id: "107207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "K.G.B. Guard; Russian Sailor; Tourist Couple"
+      performer: "Andre Pascal"
+      person_id: "4545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Peddler; Singing Girl; Woman Porter"
+      performer: "Gedda Petry"
+      person_id: "37866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Tourist"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard at Yalta; Mr. Kendall"
+      performer: "Nicholas Saunders"
+      person_id: "84612"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of Jazz Enthusiast; Tourist Guide"
+      performer: "Edmund Shaff"
+      person_id: "27349"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Woman; Woman Sweeping"
+      performer: "Ludmilla Toretzka"
+      person_id: "70082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Couple; Jazz Enthusiast; Singing Girl"
+      performer: "Tania Velia"
+      person_id: "103049"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Director"
       name: "George Abbott"
       person_id: "38274"
     - department: "design"
@@ -232,10 +320,32 @@ people:
       role: "sound designer"
       name: "Jack Mann"
       person_id: "50460"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
   producers:
     - role: "producer"
       name: "Harold S Prince"
       person_id: "43416"
+    - role: "Producer"
+      name: "Robert E Griffith"
+      person_id: "94023"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "stage manager"
       name: "John Allen"
@@ -243,6 +353,12 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "John Allen"
+      person_id: "56762"
   orchestra: []
   replacements: []
 box_office:
@@ -306,6 +422,7 @@ sources:
 | --- | --- |
 | Opened | 1961-05-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-06-03 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -322,19 +439,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | American Ambassador | William Swetland |
+| American Couple; Guard; Guard at Yalta; Marine Sgt. Loomis; Second K.G.B. Guard | Dabney Coleman |
+| American Couple; Jazz Enthusiast; Singing Girl | Tania Velia |
 | Arthur Harrington | John Allen |
 | Assistant Clerk | Ludmilla Tchor |
 | Book Peddler | Rita Karin |
+| Book Peddler; Head Intourist Clerk | Rita Karin |
 | Chess Boy | Lauri Ikonen |
 | Col. I.L. Makarov | John Garson |
+| Drunk; Tourist | Joe Ponazecki |
+| Flower Peddler; Singing Girl; Woman Porter | Gedda Petry |
 | Friend of Jazz Enthusiast | Halyna Harcourt |
+| Friend of Jazz Enthusiast; Nina; Singing Girl | Halyna Harcourt |
+| Friend of Jazz Enthusiast; Tourist Guide | Edmund Shaff |
 | Guard at Yalta | Nicholas Saunders |
+| Guard at Yalta; Mr. Kendall | Nicholas Saunders |
 | Holloway | Claude Horton |
 | Intourist Aide | Victor Merinow |
+| Intourist Aide; Soviet Policeman | Victor Merinow |
 | Jazz Enthusiast | Tania Velia |
 | Jonathan Smith | Jeffrey Lynne |
+| K.G.B. Guard; Russian Sailor; Tourist Couple | Andre Pascal |
+| Kvas Vendor; Tourist Couple | Doreen Kay |
 | Madame Kuprina | Eugenie Leontovich |
 | Mrs. Kendall | Marie Baratoff |
+| Old Woman; Woman Sweeping | Ludmilla Toretzka |
 | Professor Trifonov | Leon Janney |
 | Professor V.V. Kuprin | George Voskovec |
 | Russian Sailor | John Hirst |
@@ -354,6 +483,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -362,12 +495,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Abbott |
 | director | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
+| Sound Design | Jack Mann |
 | costume designer | Florence Klotz |
 | scenic designer | Donald Oenslager |
 | sound designer | Jack Mann |
@@ -376,6 +514,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Maxine Keith, Sol Jacobson |
+| Producer | Harold Prince, Robert E Griffith |
 | press representative | Maxine Keith |
 | producer | Harold S Prince |
 
@@ -383,6 +523,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | John Allen |
 | production stage manager | Ruth Mitchell |
 | stage manager | John Allen |
 
@@ -394,6 +536,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Maurice Edelman |
+| Writer | Jerome Lawrence, Robert E Lee |
 | playwright | Robert E Lee |
 
 ## Box Office

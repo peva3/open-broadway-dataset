@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1934-02-24"
       end: "1934-06-30"
@@ -268,6 +268,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Samuel Dodsworth; Samuel Dodsworth"
+      performer: "Walter Huston"
+      person_id: "109124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveling Gentleman"
+      performer: "Nicholas Adams"
+      person_id: "84530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An American Mother; Another American Lady"
+      performer: "Marie Falls"
+      person_id: "73446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Cashier"
+      performer: "Jack Kingsberry"
+      person_id: "50383"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Traveling Gentleman"
+      performer: "William E Morris"
+      person_id: "110548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Steward"
+      performer: "John Roberts"
+      person_id: "58446"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist's Wife"
+      performer: "Myrtle Tannehill"
+      person_id: "83228"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -276,12 +325,23 @@ people:
       role: "director"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Director"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -349,7 +409,7 @@ sources:
 
 # Dodsworth
 
-*Original play · opened 24 February 1934 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 24 February 1934 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -361,11 +421,12 @@ Dodsworth is a three-act play by Sidney Howard based on the 1929 novel by Sincla
 | --- | --- |
 | Opened | 1934-02-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-06-30 |
 | Performances | 147 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -379,6 +440,7 @@ No pre-Broadway engagement recorded.
 | "Junior" | Charles Powers |
 | A Barman | Jay Wilson |
 | A Cashier | JH Kingsbury |
+| A Cashier | Jack Kingsberry |
 | A Passenger | Bert Gardner |
 | A Publicity Man | Nolan Leary |
 | A Sales Manager | Arthur Uttry |
@@ -390,7 +452,9 @@ No pre-Broadway engagement recorded.
 | American Mother's Daughter | Georgette Spelvin |
 | An American Lady | Beatrice Maude |
 | An American Mother | Marie Falls |
+| An American Mother; Another American Lady | Marie Falls |
 | Another Steward | Ivan Miller |
+| Another Steward | John Roberts |
 | Arnold Israel | Frederic Worlock |
 | Baroness von Obersdorf | Dorothy Raymond |
 | Clyde Lockert | John Williams |
@@ -405,10 +469,14 @@ No pre-Broadway engagement recorded.
 | Passenger's Wife | Lucille Fenton |
 | Renee De Penable | Leonore Harris |
 | Samuel Dodsworth | Walter Huston |
+| Samuel Dodsworth; Samuel Dodsworth | Walter Huston |
 | Teresa | Flora Fransioli |
 | Thomas J. Pearson | Harlan Briggs |
 | Tourist's Wife | Frances Tannehill |
+| Tourist's Wife | Myrtle Tannehill |
+| Traveling Gentleman | William E Morris |
 | Traveling Gentleman | William Morris |
+| Traveling Gentleman | Nicholas Adams |
 | Traveling Gentleman | "ii" Nick Adams |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -416,6 +484,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -425,18 +497,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert B Sinclair |
 | director | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | company manager | Robert Milford |
 | general manager | Ben A Boyar |
 | press representative | Howard S Benedict |
@@ -457,6 +532,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the novel by | Sinclair Lewis |
 | playwright | Sidney Howard |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

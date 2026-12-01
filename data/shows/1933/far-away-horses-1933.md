@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-03-21"
-  closing: null
+  closing: "1933-03-31"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1933-03-21"
-      end: null
+      end: "1933-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -150,12 +150,30 @@ people:
       role: "director (staging)"
       name: "Gilbert Emery"
       person_id: "40470"
+    - department: "direction"
+      role: "Staging"
+      name: "Michael Birmingham"
+      person_id: "pbp-michaelbirmingham"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Emery"
+      person_id: "40470"
     - department: "design"
       role: "scenic designer"
       name: "S Syrjala"
       person_id: "97679"
+    - department: "design"
+      role: "Scenic Design"
+      name: "S Syrjala"
+      person_id: "97679"
   producers:
     - role: "producer"
+      name: "James R Ullman"
+      person_id: "52056"
+    - role: "Producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "Producer"
       name: "James R Ullman"
       person_id: "52056"
   crew: []
@@ -194,7 +212,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -224,12 +241,13 @@ sources:
 | --- | --- |
 | Opened | 1933-03-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -262,6 +280,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -270,18 +292,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Emery, Michael Birmingham |
 | director (staging) | Gilbert Emery |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | S Syrjala |
 | scenic designer | S Syrjala |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | James R Ullman, Sidney Harmon |
 | producer | James R Ullman |
 
 ## Stage Crew
@@ -296,6 +321,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gilbert Emery, Michael Birmingham |
 | playwright | Gilbert Emery |
 
 ## Box Office
@@ -316,7 +342,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

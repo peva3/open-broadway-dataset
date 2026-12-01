@@ -33,7 +33,15 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "David H McIlwraith"
+      person_id: "21811"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Edward Hutchinson"
+      person_id: "27989"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -44,7 +52,19 @@ people:
     - role: "producer (by arrangement with)"
       name: "Stephen W Sharmat"
       person_id: "101428"
-  crew: []
+    - role: "Producer"
+      name: "David H McIlwraith"
+      person_id: "21811"
+    - role: "Associate Producer"
+      name: "Angus Winneke"
+      person_id: "pbp-anguswinneke"
+    - role: "Original Producer"
+      name: "National Ensemble of the Republic of Guinea"
+      person_id: "pbp-nationalensembleoftherepublicofguinea"
+  crew:
+    - role: "Stage Manager"
+      name: "Bangoura Salifou"
+      person_id: "pbp-bangourasalifou"
   orchestra: []
   replacements: []
 box_office:
@@ -85,7 +105,6 @@ gaps:
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -111,6 +130,7 @@ sources:
 | --- | --- |
 | Opened | 1966-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-01-28 |
 | Performances | 85 |
 | Intermissions | 0 |
@@ -130,13 +150,20 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | David H McIlwraith |
+| Stage Director | Edward Hutchinson |
 
 ## Design
 
@@ -146,6 +173,11 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Angus Winneke |
+| General Manager | Sakho Sekou |
+| Original Producer | National Ensemble of the Republic of Guinea |
+| Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
+| Producer | David H McIlwraith |
 | press representative | Max Eisen |
 | producer | David H McIlwraith |
 | producer (by arrangement with) | Stephen W Sharmat |
@@ -153,7 +185,9 @@ No design credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Bangoura Salifou |
 
 ## Orchestra
 
@@ -161,7 +195,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Produced by arrangement with | Stephen W Sharmat |
 
 ## Box Office
 
@@ -185,7 +221,6 @@ No plot summary recorded.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

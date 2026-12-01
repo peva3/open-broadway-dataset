@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-11-20"
   opening: "2006-12-07"
   closing: "2006-12-17"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Imperial Theatre"
+      city: "New York"
+      start: "2006-12-07"
+      end: "2006-12-17"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "2006-12-07"
-        end: "2006-12-17"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -156,7 +156,128 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ian; Middle-Aged Guy"
+      performer: "Jeb Brown"
+      person_id: "54116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jackie; Liz"
+      performer: "Rachel Stern"
+      person_id: "90879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Marie LaSalle"
+      performer: "Emily Swallow"
+      person_id: "30792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce; T.M.P.M.I.T.W."
+      performer: "Jon Patrick Walker"
+      person_id: "59054"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alison; Anna"
+      performer: "Kirsten Wyatt"
+      person_id: "63947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hipster; Roadie"
+      performer: "Andrew Call"
+      person_id: "4667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Back-up Singer; Penny"
+      performer: "Anne Warren"
+      person_id: "pbp-annewarren"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Dick"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ian; Middle-Aged Guy"
+      performer: "George Merrick"
+      person_id: "39129"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Alison; Anna; Charlie; Jackie; Laura; Liz; Marie LaSalle"
+      performer: "Betsy Morgan"
+      person_id: "10399"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bruce; Ian; Middle-Aged Guy; T.M.P.M.I.T.W."
+      performer: "Tom Plotkin"
+      person_id: "105563"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Alison; Anna; Charlie; Jackie; Liz; Marie LaSalle"
+      performer: "JB Wing"
+      person_id: "49865"
+      covers: null
+      start: null
+      end: null
+    - character: "Barry; Rob"
+      performer: "Matt Caplan"
+      person_id: "76557"
+      covers: null
+      start: null
+      end: null
+    - character: "Rob"
+      performer: "Jon Patrick Walker"
+      person_id: "59054"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie; Jackie; Laura; Liz; Marie LaSalle"
+      performer: "Caren Lyn Manuel"
+      person_id: "14190"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce; Barry; T.M.P.M.I.T.W."
+      performer: "Andrew Call"
+      person_id: "4667"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura"
+      performer: "Emily Swallow"
+      person_id: "30792"
+      covers: null
+      start: null
+      end: null
+    - character: "Laura"
+      performer: "Anne Warren"
+      person_id: "pbp-annewarren"
+      covers: null
+      start: null
+      end: null
+    - character: "Dick"
+      performer: "Justin Brill"
+      person_id: "61561"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -184,6 +305,34 @@ people:
       role: "composer"
       name: "Tom Kitt"
       person_id: "105470"
+    - department: "music"
+      role: "Musical Director"
+      name: "Adam Ben David"
+      person_id: "756"
+    - department: "music"
+      role: "Conductor"
+      name: "Adam Ben David"
+      person_id: "756"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Tom Kitt"
+      person_id: "105470"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Stephen Oremus"
+      person_id: "101358"
     - department: "direction"
       role: "choreographer"
       name: "Christopher Gattelli"
@@ -200,6 +349,26 @@ people:
       role: "director"
       name: "Walter Bobbie"
       person_id: "108942"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Christopher Gattelli"
+      person_id: "18077"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Marc Bruni"
+      person_id: "71986"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Shanna VanDerwerker"
+      person_id: "99482"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Scott A Moore"
+      person_id: "98924"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -256,11 +425,116 @@ people:
       role: "costume designer"
       name: "Theresa Squire"
       person_id: "104267"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theresa Squire"
+      person_id: "104267"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Donyale Werle"
+      person_id: "24510"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Heather Dunbar"
+      person_id: "44852"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Eric Lewis Beauzay"
+      person_id: "pbp-ericlewisbeauzay"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amanda Bujak"
+      person_id: "4169"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amelia Dombrowski"
+      person_id: "4252"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Chris Rumery"
+      person_id: "pbp-chrisrumery"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anthony Pearson"
+      person_id: "6235"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Sten Severson"
+      person_id: "101103"
+    - department: "design"
+      role: "Assistant Wig Designer"
+      name: "Leah J Loukas"
+      person_id: "65498"
   producers:
     - role: "producer"
       name: "JAM Theatricals"
       person_id: "50021"
     - role: "associate producer"
+      name: "Mariano Tolentino Jr."
+      person_id: "73297"
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Live Nation"
+      person_id: "68118"
+    - role: "Producer"
+      name: "Roy Miller"
+      person_id: "96585"
+    - role: "Producer"
+      name: "Dan Markley"
+      person_id: "pbp-danmarkley"
+    - role: "Producer"
+      name: "Ruth Hendel"
+      person_id: "97217"
+    - role: "Producer"
+      name: "Danzansky Partners"
+      person_id: "pbp-danzanskypartners"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Associate Producer"
+      name: "Sonny Everett"
+      person_id: "pbp-sonnyeverett"
+    - role: "Associate Producer"
       name: "Mariano Tolentino Jr."
       person_id: "73297"
   crew:
@@ -270,6 +544,15 @@ people:
     - role: "assistant stage manager"
       name: "Timothy Semon"
       person_id: "105099"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Thomas J Gates"
+      person_id: "104552"
+    - role: "Assistant Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
   orchestra:
     - instrument: "violin"
       performer: "Antoine Silverman"
@@ -302,6 +585,46 @@ people:
     - instrument: "bass"
       performer: "Randy Landau"
       person_id: "91378"
+      chair: null
+    - instrument: "Piano/Harmonica"
+      performer: "Adam Ben David"
+      person_id: "756"
+      chair: null
+    - instrument: "Organ/Keyboard"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Bass"
+      performer: "Randy Landau"
+      person_id: "91378"
+      chair: null
+    - instrument: "Cello"
+      performer: "Peter Sachon"
+      person_id: "89408"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Damien Bassman"
+      person_id: "20582"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Kenny Brescia"
+      person_id: "63493"
+      chair: null
+    - instrument: "Guitars/Sitar/Banjo/Mandolin"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dan Willis"
+      person_id: "20772"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Violin"
+      performer: "Antoine Silverman"
+      person_id: "6293"
       chair: null
   replacements: []
 box_office:
@@ -367,17 +690,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -401,7 +719,7 @@ sources:
 
 # High Fidelity
 
-*Original musical · opened 07 December 2006 at the Colonial Theatre, Boston*
+*Original musical · opened 07 December 2006 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -415,35 +733,39 @@ Upon closing, Broadway Licensing acquired the rights for stock and amateur perfo
 | Field | Value |
 | --- | --- |
 | Opened | 2006-12-07 |
-| Previewed from | — |
+| Previewed from | 2006-11-20 |
+| Previews | unknown |
 | Closed | 2006-12-17 |
 | Performances | 13 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 2006-12-07 | 2006-12-17 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Alison | Kirsten Wyatt |
+| Alison; Anna | Kirsten Wyatt |
+| Back-up Singer; Penny | Anne Warren |
 | Barry | Jay Klaitz |
 | Bruce | Jon Patrick Walker |
+| Bruce; T.M.P.M.I.T.W. | Jon Patrick Walker |
 | Charlie | Emily Swallow |
+| Charlie; Marie LaSalle | Emily Swallow |
 | Dick | Christian Anderson |
 | Futon Guy | Justin Brill |
 | Guy with Mohawk | Matt Caplan |
 | Hipster | Andrew C Call |
+| Hipster; Roadie | Andrew Call |
+| Ian; Middle-Aged Guy | Jeb Brown |
 | Jackie | Rachel Stern |
+| Jackie; Liz | Rachel Stern |
 | Laura | Jenn Colella |
 | Middle-Aged Guy | Jeb Brown |
 | Performer | Betsy Morgan |
@@ -458,12 +780,35 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barry; Rob | Matt Caplan | Understudy/Swing |
+| Bruce; Barry; T.M.P.M.I.T.W. | Andrew Call | Understudy/Swing |
+| Charlie; Jackie; Laura; Liz; Marie LaSalle | Caren Lyn Manuel | Understudy/Swing |
+| Dick | Justin Brill | Understudy/Swing |
+| Laura | Emily Swallow | Understudy/Swing |
+| Laura | Anne Warren | Understudy/Swing |
+| Rob | Jon Patrick Walker | Understudy/Swing |
+| Swing; Alison; Anna; Charlie; Jackie; Laura; Liz; Marie LaSalle | Betsy Morgan | Understudy/Swing |
+| Swing; Alison; Anna; Charlie; Jackie; Liz; Marie LaSalle | JB Wing | Understudy/Swing |
+| Swing; Bruce; Ian; Middle-Aged Guy; T.M.P.M.I.T.W. | Tom Plotkin | Understudy/Swing |
+| Swing; Dick | Paul Castree | Understudy/Swing |
+| Swing; Ian; Middle-Aged Guy | George Merrick | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Matt Gallagher |
+| Conductor | Adam Ben David |
+| Musical Director | Adam Ben David |
+| Musical Supervisor | Alex Lacamoire |
+| Orchestrations | Alex Lacamoire, Tom Kitt |
+| Vocal Arrangements | Stephen Oremus |
 | associate conductor | Matt Gallagher |
 | composer | Tom Kitt |
 | conductor | Adam Ben David |
@@ -475,6 +820,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Shanna VanDerwerker |
+| Associate Director | Marc Bruni |
+| Choreographer | Christopher Gattelli |
+| Director | Walter Bobbie |
+| Director of Marketing | Scott A Moore |
 | assistant choreographer | Shanna VanDerwerker |
 | associate director | Marc Bruni |
 | choreographer | Christopher Gattelli |
@@ -484,6 +834,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amanda Bujak, Amelia Dombrowski, Chris Rumery, Lisa Zinni |
+| Assistant Lighting Designer | Anthony Pearson |
+| Assistant Scenic Designer | Court Watson, Eric Lewis Beauzay |
+| Assistant Sound Designer | Sten Severson |
+| Assistant Wig Designer | Leah J Loukas |
+| Associate Costume Designer | Heather Dunbar |
+| Associate Lighting Designer | John Demous |
+| Associate Scenic Designer | Donyale Werle, Todd Potter |
+| Costume Design | Theresa Squire |
+| Lighting Design | Ken Billington |
+| Scenic Design | Anna Louizos |
+| Sound Design | ACME Sound Partners |
+| Wig Design | Charles G LaPointe |
 | assistant costume designer | Lisa Zinni |
 | assistant lighting designer | Anthony Pearson |
 | assistant scenic designer | Court Watson |
@@ -503,6 +866,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | R Erin Craig |
+| Associate Producer | Mariano Tolentino Jr., Sonny Everett |
+| Casting | Telsey + Company |
+| Company Manager | Brig Berney |
+| General Manager | John S Corker |
+| General Press Representative | Dale R. Heller, Robert Lasko, Sam+Rudy+Media+Relations |
+| Producer | Dan Markley, Danzansky Partners, JAM Theatricals, Jeffrey Seller, Kevin McCollum, Live Nation, Robyn Goodman, Roy Miller, Ruth Hendel |
 | advertising | Inc. Spotco |
 | associate general manager | R Erin Craig |
 | associate producer | Mariano Tolentino Jr. |
@@ -514,6 +885,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Timothy R Semon |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Thomas J Gates |
 | assistant stage manager | Timothy Semon |
 | production stage manager | Steven Beckler |
 
@@ -521,6 +895,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Randy Landau |
+| Cello | Peter Sachon |
+| Drums/Percussion | Damien Bassman |
+| Guitars | Kenny Brescia |
+| Guitars/Sitar/Banjo/Mandolin | Michael Aarons |
+| Organ/Keyboard | Matt Gallagher |
+| Piano/Harmonica | Adam Ben David |
+| Reeds | Dan Willis |
+| Trumpet | Bud Burridge |
+| Violin | Antoine Silverman |
 | bass | Randy Landau |
 | cello | Peter Sachon |
 | drums/percussion (additional percussion arrangements) | Damien Bassman |
@@ -534,6 +918,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Drum Arrangements | Damien Bassman |
+| Associate Synthesizer Programmer | Randy Cohen |
+| Associate Technical Supervisor | Chris Kluth |
+| Based on the Film | Touchstone Pictures |
+| Based on the Novel <i>High Fidelity</i> by | Nick Hornby |
+| Book | David Lindsay Abaire |
+| Dance Captain | Paul Castree |
+| Lyrics | Amanda Green |
+| Music | Tom Kitt |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | Steven Beckler |
+| Synthesizer Programmer | Jim Abbott |
+| Technical Supervisor | Brian Lynch |
 | bookwriter | David Lindsay Abaire |
 | comapny manager | Brig Berney |
 | dance captain | Paul Castree |
@@ -583,15 +982,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

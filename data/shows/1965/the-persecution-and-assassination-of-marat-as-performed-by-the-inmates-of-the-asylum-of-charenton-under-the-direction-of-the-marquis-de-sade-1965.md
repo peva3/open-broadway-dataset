@@ -13,7 +13,7 @@ dates:
   opening: "1965-12-27"
   closing: "1966-04-30"
 counts:
-  previews: null
+  previews: 2
   performances: 145
   intermissions: 1
 runtime_minutes: null
@@ -407,6 +407,7 @@ sources:
 | --- | --- |
 | Opened | 1965-12-27 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1966-04-30 |
 | Performances | 145 |
 | Intermissions | 1 |
@@ -463,6 +464,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

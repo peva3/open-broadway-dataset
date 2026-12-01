@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-11-01"
-  closing: null
+  closing: "1938-11-05"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1938-11-01"
-      end: null
+      end: "1938-11-05"
       note: null
   pre_broadway:
     flagged: false
@@ -157,12 +157,23 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Norris Houghton"
       person_id: "85540"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Norris Houghton"
+      person_id: "85540"
   producers:
     - role: "producer"
+      name: "Julien Chaqueneau"
+      person_id: "61261"
+    - role: "Producer"
       name: "Julien Chaqueneau"
       person_id: "61261"
   crew: []
@@ -201,7 +212,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -223,7 +233,7 @@ sources:
 
 # Waltz in Goose Step
 
-*Unknown · opened 01 November 1938 at the Hudson Theatre (Broadway), New York*
+*Unknown · opened 01 November 1938 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -231,12 +241,13 @@ sources:
 | --- | --- |
 | Opened | 1938-11-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-11-05 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -270,6 +281,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +293,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Norris Houghton |
 | scenic designer | Norris Houghton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Julien Chaqueneau |
 | producer | Julien Chaqueneau |
 
 ## Stage Crew
@@ -304,6 +322,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Oliver H. P. Garrett |
 | playwright | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -324,7 +343,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

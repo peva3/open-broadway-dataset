@@ -156,7 +156,192 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Antonio"
+      performer: "Stanley Beck"
+      person_id: "100842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Mariclare Costello"
+      person_id: "73303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tomazo"
+      performer: "Scott Cunningham"
+      person_id: "98951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid"
+      performer: "Faye Dunaway"
+      person_id: "33548"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scullery Maid"
+      performer: "Crystal Field"
+      person_id: "20075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jasperino"
+      performer: "James Greene"
+      person_id: "51580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pedro"
+      performer: "Clinton Kimbrough"
+      person_id: "19166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alsemero"
+      performer: "John Phillip Law"
+      person_id: "58341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beatrice"
+      performer: "Barbara Loden"
+      person_id: "8297"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vermandero"
+      performer: "Paul Mann"
+      person_id: "87809"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Flores"
+      performer: "Barry Primus"
+      person_id: "8585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diaphanta"
+      performer: "Lanna Saunders"
+      person_id: "64601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alonzo"
+      performer: "Harold Scott"
+      person_id: "43423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Isabella"
+      performer: "Diane Shalet"
+      person_id: "23408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lollio"
+      performer: "David J Stewart"
+      person_id: "21880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alibius"
+      performer: "Michael Strong"
+      person_id: "79214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franciscus"
+      performer: "Jack Waltzer"
+      person_id: "50728"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "George Bartenieff"
+      person_id: "38348"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Mark Epstein"
+      person_id: "pbp-markepstein"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Patricia Fay"
+      person_id: "86976"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Alexander Gam"
+      person_id: "pbp-alexandergam"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "John Garces"
+      person_id: "pbp-johngarces"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Richard Khan"
+      person_id: "pbp-richardkhan"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Don McGovern"
+      person_id: "pbp-donmcgovern"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Wendell K Phillips"
+      person_id: "109671"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Herbert Ratner"
+      person_id: "46696"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "John Sarno"
+      person_id: "pbp-johnsarno"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Andreas Voutsinas"
+      person_id: "4616"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,10 +349,22 @@ people:
       role: "composer (incidental music)"
       name: "David Amram"
       person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Amram"
+      person_id: "21492"
     - department: "direction"
       role: "director"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Director"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Madmen's choreography"
+      name: "Crystal Field"
+      person_id: "20075"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
@@ -176,10 +373,25 @@ people:
       role: "lighting designer"
       name: "David Hays"
       person_id: "21829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew: []
   orchestra: []
   replacements: []
@@ -212,11 +424,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -253,6 +463,7 @@ The play was licensed for performance by Sir Henry Herbert, the Master of the Re
 | --- | --- |
 | Opened | 1964-10-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-12-23 |
 | Performances | 32 |
 | Intermissions | 0 |
@@ -268,6 +479,20 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alibius | Michael Strong |
+| Alonzo | Harold Scott |
+| Alsemero | John Phillip Law |
+| Antonio | Stanley Beck |
+| Beatrice | Barbara Loden |
+| De Flores | Barry Primus |
+| Diaphanta | Lanna Saunders |
+| Franciscus | Jack Waltzer |
+| Isabella | Diane Shalet |
+| Jasperino | James Greene |
+| Lollio | David J Stewart |
+| Maid | Faye Dunaway |
+| Maid | Mariclare Costello |
+| Pedro | Clinton Kimbrough |
 | Performer | Wendell K Phillips |
 | Performer | Clinton Kimbrough |
 | Performer | Crystal Field |
@@ -286,29 +511,54 @@ No pre-Broadway engagement recorded.
 | Performer | Barry Primus |
 | Performer | Paul Mann |
 | Performer | Scott Cunningham |
+| Scullery Maid | Crystal Field |
+| Tomazo | Scott Cunningham |
+| Vermandero | Paul Mann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Wendell K Phillips | Understudy/Swing |
+| Understudy | George Bartenieff | Understudy/Swing |
+| Understudy | Andreas Voutsinas | Understudy/Swing |
+| Understudy | Herbert Ratner | Understudy/Swing |
+| Understudy | Patricia Fay | Understudy/Swing |
+| Understudy | Alexander Gam | Understudy/Swing |
+| Understudy | Don McGovern | Understudy/Swing |
+| Understudy | John Garces | Understudy/Swing |
+| Understudy | John Sarno | Understudy/Swing |
+| Understudy | Mark Epstein | Understudy/Swing |
+| Understudy | Richard Khan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | David Amram |
 | composer (incidental music) | David Amram |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Elia Kazan |
+| Madmen's choreography | Crystal Field |
 | director | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Ben Edwards |
 | lighting designer | David Hays |
 
@@ -316,6 +566,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barry Hyams |
+| Producer | Lincoln Center Theater |
 | press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -331,6 +583,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Manager | James Walsh |
+| Writer | Thomas Middleton, William Rowley |
 | playwright | William Rowley |
 | theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -353,7 +607,6 @@ There are two parallel plots. The main plot in Alicante ("Alligant") focuses on 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -361,7 +614,7 @@ There are two parallel plots. The main plot in Alicante ("Alligant") focuses on 
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

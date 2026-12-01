@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1948-01-13"
       end: "1948-02-07"
@@ -87,14 +87,28 @@ people:
       role: "director"
       name: "Chloe Gibson"
       person_id: "17647"
+    - department: "direction"
+      role: "Director"
+      name: "Chloe Gibson"
+      person_id: "17647"
     - department: "design"
       role: "scenic designer"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Design"
       name: "Charles Elson"
       person_id: "16252"
   producers:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +169,7 @@ sources:
 
 # Power Without Glory
 
-*Original play · opened 13 January 1948 at the Booth Theatre (Broadway), New York*
+*Original play · opened 13 January 1948 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -167,11 +181,12 @@ Power Without Glory is a 1947 crime play by the British writer Michael Clayton H
 | --- | --- |
 | Opened | 1948-01-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-02-07 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -196,6 +211,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -204,18 +223,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Chloe Gibson |
 | director | Chloe Gibson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Charles Elson |
 | scenic designer | Charles Elson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John C Wilson, Messrs Shubert |
 | producer | John C Wilson |
 
 ## Stage Crew
@@ -230,6 +252,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Michael Clayton Hutton |
 | playwright | Michael Clayton Hutton |
 
 ## Box Office

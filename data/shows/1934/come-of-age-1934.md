@@ -163,6 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Friend of the Woman; Singer for the Woman"
+      performer: "Dorothy Johnson"
+      person_id: "25174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman; Singer for the Boy"
+      performer: "Ralph Stuart"
+      person_id: "91199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Friend of the Woman; River Music"
+      performer: "Helen Wills"
+      person_id: "45700"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -179,16 +200,31 @@ people:
       role: "composer"
       name: "Richard Addinsell"
       person_id: "92459"
+    - department: "music"
+      role: "Musical Director"
+      name: "Macklin Morrow"
+      person_id: "71210"
     - department: "direction"
       role: "director (staging)"
+      name: "Clemence Dane"
+      person_id: "18957"
+    - department: "direction"
+      role: "Staging"
       name: "Clemence Dane"
       person_id: "18957"
     - department: "design"
       role: "scenic designer"
       name: "James Reynolds"
       person_id: "52087"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "producer"
+      name: "Delos Chappell"
+      person_id: "22894"
+    - role: "Producer"
       name: "Delos Chappell"
       person_id: "22894"
   crew: []
@@ -256,6 +292,7 @@ sources:
 | --- | --- |
 | Opened | 1934-01-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1934-02-10 |
 | Performances | 35 |
 | Intermissions | 0 |
@@ -285,6 +322,9 @@ No pre-Broadway engagement recorded.
 | Friend of the Woman | Katherine Tracy |
 | Friend of the Woman | Mabel Gore |
 | Friend of the Woman | Malcolm Soltan |
+| Friend of the Woman; River Music | Helen Wills |
+| Friend of the Woman; Singer for the Boy | Ralph Stuart |
+| Friend of the Woman; Singer for the Woman | Dorothy Johnson |
 | Man | John W Austin |
 | River Music | Helen Wills |
 | Shadow of Death | Frederick G Lewis |
@@ -297,10 +337,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Macklin Morrow |
 | composer | Richard Addinsell |
 | lyricist | Clemence Dane |
 | musical director | Macklin Morrow |
@@ -309,18 +354,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clemence Dane |
 | director (staging) | Clemence Dane |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | James Reynolds |
 | scenic designer | James Reynolds |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Delos Chappell |
 | producer | Delos Chappell |
 
 ## Stage Crew
@@ -335,6 +383,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Clemence Dane |
+| Music | Richard Addinsell |
+| Pianist | Bert Shefter, Morton Gould |
+| Writer | Clemence Dane |
 | pianist | Bert Shefter |
 
 ## Box Office

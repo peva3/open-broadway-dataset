@@ -9,12 +9,12 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-09-16"
   opening: "2008-10-02"
   closing: "2008-12-21"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 94
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -149,7 +149,43 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Masha; Polina"
+      performer: "Mary Rose"
+      person_id: "76228"
+      covers: null
+      start: null
+      end: null
+    - character: "Trigorin"
+      performer: "Mark L Montgomery"
+      person_id: "74692"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Dorn; Shamrayev; Sorin"
+      performer: "Jarlath Conroy"
+      person_id: "53078"
+      covers: null
+      start: null
+      end: null
+    - character: "A Housemaid; Masha; Nina"
+      performer: "Jessica Cummings"
+      person_id: "55157"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Arkadina; Polina; The Cook"
+      performer: "Lynnda Ferguson"
+      person_id: "70486"
+      covers: null
+      start: null
+      end: null
+    - character: "Konstantin Treplev; Medvedenko; Yakov"
+      performer: "Jonathan Fielding"
+      person_id: "59129"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,8 +193,16 @@ people:
       role: "composer (original music)"
       name: "Stephen Warbeck"
       person_id: "101431"
+    - department: "music"
+      role: "Composer"
+      name: "Stephen Warbeck"
+      person_id: "101431"
     - department: "direction"
       role: "director"
+      name: "Ian Rickson"
+      person_id: "47954"
+    - department: "direction"
+      role: "Director"
       name: "Ian Rickson"
       person_id: "47954"
     - department: "design"
@@ -189,6 +233,50 @@ people:
       role: "lighting designer"
       name: "Peter Mumford"
       person_id: "89348"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hildegard Bechtler"
+      person_id: "47046"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ian Dickinson"
+      person_id: "47908"
+    - department: "design"
+      role: "U.K. Associate Scenic Designer"
+      name: "Luke Smith"
+      person_id: "70172"
+    - department: "design"
+      role: "U.S. Associate Scenic Designer"
+      name: "Charlie Smith"
+      person_id: "17240"
+    - department: "design"
+      role: "U.K. Associate Costume Designer"
+      name: "Laura Hunt"
+      person_id: "pbp-laurahunt"
+    - department: "design"
+      role: "U.S. Associate Costume Designer"
+      name: "Katie Irish"
+      person_id: "62761"
+    - department: "design"
+      role: "U.K. Associate Lighting Designer"
+      name: "Steve Andrews"
+      person_id: "101467"
+    - department: "design"
+      role: "U.S. Associate Lighting Designer"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "U.S. Associate Sound Designer"
+      name: "Joanna Lynne Staub"
+      person_id: "56090"
   producers:
     - role: "producer"
       name: "Norman Tulchin"
@@ -196,6 +284,78 @@ people:
     - role: "associate producer (for robert boyett theatricals)"
       name: "Tim Levy"
       person_id: "104963"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "Producer"
+      name: "Steven Tulchin"
+      person_id: "pbp-steventulchin"
+    - role: "Producer"
+      name: "Fox Theatricals"
+      person_id: "34476"
+    - role: "Producer"
+      name: "Dena Hammerstein"
+      person_id: "pbp-denahammerstein"
+    - role: "Producer"
+      name: "Sharon Karmazin"
+      person_id: "99530"
+    - role: "Producer"
+      name: "Olympus Theatricals"
+      person_id: "86056"
+    - role: "Producer"
+      name: "Spring Sirkin"
+      person_id: "100712"
+    - role: "Producer"
+      name: "Tara Smith"
+      person_id: "pbp-tarasmith"
+    - role: "Producer"
+      name: "Morton Swinsky"
+      person_id: "81952"
+    - role: "Producer"
+      name: "Karl Sydow"
+      person_id: "pbp-karlsydow"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Eric Falkenstein"
+      person_id: "pbp-ericfalkenstein"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Jacki Barlia Florin"
+      person_id: "50779"
+    - role: "Producer"
+      name: "Larry Hirschhorn"
+      person_id: "pbp-larryhirschhorn"
+    - role: "Producer"
+      name: "Jay Gutterman"
+      person_id: "pbp-jaygutterman"
+    - role: "Producer"
+      name: "Cindy Gutterman"
+      person_id: "pbp-cindygutterman"
+    - role: "Producer"
+      name: "Joe McGinnis"
+      person_id: "pbp-joemcginnis"
+    - role: "Associate Producer for Robert Boyett Theatricals"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Original Producer"
+      name: "The Royal Court Theatre"
+      person_id: "pbp-theroyalcourttheatre"
   crew:
     - role: "production stage manager"
       name: "Arthur Gaffin"
@@ -204,6 +364,15 @@ people:
       name: "Aurora Productions"
       person_id: "7773"
     - role: "stage manager"
+      name: "Jamie Greathouse"
+      person_id: "52342"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
       name: "Jamie Greathouse"
       person_id: "52342"
   orchestra: []
@@ -306,11 +475,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -348,9 +514,10 @@ The opening night of the first production was a famous failure. Vera Komissarzhe
 | Field | Value |
 | --- | --- |
 | Opened | 2008-10-02 |
-| Previewed from | — |
+| Previewed from | 2008-09-16 |
+| Previews | 18 |
 | Closed | 2008-12-21 |
-| Performances | unknown |
+| Performances | 94 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Walter Kerr Theatre, New York |
@@ -386,24 +553,48 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Housemaid; Masha; Nina | Jessica Cummings | Understudy/Swing |
+| Dr. Dorn; Shamrayev; Sorin | Jarlath Conroy | Understudy/Swing |
+| Konstantin Treplev; Medvedenko; Yakov | Jonathan Fielding | Understudy/Swing |
+| Madame Arkadina; Polina; The Cook | Lynnda Ferguson | Understudy/Swing |
+| Masha; Polina | Mary Rose | Understudy/Swing |
+| Trigorin | Mark L Montgomery | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Stephen Warbeck |
 | composer (original music) | Stephen Warbeck |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ian Rickson |
 | director | Ian Rickson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hildegard Bechtler |
+| Lighting Design | Peter Mumford |
+| Scenic Design | Hildegard Bechtler |
+| Sound Design | Ian Dickinson |
+| U.K. Associate Costume Designer | Laura Hunt |
+| U.K. Associate Lighting Designer | Steve Andrews |
+| U.K. Associate Scenic Designer | Luke Smith |
+| U.S. Associate Costume Designer | Katie Irish |
+| U.S. Associate Lighting Designer | Dale Knoth |
+| U.S. Associate Scenic Designer | Charlie Smith |
+| U.S. Associate Sound Designer | Joanna Lynne Staub |
 | associate costume designer (us) | Katie Irish |
 | associate lighting designer (us) | Dale Knoth |
 | associate scenic designer (us) | Charlie Smith |
@@ -416,6 +607,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer for Robert Boyett Theatricals | Tim Levy |
+| Company Manager | Adam J Miller |
+| Original Producer | The Royal Court Theatre |
+| Press Representative | Adrian Bryan Brown, Aperture Public Relations, Jim Byk, Matt Ross |
+| Producer | Bob Boyett, Cindy Gutterman, Dede Harris, Dena Hammerstein, Eric Falkenstein, Fox Theatricals, Jacki Barlia Florin, Jamie deRoy, Jay Gutterman, Joe McGinnis, Karl Sydow, Larry Hirschhorn, Morton Swinsky, Norman Tulchin, Olympus Theatricals, Robert G Bartner, Sharon Karmazin, Sonia Friedman Productions, Spring Sirkin, Steven Tulchin, Tara Smith, Weinstein Live Entertainment |
+| U.K. Casting | Lisa Makin |
+| U.S. Casting | Jim Carnahan |
 | advertising | Inc. Spotco |
 | associate producer (for robert boyett theatricals) | Tim Levy |
 | casting (uk) | Lisa Makin |
@@ -429,6 +628,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Jamie Greathouse |
 | production manager | Aurora Productions |
 | production stage manager | Arthur Gaffin |
 | stage manager | Jamie Greathouse |
@@ -441,6 +643,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Management | Stuart Thompson Productions |
+| New Version | Christopher Hampton |
+| Production Photographer | Joan Marcus |
+| Production Staff | Actors' Equity Association |
+| U.K. General Management | Sonia Friedman Productions |
+| Writer | Anton Chekhov |
 | general management (uk) | Sonia Friedman Productions |
 | production photographer | Joan Marcus |
 | translation | Christopher Hampton |
@@ -487,14 +695,10 @@ It is winter two years later, in the drawing room that has been …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

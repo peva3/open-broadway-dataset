@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1963-05-29"
       end: "1963-06-09"
@@ -338,7 +338,193 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mike Spears"
+      performer: "Art Barnett"
+      person_id: "6774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nancy Baron"
+      person_id: "83421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Victor"
+      performer: "Charles Basile"
+      person_id: "15957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ernest"
+      performer: "Emory Bass"
+      person_id: "30985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Carol Carlin"
+      person_id: "14683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Shelia Cass"
+      person_id: "99697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Alan Castner"
+      person_id: "1781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Escort"
+      performer: "John Coyle"
+      person_id: "57178"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Iris"
+      performer: "Dorothy D'Honau"
+      person_id: "24976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Francine"
+      performer: "Marilyn D'Honau"
+      person_id: "73825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Diane"
+      performer: "Dorothy Dushock"
+      person_id: "25052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sandra"
+      performer: "Mercedes Ellington"
+      person_id: "78205"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Dottie"
+      performer: "Shellie Farrell"
+      person_id: "99726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Jim Hovis"
+      person_id: "55492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mickey"
+      performer: "Carole Kroon"
+      person_id: "14868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adele; Dancer"
+      performer: "Jann Le Prade"
+      person_id: "53035"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valerie"
+      performer: "Betty Linton"
+      person_id: "pbp-bettylinton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "David Lober"
+      person_id: "22000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Sigyn Lund"
+      person_id: "100238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Hoople"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Roy Smith"
+      person_id: "96633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Babs Warden"
+      person_id: "8052"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lester"
+      performer: "Lester Wilson"
+      person_id: "66879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Schultz"
+      performer: "George Zima"
+      person_id: "39638"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joey Evans"
+      performer: "Charles Basile"
+      person_id: "15957"
+      covers: null
+      start: null
+      end: null
+    - character: "Melba Snyder; Vera Simpson"
+      performer: "Anne C Russell"
+      person_id: "5785"
+      covers: null
+      start: null
+      end: null
+    - character: "Gladys Bumps"
+      performer: "Pat Turner"
+      person_id: "86877"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -346,10 +532,30 @@ people:
       role: "conductor"
       name: "Pembroke Davenport"
       person_id: "88741"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Conductor"
+      name: "Pembroke Davenport"
+      person_id: "88741"
     - department: "direction"
       role: "director (staging)"
       name: "Gus Schirmer"
       person_id: "42213"
+    - department: "direction"
+      role: "Staging"
+      name: "Gus Schirmer"
+      person_id: "42213"
+    - department: "direction"
+      role: "Choreographer"
+      name: "George Martin"
+      person_id: "39096"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ethel Martin"
+      person_id: "32122"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -358,14 +564,35 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "production stage manager"
       name: "Bert Woods"
       person_id: "9942"
+    - role: "Production Stage Manager"
+      name: "Bert Woods"
+      person_id: "9942"
+    - role: "Production Stage Manager"
+      name: "Michael Foley"
+      person_id: "78667"
   orchestra: []
   replacements: []
 box_office:
@@ -412,11 +639,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -441,7 +666,7 @@ sources:
 
 # Pal Joey
 
-*Revival musical · opened 29 May 1963 at the New York City Center, New York*
+*Revival musical · opened 29 May 1963 at the City Center, New York*
 
 ## Summary
 
@@ -454,11 +679,12 @@ The original 1940 Broadway production was directed by George Abbott and starred 
 | --- | --- |
 | Opened | 1963-05-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-06-09 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -469,10 +695,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adele; Dancer | Jann Le Prade |
 | Commissioner O'Brien | George Church |
+| Dancer | Sigyn Lund |
 | Dancer | Carmen Morales |
+| Dancer | Carol Carlin |
 | Dancer | Carole Kroon |
+| Dancer | Alan Castner |
 | Dancer | Daniel Jasinski |
+| Dancer | David Lober |
 | Dancer | "ii" David Lober |
 | Dancer | Dorothy D'Honau |
 | Dancer | Dorothy Dushock |
@@ -480,13 +711,26 @@ No pre-Broadway engagement recorded.
 | Dancer | Gerard Brentte |
 | Dancer | Hamp Dickens |
 | Dancer | Jann Le Prade |
+| Dancer | Jim Hovis |
 | Dancer | Judith Haskell |
 | Dancer | Larry Davids |
 | Dancer | Marilyn D'Honau |
+| Dancer | Babs Warden |
+| Dancer | Nancy Baron |
 | Dancer | Barbara Richman |
 | Dancer | Patricia Sigris |
 | Dancer | Paul Reid Roman |
 | Dancer | Bentley Roton |
+| Dancer | Roy Smith |
+| Dancer | Shelia Cass |
+| Dancer; Diane | Dorothy Dushock |
+| Dancer; Dottie | Shellie Farrell |
+| Dancer; Escort | John Coyle |
+| Dancer; Francine | Marilyn D'Honau |
+| Dancer; Iris | Dorothy D'Honau |
+| Dancer; Mickey | Carole Kroon |
+| Dancer; Sandra | Mercedes Ellington |
+| Dancer; Schultz | George Zima |
 | Ensemble/Other Roles | Sigyn Lund |
 | Ensemble/Other Roles | Carol Carlin |
 | Ensemble/Other Roles | Charles Basile |
@@ -502,40 +746,61 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Roy Smith |
 | Ensemble/Other Roles | Shelia Cass |
 | Ensemble/Other Roles | Shellie Farrell |
+| Ernest | Emory Bass |
 | Gladys Bumps | Elaine Dunn |
 | Joey Evans | Bob Fosse |
 | Kid | Pat Turner |
+| Lester | Lester Wilson |
 | Linda English | Rita Gardner |
 | Louis | John Lankston |
 | Ludlow Lowell | Jack Durant |
 | Melba Snyder | Anne C Russell |
 | Melba Snyder | Kay Medford |
+| Mike Spears | Art Barnett |
+| Mr. Hoople | John Davenport Seymour |
 | Sandra | Mercedes Ellington |
 | Valerie | Betty Hyatt Linton |
+| Valerie | Betty Linton |
 | Vera Simpson | Viveca Lindfors |
+| Victor | Charles Basile |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gladys Bumps | Pat Turner | Understudy/Swing |
+| Joey Evans | Charles Basile | Understudy/Swing |
+| Melba Snyder; Vera Simpson | Anne C Russell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Pembroke Davenport |
+| Musical Director | Pembroke Davenport |
 | conductor | Pembroke Davenport |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ethel Martin, George Martin |
+| Staging | Gus Schirmer |
 | director (staging) | Gus Schirmer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Howard Bay |
 | lighting designer | Peggy Clark |
 | scenic designer | Howard Bay |
 
@@ -543,6 +808,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Diane Judge |
+| Producer | New York City Center Light Opera Company |
 | press representative | Diane Judge |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -550,6 +817,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bert Woods, Michael Foley |
 | production stage manager | Bert Woods |
 
 ## Orchestra
@@ -558,7 +826,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | John O'Hara |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 
 ## Box Office
 
@@ -591,13 +863,12 @@ The chorus girls and singers from the old club have relocated to "Chez Joey", wh
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

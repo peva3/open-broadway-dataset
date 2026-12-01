@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-09-12"
   opening: "1966-09-22"
   closing: "1967-01-14"
 counts:
-  previews: null
+  previews: 12
   performances: 132
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,13 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Julia"
+      performer: "Jane Lowry"
+      person_id: "52663"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -91,6 +97,10 @@ people:
       role: "assistant to the director"
       name: "Joy Small"
       person_id: "60469"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -103,10 +113,25 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Theater 1967"
+      person_id: "pbp-theater1967"
   crew:
     - role: "stage manager"
       name: "Joseph Cali"
@@ -114,6 +139,12 @@ people:
     - role: "production stage manager"
       name: "Mark Wright"
       person_id: "74847"
+    - role: "Production Stage Manager"
+      name: "Mark Wright"
+      person_id: "74847"
+    - role: "Stage Manager"
+      name: "Joseph Cali"
+      person_id: "59462"
   orchestra: []
   replacements: []
 box_office:
@@ -220,11 +251,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -262,7 +290,8 @@ The uneasy existence of upper-middle-class suburbanites Agnes and Tobias and the
 | Field | Value |
 | --- | --- |
 | Opened | 1966-09-22 |
-| Previewed from | — |
+| Previewed from | 1966-09-12 |
+| Previews | 12 |
 | Closed | 1967-01-14 |
 | Performances | 132 |
 | Intermissions | 0 |
@@ -290,7 +319,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Julia | Jane Lowry | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -300,6 +335,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | assistant to the director | Joy Small |
 | director | Alan Schneider |
 
@@ -307,6 +343,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Tharon Musser |
 | scenic designer | William Ritman |
@@ -315,6 +354,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Business Manager | Michael Kasdan |
+| General Manager | Michael Goldreyer |
+| General Press Representative | Howard Atlee |
+| Press Assistant | David Roggensack |
+| Producer | Theater 1967 |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | business manager | Michael Kasdan |
 | general manager | Michael Goldreyer |
@@ -326,6 +371,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Mark Wright |
+| Stage Manager | Joseph Cali |
 | production stage manager | Mark Wright |
 | stage manager | Joseph Cali |
 
@@ -337,6 +384,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Alix Jeffry |
+| Writer | Edward Albee |
 | assistant to mr. ritman | Charles Bailey |
 | playwright | Edward Albee |
 | production photographer | Alix Jeffry |
@@ -370,15 +419,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

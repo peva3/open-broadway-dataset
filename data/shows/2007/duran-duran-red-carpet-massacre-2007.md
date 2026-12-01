@@ -37,6 +37,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Duran Duran"
+      person_id: "25947"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vocals"
+      performer: "Simon LeBon"
+      person_id: "pbp-simonlebon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drums"
+      performer: "Roger Taylor"
+      person_id: "pbp-rogertaylor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bass"
+      performer: "John Taylor"
+      person_id: "58669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Keyboards"
+      performer: "Nick Rhodes"
+      person_id: "pbp-nickrhodes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -49,6 +84,14 @@ people:
       role: "lighting director"
       name: "Vince Foster"
       person_id: "107380"
+    - department: "direction"
+      role: "Lighting Director"
+      name: "Vince Foster"
+      person_id: "107380"
+    - department: "direction"
+      role: "Video Director"
+      name: "Gary Oldknow"
+      person_id: "pbp-garyoldknow"
     - department: "design"
       role: "wardrobe designer"
       name: "Jeffrey Bryant"
@@ -57,8 +100,42 @@ people:
       role: "projection designer"
       name: "Peter Wells Thorpe"
       person_id: "89472"
+    - department: "design"
+      role: "Projections Creator"
+      name: "Gary Oldknow"
+      person_id: "pbp-garyoldknow"
+    - department: "design"
+      role: "Projections Creator"
+      name: "Nick Rhodes"
+      person_id: "pbp-nickrhodes"
+    - department: "design"
+      role: "Projections Creator"
+      name: "Gavin Elder"
+      person_id: "pbp-gavinelder"
+    - department: "design"
+      role: "Projections Creator"
+      name: "Nick Egan"
+      person_id: "pbp-nickegan"
+    - department: "design"
+      role: "Projections Creator"
+      name: "Nick Militello"
+      person_id: "pbp-nickmilitello"
+    - department: "design"
+      role: "Projections Creator"
+      name: "Michele Laurita-Wickman"
+      person_id: "pbp-michelelauritawickman"
+    - department: "design"
+      role: "Projections Creator"
+      name: "Peter Wells Thorpe"
+      person_id: "89472"
   producers: []
-  crew: []
+  crew:
+    - role: "Wardrobe Design"
+      name: "Jeffrey Bryant"
+      person_id: "54277"
+    - role: "Production Manager"
+      name: "Mark Ward"
+      person_id: "74834"
   orchestra:
     - instrument: "saxophone"
       performer: "Simon Willescroft"
@@ -67,6 +144,30 @@ people:
     - instrument: "brass section"
       performer: "Stan Harrison"
       person_id: "100790"
+      chair: null
+    - instrument: "Brass Section"
+      performer: "Stan Harrison"
+      person_id: "100790"
+      chair: null
+    - instrument: "Brass Section"
+      performer: "Steve Elson"
+      person_id: "pbp-steveelson"
+      chair: null
+    - instrument: "Brass Section"
+      performer: "Mac Gollehon"
+      person_id: "pbp-macgollehon"
+      chair: null
+    - instrument: "Brass Section"
+      performer: "Jason Harrelson"
+      person_id: "pbp-jasonharrelson"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Dom Brown"
+      person_id: "23851"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Simon Willescroft"
+      person_id: "100310"
       chair: null
   replacements: []
 box_office:
@@ -104,7 +205,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -130,6 +230,7 @@ sources:
 | --- | --- |
 | Opened | 2007-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2007-11-09 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -145,13 +246,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bass | John Taylor |
+| Drums | Roger Taylor |
+| Keyboards | Nick Rhodes |
+| Performer | Duran Duran |
 | Performers | Duran Duran |
+| Vocals | Simon LeBon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -163,12 +273,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Director | Vince Foster |
+| Video Director | Gary Oldknow |
 | lighting director | Vince Foster |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Projections Creator | Gary Oldknow, Gavin Elder, Michele Laurita-Wickman, Nick Egan, Nick Militello, Nick Rhodes, Peter Wells Thorpe |
 | projection designer | Peter Wells Thorpe |
 | wardrobe designer | Jeffrey Bryant |
 
@@ -178,12 +291,18 @@ No producing and management credits recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Mark Ward |
+| Wardrobe Design | Jeffrey Bryant |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Brass Section | Jason Harrelson, Mac Gollehon, Stan Harrison, Steve Elson |
+| Guitars | Dom Brown |
+| Saxophone | Simon Willescroft |
 | brass section | Stan Harrison |
 | saxophone | Simon Willescroft |
 
@@ -191,6 +310,12 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Backing Vocals | Anna Ross |
+| Band Manager | Wendy Laister |
+| Lyrics | Duran Duran |
+| Music | Duran Duran |
+| Presenter | Citi |
+| Tour Manager | Chris Rowley |
 | backing vocals | Anna Ross |
 | band manager | Wendy Laister |
 | guiatars | Dom Brown |
@@ -217,7 +342,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

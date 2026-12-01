@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-02-10"
-  closing: null
+  closing: "1933-03-01"
 counts:
   previews: null
   performances: 38
@@ -22,7 +22,7 @@ venues:
     - name: "Waldorf Theatre"
       city: "New York"
       start: "1933-02-10"
-      end: null
+      end: "1933-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -80,12 +80,26 @@ people:
       role: "director (staging)"
       name: "Frank McCormack"
       person_id: "35744"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank McCormack"
+      person_id: "35744"
     - department: "design"
       role: "scenic designer"
       name: "Savoy Studios"
       person_id: "98889"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Savoy Studios"
+      person_id: "98889"
   producers:
     - role: "producer"
+      name: "O E Wee"
+      person_id: "85604"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "O E Wee"
       person_id: "85604"
   crew:
@@ -95,6 +109,12 @@ people:
     - role: "stage manager"
       name: "Desmond Gallagher"
       person_id: "23181"
+    - role: "Stage Manager"
+      name: "Desmond Gallagher"
+      person_id: "23181"
+    - role: "Assistant Stage Manager"
+      name: "Curtis Karpe"
+      person_id: "20138"
   orchestra: []
   replacements: []
 box_office:
@@ -130,7 +150,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -159,12 +178,13 @@ sources:
 | --- | --- |
 | Opened | 1933-02-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-03-01 |
 | Performances | 38 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Waldorf Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -187,6 +207,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -195,18 +219,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank McCormack |
 | director (staging) | Frank McCormack |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Savoy Studios |
 | scenic designer | Savoy Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John D Jamison |
+| Press Representative | Noel Meadow |
+| Producer | Jules J Leventhal, O E Wee |
 | company manager | John D Jamison |
 | press representative | Noel Meadow |
 | producer | O E Wee |
@@ -215,6 +244,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Curtis Karpe |
+| Stage Manager | Desmond Gallagher |
 | assistant stage manager | Curtis Karpe |
 | stage manager | Desmond Gallagher |
 
@@ -226,6 +257,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Crane Wilbur |
 | playwright | Crane Wilbur |
 
 ## Box Office
@@ -246,7 +278,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

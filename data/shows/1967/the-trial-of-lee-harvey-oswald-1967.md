@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1967-10-27"
   opening: "1967-11-05"
   closing: "1967-11-11"
 counts:
-  previews: null
-  performances: 0
+  previews: 3
+  performances: 9
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1967-11-05"
       end: "1967-11-11"
@@ -121,12 +121,125 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lee Harvey Oswald"
+      performer: "Peter Masterson"
+      person_id: "89323"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lawrence Phelps"
+      performer: "Clifton James"
+      person_id: "19130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hammond Morton"
+      performer: "Dan Priest"
+      person_id: "20726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Rogers"
+      performer: "Ralph Waite"
+      person_id: "91216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elbert Briggs; George Robinson; Harrison Edwards; Jesse Bellknapp"
+      performer: "John Gerstad"
+      person_id: "57545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniel Gibbon; Dr. Paul Dettering"
+      performer: "Glenn Kezer"
+      person_id: "40975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Ray Jones; Norman Astor; Steve Barton"
+      performer: "William Leach"
+      person_id: "111055"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde Landers; Sanford Alexander"
+      performer: "Charles Randall"
+      person_id: "16876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harold Lane; Harry Stevens; Lincoln King"
+      performer: "Garrett Saunders"
+      person_id: "37638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elizabeth Rote; Mrs. Sally Newfield"
+      performer: "Anne Shropshire"
+      person_id: "5913"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce Currie; Capt. Frank McQueen; Carl Turner"
+      performer: "Douglas Stark"
+      person_id: "25748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abner Finchlea; Gov. John B. Connally; Philip Markfield"
+      performer: "Barton Stone"
+      person_id: "8645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alice Williams; Victoria Mavis"
+      performer: "Louise Stubbs"
+      person_id: "69633"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bruce Currie; Capt. Frank McQueen; Carl Turner; Dr. Ray Jones; Harold Lane; Harry Stevens; Lincoln King; Norman Astor; Steve Barton"
+      performer: "Will Gregory"
+      person_id: "109963"
+      covers: null
+      start: null
+      end: null
+    - character: "Lee Harvey Oswald"
+      performer: "William Leach"
+      person_id: "111055"
+      covers: null
+      start: null
+      end: null
+    - character: "Abner Finchlea; Clyde Landers; Gov. John B. Connally; Henry Rogers; Philip Markfield; Sanford Alexander"
+      performer: "Michael Miller"
+      person_id: "pbp-michaelmiller"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tunc Yalman"
+      person_id: "106315"
+    - department: "direction"
+      role: "Director"
       name: "Tunc Yalman"
       person_id: "106315"
     - department: "design"
@@ -141,6 +254,18 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Gene Persson"
@@ -148,11 +273,23 @@ people:
     - role: "associate producer"
       name: "Jay H Fuchs"
       person_id: "53283"
+    - role: "Producer"
+      name: "Gene Persson"
+      person_id: "38016"
+    - role: "Associate Producer"
+      name: "Jay H Fuchs"
+      person_id: "53283"
   crew:
     - role: "production stage manager"
       name: "Del Hughes"
       person_id: "22821"
     - role: "stage manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "Production Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Stage Manager"
       name: "Fred Reinglas"
       person_id: "36607"
   orchestra: []
@@ -186,11 +323,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -214,7 +348,7 @@ sources:
 
 # The Trial of Lee Harvey Oswald
 
-*Original play · opened 05 November 1967 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 05 November 1967 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -228,12 +362,13 @@ Robin Wagner designed the set.
 | Field | Value |
 | --- | --- |
 | Opened | 1967-11-05 |
-| Previewed from | — |
+| Previewed from | 1967-10-27 |
+| Previews | 3 |
 | Closed | 1967-11-11 |
-| Performances | unknown |
+| Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -244,6 +379,19 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abner Finchlea; Gov. John B. Connally; Philip Markfield | Barton Stone |
+| Alice Williams; Victoria Mavis | Louise Stubbs |
+| Bruce Currie; Capt. Frank McQueen; Carl Turner | Douglas Stark |
+| Clyde Landers; Sanford Alexander | Charles Randall |
+| Daniel Gibbon; Dr. Paul Dettering | Glenn Kezer |
+| Dr. Ray Jones; Norman Astor; Steve Barton | William Leach |
+| Elbert Briggs; George Robinson; Harrison Edwards; Jesse Bellknapp | John Gerstad |
+| Elizabeth Rote; Mrs. Sally Newfield | Anne Shropshire |
+| Hammond Morton | Dan Priest |
+| Harold Lane; Harry Stevens; Lincoln King | Garrett Saunders |
+| Henry Rogers | Ralph Waite |
+| Lawrence Phelps | Clifton James |
+| Lee Harvey Oswald | Peter Masterson |
 | Performer | William Leach |
 | Performer | Charles Randall |
 | Performer | Clifton James |
@@ -262,7 +410,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abner Finchlea; Clyde Landers; Gov. John B. Connally; Henry Rogers; Philip Markfield; Sanford Alexander | Michael Miller | Understudy/Swing |
+| Bruce Currie; Capt. Frank McQueen; Carl Turner; Dr. Ray Jones; Harold Lane; Harry Stevens; Lincoln King; Norman Astor; Steve Barton | Will Gregory | Understudy/Swing |
+| Lee Harvey Oswald | William Leach | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -272,12 +428,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tunc Yalman |
 | director | Tunc Yalman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -286,6 +446,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Jay H Fuchs |
+| Press Representative | Carl Samrock, Jeanne Gibson Merrick, Max Eisen |
+| Producer | Gene Persson |
 | associate producer | Jay H Fuchs |
 | press representative | Carl Samrock |
 | producer | Gene Persson |
@@ -294,6 +457,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Del Hughes |
+| Stage Manager | Fred Reinglas |
 | production stage manager | Del Hughes |
 | stage manager | Fred Reinglas |
 
@@ -305,6 +470,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an idea | Amram Ducovny, Harold Steinberg |
+| Writer | Amram Ducovny, Leon Friedman |
 | playwright | Leon Friedman |
 
 ## Box Office
@@ -325,8 +492,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -334,7 +499,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

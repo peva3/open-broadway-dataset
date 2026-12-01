@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1954-11-03"
       end: "1955-03-12"
@@ -156,12 +156,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Foster; Second French Woman"
+      performer: "Mildred Clinton"
+      person_id: "79728"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alfred Lunt"
+      person_id: "3008"
+    - department: "direction"
+      role: "Director"
       name: "Alfred Lunt"
       person_id: "3008"
     - department: "design"
@@ -172,10 +183,28 @@ people:
       role: "lighting designer"
       name: "Jean Rosenthal"
       person_id: "53730"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "John C Wilson"
       person_id: "57054"
+    - role: "Producer"
+      name: "John C Wilson"
+      person_id: "57054"
+    - role: "Producer"
+      name: "H.M. Tennent, Ltd."
+      person_id: "pbp-hmtennentltd"
   crew:
     - role: "assistant stage manager"
       name: "Rhoderick Walker"
@@ -183,6 +212,12 @@ people:
     - role: "stage manager"
       name: "William Chambers"
       person_id: "110378"
+    - role: "Stage Manager"
+      name: "William Chambers"
+      person_id: "110378"
+    - role: "Assistant Stage Manager"
+      name: "Rhoderick Walker"
+      person_id: "92391"
   orchestra: []
   replacements: []
 box_office:
@@ -273,7 +308,7 @@ sources:
 
 # Quadrille
 
-*Original play · opened 03 November 1954 at the Walter Kerr Theatre, New York*
+*Original play · opened 03 November 1954 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -286,11 +321,12 @@ The play premiered in London in 1952, starring Lynn Fontanne and Alfred Lunt. It
 | --- | --- |
 | Opened | 1954-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-03-12 |
 | Performances | 150 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -309,6 +345,7 @@ No pre-Broadway engagement recorded.
 | First French Woman | Madeleine Clive |
 | Footman | Rhoderick Walker |
 | Foster | Mildred Clinton |
+| Foster; Second French Woman | Mildred Clinton |
 | Gwendolyn | Nina Reader |
 | Lady Harriet Ripley | Brenda Forbes |
 | Mrs. Axel Diensen (Charlotte) | Edna Best |
@@ -326,6 +363,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -334,12 +375,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Lunt |
 | director | Alfred Lunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Cecil Beaton |
 | costume designer | Cecil Beaton |
 | lighting designer | Jean Rosenthal |
 
@@ -347,6 +392,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Assistant | Byron Mitchell |
+| Company Manager | Lawrence Farrell |
+| General Manager | C Edwin Knill |
+| General Press Representative | Willard Keefe |
+| Press Representative | David Tebet |
+| Producer | H.M. Tennent, Ltd., John C Wilson |
 | company manager | Lawrence Farrell |
 | general manager | C Edwin Knill |
 | general press representative | Willard Keefe |
@@ -357,6 +408,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Rhoderick Walker |
+| Stage Manager | William Chambers |
 | assistant stage manager | Rhoderick Walker |
 | stage manager | William Chambers |
 
@@ -368,6 +421,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Stanley Simmons |
+| Orchestra Supervisor | Jack Eaton |
+| Setting Supervisor | Charles Elson |
+| Writer | Noel Coward |
 | costumes supervisor | Stanley Simmons |
 | playwright | Noel Coward |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

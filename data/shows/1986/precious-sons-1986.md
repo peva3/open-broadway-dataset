@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1986-02-24"
   opening: "1986-03-20"
   closing: "1986-05-10"
 counts:
-  previews: null
+  previews: 28
   performances: 60
   intermissions: 0
 runtime_minutes: null
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Fred"
+      performer: "George Bamford"
+      person_id: "38335"
+      covers: null
+      start: null
+      end: null
+    - character: "Bea"
+      performer: "Kelly Bishop"
+      person_id: "63072"
+      covers: null
+      start: null
+      end: null
+    - character: "Art; Freddy"
+      performer: "Christopher Gartin"
+      person_id: "18075"
+      covers: null
+      start: null
+      end: null
+    - character: "Sandra"
+      performer: "Mary B Ward"
+      person_id: "75573"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -105,6 +129,14 @@ people:
       role: "director"
       name: "Norman René"
       person_id: "85478"
+    - department: "direction"
+      role: "Director"
+      name: "Norman René"
+      person_id: "85478"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Diane Camp"
+      person_id: "23348"
     - department: "design"
       role: "scenic designer"
       name: "Andrew Jackness"
@@ -125,6 +157,30 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Andrew Jackness"
+      person_id: "4724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Women's Hair Design"
+      name: "Ron Abrams"
+      person_id: "95597"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ron Abrams"
+      person_id: "95597"
   producers:
     - role: "associate producer"
       name: "Michael Sanders"
@@ -132,6 +188,15 @@ people:
     - role: "producer"
       name: "Roger Berlind"
       person_id: "95353"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Marty Bell"
+      person_id: "pbp-martybell"
+    - role: "Associate Producer"
+      name: "Michael Sanders"
+      person_id: "79144"
   crew:
     - role: "stage manager"
       name: "Phil DiMaggio"
@@ -139,6 +204,12 @@ people:
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Phil DiMaggio"
+      person_id: "89563"
   orchestra: []
   replacements: []
 box_office:
@@ -240,11 +311,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -274,7 +342,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1986-03-20 |
-| Previewed from | — |
+| Previewed from | 1986-02-24 |
+| Previews | 28 |
 | Closed | 1986-05-10 |
 | Performances | 60 |
 | Intermissions | 0 |
@@ -304,7 +373,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Art; Freddy | Christopher Gartin | Understudy/Swing |
+| Bea | Kelly Bishop | Understudy/Swing |
+| Fred | George Bamford | Understudy/Swing |
+| Sandra | Mary B Ward | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -314,6 +392,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Diane Camp |
+| Director | Norman René |
 | assistant director | Diane Camp |
 | director | Norman René |
 
@@ -321,6 +401,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joseph G Aulisi |
+| Lighting Design | Richard Nelson |
+| Make-Up Design | Ron Abrams |
+| Scenic Design | Andrew Jackness |
+| Sound Design | Thomas Morse |
+| Women's Hair Design | Ron Abrams |
 | costume designer | Joseph G Aulisi |
 | lighting designer | Richard Nelson |
 | make-up designer | Ron Abrams |
@@ -331,6 +417,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher &amp; Co. |
+| Associate Producer | Michael Sanders |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | Susan Gustafson |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Adrian Bryan Brown, Cindy Valk, Jim Sapp, Joshua Ellis, Solters / Roskin / Friedman, Inc. |
+| Producer | Marty Bell, Roger Berlind |
 | advertising | Fisher  Co |
 | associate producer | Michael Sanders |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -343,6 +436,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Phil DiMaggio |
 | production stage manager | Steven Beckler |
 | stage manager | Phil DiMaggio |
 
@@ -354,6 +449,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Tim Monich |
+| Photographer | Henry Grossman |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | George Furth |
 | dialect coach | Timothy Monich |
 | playwright | George Furth |
 | production photographer | Henry Grossman |
@@ -397,14 +496,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

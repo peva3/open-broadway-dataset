@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-09-14"
   opening: "1978-09-28"
   closing: "1979-04-22"
 counts:
-  previews: null
+  previews: 16
   performances: 236
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1978-09-28"
       end: "1979-04-22"
@@ -149,12 +149,79 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mohammed Singh; Mordecai Smith"
+      performer: "Andrew Davis"
+      person_id: "4685"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Birdy Johnson; Wali Dad"
+      performer: "Tuck Milligan"
+      person_id: "106291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Durga Dass; Inspector Lestrade"
+      performer: "Edward Zang"
+      person_id: "28406"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Irene St. Claire"
+      performer: "Cynthia Carle"
+      person_id: "20187"
+      covers: null
+      start: null
+      end: null
+    - character: "Birdy Johnson; Jonathan Small; Wali Dad"
+      performer: "Andrew Davis"
+      person_id: "4685"
+      covers: null
+      start: null
+      end: null
+    - character: "Durga Dass; Inspector Lestrade; Major Alistair Ross"
+      performer: "Richard Fancy"
+      person_id: "92707"
+      covers: null
+      start: null
+      end: null
+    - character: "Hopkins; Mohammed Singh"
+      performer: "Mark Hoyt"
+      person_id: "74666"
+      covers: null
+      start: null
+      end: null
+    - character: "Sherlock Holmes"
+      performer: "Jeffrey Jones"
+      person_id: "54310"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Neville St. Claire; John Watson, M.D.; Mordecai Smith"
+      performer: "Martin LaPlatney"
+      person_id: "75295"
+      covers: null
+      start: null
+      end: null
+    - character: "Tonga"
+      performer: "Tobee Roberts"
+      person_id: "105179"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Paul Giovanni"
+      person_id: "87642"
+    - department: "direction"
+      role: "Director"
       name: "Paul Giovanni"
       person_id: "87642"
     - department: "design"
@@ -185,6 +252,30 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Wulp"
+      person_id: "58865"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leonard Will"
+      person_id: "66470"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -192,6 +283,21 @@ people:
     - role: "producer"
       name: "John Wulp"
       person_id: "58865"
+    - role: "Producer"
+      name: "John Wulp"
+      person_id: "58865"
+    - role: "Producer"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
+    - role: "Producer"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Original Producer"
+      name: "The Studio Arena Theatre"
+      person_id: "pbp-thestudioarenatheatre"
   crew:
     - role: "stage manager"
       name: "Robert Charles"
@@ -199,6 +305,15 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Robert Charles"
+      person_id: "93870"
+    - role: "Stage Manager"
+      name: "Alisa Adler"
+      person_id: "3572"
   orchestra: []
   replacements: []
 box_office:
@@ -290,11 +405,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -320,7 +432,7 @@ sources:
 
 # The Crucifer of Blood
 
-*Original production · opened 28 September 1978 at the Hayes Theatre, New York*
+*Original production · opened 28 September 1978 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -331,12 +443,13 @@ The Crucifer of Blood is a play by Paul Giovanni that is adapted from the Arthur
 | Field | Value |
 | --- | --- |
 | Opened | 1978-09-28 |
-| Previewed from | — |
+| Previewed from | 1978-09-14 |
+| Previews | 16 |
 | Closed | 1979-04-22 |
 | Performances | 236 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -347,8 +460,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Birdy Johnson; Wali Dad | Tuck Milligan |
 | Captain Neville St. Claire | Nicolas Surovy |
 | Durga Dass | Richard Fancy |
+| Durga Dass; Inspector Lestrade | Edward Zang |
 | Fung Tching | Melvin Lum |
 | Hopkins | Martin LaPlatney |
 | Inspector Lestrade | Edward Zang |
@@ -359,6 +474,7 @@ No pre-Broadway engagement recorded.
 | Major Alistair Ross | Dwight Schultz |
 | Mohammed Singh | Andrew Davis |
 | Mohammed Singh | Mark Hoyt |
+| Mohammed Singh; Mordecai Smith | Andrew Davis |
 | Sherlock Holmes | Jeffrey Jones |
 | Sherlock Holmes | Paxton Whitehead |
 | Tonga | Tobee Roberts |
@@ -369,7 +485,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Birdy Johnson; Jonathan Small; Wali Dad | Andrew Davis | Understudy/Swing |
+| Captain Neville St. Claire; John Watson, M.D.; Mordecai Smith | Martin LaPlatney | Understudy/Swing |
+| Durga Dass; Inspector Lestrade; Major Alistair Ross | Richard Fancy | Understudy/Swing |
+| Hopkins; Mohammed Singh | Mark Hoyt | Understudy/Swing |
+| Irene St. Claire | Cynthia Carle | Understudy/Swing |
+| Sherlock Holmes | Jeffrey Jones | Understudy/Swing |
+| Tonga | Tobee Roberts | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -379,12 +507,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Giovanni |
 | director | Paul Giovanni |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Roger Morgan |
+| Make-Up Design | Joe Cranzano |
+| Scenic Design | John Wulp |
+| Sound Design | Leonard Will |
 | costume designer | Ann Roth |
 | hair and wig designer | Paul Huntley |
 | lighting designer | Roger Morgan |
@@ -397,6 +532,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Terry Fay |
+| Company Manager | Malcolm Allen |
+| General Press Representative | Seymour Krawitz |
+| Original Producer | The Studio Arena Theatre |
+| Press Representative | Louise Weiner Ment, Patricia Krawitz |
+| Producer | John Wulp, Lester Osterman Jr., Richard Horner, Terry Allen Kramer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting consultant | Terry Fay |
 | company manager | Malcolm Allen |
@@ -409,6 +551,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Alisa Adler, Robert Charles |
 | production stage manager | Robert L Borod |
 | stage manager | Robert Charles |
 
@@ -420,6 +564,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On Characters Created | Arthur Conan Doyle |
+| Consultant for military uniforms and Police Launch design | Robert Van Nutt |
+| Dialect Coach | Elizabeth Smith |
+| Photographer | Martha Swope |
+| Poster Design | Robert Van Nutt |
+| Scenery Supervisor | Lynn Pecktal |
+| Special Effects | Bran Ferren |
+| Stunt Work Coached | Martin LaPlatney |
+| Technical Advisor | Mitch Miller |
+| Writer | Paul Giovanni |
 | dialect coach | Elizabeth Smith |
 | playwright | Paul Giovanni |
 | production photographer | Martha Swope |
@@ -452,15 +606,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

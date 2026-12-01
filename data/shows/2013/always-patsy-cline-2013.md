@@ -93,6 +93,7 @@ flags:
   - "no-wikipedia-match"
 gaps:
   - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -122,6 +123,7 @@ sources:
 | --- | --- |
 | Opened | 2013-12-31 |
 | Previewed from | 2013-12-31 |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -145,6 +147,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -201,6 +207,7 @@ No plot summary recorded.
 ## Data Gaps
 
 - No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

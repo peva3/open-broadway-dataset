@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2008-01-03"
   opening: "2008-01-24"
   closing: "2008-03-16"
 counts:
-  previews: null
+  previews: 27
   performances: 58
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ed"
+      performer: "Keith Randolph Smith"
+      person_id: "63014"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Doc"
+      performer: "Joseph Adams"
+      person_id: "59378"
+      covers: null
+      start: null
+      end: null
+    - character: "Messenger"
+      performer: "Chad Hoeppner"
+      person_id: "15767"
+      covers: null
+      start: null
+      end: null
+    - character: "Bruce; Milkman; Turk"
+      performer: "Daniel Damon Joyce"
+      person_id: "20893"
+      covers: null
+      start: null
+      end: null
+    - character: "Ed; Elmo Huston; Postman"
+      performer: "Phillip Clark"
+      person_id: "89904"
+      covers: null
+      start: null
+      end: null
+    - character: "Lola"
+      performer: "Caroline Stefanie Clay"
+      person_id: "14966"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Coffman"
+      performer: "Darrie Lawrence"
+      person_id: "21336"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,6 +207,42 @@ people:
       role: "mtc director of casting"
       name: "Nancy Piccione"
       person_id: "83565"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Pressman"
+      person_id: "79077"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jose Zayas"
+      person_id: "59338"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J David Brimmer"
+      person_id: "49359"
+    - department: "direction"
+      role: "Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Acting Artistic Director 2007-08 Season"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Associate Artistic Director/Production"
+      name: "Mandy Greenfield"
+      person_id: "71853"
     - department: "design"
       role: "associate sound designer"
       name: "Ashley Hanson"
@@ -192,7 +271,45 @@ people:
       role: "assistant costume designer"
       name: "Suzanne Chesney"
       person_id: "102317"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Noone"
+      person_id: "51977"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Josh Epstein"
+      person_id: "60299"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Ashley Hanson"
+      person_id: "7479"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Patrick Tennant"
+      person_id: "87262"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Suzanne Chesney"
+      person_id: "102317"
+  producers:
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "stage manager"
       name: "Bryce McDonald"
@@ -203,6 +320,15 @@ people:
     - role: "production manager"
       name: "Kurt Gardner"
       person_id: "64216"
+    - role: "Production Manager"
+      name: "Kurt Gardner"
+      person_id: "64216"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
   orchestra: []
   replacements: []
 box_office:
@@ -303,11 +429,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -345,7 +468,8 @@ Come Back, Little Sheba is a 1950 play by the American dramatist William Inge. I
 | Field | Value |
 | --- | --- |
 | Opened | 2008-01-24 |
-| Previewed from | — |
+| Previewed from | 2008-01-03 |
+| Previews | 27 |
 | Closed | 2008-03-16 |
 | Performances | 58 |
 | Intermissions | 0 |
@@ -363,6 +487,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Bruce | Chad Hoeppner |
 | Doc | Kevin Anderson |
+| Ed | Keith Randolph Smith |
 | Ed Anderson | Keith Randolph Smith |
 | Elmo Huston | Joseph Adams |
 | Lola | Caroline Stefanie Clay |
@@ -380,7 +505,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bruce; Milkman; Turk | Daniel Damon Joyce | Understudy/Swing |
+| Doc | Joseph Adams | Understudy/Swing |
+| Ed; Elmo Huston; Postman | Phillip Clark | Understudy/Swing |
+| Lola | Caroline Stefanie Clay | Understudy/Swing |
+| Messenger | Chad Hoeppner | Understudy/Swing |
+| Mrs. Coffman | Darrie Lawrence | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -392,6 +528,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jose Zayas |
+| Associate Artistic Director/Production | Mandy Greenfield |
+| Director | Michael Pressman |
+| Director of Casting | Nancy Piccione |
+| Fight Director | J David Brimmer |
+| MTC Acting Artistic Director 2007-08 Season | Daniel Sullivan |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Development | Jill Turner Lloyd |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | assistant director | Jose Zayas |
 | director | Michael Pressman |
 | fight director | J David Brimmer |
@@ -404,6 +549,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Suzanne Chesney |
+| Assistant Scenic Designer | Patrick Tennant |
+| Associate Lighting Designer | Josh Epstein |
+| Associate Sound Designer | Ashley Hanson |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Jane Cox |
+| Scenic Design | James Noone |
+| Sound Design | Obadiah Eaves |
 | assistant costume designer | Suzanne Chesney |
 | assistant scenic designer | Patrick Tennant |
 | associate lighting designer | Josh Epstein |
@@ -416,6 +569,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis |
+| Company Manager | Seth Shepsle |
+| General Press Representative | Aperture Public Relations |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Heath Schwartz |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | David Caparelliotis |
 | company manager | Seth Shepsle |
@@ -427,6 +588,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Kurt Gardner |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Bryce McDonald |
 | production manager | Kurt Gardner |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
@@ -439,6 +603,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Events Photographer | Bruce Glikas |
+| MTC Literary Manager | Raphael Martin |
+| Original Music | Peter Golub |
+| Playwright | William Inge |
+| Produced at the Kirk Douglas Theatre | Center Theatre Group |
+| Production Photographer | Joan Marcus |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -483,13 +653,9 @@ The title refers to Lola's missing dog, who disappeared before the play's openin
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

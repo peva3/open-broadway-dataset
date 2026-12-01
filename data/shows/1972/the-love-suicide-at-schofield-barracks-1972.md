@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-02-02"
   opening: "1972-02-09"
   closing: "1972-02-11"
 counts:
-  previews: null
+  previews: 7
   performances: 5
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1972-02-09"
       end: "1972-02-11"
@@ -184,7 +184,52 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lt. Gen. Evans"
+      performer: "John Berry"
+      person_id: "pbp-johnberry"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Military Police; Mime"
+      performer: "Frank Geraci"
+      person_id: "35478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Military Police; Mime; Voice"
+      performer: "Michael Landrum"
+      person_id: "78875"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lucy Lake; Mrs. Norvel Bates"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      covers: null
+      start: null
+      end: null
+    - character: "Col. Moore; Commanding General; Lt. Gen. Evans"
+      performer: "John Straub"
+      person_id: "58619"
+      covers: null
+      start: null
+      end: null
+    - character: "Edward Roundhouse; Master Sgt. Bates; Sgt. Maj. Ruggles"
+      performer: "Edmund Williams"
+      person_id: "27359"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Martin; Pfc. Bowers"
+      performer: "David Yanowitz"
+      person_id: "22439"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -192,12 +237,28 @@ people:
       role: "director"
       name: "\"i\" John Berry"
       person_id: "56898"
+    - department: "direction"
+      role: "Director"
+      name: "John Berry"
+      person_id: "pbp-johnberry"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
       person_id: "25760"
     - department: "design"
       role: "lighting designer"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Lighting Design"
       name: "John Gleason"
       person_id: "57561"
   producers:
@@ -207,8 +268,23 @@ people:
     - role: "producer"
       name: "Robert Weinstein"
       person_id: "94981"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
+      name: "Konrad Matthaei"
+      person_id: "64098"
+    - role: "Producer"
+      name: "Hale Matthews"
+      person_id: "42960"
+    - role: "Producer"
+      name: "Robert Weinstein"
+      person_id: "94981"
   crew:
     - role: "production stage manager"
+      name: "Larry Whiteley"
+      person_id: "64825"
+    - role: "Production Stage Manager"
       name: "Larry Whiteley"
       person_id: "64825"
   orchestra: []
@@ -257,12 +333,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -283,19 +356,20 @@ sources:
 
 # The Love Suicide at Schofield Barracks
 
-*Original play · opened 09 February 1972 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 09 February 1972 at the ANTA Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1972-02-09 |
-| Previewed from | — |
+| Previewed from | 1972-02-02 |
+| Previews | 7 |
 | Closed | 1972-02-11 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -314,12 +388,15 @@ No pre-Broadway engagement recorded.
 | Judith Borden | Lisa Richards |
 | Katherine Nomura | Tina Chen |
 | Lt. Gen. Evans | "i" John Berry |
+| Lt. Gen. Evans | John Berry |
 | Lucy Lake | Mercedes McCambridge |
 | Major Cassidy | John P Ryan |
 | Master Sgt. Bates | Ralph Roberts |
 | Military Police | Edmund Williams |
 | Military Police | Frank Geraci |
 | Military Police | John Straub |
+| Military Police; Mime | Frank Geraci |
+| Military Police; Mime; Voice | Michael Landrum |
 | Mime | Michael Landrum |
 | Mrs. Norvel Bates | Del Green |
 | Patricia Bates | Katherine De Hetre |
@@ -333,7 +410,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Martin; Pfc. Bowers | David Yanowitz | Understudy/Swing |
+| Col. Moore; Commanding General; Lt. Gen. Evans | John Straub | Understudy/Swing |
+| Edward Roundhouse; Master Sgt. Bates; Sgt. Maj. Ruggles | Edmund Williams | Understudy/Swing |
+| Lucy Lake; Mrs. Norvel Bates | Lucille Patton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -343,12 +429,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Berry |
 | director | "i" John Berry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Douglas W Schmidt |
+| Lighting Design | John Gleason |
+| Scenic Design | Douglas W Schmidt |
 | lighting designer | John Gleason |
 | scenic designer | Douglas W Schmidt |
 
@@ -356,6 +446,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen, Milly Schoenbaum |
+| Producer | Cheryl Crawford, Hale Matthews, Konrad Matthaei, Robert Weinstein |
 | press representative | Milly Schoenbaum |
 | producer | Robert Weinstein |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -364,6 +456,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Larry Whiteley |
 | production stage manager | Larry Whiteley |
 
 ## Orchestra
@@ -374,6 +467,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Electronic Sound | Paul Earls |
+| Produced in association with | The American National Theatre and Academy |
+| Writer | Romulus Linney |
 | playwright | Romulus Linney |
 
 ## Box Office
@@ -400,15 +496,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

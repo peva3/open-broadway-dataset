@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1960-02-25"
       end: "1961-04-08"
@@ -128,7 +128,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Julian Berniers"
+      performer: "Jason Robards Jr."
+      person_id: "53181"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Albertine Prine; Anna Berniers; Carrie Berniers"
+      performer: "Sarah Cunningham"
+      person_id: "98710"
+      covers: null
+      start: null
+      end: null
+    - character: "Gus; Henry Simpson"
+      performer: "Maurice Ellis"
+      person_id: "77138"
+      covers: null
+      start: null
+      end: null
+    - character: "Julian Berniers"
+      performer: "Ryan McDonald"
+      person_id: "97547"
+      covers: null
+      start: null
+      end: null
+    - character: "Lily Berniers"
+      performer: "Ellen Weston"
+      person_id: "30025"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -140,6 +171,14 @@ people:
       role: "casting director"
       name: "Lillian Stein"
       person_id: "67556"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Lillian Stein"
+      person_id: "67556"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -148,8 +187,27 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
+    - department: "design"
+      role: "Miss Stapelton\\'s and Miss Oliver\\'s hair styling"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew:
@@ -162,6 +220,12 @@ people:
     - role: "assistant stage manager"
       name: "William Hawley"
       person_id: "110828"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Clifford Cothren"
+      person_id: "19065"
   orchestra: []
   replacements: []
 box_office:
@@ -194,7 +258,7 @@ awards:
     result: "nominated"
     recipient: "Jason Robards, Jr."
     recipient_type: "person"
-    person_id: "53179"
+    person_id: null
     productions:
       - "Toys in the Attic"
     production_ids:
@@ -283,11 +347,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -313,7 +375,7 @@ sources:
 
 # Toys in the Attic
 
-*Original play · opened 25 February 1960 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 25 February 1960 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -336,11 +398,12 @@ The Mask: Toys in the Attic, a 1998 comic book limited series published by Dark 
 | --- | --- |
 | Opened | 1960-02-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-04-08 |
 | Performances | 456 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -358,6 +421,7 @@ No pre-Broadway engagement recorded.
 | Gus | Charles McRae |
 | Henry Simpson | Percy Rodrigues |
 | Julian Berniers | Jason Robards Jr. |
+| Julian Berniers | Jason Robards Jr. |
 | Julian Berniers | Ryan McDonald |
 | Lily Berniers | Ellen Weston |
 | Lily Berniers | Rochelle Oliver |
@@ -370,7 +434,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albertine Prine; Anna Berniers; Carrie Berniers | Sarah Cunningham | Understudy/Swing |
+| Gus; Henry Simpson | Maurice Ellis | Understudy/Swing |
+| Julian Berniers | Ryan McDonald | Understudy/Swing |
+| Lily Berniers | Ellen Weston | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -380,6 +453,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Director | Lillian Stein |
+| Director | Arthur Penn |
 | casting director | Lillian Stein |
 | director | Arthur Penn |
 
@@ -387,6 +462,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | Howard Bay |
+| Miss Stapelton\'s and Miss Oliver\'s hair styling | Ernest Adler |
+| Scenic Design | Howard Bay |
 | costume designer | Ruth Morley |
 | scenic designer | Howard Bay |
 
@@ -394,6 +473,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting Consultant | Jane Broder |
+| Company Manager | Richard Seader |
+| General Press Representative | Arthur Cantor |
+| Producer | Kermit Bloomgarden |
 | casting consultant | Jane Broder |
 | company manager | Richard Seader |
 | general press representative | Dick Weaver |
@@ -405,6 +488,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | Clifford Cothren |
 | assistant stage manager | William Hawley |
 | production stage manager | Kermit Kegley |
 | stage manager | Clifford Cothren |
@@ -417,6 +502,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "French Lessons in Songs" and "Bernier Day" | Marc Blitzstein |
+| Writer | Lillian Hellman |
 | assistant to miss morley | Florence Klotz |
 | assistant to mr. bay | Ellen Myers |
 | playwright | Lillian Hellman |
@@ -451,14 +538,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

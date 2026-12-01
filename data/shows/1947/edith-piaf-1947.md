@@ -157,12 +157,23 @@ people:
       role: "musical director"
       name: "Lou Forman"
       person_id: "68885"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lou Forman"
+      person_id: "68885"
     - department: "direction"
       role: "director (staging)"
       name: "Edward Sean Lewis"
       person_id: "28281"
+    - department: "direction"
+      role: "Staging"
+      name: "Edward Lewis"
+      person_id: "pbp-edwardlewis"
   producers:
     - role: "producer"
+      name: "Clifford C Fischer"
+      person_id: "19062"
+    - role: "Producer"
       name: "Clifford C Fischer"
       person_id: "19062"
   crew: []
@@ -230,6 +241,7 @@ sources:
 | --- | --- |
 | Opened | 1947-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-12-06 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -269,16 +281,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Lou Forman |
 | musical director | Lou Forman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Edward Lewis |
 | director (staging) | Edward Sean Lewis |
 
 ## Design
@@ -289,6 +307,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Clifford C Fischer |
 | producer | Clifford C Fischer |
 
 ## Stage Crew

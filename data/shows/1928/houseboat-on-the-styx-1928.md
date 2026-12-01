@@ -254,6 +254,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eve"
+      performer: "Maurine"
+      person_id: "pbp-maurine"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Adam"
+      performer: "Norva"
+      person_id: "pbp-norva"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Columbus; Napoleon"
+      performer: "Johnny Fields"
+      person_id: "58931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Walter Raleigh"
+      performer: "Hal Ford"
+      person_id: "42884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Washington; Noah"
+      performer: "Clifford Heckinger"
+      person_id: "19082"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catherine of Aragon; Captain of Police; Specialty Dancer"
+      performer: "Dorothy Humphreys"
+      person_id: "25154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Morgan; A Servant"
+      performer: "Richard Macaleese"
+      person_id: "92941"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,8 +311,15 @@ people:
       role: "director"
       name: "Oscar Eagle"
       person_id: "86217"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Eagle"
+      person_id: "86217"
   producers:
     - role: "producer"
+      name: "Ned Jakobs"
+      person_id: "84046"
+    - role: "Producer"
       name: "Ned Jakobs"
       person_id: "84046"
   crew: []
@@ -331,6 +387,7 @@ sources:
 | --- | --- |
 | Opened | 1928-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1929-03-23 |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -347,13 +404,18 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Servant | Richard Macaleese |
+| Adam | Norva |
 | Anne Boleyn | Edith Britton |
 | Anne of Cleves | Gloria Clare |
 | Captain William Kidd | John E Hazzard |
+| Catherine of Aragon; Captain of Police; Specialty Dancer | Dorothy Humphreys |
 | Charon, Ferryman of the River Styx | Bertram Peacock |
 | Cleopatra | Alice MacKenzie |
+| Columbus; Napoleon | Johnny Fields |
 | Delilah | Helene Arden |
 | Eve | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Eve | Maurine |
+| George Washington; Noah | Clifford Heckinger |
 | Helen of Troy | Georgia Gwynne |
 | Henry VIII | William Danforth |
 | Jane Seymour | Grace Cantrelle |
@@ -361,6 +423,7 @@ No pre-Broadway engagement recorded.
 | Katherine Howard | Myrtle Arnette |
 | Katherine Parr | Katharine Porter |
 | Lucretia Borgia | Mary McDonald |
+| Morgan; A Servant | Richard Macaleese |
 | Mrs. Noah | Jessie Graham |
 | Napoleon | Johnny Fields |
 | Nero | Harry Hermsen |
@@ -373,6 +436,7 @@ No pre-Broadway engagement recorded.
 | Sappho | Millicent Bancroft |
 | Shakespeare | John Osborne Clemson |
 | Sherlock Holmes | Charles Gibney |
+| Sir Walter Raleigh | Hal Ford |
 | Sir Walter Raleigh | Hal Forde |
 | Specialty Dancer | Vera Clarke |
 | Specialty Dancer | Al Jordan |
@@ -385,6 +449,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -393,6 +461,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Oscar Eagle |
 | director | Oscar Eagle |
 
 ## Design
@@ -403,6 +472,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ned Jakobs |
 | producer | Ned Jakobs |
 
 ## Stage Crew
@@ -417,6 +487,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John E Hazzard, Kenneth Webb |
 | playwright | Kenneth Webb |
 
 ## Box Office

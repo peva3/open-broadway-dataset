@@ -10,7 +10,7 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-10-03"
   opening: "2005-11-03"
   closing: "2006-09-03"
 counts:
@@ -129,7 +129,115 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mrs. Lovett; Tuba, Orchestra Bells, Percussion"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Judy Kaye"
+      person_id: "60795"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sweeney Todd; Guitar, Orchestra Bells, Percussion"
+      performer: "Michael Cerveris"
+      person_id: "78530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Turpin; Trumpet, Orchestra Bells, Percussion"
+      performer: "Mark Jacoby"
+      person_id: "74675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pirelli; Accordion, Keyboard, Flute"
+      performer: "Donna Lynne Champlin"
+      person_id: "24460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tobias; Violin, Clarinet, Keyboard"
+      performer: "Manoel Felciano"
+      person_id: "71887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Beadle; Keyboard, Trumpet"
+      performer: "Alexander Gemignani"
+      person_id: "2622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonas Fogg; Bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beggar Woman; Clarinet"
+      performer: "Diana DiMarzio"
+      person_id: "23265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anthony; Cello, Keyboard"
+      performer: "Benjamin Magnuson"
+      person_id: "9425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Johanna; Cello"
+      performer: "Lauren Molina"
+      person_id: "65084"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sweeney Todd; Judge Turpin; Orchestra Bells, Percussion"
+      performer: "Merwin Foard"
+      person_id: "78322"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Lovett; Pirelli; Violin, Keyboard, Orchestra Bells, Percussion"
+      performer: "Dorothy Stanley"
+      person_id: "25408"
+      covers: null
+      start: null
+      end: null
+    - character: "Anthony; Tobias; The Beadle; Keyboard, Clarinet"
+      performer: "Benjamin Eakeley"
+      person_id: "9387"
+      covers: null
+      start: null
+      end: null
+    - character: "Johanna; Beggar Woman; Cello, Accordion, Keyboard, Guitar"
+      performer: "Elisa Winter"
+      person_id: "29390"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -145,10 +253,30 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Sarah Travis"
+      person_id: "98816"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Sarah Travis"
+      person_id: "98816"
+    - department: "music"
+      role: "Resident Music Supervisor"
+      name: "David Loud"
+      person_id: "22008"
     - department: "direction"
       role: "director"
       name: "John Doyle"
       person_id: "57301"
+    - department: "direction"
+      role: "Director"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "direction"
+      role: "Original Director on Broadway"
+      name: "Harold Prince"
+      person_id: "43400"
     - department: "design"
       role: "make-up designer"
       name: "Angelina Avallone"
@@ -185,10 +313,102 @@ people:
       role: "assistant costume designer"
       name: "Rosemary Lepre"
       person_id: "96290"
+    - department: "design"
+      role: "Designer"
+      name: "John Doyle"
+      person_id: "57301"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard G Jones"
+      person_id: "92741"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Patrick Chevillot"
+      person_id: "87157"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Bullard"
+      person_id: "21571"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rosemary Lepre"
+      person_id: "96290"
+    - department: "design"
+      role: "Assistant Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
   producers:
     - role: "producer"
       name: "Thomas Viertel"
       person_id: "104792"
+    - role: "Producer"
+      name: "Tom Viertel"
+      person_id: "105659"
+    - role: "Producer"
+      name: "Steven Baruch"
+      person_id: "pbp-stevenbaruch"
+    - role: "Producer"
+      name: "Marc Routh"
+      person_id: "72048"
+    - role: "Producer"
+      name: "Richard Frankel"
+      person_id: "pbp-richardfrankel"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Adam Kenwright"
+      person_id: "pbp-adamkenwright"
+    - role: "Producer"
+      name: "Ted Tulchin"
+      person_id: "103299"
+    - role: "Producer"
+      name: "Norman Tulchin"
+      person_id: "85511"
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "Robert G Bartner"
+      person_id: "94129"
+    - role: "Originating Producer"
+      name: "The Watermill Theatre"
+      person_id: "pbp-thewatermilltheatre"
+    - role: "Original Producer on Broadway"
+      name: "Richard Barr"
+      person_id: "92496"
+    - role: "Original Producer on Broadway"
+      name: "Charles Woodward"
+      person_id: "17177"
+    - role: "Original Producer on Broadway"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Original Producer on Broadway"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Original Producer on Broadway"
+      name: "Martin Richards"
+      person_id: "75342"
   crew:
     - role: "production stage manager"
       name: "Adam John Hunter"
@@ -202,8 +422,38 @@ people:
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
+    - role: "Production Manager"
+      name: "Showman Fabricators"
+      person_id: "100000"
+    - role: "Production Stage Manager"
+      name: "Adam John Hunter"
+      person_id: "794"
+    - role: "Stage Manager"
+      name: "Julia P Jones"
+      person_id: "61008"
+    - role: "Assistant Stage Manager"
+      name: "Newton Cole"
+      person_id: "84499"
+    - role: "Stage Manager"
+      name: "Newton Cole"
+      person_id: "84499"
+    - role: "Assistant Stage Manager"
+      name: "Aja Kane"
+      person_id: "pbp-ajakane"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jessica Tyler Wright"
+      person_id: "pbp-jessicatylerwright"
+      character: "Beggar Woman; Pirelli"
+    - role: "Replacement Performer"
+      name: "Stephen McIntyre"
+      person_id: "101342"
+      character: "Jonas Fogg"
+    - role: "Replacement Performer"
+      name: "David Hess"
+      person_id: "21842"
+      character: "Jonas Fogg; Judge Turpin; Sweeney Todd; The Beadle"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2005-10-09"
@@ -542,11 +792,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -585,7 +833,8 @@ Sweeney Todd opened on Broadway in 1979 and in the West End in 1980. It won the 
 | Field | Value |
 | --- | --- |
 | Opened | 2005-11-03 |
-| Previewed from | — |
+| Previewed from | 2005-10-03 |
+| Previews | unknown |
 | Closed | 2006-09-03 |
 | Performances | 349 |
 | Intermissions | 1 |
@@ -602,30 +851,58 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Anthony Hope | Benjamin Magnuson |
+| Anthony; Cello, Keyboard | Benjamin Magnuson |
 | Beggar Woman | Diana DiMarzio |
 | Beggar Woman | Elisa Winter |
+| Beggar Woman; Clarinet | Diana DiMarzio |
 | Johanna | Lauren Molina |
+| Johanna; Cello | Lauren Molina |
 | Jonas Fogg | John Arbo |
+| Jonas Fogg; Bass | John Arbo |
 | Judge Turpin | Mark Jacoby |
 | Judge Turpin | Merwin Foard |
+| Judge Turpin; Trumpet, Orchestra Bells, Percussion | Mark Jacoby |
 | Mrs. Lovett | Patti LuPone |
+| Mrs. Lovett; Tuba, Orchestra Bells, Percussion | Patti LuPone |
 | Pirelli | Donna Lynne Champlin |
 | Pirelli | Dorothy Stanley |
+| Pirelli; Accordion, Keyboard, Flute | Donna Lynne Champlin |
 | Sweeney Todd | Michael Cerveris |
+| Sweeney Todd; Guitar, Orchestra Bells, Percussion | Michael Cerveris |
 | The Beadle | Alexander Gemignani |
+| The Beadle; Keyboard, Trumpet | Alexander Gemignani |
 | Tobias Ragg | Manoel Felciano |
 | Tobias Ragg | Benjamin Eakeley |
+| Tobias; Violin, Clarinet, Keyboard | Manoel Felciano |
+| Unnamed role | Judy Kaye |
+| Unnamed role | Patti LuPone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anthony; Tobias; The Beadle; Keyboard, Clarinet | Benjamin Eakeley | Understudy/Swing |
+| Johanna; Beggar Woman; Cello, Accordion, Keyboard, Guitar | Elisa Winter | Understudy/Swing |
+| Mrs. Lovett; Pirelli; Violin, Keyboard, Orchestra Bells, Percussion | Dorothy Stanley | Understudy/Swing |
+| Sweeney Todd; Judge Turpin; Orchestra Bells, Percussion | Merwin Foard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beggar Woman; Pirelli | Jessica Tyler Wright | Replacement Performer |
+| Jonas Fogg | Stephen McIntyre | Replacement Performer |
+| Jonas Fogg; Judge Turpin; Sweeney Todd; The Beadle | David Hess | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Sarah Travis |
+| Orchestrator | Sarah Travis |
+| Resident Music Supervisor | David Loud |
 | lyricist | Stephen Sondheim |
 | musical supervisor | Sarah Travis |
 | resident music supervisor | David Loud |
@@ -634,12 +911,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Doyle |
+| Original Director on Broadway | Harold Prince |
 | director | John Doyle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Rosemary Lepre |
+| Assistant Hair Designer | Giovanna Calabretta |
+| Associate Costume Designer | Patrick Chevillot |
+| Associate Lighting Designer | Paul Miller |
+| Associate Set Designer | Ted LeFevre |
+| Associate Sound Designer | David Bullard |
+| Designer | John Doyle |
+| Lighting Design | Richard G Jones |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Dan Moses Schreier |
+| Wig & Hair Design | Paul Huntley |
 | assistant costume designer | Rosemary Lepre |
 | associate costume designer (broadway production) | Patrick Chevillot |
 | associate lighting designer (broadway production) | Paul Miller |
@@ -654,6 +944,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Jason Pelusio |
+| Casting | Bernard Telsey |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Jo Porter, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Original Producer on Broadway | Charles Woodward, Martin Richards, Mary Lea Johnson, Richard Barr, Robert Fryer |
+| Originating Producer | The Watermill Theatre |
+| Press Representative | John Barlow, Leslie Papa, Michael Hartman, Rick Miramontez |
+| Producer | ATG Entertainment, Adam Kenwright, Darren Bagert, Marc Routh, Norman Tulchin, Richard Frankel, Robert G Bartner, Steven Baruch, Ted Tulchin, Tom Viertel |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Jason Pelusio |
 | casting | Inc. Bernard Telsey Casting |
@@ -666,6 +966,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Aja Kane, Newton Cole |
+| Production Manager | Showman Fabricators |
+| Production Stage Manager | Adam John Hunter |
+| Stage Manager | Julia P Jones, Newton Cole |
 | assistant stage manager | David Redman Scott |
 | production manager | Showman Fabricators |
 | production stage manager | Adam John Hunter |
@@ -679,6 +983,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptor | Christopher Bond |
+| Book | Hugh Wheeler |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Coordinator | John Miller |
+| Music Copying | Kaye Houston Music |
+| Originally Produced on Broadway in Association with | Dean Manos, Judy Manos |
+| Photography | Nigel Perry, Paul Kolnik |
 | bookwriter | Hugh Wheeler |
 | music preparation | Kaye Houston Music |
 | musical coordinator | John Miller |
@@ -727,13 +1039,10 @@ The citizens of London, who act as a Greek chorus throughout the play, drop a bo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-07"
-  closing: null
+  closing: "1929-11-16"
 counts:
   previews: null
   performances: 48
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Republic"
       city: "New York"
       start: "1929-10-07"
-      end: null
+      end: "1929-11-16"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Intruder"
+      performer: "Frank M Thomas"
+      person_id: "35706"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,10 +115,17 @@ people:
       role: "director"
       name: "Elmer H Brown"
       person_id: "30156"
+    - department: "direction"
+      role: "Director"
+      name: "Elmer Brown"
+      person_id: "30147"
   producers:
     - role: "producer"
       name: "Inc. Ray Productions"
       person_id: "91600"
+    - role: "Producer"
+      name: "Ray Productions, Inc"
+      person_id: "pbp-rayproductionsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -148,7 +162,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +191,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-16 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Republic, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +216,7 @@ No pre-Broadway engagement recorded.
 | Morton | Clay Clement |
 | Paula Knox | Lea Penman |
 | Peggy Walker | Barbara Gray |
+| The Intruder | Frank M Thomas |
 | The Intruder | Frank Thomas |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -209,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -218,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elmer Brown |
 | director | Elmer H Brown |
 
 ## Design
@@ -228,6 +248,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ray Productions, Inc |
 | producer | Inc. Ray Productions |
 
 ## Stage Crew
@@ -242,6 +263,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Wall Spence |
 | playwright | Wall Spence |
 
 ## Box Office
@@ -262,7 +284,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "New York City Center"
+    - name: "City Center"
       city: "New York"
       start: "1965-04-28"
       end: "1965-05-09"
@@ -422,7 +422,147 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joey Biltmore; Rusty Charlie; Singer"
+      performer: "Ed Becker"
+      person_id: "26530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. Brannigan"
+      performer: "Frank Campanella"
+      person_id: "35276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Suzanne Channel"
+      person_id: "pbp-suzannechannel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nicely-Nicely Johnson"
+      performer: "Jack DeLon"
+      person_id: "50187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mission Band; Singer"
+      performer: "Joy Franz"
+      person_id: "60441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Louis Gasparinetti"
+      person_id: "69088"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mission Band; Singer"
+      performer: "Maria Hero"
+      person_id: "73095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Waiter"
+      performer: "Phillip Lucas"
+      person_id: "89919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Singer"
+      performer: "Stuart Mann"
+      person_id: "101851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arvide Abernathy; Mission Band"
+      performer: "Clarence Nordstrom"
+      person_id: "18641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mission Band; Singer"
+      performer: "Arthur Santry"
+      person_id: "7284"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mission Band; Singer"
+      performer: "Jeanne Schlegel"
+      person_id: "54028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Matilda B. Cartwright; Mission Band"
+      performer: "Claire Waring"
+      person_id: "18423"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sarah Brown"
+      performer: "Joy Franz"
+      person_id: "60441"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny Southstreet; Nicely-Nicely Johnson"
+      performer: "Victor R Helou"
+      person_id: "107222"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Adelaide"
+      performer: "Betty Linton"
+      person_id: "pbp-bettylinton"
+      covers: null
+      start: null
+      end: null
+    - character: "Sky Masterson"
+      performer: "John Peck"
+      person_id: "58324"
+      covers: null
+      start: null
+      end: null
+    - character: "Joey Biltmore; Rusty Charlie"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      covers: null
+      start: null
+      end: null
+    - character: "Arvide Abernathy; Mission Band"
+      performer: "Arthur Santry"
+      person_id: "7284"
+      covers: null
+      start: null
+      end: null
+    - character: "General Matilda B. Cartwright; Mission Band"
+      performer: "Jeanne Schlegel"
+      person_id: "54028"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -434,6 +574,10 @@ people:
       role: "conductor"
       name: "Irving Actman"
       person_id: "48714"
+    - department: "music"
+      role: "Conductor"
+      name: "Irving Actman"
+      person_id: "48714"
     - department: "direction"
       role: "director"
       name: "Gus Schirmer Jr."
@@ -442,14 +586,41 @@ people:
       role: "choreographer"
       name: "Ralph Beaumont"
       person_id: "90999"
+    - department: "direction"
+      role: "Director"
+      name: "Gus Schirmer"
+      person_id: "42213"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ralph Beaumont"
+      person_id: "90999"
     - department: "design"
       role: "lighting designer"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Original Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design Adaptation"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Thompson"
+      person_id: "36014"
+    - department: "design"
+      role: "Lighting Design"
       name: "Peggy Clark"
       person_id: "88510"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "New York City Center Light Opera Company"
+      person_id: "pbp-newyorkcitycenterlightoperacompany"
   crew:
     - role: "stage manager"
       name: "Bert Wood"
@@ -457,6 +628,15 @@ people:
     - role: "production stage manager"
       name: "Herman Shapiro"
       person_id: "46844"
+    - role: "Production Stage Manager"
+      name: "Herman Shapiro"
+      person_id: "46844"
+    - role: "Stage Manager"
+      name: "Paul Phillips"
+      person_id: "87907"
+    - role: "Stage Manager"
+      name: "Bert Wood"
+      person_id: "9941"
   orchestra: []
   replacements: []
 box_office:
@@ -503,11 +683,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -532,7 +710,7 @@ sources:
 
 # Guys and Dolls
 
-*Revival musical · opened 28 April 1965 at the New York City Center, New York*
+*Revival musical · opened 28 April 1965 at the City Center, New York*
 
 ## Summary
 
@@ -547,11 +725,12 @@ inducted into the Grammy Hall of Fame.
 | --- | --- |
 | Opened | 1965-04-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-05-09 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | New York City Center, New York |
+| Broadway theatre | City Center, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -563,6 +742,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Angie the Ox | Vern Shinnal |
+| Arvide Abernathy; Mission Band | Clarence Nordstrom |
 | Benny Southstreet | Joey Faye |
 | Big Jule | Jake LaMotta |
 | Dancer | Suzanne Channell |
@@ -578,6 +758,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Altovise Gore |
 | Dancer | Joan Kruger |
 | Dancer | Leslie Franzos |
+| Dancer | Louis Gasparinetti |
 | Dancer | Luigi Gasparinetti |
 | Dancer | Marc Scott |
 | Dancer | Maria Strattin |
@@ -590,18 +771,28 @@ No pre-Broadway engagement recorded.
 | Dancer | Ronald Stratton |
 | Dancer | Shari Greene |
 | Dancer | Shelley Frankel |
+| Dancer | Suzanne Channel |
+| Drunk; Singer | Stuart Mann |
 | General Matilda B. Cartwright | Claire Waring |
+| General Matilda B. Cartwright; Mission Band | Claire Waring |
 | Harry the Horse | Tom Pedi |
 | Joey Biltmore | Ed Becker |
+| Joey Biltmore; Rusty Charlie; Singer | Ed Becker |
 | Lieut. Brannigan | Frank Campanella |
+| Lt. Brannigan | Frank Campanella |
 | Mimi | Ginna Carr |
 | Miss Adelaide | Betty Hyatt Linton |
 | Miss Adelaide | Sheila MacRae |
 | Mission Band | Clarence Nordstrom |
 | Mission Band | Arthur Santry |
 | Mission Band | Maria Hero |
+| Mission Band; Singer | Jeanne Schlegel |
+| Mission Band; Singer | Joy Franz |
+| Mission Band; Singer | Arthur Santry |
+| Mission Band; Singer | Maria Hero |
 | Nathan Detroit | Alan King |
 | Nicely-Nicely Johnson | Jack De Lon |
+| Nicely-Nicely Johnson | Jack DeLon |
 | Sarah Brown | Anita Gillette |
 | Singer | Stuart Mann |
 | Singer | Victor R Helou |
@@ -617,18 +808,33 @@ No pre-Broadway engagement recorded.
 | Singer | "ii" Michael Quinn |
 | Singer | Philip Lucas |
 | Singer | Phillip Lucas |
+| Singer | Michael Quinn |
+| Singer; Waiter | Phillip Lucas |
 | Sky Masterson | Jerry Orbach |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arvide Abernathy; Mission Band | Arthur Santry | Understudy/Swing |
+| Benny Southstreet; Nicely-Nicely Johnson | Victor R Helou | Understudy/Swing |
+| General Matilda B. Cartwright; Mission Band | Jeanne Schlegel | Understudy/Swing |
+| Joey Biltmore; Rusty Charlie | Michael Quinn | Understudy/Swing |
+| Miss Adelaide | Betty Linton | Understudy/Swing |
+| Sarah Brown | Joy Franz | Understudy/Swing |
+| Sky Masterson | John Peck | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Irving Actman |
 | composer | Frank Loesser |
 | conductor | Irving Actman |
 
@@ -636,6 +842,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ralph Beaumont |
+| Director | Gus Schirmer |
 | choreographer | Ralph Beaumont |
 | director | Gus Schirmer Jr. |
 
@@ -643,12 +851,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frank Thompson |
+| Lighting Design | Peggy Clark |
+| Original Scenic Design | Jo Mielziner |
+| Scenic Design Adaptation | Peter Wolf |
 | lighting designer | Peggy Clark |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Tom Trenkle |
+| Producer | New York City Center Light Opera Company |
 | press representative | Tom Trenkle |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -656,6 +870,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herman Shapiro |
+| Stage Manager | Bert Wood, Paul Phillips |
 | production stage manager | Herman Shapiro |
 | stage manager | Bert Wood |
 
@@ -667,6 +883,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On A Story and Characters By | Damon Runyon |
+| Book | Abe Burrows, Jo Swerling |
+| Lyrics | Frank Loesser |
+| Music | Frank Loesser |
 | bookwriter | Jo Swerling |
 | settings (adaptation) | Peter Wolf |
 | source material (based on material) | Damon Runyon |
@@ -702,13 +922,12 @@ Back in the Mission, Sarah admits to Arvide and Martha that she does love Sky, b
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

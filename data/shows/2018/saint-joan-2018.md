@@ -13,8 +13,8 @@ dates:
   opening: "2018-04-25"
   closing: "2018-06-10"
 counts:
-  previews: null
-  performances: 0
+  previews: 24
+  performances: 55
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -121,7 +121,163 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bishop of Beauvais, Cauchon"
+      performer: "Walter Bobbie"
+      person_id: "108942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Dauphin, Charles VII"
+      performer: "Adam Chanler Berat"
+      person_id: "764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Warwick"
+      performer: "Jack Davenport"
+      person_id: "50180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Archbishop of Rheims; A Gentleman"
+      performer: "John Glover"
+      person_id: "57566"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Robert de Baudricourt; The Inquisitor"
+      performer: "Patrick Page"
+      person_id: "87246"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunois"
+      performer: "Daniel Sunjata"
+      person_id: "21073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Page to Dunois; Canon de Courcelles"
+      performer: "Maurice Jones"
+      person_id: "77172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monseigneur de la Trémouille; Page to Warwick"
+      performer: "Russell G Jones"
+      person_id: "96940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilles de Rais, Bluebeard; Brother Martin Ladvenu"
+      performer: "Max Gordon Moore"
+      person_id: "77338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertrand de Poulengey; Canon John D’Estivet"
+      performer: "Matthew Saldivar"
+      person_id: "76764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steward to Baudricourt; Chaplain de Stogumber; An English Soldier"
+      performer: "Robert Stanton"
+      person_id: "94836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain La Hire; The Executioner"
+      performer: "Lou Sumrall"
+      person_id: "68937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Court Page; Ensemble"
+      performer: "Ben Horner"
+      person_id: "9217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess de la Trémouille; Ensemble"
+      performer: "Mandi Masden"
+      person_id: "71848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Howard W Overshown"
+      person_id: "47558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "RJ Vaillancourt"
+      person_id: "pbp-rjvaillancourt"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joan"
+      performer: "Mandi Masden"
+      person_id: "71848"
+      covers: null
+      start: null
+      end: null
+    - character: "Bishop of Beauvais, Cauchon; Archbishop of Rheims; A Gentleman; Robert de Baudricourt; The Inquisitor"
+      performer: "Michael Rudko"
+      person_id: "79133"
+      covers: null
+      start: null
+      end: null
+    - character: "The Dauphin, Charles VII; Page to Dunois; Brother Martin Ladvenu"
+      performer: "Howard W Overshown"
+      person_id: "47558"
+      covers: null
+      start: null
+      end: null
+    - character: "Page to Warwick; Earl of Warwick; Monseigneur de la Trémouille; Steward to Baudricourt; Chaplain de Stogumber; An English Soldier"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Dunois; Bertrand de Poulengey; The Executioner"
+      performer: "Ben Horner"
+      person_id: "9217"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -131,6 +287,46 @@ people:
       person_id: "21069"
     - department: "direction"
       role: "producer (artistic director, manhattan theatre club)"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Director of Casting, Manhattan Theatre Club"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ann Noling"
+      person_id: "pbp-annnoling"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Director of Artistic Operations, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Associate Artistic Director, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "Director of Play Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
       name: "Lynne Meadow"
       person_id: "70508"
     - department: "design"
@@ -161,6 +357,50 @@ people:
       role: "make-up designer"
       name: "Tommy Kurzman"
       person_id: "105742"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Projection Design"
+      name: "Christopher Ash"
+      person_id: "18004"
+    - department: "design"
+      role: "Sound Design"
+      name: "Obadiah Eaves"
+      person_id: "85640"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daniel Urlie"
+      person_id: "21082"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Sarah Johnston"
+      person_id: "98747"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Patrick LaChance"
+      person_id: "87216"
   producers:
     - role: "producer (executive producer, manhattan theatre club)"
       name: "Barry Grove"
@@ -171,7 +411,22 @@ people:
     - role: "producer"
       name: "Manhattan+Theatre+Club"
       person_id: "71863"
-  crew: []
+    - role: "Line Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
+      name: "Howard Tilkin"
+      person_id: "pbp-howardtilkin"
   orchestra: []
   replacements: []
 box_office:
@@ -267,12 +522,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -313,8 +565,9 @@ The play reflects Shaw's belief that the people involved in Joan's trial acted a
 | --- | --- |
 | Opened | 2018-04-25 |
 | Previewed from | 2018-04-03 |
+| Previews | 24 |
 | Closed | 2018-06-10 |
-| Performances | unknown |
+| Performances | 55 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -328,7 +581,21 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Archbishop of Rheims; A Gentleman | John Glover |
+| Bertrand de Poulengey; Canon John D’Estivet | Matthew Saldivar |
+| Bishop of Beauvais, Cauchon | Walter Bobbie |
+| Captain La Hire; The Executioner | Lou Sumrall |
+| Duchess de la Trémouille; Ensemble | Mandi Masden |
+| Dunois | Daniel Sunjata |
+| Earl of Warwick | Jack Davenport |
+| Ensemble | Tony Carlin |
+| Ensemble | Howard W Overshown |
+| Ensemble | Michael Rudko |
+| Ensemble | RJ Vaillancourt |
+| Gilles de Rais, Bluebeard; Brother Martin Ladvenu | Max Gordon Moore |
 | Joan | Condola Rashad |
+| Monseigneur de la Trémouille; Page to Warwick | Russell G Jones |
+| Page to Dunois; Canon de Courcelles | Maurice Jones |
 | Performer | Walter Bobbie |
 | Performer | Daniel Sunjata |
 | Performer | Jack Davenport |
@@ -341,12 +608,26 @@ No pre-Broadway engagement recorded.
 | Performer | Patrick Page |
 | Performer | Robert Stanton |
 | Performer | Russell G Jones |
+| Robert de Baudricourt; The Inquisitor | Patrick Page |
+| Steward to Baudricourt; Chaplain de Stogumber; An English Soldier | Robert Stanton |
+| The Court Page; Ensemble | Ben Horner |
+| The Dauphin, Charles VII | Adam Chanler Berat |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bishop of Beauvais, Cauchon; Archbishop of Rheims; A Gentleman; Robert de Baudricourt; The Inquisitor | Michael Rudko | Understudy/Swing |
+| Dunois; Bertrand de Poulengey; The Executioner | Ben Horner | Understudy/Swing |
+| Joan | Mandi Masden | Understudy/Swing |
+| Page to Warwick; Earl of Warwick; Monseigneur de la Trémouille; Steward to Baudricourt; Chaplain de Stogumber; An English Soldier | Tony Carlin | Understudy/Swing |
+| The Dauphin, Charles VII; Page to Dunois; Brother Martin Ladvenu | Howard W Overshown | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -356,6 +637,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Assistant Director | Ann Noling |
+| Associate Artistic Director, Manhattan Theatre Club | Stephen M Kaus |
+| Director | Daniel Sullivan |
+| Director of Artistic Operations, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Casting, Manhattan Theatre Club | Nancy Piccione |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Play Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
 | director | Daniel Sullivan |
 | producer (artistic director, manhattan theatre club) | Lynne Meadow |
 
@@ -363,6 +654,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Daniel Urlie |
+| Associate Lighting Designer | Sarah Johnston |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Patrick LaChance |
+| Costume Design | Jane Greenwood |
+| Hair & Wig Design | Tom Watson |
+| Lighting Design | Justin Townsend |
+| Makeup Design | Tommy Kurzman |
+| Projection Design | Christopher Ash |
+| Scenic Design | Scott Pask |
+| Sound Design | Obadiah Eaves |
 | costume designer | Jane Greenwood |
 | hair & wig designer | Tom Watson |
 | lighting designer | Justin Townsend |
@@ -375,13 +677,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting, Kelly Gillespie |
+| Company Manager | Robert Carroll |
+| Executive Producer, Manhattan Theatre Club | Barry Grove |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Line Producer, Manhattan Theatre Club | Nicki Hunter |
+| Press Representative | Adriana Douzos, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 | producer | Manhattan+Theatre+Club |
 | producer (executive producer, manhattan theatre club) | Barry Grove |
 | producer (in association with) | Eddie Marks |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Howard Tilkin |
 
 ## Orchestra
 
@@ -391,6 +705,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Original Music | Bill Frisell |
+| Playwright | George Bernard Shaw |
+| Production Photography | Joan Marcus |
+| Production in association with | Eddie Marks/Ostar |
+| Weapons Consultant | Thomas Schall |
 | playwright | George Bernard Shaw |
 
 ## Box Office
@@ -439,13 +759,9 @@ Joan accepts …
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

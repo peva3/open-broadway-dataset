@@ -9,16 +9,21 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-10-26"
   opening: "1984-11-11"
   closing: "1984-11-18"
 counts:
-  previews: null
+  previews: 15
   performances: 9
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Broadway Theatre"
+      city: "New York"
+      start: "1984-11-11"
+      end: "1984-11-18"
+      note: null
   pre_broadway:
     flagged: false
     engagements: []
@@ -32,7 +37,346 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Queen Anne of France"
+      performer: "Darlene Anders"
+      person_id: "21288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Patrick; Ensemble"
+      performer: "Perry Arthur Kroeger"
+      person_id: "pbp-perryarthurkroeger"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cardinal's Guard; Ensemble"
+      performer: "Bill Badolato"
+      person_id: "11029"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King Louis XIII"
+      performer: "Roy Brocksmith"
+      person_id: "96494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Constance Bonacieux"
+      performer: "Liz Callaway"
+      person_id: "68128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Compte de la Rochefort"
+      performer: "Michael Dantuono"
+      person_id: "78582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cardinal Richelieu"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper; Major Domo; Selenus"
+      performer: "JP Dougherty"
+      person_id: "49970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "De Beauverais; The Cardinal's Guard; Ensemble"
+      performer: "Steve Dunnington"
+      person_id: "101509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady; Laundress; Ensemble"
+      performer: "Susan Goodman"
+      person_id: "102096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cardinal's Guard; Ensemble"
+      performer: "Craig Heath Nim"
+      person_id: "19967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duke of Buckingham"
+      performer: "Joseph Kolinski"
+      person_id: "59737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cardinal's Guard; Ensemble"
+      performer: "Steve Marder"
+      person_id: "101545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cardinal's Guard; Ensemble"
+      performer: "Mark McGrath"
+      person_id: "74724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant Jussac"
+      performer: "Raymond Patterson"
+      person_id: "91779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "D'Artagnan"
+      performer: "Michael Praed"
+      person_id: "79076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Treville"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aramis"
+      performer: "Brent Spiner"
+      person_id: "12766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Milady de Winter"
+      performer: "Marianne Tatum"
+      person_id: "73293"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Porthos"
+      performer: "Ron Taylor"
+      person_id: "95698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cardinal's Guard; Ensemble"
+      performer: "Sal Viviano"
+      person_id: "97838"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Athos"
+      performer: "Chuck Wagner"
+      person_id: "18234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Cardinal's Guard; Ensemble"
+      performer: "Faruma Williams"
+      person_id: "33484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Janet Aldrich"
+      person_id: "52824"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tina Belis"
+      person_id: "105119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Steven Blanchard"
+      person_id: "101624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Elisa Fiorillo"
+      person_id: "29381"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Terri Garcia"
+      person_id: "103501"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Patty Holley"
+      person_id: "87395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jeff Johnson"
+      person_id: "54185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Suzan Postel"
+      person_id: "pbp-suzanpostel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wynonna Smith"
+      person_id: "112176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sandra Zigars"
+      person_id: "98525"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "De Dwight Baxter"
+      person_id: "22514"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Kirsti Carnahan"
+      person_id: "63948"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Craig Frawley"
+      person_id: "19964"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Todd Lester"
+      person_id: "105241"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jacqueline Smith Lee"
+      person_id: "50985"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Constance Bonacieux; Milady de Winter"
+      performer: "Janet Aldrich"
+      person_id: "52824"
+      covers: null
+      start: null
+      end: null
+    - character: "Planchet"
+      performer: "Perry Arthur Kroeger"
+      person_id: "pbp-perryarthurkroeger"
+      covers: null
+      start: null
+      end: null
+    - character: "Aramis"
+      performer: "Steven Blanchard"
+      person_id: "101624"
+      covers: null
+      start: null
+      end: null
+    - character: "King Louis XIII"
+      performer: "JP Dougherty"
+      person_id: "49970"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Constance Bonacieux"
+      performer: "Elisa Fiorillo"
+      person_id: "29381"
+      covers: null
+      start: null
+      end: null
+    - character: "The Compte de la Rochefort; Treville"
+      performer: "Craig Heath Nim"
+      person_id: "19967"
+      covers: null
+      start: null
+      end: null
+    - character: "Laundress"
+      performer: "Patty Holley"
+      person_id: "87395"
+      covers: null
+      start: null
+      end: null
+    - character: "D'Artagnan"
+      performer: "Jeff Johnson"
+      person_id: "54185"
+      covers: null
+      start: null
+      end: null
+    - character: "Athos; Innkeeper"
+      performer: "Mark McGrath"
+      person_id: "74724"
+      covers: null
+      start: null
+      end: null
+    - character: "Queen Anne of France"
+      performer: "Suzan Postel"
+      person_id: "pbp-suzanpostel"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Richelieu; Porthos"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      covers: null
+      start: null
+      end: null
+    - character: "The Duke of Buckingham"
+      performer: "Sal Viviano"
+      person_id: "97838"
+      covers: null
+      start: null
+      end: null
+    - character: "Sergeant Jussac"
+      performer: "Faruma Williams"
+      person_id: "33484"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -44,8 +388,88 @@ people:
       role: "composer"
       name: "Rudolf Friml"
       person_id: "96776"
-  producers: []
-  crew: []
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
+      role: "Vocal arrangements"
+      name: "Kirk Nurock"
+      person_id: "63931"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Danny Troob"
+      person_id: "21214"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Additional orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "direction"
+      role: "Director"
+      name: "Tom O'Horgan"
+      person_id: "105542"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Layton"
+      person_id: "56380"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lester Wilson"
+      person_id: "66879"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "De Dwight Baxter"
+      person_id: "22514"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Costume Design"
+      name: "Freddy Wittop"
+      person_id: "36774"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jan Nebozenko"
+      person_id: "52422"
+  producers:
+    - role: "Producer"
+      name: "Irvin Feld"
+      person_id: "48705"
+    - role: "Producer"
+      name: "Kenneth Feld"
+      person_id: "pbp-kennethfeld"
+    - role: "Producer"
+      name: "Ina Lea Meibach"
+      person_id: "pbp-inaleameibach"
+    - role: "Producer"
+      name: "Jerome Minskoff"
+      person_id: "54828"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Assistant Stage Manager"
+      name: "Amy Pell"
+      person_id: "4416"
+    - role: "Assistant Stage Manager"
+      name: "Todd Lester"
+      person_id: "105241"
   orchestra: []
   replacements: []
 box_office:
@@ -77,15 +501,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "theatre-unknown"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -108,7 +526,7 @@ sources:
 
 # The Three Musketeers
 
-*Revival musical · opened 11 November 1984 at the venue unknown*
+*Revival musical · opened 11 November 1984 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -120,12 +538,13 @@ The original 1928 production on Broadway, and a 1930 West End run, both starring
 | Field | Value |
 | --- | --- |
 | Opened | 1984-11-11 |
-| Previewed from | — |
+| Previewed from | 1984-10-26 |
+| Previews | 15 |
 | Closed | 1984-11-18 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | unknown |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -136,36 +555,116 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Aramis | Brent Spiner |
+| Athos | Chuck Wagner |
+| Captain Treville | Peter Samuel |
+| Cardinal Richelieu | Ed Dixon |
+| D'Artagnan | Michael Praed |
+| De Beauverais; The Cardinal's Guard; Ensemble | Steve Dunnington |
 | Ensemble | Steve Blanchard |
+| Ensemble | Steven Blanchard |
+| Ensemble | Terri Garcia |
+| Ensemble | Tina Belis |
+| Ensemble | Wynonna Smith |
+| Ensemble | Elisa Fiorillo |
+| Ensemble | Janet Aldrich |
+| Ensemble | Jeff Johnson |
+| Ensemble | Patty Holley |
+| Ensemble | Sandra Zigars |
+| Ensemble | Suzan Postel |
+| Innkeeper; Major Domo; Selenus | JP Dougherty |
+| King Louis XIII | Roy Brocksmith |
+| Lady Constance Bonacieux | Liz Callaway |
+| Lady; Laundress; Ensemble | Susan Goodman |
+| Milady de Winter | Marianne Tatum |
+| Patrick; Ensemble | Perry Arthur Kroeger |
+| Porthos | Ron Taylor |
+| Queen Anne of France | Darlene Anders |
+| Sergeant Jussac | Raymond Patterson |
+| The Cardinal's Guard; Ensemble | Steve Marder |
+| The Cardinal's Guard; Ensemble | Bill Badolato |
+| The Cardinal's Guard; Ensemble | Craig Heath Nim |
+| The Cardinal's Guard; Ensemble | Faruma Williams |
+| The Cardinal's Guard; Ensemble | Mark McGrath |
+| The Cardinal's Guard; Ensemble | Sal Viviano |
+| The Compte de la Rochefort | Michael Dantuono |
+| The Duke of Buckingham | Joseph Kolinski |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aramis | Steven Blanchard | Understudy/Swing |
+| Athos; Innkeeper | Mark McGrath | Understudy/Swing |
+| Cardinal Richelieu; Porthos | Peter Samuel | Understudy/Swing |
+| D'Artagnan | Jeff Johnson | Understudy/Swing |
+| King Louis XIII | JP Dougherty | Understudy/Swing |
+| Lady Constance Bonacieux | Elisa Fiorillo | Understudy/Swing |
+| Lady Constance Bonacieux; Milady de Winter | Janet Aldrich | Understudy/Swing |
+| Laundress | Patty Holley | Understudy/Swing |
+| Planchet | Perry Arthur Kroeger | Understudy/Swing |
+| Queen Anne of France | Suzan Postel | Understudy/Swing |
+| Sergeant Jussac | Faruma Williams | Understudy/Swing |
+| Swing | Todd Lester | Understudy/Swing |
+| Swing | Craig Frawley | Understudy/Swing |
+| Swing | De Dwight Baxter | Understudy/Swing |
+| Swing | Jacqueline Smith Lee | Understudy/Swing |
+| Swing | Kirsti Carnahan | Understudy/Swing |
+| The Compte de la Rochefort; Treville | Craig Heath Nim | Understudy/Swing |
+| The Duke of Buckingham | Sal Viviano | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Danny Troob, Harold Wheeler |
+| Additional orchestrations | William David Brohn |
+| Music Orchestrations | Larry Wilcox |
+| Musical Supervisor | Kirk Nurock |
+| Vocal arrangements | Kirk Nurock |
 | composer | Rudolf Friml |
 | lyricist | P G Wodehouse |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Choreographer | De Dwight Baxter |
+| Choreographer | Lester Wilson |
+| Director | Joe Layton, Tom O'Horgan |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Freddy Wittop |
+| Lighting Design | Ken Billington |
+| Scenic Design | Nancy Winters |
+| Sound Design | Jan Nebozenko |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Casting | Slater-Wilson |
+| Company Manager | Steven H David |
+| General Manager | Joseph P. Harris Associates |
+| General Press Representative | Jacksina and Freedman |
+| Producer | Ina Lea Meibach, Irvin Feld, Jerome Minskoff, Kenneth Feld |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Amy Pell, Todd Lester |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Arturo E Porazzi |
 
 ## Orchestra
 
@@ -175,6 +674,20 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Alexandre Dumas |
+| Book | William Anthony McGuire |
+| Conducted | Gordon Lowry Harrell |
+| Dance Arrangements | Mark Hummel, Wally Harper |
+| Dance Captain | De Dwight Baxter |
+| Fight Arrangements | Kirk Nurock |
+| Fight Direction | Steve Dunnington |
+| Lyrics | Clifford Grey, P G Wodehouse |
+| Music | Rudolf Friml |
+| Music Adaptation | Kirk Nurock |
+| Music arrangements | Kirk Nurock |
+| New book | Mark Bramble |
+| Photographer | Martha Swope |
+| Technical Supervisor | Jeremiah J Harris |
 | bookwriter | William Anthony McGuire |
 | source material (based on novel) | Père Alexandre Dumas |
 
@@ -196,18 +709,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `theatre-unknown`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

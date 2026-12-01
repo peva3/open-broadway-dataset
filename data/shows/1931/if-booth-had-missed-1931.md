@@ -191,6 +191,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Henry Stanberry; Payne"
+      performer: "TD Du Plantier"
+      person_id: "102877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief Justice Chase; George H. Pendleton"
+      performer: "E H Hartzell"
+      person_id: "26104"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edwin M. Stanton"
+      performer: "Richard Lambert"
+      person_id: "92901"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hugh McCulloch; Lloyd"
+      performer: "Joseph Marra"
+      person_id: "59819"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,8 +227,15 @@ people:
       role: "director"
       name: "Milton Smith"
       person_id: "80145"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Smith"
+      person_id: "80145"
   producers:
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -268,6 +303,7 @@ sources:
 | --- | --- |
 | Opened | 1931-05-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-13 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -289,10 +325,14 @@ No pre-Broadway engagement recorded.
 | Benjamin F. Wade | Samuel R Moore |
 | Call Boy | Franklin Irving |
 | Chief Justice Chase | E H Hartzell |
+| Chief Justice Chase; George H. Pendleton | E H Hartzell |
 | Edwin M. Stanton | Richard E Lambert |
+| Edwin M. Stanton | Richard Lambert |
 | General Ulysses S. Grant | S Kennard Brookmire |
 | Gideon Wells | A H Sanders |
+| Henry Stanberry; Payne | TD Du Plantier |
 | Henry W. Davis | WH Gottlieb |
+| Hugh McCulloch; Lloyd | Joseph Marra |
 | John Hay | Earl J Currie |
 | John Nicholas | William Lovejoy |
 | John Wilkes Booth | M Manisoff |
@@ -313,6 +353,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -321,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Smith |
 | director | Milton Smith |
 
 ## Design
@@ -331,6 +376,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -345,6 +391,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Goodman |
 | playwright | Brandon Thomas |
 
 ## Box Office

@@ -13,13 +13,13 @@ dates:
   opening: "1970-05-26"
   closing: "1970-05-30"
 counts:
-  previews: null
+  previews: 1
   performances: 7
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1970-05-26"
       end: "1970-05-30"
@@ -72,6 +72,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Musician"
+      performer: "Robert Black"
+      person_id: "93775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woodrow Wilson"
+      performer: "William Cain"
+      person_id: "110345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Scribe"
+      performer: "Robert J. Colonna"
+      person_id: "pbp-robertjcolonna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Cary T. Grayson; Klu Kluxer"
+      performer: "William Damkoehler"
+      person_id: "pbp-williamdamkoehler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Wilson, age 16"
+      performer: "James Eichelberger"
+      person_id: "51473"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin D. Roosevelt"
+      performer: "Ronald Frazier"
+      person_id: "95757"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Abraham Lincoln"
+      performer: "James Gallery"
+      person_id: "51543"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Facts"
+      performer: "Ed Hall"
+      person_id: "pbp-edhall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thomas Jefferson"
+      performer: "David C Jones"
+      person_id: "21581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Youth"
+      performer: "Richard Kavanaugh"
+      person_id: "92867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gen. Sherman"
+      performer: "David Kennett"
+      person_id: "pbp-davidkennett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edith Bolling Wilson; Nurse"
+      performer: "Marguerite H. Lenert"
+      person_id: "pbp-margueritehlenert"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Theodore Roosevelt"
+      performer: "George Martin"
+      person_id: "39096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Woman Singer"
+      performer: "Barbara Meek"
+      person_id: "8320"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Washington"
+      performer: "Martin Molson"
+      person_id: "pbp-martinmolson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andrew Jackson"
+      performer: "Dan Plucinski"
+      person_id: "pbp-danplucinski"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Young Wilson, age 6"
+      performer: "Ann Sachs"
+      person_id: "5408"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rev. Dr. Joseph Wilson"
+      performer: "Donald Somers"
+      person_id: "24376"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with Gun"
+      performer: "Richard Steele"
+      person_id: "100355"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,10 +213,22 @@ people:
       role: "composer (incidental music)"
       name: "Richard Cumming"
       person_id: "92634"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Cumming"
+      person_id: "92634"
     - department: "direction"
       role: "director"
       name: "Adrian Hall"
       person_id: "1160"
+    - department: "direction"
+      role: "Director"
+      name: "Adrian Hall"
+      person_id: "1160"
+    - department: "direction"
+      role: "Executive Director"
+      name: "Jean Dalrymple"
+      person_id: "53503"
     - department: "design"
       role: "scenic designer"
       name: "Eugene Lee"
@@ -96,11 +241,35 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene Lee"
+      person_id: "32381"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Lohmeyer"
+      person_id: "57996"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
-  crew: []
+    - role: "Executive Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
+    - role: "Producer"
+      name: "Trinity Square Repertory Company"
+      person_id: "pbp-trinitysquarerepertorycompany"
+  crew:
+    - role: "Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
   orchestra: []
   replacements: []
 box_office:
@@ -139,7 +308,6 @@ gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -157,7 +325,7 @@ sources:
 
 # Wilson in the Promise Land
 
-*Original play · opened 26 May 1970 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 26 May 1970 at the ANTA Theatre, New York*
 
 ## Run
 
@@ -165,11 +333,12 @@ sources:
 | --- | --- |
 | Opened | 1970-05-26 |
 | Previewed from | — |
+| Previews | 1 |
 | Closed | 1970-05-30 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -180,12 +349,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Abraham Lincoln | James Gallery |
+| Andrew Jackson | Dan Plucinski |
+| Dr. Cary T. Grayson; Klu Kluxer | William Damkoehler |
+| Edith Bolling Wilson; Nurse | Marguerite H. Lenert |
+| Facts | Ed Hall |
+| Franklin D. Roosevelt | Ronald Frazier |
+| Gen. Sherman | David Kennett |
+| George Washington | Martin Molson |
+| Man with Gun | Richard Steele |
+| Musician | Robert Black |
 | Performer | William Cain |
 | Performer | George Martin |
 | Performer | James Eichelberger |
 | Performer | Ann Sachs |
 | Performer | Barbara Meek |
 | Performer | Ronald Frazier |
+| Rev. Dr. Joseph Wilson | Donald Somers |
+| The Scribe | Robert J. Colonna |
+| The Youth | Richard Kavanaugh |
+| Theodore Roosevelt | George Martin |
+| Thomas Jefferson | David C Jones |
+| Woman Singer | Barbara Meek |
+| Woodrow Wilson | William Cain |
+| Young Wilson, age 16 | James Eichelberger |
+| Young Wilson, age 6 | Ann Sachs |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -193,22 +381,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Cumming |
 | composer (incidental music) | Richard Cumming |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Adrian Hall |
+| Executive Director | Jean Dalrymple |
 | director | Adrian Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Lohmeyer |
+| Lighting Design | Roger Morgan |
+| Scenic Design | Eugene Lee |
 | costume designer | John Lohmeyer |
 | lighting designer | Roger Morgan |
 | scenic designer | Eugene Lee |
@@ -217,12 +415,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Executive Producer | Alfred De Liagre, Jr. |
+| General Manager | James Walsh |
+| General Press Representative | Betty Lee Hunt Associates, Inc., Henry Luhrman |
+| Producer | The American National Theatre and Academy, Trinity Square Repertory Company |
 | general manager | James Walsh |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Stage Manager | Franklin Keysar |
 
 ## Orchestra
 
@@ -232,6 +436,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Roland van Zandt |
 | playwright | Roland van Zandt |
 
 ## Box Office
@@ -255,7 +460,6 @@ No plot summary recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.

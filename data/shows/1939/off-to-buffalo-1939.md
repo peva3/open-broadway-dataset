@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-02-21"
-  closing: null
+  closing: "1939-02-25"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1939-02-21"
-      end: null
+      end: "1939-02-25"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Pop\" Clifford"
+      performer: "Frank E Camp"
+      person_id: "35410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Franum"
+      performer: "Fay Courteney"
+      person_id: "33505"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,12 +220,23 @@ people:
       role: "director (staging)"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Staging"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
   producers:
     - role: "producer"
+      name: "Albert Lewis"
+      person_id: "2146"
+    - role: "Producer"
       name: "Albert Lewis"
       person_id: "2146"
   crew: []
@@ -249,7 +274,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -287,12 +311,13 @@ Off to Buffalo is a farce written by Allen Boretz and Max Liebman. It was origin
 | --- | --- |
 | Opened | 1939-02-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-02-25 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Ethel Barrymore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -303,11 +328,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Pop" Clifford | Frank Camp |
+| "Pop" Clifford | Frank E Camp |
 | Barkas | Matt Briggs |
 | Bloom | Harold Whalen |
 | Blossom | Peggy Chamberlain |
 | Delivery Boy | Burton Lewis |
 | Evelyn Quill | Elizabeth Love |
+| Fanny Franum | Fay Courteney |
 | Fanny Franum | Fay Courtney |
 | Gabby O'Keefe | Otto Hulett |
 | Gill | Henry Tobias |
@@ -333,6 +360,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -341,18 +372,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Albert Lewis |
 | producer | Albert Lewis |
 
 ## Stage Crew
@@ -367,6 +401,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Allen Boretz, Max Liebman |
 | playwright | Max Liebman |
 
 ## Box Office
@@ -387,7 +422,6 @@ An entertainment committee chairman rounds up past vaudeville headliners for an 
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

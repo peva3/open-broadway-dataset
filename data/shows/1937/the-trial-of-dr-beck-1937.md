@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-08-09"
-  closing: null
+  closing: "1937-08-31"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Maxine Elliott's Theatre"
       city: "New York"
       start: "1937-08-09"
-      end: null
+      end: "1937-08-31"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ruth Ellen"
+      performer: "Harriet Harris"
+      person_id: "43544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hilda Redd"
+      performer: "Lulu B King"
+      person_id: "70187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Herman Phillips"
+      performer: "Norman Lewis"
+      person_id: "pbp-normanlewis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,14 +199,25 @@ people:
       role: "director (staging)"
       name: "Louis M Simon"
       person_id: "69179"
+    - department: "direction"
+      role: "Staging"
+      name: "Louis M Simon"
+      person_id: "69179"
     - department: "design"
       role: "scenic designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Design"
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -222,7 +254,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -252,12 +283,13 @@ sources:
 | --- | --- |
 | Opened | 1937-08-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-08-31 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Maxine Elliott's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -278,6 +310,8 @@ No pre-Broadway engagement recorded.
 | Ella Gordon | Jane Ferrell |
 | George B. Shaw | William Bendix |
 | George Doolittle | Elvis Mason |
+| Herman Phillips | Norman Lewis |
+| Hilda Redd | Lulu B King |
 | Hilda Redd | Lulu King |
 | Inspector Timothy O'Malley | Thomas McKenna |
 | Judge Archer | Clifford Dempsey |
@@ -286,6 +320,7 @@ No pre-Broadway engagement recorded.
 | Oscar Brooks | Aurelius Lawrence |
 | Patrolman James | Jethro Webb |
 | Ralph Judd | Joseph McCallion |
+| Ruth Ellen | Harriet Harris |
 | Ruth Ellen | "ii" Harriet Harris |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -293,6 +328,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -302,18 +341,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Louis M Simon |
 | director (staging) | Louis M Simon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Theatre Project of The WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -328,6 +370,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hughes Allison |
 | playwright | Hughes Allison |
 
 ## Box Office
@@ -348,7 +391,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

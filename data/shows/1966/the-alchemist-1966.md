@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-01"
   opening: "1966-10-13"
   closing: "1966-11-26"
 counts:
-  previews: null
+  previews: 13
   performances: 52
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1966-10-13"
       end: "1966-11-26"
@@ -150,8 +150,16 @@ people:
       role: "musical director"
       name: "Stanley Silverman"
       person_id: "100953"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Silverman"
+      person_id: "100953"
     - department: "direction"
       role: "director"
+      name: "Jules Irving"
+      person_id: "60865"
+    - department: "direction"
+      role: "Director"
       name: "Jules Irving"
       person_id: "60865"
     - department: "design"
@@ -162,12 +170,30 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Hart Stearns"
+      person_id: "51626"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
+      name: "James Kershaw"
+      person_id: "51750"
+    - role: "Production Stage Manager"
       name: "James Kershaw"
       person_id: "51750"
   orchestra: []
@@ -204,7 +230,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -228,7 +253,7 @@ sources:
 
 # The Alchemist
 
-*Revival play · opened 13 October 1966 at the Vivian Beaumont Theatre, New York*
+*Revival play · opened 13 October 1966 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -239,12 +264,13 @@ The Alchemist is a verse drama comedy by English playwright Ben Jonson. First pe
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-13 |
-| Previewed from | — |
+| Previewed from | 1966-10-01 |
+| Previews | 13 |
 | Closed | 1966-11-26 |
 | Performances | 52 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -278,22 +304,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Stanley Silverman |
 | musical director | Stanley Silverman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jules Irving |
 | director | Jules Irving |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Hart Stearns |
+| Lighting Design | John Gleason |
+| Scenic Design | James Hart Stearns |
 | costume designer | James Hart Stearns |
 | lighting designer | John Gleason |
 
@@ -301,6 +336,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Bill Doll |
+| Producer | Lincoln Center Theater |
 | press representative | Bill Doll |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -308,6 +345,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Kershaw |
 | production stage manager | James Kershaw |
 
 ## Orchestra
@@ -318,6 +356,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ben Jonson |
 | playwright | Ben Jonson |
 
 ## Box Office
@@ -341,7 +380,6 @@ Surly returns, disguised as a Spanish nobleman. Face and Subtle believe that the
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

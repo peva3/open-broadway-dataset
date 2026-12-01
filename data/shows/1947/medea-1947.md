@@ -156,12 +156,58 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jason"
+      performer: "John Gielgud"
+      person_id: "100351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis King"
+      person_id: "23046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jerry Paris"
+      person_id: "55003"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Drew Devereaux"
+      person_id: "57310"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Gene Lee"
+      person_id: "pbp-genelee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Bobby Nick"
+      person_id: "12314"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Tibor Serly"
+      person_id: "104881"
+    - department: "music"
+      role: "Incidental Music"
       name: "Tibor Serly"
       person_id: "104881"
     - department: "direction"
@@ -172,6 +218,10 @@ people:
       role: "assistant to the director"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "direction"
+      role: "Director"
+      name: "John Gielgud"
+      person_id: "100351"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -184,10 +234,28 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Castillo"
+      person_id: "pbp-castillo"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Oliver Rea"
+      person_id: "85990"
   crew:
     - role: "assistant stage manager"
       name: "Ben Morse"
@@ -195,8 +263,18 @@ people:
     - role: "stage manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Assistant Stage Manager"
+      name: "Ben Morse"
+      person_id: "9261"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Inge Adams"
+      person_id: "pbp-ingeadams"
+      character: "Attendant to Medea"
 box_office:
   source: null
   first_week: null
@@ -284,6 +362,7 @@ Medea, along with three other plays, earned Euripides third prize in the City Di
 | --- | --- |
 | Opened | 1947-10-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-15 |
 | Performances | 214 |
 | Intermissions | 0 |
@@ -302,10 +381,13 @@ No pre-Broadway engagement recorded.
 | Aegeus | Hugh Franklin |
 | Attendant to Medea | Marian Seldes |
 | Attendant to Medea | Martha Downes |
+| Child | Bobby Nick |
 | Child | "i" Gene Lee |
 | Child | Peter Moss |
+| Child | Gene Lee |
 | Creon | Albert Hecht |
 | First Woman of Corinth | Grace Mills |
+| Jason | John Gielgud |
 | Jason | John Gielgud |
 | Jason's Slave | Richard Hylton |
 | Medea | Judith Anderson |
@@ -317,6 +399,9 @@ No pre-Broadway engagement recorded.
 | Soldier | Ben Morse |
 | Third Woman of Corinth | Leone Wilson |
 | Tutor | Don McHenry |
+| Unnamed role | Dennis King |
+| Unnamed role | Jerry Paris |
+| Unnamed role | John Drew Devereaux |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -324,16 +409,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Attendant to Medea | Inge Adams | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Tibor Serly |
 | composer (incidental music) | Tibor Serly |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Gielgud |
 | assistant to the director | Paul Morrison |
 | director | John Gielgud |
 
@@ -341,6 +434,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Castillo |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Ben Edwards |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Peggy Clark |
 | scenic designer | Ben Edwards |
@@ -349,6 +445,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Business Manager | Edward Choate |
+| Company Manager | Thomas V Bodkin |
+| Press Representative | Barry Hyams |
+| Producer | Oliver Rea, Robert Whitehead |
 | advertising | Lawrence Weiner |
 | business manager | Edward Choate |
 | company manager | Thomas V Bodkin |
@@ -359,6 +460,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Ben Morse |
+| Stage Manager | Jean Barrere |
 | assistant stage manager | Ben Morse |
 | stage manager | Jean Barrere |
 
@@ -370,6 +473,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Robinson Jeffers |
+| Playwright | Euripides |
 | music contractor | Morris Stonzek |
 | production associate | Virginia Bolen |
 | theatre owner / operator | The Shubert Organization |

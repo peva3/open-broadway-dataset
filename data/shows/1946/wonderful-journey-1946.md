@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1946-12-25"
       end: "1947-01-01"
@@ -142,12 +142,44 @@ people:
       start: null
       end: null
       note: null
+    - character: "Doctor; Radio Announcer"
+      performer: "Robert Caldwell"
+      person_id: "93843"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Escort; Trainer"
+      performer: "Michael Lewin"
+      person_id: "78897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Escort; Plain-Clothesman"
+      performer: "Phil Stein"
+      person_id: "89631"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ames; Lefty"
+      performer: "Richard Taber"
+      person_id: "93187"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Emmons Brown"
+      person_id: "35433"
+    - department: "direction"
+      role: "Director"
       name: "Frank Emmons Brown"
       person_id: "35433"
     - department: "design"
@@ -158,11 +190,22 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer (in association with)"
       name: "Richard Skinner"
       person_id: "93155"
     - role: "producer"
+      name: "Theron Bamberger"
+      person_id: "104292"
+    - role: "Producer"
       name: "Theron Bamberger"
       person_id: "104292"
   crew: []
@@ -222,7 +265,7 @@ sources:
 
 # Wonderful Journey
 
-*Original play · opened 25 December 1946 at the Walter Kerr Theatre, New York*
+*Original play · opened 25 December 1946 at the Coronet Theatre, New York*
 
 ## Run
 
@@ -230,11 +273,12 @@ sources:
 | --- | --- |
 | Opened | 1946-12-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-01 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -246,10 +290,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Escort | Phil Stein |
+| 1st Escort; Plain-Clothesman | Phil Stein |
+| 2nd Escort; Trainer | Michael Lewin |
 | A Workman | Carmen Costi |
 | Ames | Richard Taber |
 | Ames | Richard Temple |
+| Ames; Lefty | Richard Taber |
 | Bette Logan | Jean Gillespie |
+| Doctor; Radio Announcer | Robert Caldwell |
 | Handler | Stephen Elliott |
 | Joe Pendleton | Donald Murphy |
 | Julia Farnsworth | Fay Baker |
@@ -268,6 +316,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -276,12 +328,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Emmons Brown |
 | director | Frank Emmons Brown |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Scenic Design | Raymond Sovey |
 | costume designer | Bianca Stroock |
 | scenic designer | Raymond Sovey |
 
@@ -289,6 +344,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Theron Bamberger |
 | producer | Theron Bamberger |
 | producer (in association with) | Richard Skinner |
 
@@ -304,6 +360,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Richard Skinner |
+| Writer | Harry Segall |
 | playwright | Harry Segall |
 
 ## Box Office

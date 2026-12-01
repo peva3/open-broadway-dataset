@@ -108,8 +108,20 @@ people:
       role: "director"
       name: "Peter Ashmore"
       person_id: "89003"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Ashmore"
+      person_id: "89003"
     - department: "design"
       role: "costume designer"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
       name: "Stewart Chaney"
       person_id: "101745"
   producers:
@@ -119,6 +131,9 @@ people:
     - role: "producer (in association with)"
       name: "Alfred Fischer"
       person_id: "2930"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -191,6 +206,7 @@ You Never Can Tell is an 1897 four-act play by Bernard Shaw that debuted at the 
 | --- | --- |
 | Opened | 1948-03-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-04-17 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -223,6 +239,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,18 +251,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Ashmore |
 | director | Peter Ashmore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | costume designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | producer (in association with) | Alfred Fischer |
 
@@ -258,6 +282,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | George Bernard Shaw |
+| Produced In Association with | Alfred Fischer |
 | playwright | George Bernard Shaw |
 
 ## Box Office

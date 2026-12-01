@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-05-19"
-  closing: null
+  closing: "1930-06-21"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1930-05-19"
-      end: null
+      end: "1930-06-21"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dole"
+      performer: "Ashley Cooper"
+      person_id: "pbp-ashleycooper"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward King"
+      performer: "George V Dill"
+      person_id: "39514"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,10 +143,17 @@ people:
       role: "director"
       name: "Paul Edouard Martin"
       person_id: "87579"
+    - department: "direction"
+      role: "Director"
+      name: "Paul E Martin"
+      person_id: "87576"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "L.A. and J. Hyman, Inc"
+      person_id: "pbp-laandjhymaninc"
   crew: []
   orchestra: []
   replacements: []
@@ -169,7 +190,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -199,12 +219,13 @@ sources:
 | --- | --- |
 | Opened | 1930-05-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-21 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -218,7 +239,9 @@ No pre-Broadway engagement recorded.
 | Charlie Morse | Allen Connor |
 | Dayton | G Lester Paul |
 | Dole | "i" Ashley Cooper |
+| Dole | Ashley Cooper |
 | Edward King | George Dill |
+| Edward King | George V Dill |
 | Express Man | Joe White |
 | Jane Blair | Dorothea Chard |
 | Margaret Blair | Gertrude Fowler |
@@ -234,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -242,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul E Martin |
 | director | Paul Edouard Martin |
 
 ## Design
@@ -252,6 +280,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | L.A. and J. Hyman, Inc |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -264,7 +293,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Writer | Martha M Stanley |
 
 ## Box Office
 
@@ -284,7 +315,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

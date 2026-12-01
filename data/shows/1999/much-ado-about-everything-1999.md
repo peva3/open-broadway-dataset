@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-11-16"
   opening: "1999-12-30"
   closing: "2000-07-30"
 counts:
-  previews: null
+  previews: 33
   performances: 186
   intermissions: 1
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Jackie Mason"
       person_id: "50820"
+    - department: "direction"
+      role: "Director"
+      name: "Jackie Mason"
+      person_id: "50820"
     - department: "design"
       role: "sound designer"
       name: "Christopher Cronin"
@@ -53,6 +57,18 @@ people:
       role: "lighting designer"
       name: "Stan Crocker"
       person_id: "100783"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stan Crocker"
+      person_id: "100783"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Cronin"
+      person_id: "18047"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Jim van Bergen"
+      person_id: "55598"
   producers:
     - role: "associate producer"
       name: "Howard Weiss"
@@ -63,8 +79,35 @@ people:
     - role: "producer"
       name: "Jyll Rosenfeld"
       person_id: "61634"
+    - role: "Executive Producer"
+      name: "Jyll Rosenfeld"
+      person_id: "61634"
+    - role: "Executive Producer"
+      name: "Fred Krohn"
+      person_id: "pbp-fredkrohn"
+    - role: "Producer"
+      name: "Raoul Lionel Felder"
+      person_id: "pbp-raoullionelfelder"
+    - role: "Producer"
+      name: "Jon Stoll"
+      person_id: "59067"
+    - role: "Associate Producer"
+      name: "Howard Weiss"
+      person_id: "47562"
+    - role: "Associate Producer"
+      name: "Henry Handler"
+      person_id: "pbp-henryhandler"
+    - role: "Associate Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
   crew:
     - role: "stage manager"
+      name: "Don Myers"
+      person_id: "24053"
+    - role: "Production Manager"
+      name: "Lisa Seidman"
+      person_id: "pbp-lisaseidman"
+    - role: "Production Stage Manager"
       name: "Don Myers"
       person_id: "24053"
   orchestra: []
@@ -286,7 +329,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -315,7 +357,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1999-12-30 |
-| Previewed from | — |
+| Previewed from | 1999-11-16 |
+| Previews | 33 |
 | Closed | 2000-07-30 |
 | Performances | 186 |
 | Intermissions | 1 |
@@ -339,6 +382,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -347,12 +394,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jackie Mason |
 | director | Jackie Mason |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Jim van Bergen |
+| Lighting Design | Stan Crocker |
+| Sound Design | Christopher Cronin |
 | lighting designer | Stan Crocker |
 | sound designer | Christopher Cronin |
 
@@ -360,6 +411,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Henry Handler, Howard Weiss, JAM Theatricals |
+| Company Manager | Kathy Lowe |
+| Executive Producer | Fred Krohn, Jyll Rosenfeld |
+| General Manager | Joseph Harris |
+| General Press Representative | Larry Weinberg |
+| Producer | Jon Stoll, Raoul Lionel Felder |
 | associate producer | Howard Weiss |
 | company manager | Kathy Lowe |
 | general manager | Joseph Harris |
@@ -371,6 +429,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Lisa Seidman |
+| Production Stage Manager | Don Myers |
 | stage manager | Don Myers |
 
 ## Orchestra
@@ -381,6 +441,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | HPS/ Entolo |
+| Writer | Jackie Mason |
 | playwright | Jackie Mason |
 | production supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -416,7 +478,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

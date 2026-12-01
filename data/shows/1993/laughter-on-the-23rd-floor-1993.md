@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-11-02"
   opening: "1993-11-22"
   closing: "1994-08-27"
 counts:
-  previews: null
+  previews: 24
   performances: 320
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Michael Countryman"
+      person_id: "78549"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ira; Max Prince"
+      performer: "Alan Blumenfeld"
+      person_id: "1769"
+      covers: null
+      start: null
+      end: null
+    - character: "Kenny; Val"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucas"
+      performer: "Allan Heinberg"
+      person_id: "3676"
+      covers: null
+      start: null
+      end: null
+    - character: "Carol; Helen"
+      performer: "Alison Martin"
+      person_id: "3601"
+      covers: null
+      start: null
+      end: null
+    - character: "Brian; Milt"
+      performer: "Richard Ziman"
+      person_id: "93283"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -138,6 +175,14 @@ people:
       person_id: "55057"
     - department: "direction"
       role: "assistant director"
+      name: "Lori Steinberg"
+      person_id: "68654"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Assistant Director"
       name: "Lori Steinberg"
       person_id: "68654"
     - department: "design"
@@ -156,6 +201,22 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Clark"
+      person_id: "105334"
   producers:
     - role: "associate producer"
       name: "Ginger Montel"
@@ -163,6 +224,15 @@ people:
     - role: "producer"
       name: "Leonard Soloway"
       person_id: "66452"
+    - role: "Producer"
+      name: "Leonard Soloway"
+      person_id: "66452"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Associate Producer"
+      name: "Ginger Montel"
+      person_id: "40619"
   crew:
     - role: "stage manager"
       name: "Fredric H Orner"
@@ -170,8 +240,25 @@ people:
     - role: "production stage manager"
       name: "Steven Beckler"
       person_id: "101619"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Fredric H Orner"
+      person_id: "37120"
+    - role: "Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Berger"
+      person_id: "101200"
+      character: "Brian; Milt"
+    - role: "Replacement Performer"
+      name: "Matthew Arkin"
+      person_id: "76656"
+      character: "Lucas"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-11-07"
@@ -415,11 +502,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -456,7 +540,8 @@ Laughter on the 23rd Floor is a 1993 play by Neil Simon. It focuses on the star 
 | Field | Value |
 | --- | --- |
 | Opened | 1993-11-22 |
-| Previewed from | — |
+| Previewed from | 1993-11-02 |
+| Previews | 24 |
 | Closed | 1994-08-27 |
 | Performances | 320 |
 | Intermissions | 0 |
@@ -485,13 +570,27 @@ No pre-Broadway engagement recorded.
 | Lucas | Allan Heinberg |
 | Max Prince | Nathan Lane |
 | Milt | Lewis J Stadlen |
+| Unnamed role | Michael Countryman |
 | Val | Mark Linn Baker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brian; Milt | Richard Ziman | Understudy/Swing |
+| Carol; Helen | Alison Martin | Understudy/Swing |
+| Ira; Max Prince | Alan Blumenfeld | Understudy/Swing |
+| Kenny; Val | Mitchell Greenberg | Understudy/Swing |
+| Lucas | Allan Heinberg | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brian; Milt | Stephen Berger | Replacement Performer |
+| Lucas | Matthew Arkin | Replacement Performer |
 
 ## Music
 
@@ -501,6 +600,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Lori Steinberg |
+| Director | Jerry Zaks |
 | assistant director | Lori Steinberg |
 | director | Jerry Zaks |
 
@@ -508,6 +609,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Tony Walton |
+| Sound Design | Tom Clark |
 | costume designer | William Ivey Long |
 | lighting designer | Tharon Musser |
 | scenic designer | Tony Walton |
@@ -517,6 +622,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Ginger Montel |
+| Casting | Amy Schecter, Jay Binder, Stuart Howard |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg, Leonard Soloway |
 | advertising | Inc. Serino Coyne |
 | associate producer | Ginger Montel |
 | casting | Amy Schecter |
@@ -528,6 +640,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Frank Marino, Fredric H Orner |
 | production stage manager | Steven Beckler |
 | stage manager | Fredric H Orner |
 
@@ -539,6 +653,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Performed at | Duke University |
+| Production Supervisor | Steven Beckler |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Writer | Neil Simon |
 | playwright | Neil Simon |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -574,15 +692,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

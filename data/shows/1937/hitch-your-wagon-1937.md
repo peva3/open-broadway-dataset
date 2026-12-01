@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-04-08"
-  closing: null
+  closing: "1937-05-01"
 counts:
   previews: null
   performances: 28
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1937-04-08"
-      end: null
+      end: "1937-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Speedy McLaine"
+      performer: "Franklyn Munnell"
+      person_id: "36227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy the Orderly"
+      performer: "Keenan Wynn"
+      person_id: "pbp-keenanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,12 +192,26 @@ people:
       role: "director (staging)"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Staging"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
   producers:
     - role: "producer"
+      name: "Malcolm L Pearson"
+      person_id: "71769"
+    - role: "Producer"
+      name: "Donald E. Baruch"
+      person_id: "pbp-donaldebaruch"
+    - role: "Producer"
       name: "Malcolm L Pearson"
       person_id: "71769"
   crew: []
@@ -222,7 +250,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -252,12 +279,13 @@ sources:
 | --- | --- |
 | Opened | 1937-04-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-05-01 |
 | Performances | 28 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -274,6 +302,7 @@ No pre-Broadway engagement recorded.
 | Donnelly | Mary I Wickes |
 | Geneva | Ethel Purnello |
 | Jimmy the Orderly | "i" Keenan Wynn |
+| Jimmy the Orderly | Keenan Wynn |
 | Master of Ceremonies | James Backus |
 | Matt Conroy | Joseph Sweeney |
 | Mel Kahn | Kenneth Roberts |
@@ -285,6 +314,7 @@ No pre-Broadway engagement recorded.
 | Pete | John Galedon |
 | Rex Duncan | George Curzon |
 | Speedy McLaine | Frank Munnell |
+| Speedy McLaine | Franklyn Munnell |
 | Taxi Driver | Thomas Willard |
 | Taxi Driver | Gilmore James |
 
@@ -294,6 +324,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -302,18 +336,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Garson Kanin |
 | director (staging) | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald E. Baruch, Malcolm L Pearson |
 | producer | Malcolm L Pearson |
 
 ## Stage Crew
@@ -328,6 +365,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bernard C Schoenfeld |
 | playwright | Bernard C Schoenfeld |
 
 ## Box Office
@@ -348,7 +386,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

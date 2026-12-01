@@ -178,20 +178,46 @@ people:
       role: "composer (incidental music)"
       name: "Alexander Steinert"
       person_id: "2707"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alexander Steinert"
+      person_id: "2707"
     - department: "direction"
       role: "director (staging)"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
     - department: "design"
       role: "lighting designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
       name: "Bill Doll"
       person_id: "11105"
+    - role: "Producer"
+      name: "Bill Doll"
+      person_id: "11105"
   crew:
     - role: "production stage manager"
+      name: "George Greenberg"
+      person_id: "38809"
+    - role: "Production Stage Manager"
       name: "George Greenberg"
       person_id: "38809"
   orchestra: []
@@ -265,6 +291,7 @@ Sherlock Holmes is a four-act play by William Gillette and Sir Arthur Conan Doyl
 | --- | --- |
 | Opened | 1953-10-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-10-31 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -307,34 +334,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alexander Steinert |
 | composer (incidental music) | Alexander Steinert |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Stewart Chaney |
+| Lighting Design | Stewart Chaney |
+| Scenic Design | Stewart Chaney |
 | lighting designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Bill Doll |
 | producer | Bill Doll |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Greenberg |
 | production stage manager | George Greenberg |
 
 ## Orchestra
@@ -343,7 +381,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Based on the original stories | Arthur Conan Doyle |
+| Writer | Ouida Bergère |
 
 ## Box Office
 

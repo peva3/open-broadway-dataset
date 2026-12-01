@@ -101,18 +101,38 @@ people:
       role: "director"
       name: "John Gerstad"
       person_id: "57545"
+    - department: "direction"
+      role: "Director"
+      name: "John Gerstad"
+      person_id: "57545"
     - department: "design"
       role: "scenic designer"
+      name: "John Boyt"
+      person_id: "56949"
+    - department: "design"
+      role: "Scenic Design"
       name: "John Boyt"
       person_id: "56949"
   producers:
     - role: "producer"
       name: "Justin Sturm"
       person_id: "61602"
+    - role: "Producer"
+      name: "Richard Horner"
+      person_id: "92828"
+    - role: "Producer"
+      name: "Justin Sturm"
+      person_id: "61602"
   crew:
     - role: "stage manager"
       name: "Jack Woods"
       person_id: "50765"
+    - role: "Stage Manager"
+      name: "Jack Woods"
+      person_id: "50765"
+    - role: "Stage Manager"
+      name: "Don Hayden"
+      person_id: "pbp-donhayden"
   orchestra: []
   replacements: []
 box_office:
@@ -176,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1956-02-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-02-25 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -207,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -215,24 +240,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Gerstad |
 | director | John Gerstad |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Boyt |
 | scenic designer | John Boyt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Howard Newman, Reuben Rabinovitch |
+| Producer | Justin Sturm, Richard Horner |
 | producer | Justin Sturm |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Don Hayden, Jack Woods |
 | stage manager | Jack Woods |
 
 ## Orchestra
@@ -243,6 +273,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel "Maria and the Captain" By | Isabel Dunn |
+| Writer | Mary Drayton |
 | playwright | Mary Drayton |
 
 ## Box Office

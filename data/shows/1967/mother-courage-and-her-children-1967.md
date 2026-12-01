@@ -49,8 +49,16 @@ people:
       role: "director"
       name: "Ida Kaminska"
       person_id: "48036"
+    - department: "direction"
+      role: "Director"
+      name: "Ida Kaminska"
+      person_id: "48036"
     - department: "design"
       role: "scenic designer"
+      name: "Zenobius Strzelecki"
+      person_id: "112578"
+    - department: "design"
+      role: "Scenic Design"
       name: "Zenobius Strzelecki"
       person_id: "112578"
   producers:
@@ -60,6 +68,15 @@ people:
     - role: "producer"
       name: "Harold Leventhal"
       person_id: "43349"
+    - role: "Producer"
+      name: "Harold Leventhal"
+      person_id: "43349"
+    - role: "Producer"
+      name: "Marie Desmarais"
+      person_id: "pbp-mariedesmarais"
+    - role: "Original Producer"
+      name: "Jewish State Theater of Poland"
+      person_id: "pbp-jewishstatetheaterofpoland"
   crew: []
   orchestra: []
   replacements: []
@@ -133,6 +150,7 @@ Several years after Brecht's death in 1956, the play was adapted as a German fil
 | --- | --- |
 | Opened | 1967-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-12-17 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -156,6 +174,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -166,18 +188,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ida Kaminska |
 | director | Ida Kaminska |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Zenobius Strzelecki |
 | scenic designer | Zenobius Strzelecki |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Jewish State Theater of Poland |
+| Producer | Harold Leventhal, Marie Desmarais |
 | producer | Harold Leventhal |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -193,6 +219,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Paul Dessau |
+| Writer | Bertolt Brecht |
 | playwright | Bertolt Brecht |
 
 ## Box Office

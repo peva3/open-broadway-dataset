@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-04-21"
-  closing: null
+  closing: "1927-05-14"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1927-04-21"
-      end: null
+      end: "1927-05-14"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Darkey's Wife"
+      performer: "Abbie Mitchell Cook"
+      person_id: "523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Man; Phantom Husband"
+      performer: "Frank Peters"
+      person_id: "35852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Real Estate Agents"
+      performer: "James W Wallace"
+      person_id: "52267"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -111,6 +132,15 @@ people:
     - role: "producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Associate Producer"
+      name: "John H. Del Bondio"
+      person_id: "pbp-johnhdelbondio"
   crew: []
   orchestra: []
   replacements: []
@@ -147,7 +177,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -177,12 +206,13 @@ sources:
 | --- | --- |
 | Opened | 1927-04-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-14 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,19 +225,26 @@ No pre-Broadway engagement recorded.
 | Crook | James S Barrett |
 | Darkey | Tom Mosley |
 | Darkey's Wife | Abbie Mitchell |
+| Darkey's Wife | Abbie Mitchell Cook |
 | Girl | Marguerite Churchill |
+| Old Man; Phantom Husband | Frank Peters |
 | Phantom Husband | Frank Peters |
 | Phantom Wife | Alden Gay |
 | Pirate Lover | John See |
 | Policeman | Leslie Cooley |
 | Professor | Tom Powers |
 | Real Estate Agent | James W Wallace |
+| Real Estate Agents | James W Wallace |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -225,6 +262,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | John H. Del Bondio |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -240,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Leigh Hutty |
 | playwright | Leigh Hutty |
 
 ## Box Office
@@ -260,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-09"
-  closing: null
+  closing: "1929-06-15"
 counts:
   previews: null
   performances: 518
@@ -22,7 +22,7 @@ venues:
     - name: "Liberty Theatre"
       city: "New York"
       start: "1928-05-09"
-      end: null
+      end: "1929-06-15"
       note: null
   pre_broadway:
     flagged: false
@@ -205,6 +205,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Joseph Attles"
+      person_id: "59395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margaret Cherot"
+      person_id: "pbp-margaretcherot"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Billy Cortez"
+      person_id: "11486"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Dobson"
+      person_id: "pbp-dorothydobson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Alice Hoffman"
+      person_id: "pbp-alicehoffman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Blanche Howell"
+      person_id: "pbp-blanchehowell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Irving"
+      person_id: "25161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Burkie Jackson"
+      person_id: "13504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Asalyn Lynch"
+      person_id: "pbp-asalynlynch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Irma Miles"
+      person_id: "48679"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Julia Noisette"
+      person_id: "pbp-julianoisette"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Margaret Rhodes"
+      person_id: "pbp-margaretrhodes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Thelma Salmonds"
+      person_id: "pbp-thelmasalmonds"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bernice Smith"
+      person_id: "9770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Mabelle Staples"
+      person_id: "pbp-mabellestaples"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "James Strange"
+      person_id: "52185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Eloise C Uggams"
+      person_id: "30192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Personal"
+      performer: "Rosie White"
+      person_id: "pbp-rosiewhite"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Dorothy Williams"
+      person_id: "25491"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -217,7 +350,14 @@ people:
       role: "director"
       name: "Lew Leslie"
       person_id: "66955"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Lew Leslie"
+      person_id: "66955"
+  producers:
+    - role: "Producer"
+      name: "Lew Leslie"
+      person_id: "66955"
   crew: []
   orchestra: []
   replacements: []
@@ -253,7 +393,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -292,12 +431,13 @@ Blackbirds of 1928 was a hit Broadway musical revue that starred Adelaide Hall, 
 | --- | --- |
 | Opened | 1928-05-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-15 |
 | Performances | 518 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Liberty Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -312,18 +452,26 @@ No pre-Broadway engagement recorded.
 | Performer | Willard McLean |
 | Performer | Bill Robinson |
 | Performer | Billie Cortez |
+| Performer | Billy Cortez |
 | Performer | Blue McAllister |
+| Performer | Burkie Jackson |
 | Performer | Cab Calloway |
 | Performer | Aida Ward |
 | Performer | Cecil Mack Choir |
 | Performer | Crawford Jackson |
+| Performer | Dorothy Irving |
+| Performer | Dorothy Williams |
 | Performer | Earl Tucker |
 | Performer | Elisabeth Welch |
+| Performer | Eloise C Uggams |
 | Performer | Eloise Uggams |
 | Performer | Ethel Waters |
 | Performer | George Cooper |
 | Performer | "ii" George Cooper |
 | Performer | Harry Lucas |
+| Performer | Irma Miles |
+| Performer | James Strange |
+| Performer | Joseph Attles |
 | Performer | Lloyd Mitchell |
 | Performer | Mamie Savoy |
 | Performer | Mantan Moreland |
@@ -332,12 +480,27 @@ No pre-Broadway engagement recorded.
 | Performer | Philip Patterson |
 | Performer | Adelaide Hall |
 | Performer | Ruth Johnson |
+| Performer | Bernice Smith |
+| Performer | Alice Hoffman |
+| Performer | Asalyn Lynch |
+| Performer | Blanche Howell |
+| Performer | Dorothy Dobson |
+| Performer | Julia Noisette |
+| Performer | Mabelle Staples |
+| Performer | Margaret Cherot |
+| Performer | Margaret Rhodes |
+| Performer | Thelma Salmonds |
+| Personal | Rosie White |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -349,6 +512,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lew Leslie |
 | director | Lew Leslie |
 
 ## Design
@@ -357,7 +521,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lew Leslie |
 
 ## Stage Crew
 
@@ -371,6 +537,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Dorothy Fields |
+| Music | Jimmy McHugh |
 | conceiver | Lew Leslie |
 
 ## Box Office
@@ -391,7 +559,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

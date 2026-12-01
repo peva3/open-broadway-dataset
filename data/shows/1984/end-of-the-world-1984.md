@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-04-28"
   opening: "1984-05-06"
   closing: "1984-06-02"
 counts:
-  previews: null
+  previews: 13
   performances: 33
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "General Wilmer; Merv Rosenblatt"
+      performer: "David O'Brien"
+      person_id: "22110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ann; Ensemble; Stella"
+      performer: "Elaine Petricoff"
+      person_id: "28917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jim"
+      performer: "Nathaniel Ritch"
+      person_id: "83972"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Pete"
+      performer: "Peter Zapp"
+      person_id: "89494"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Audrey Wood"
+      performer: "Lee Bryant"
+      person_id: "pbp-leebryant"
+      covers: null
+      start: null
+      end: null
+    - character: "Jim; Michael Trent"
+      performer: "Frank Hankey"
+      person_id: "35532"
+      covers: null
+      start: null
+      end: null
+    - character: "General Wilmer; Merv Rosenblatt; Paul Cowan; Stanley Berent"
+      performer: "Larry Pine"
+      person_id: "64772"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Larry Grossman"
+      person_id: "64709"
+    - department: "music"
+      role: "Incidental Music"
       name: "Larry Grossman"
       person_id: "64709"
     - department: "direction"
@@ -137,6 +187,10 @@ people:
       role: "assistant to the director"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
     - department: "design"
       role: "projection consultant"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -161,8 +215,38 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Clarke Dunham"
+      person_id: "18736"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Rob Gorton"
+      person_id: "93598"
+    - department: "design"
+      role: "Hair Design"
+      name: "Richard Allen"
+      person_id: "92466"
+    - department: "design"
+      role: "Projection Consultant"
+      name: "Westerfield / Quitt Productions, Ltd."
+      person_id: "pbp-westerfieldquittproductionsltd"
   producers:
     - role: "producer"
+      name: "Michael Frazier"
+      person_id: "78674"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
       name: "Michael Frazier"
       person_id: "78674"
   crew:
@@ -170,6 +254,12 @@ people:
       name: "Beverley Randolph"
       person_id: "10917"
     - role: "stage manager"
+      name: "Steven Kelley"
+      person_id: "101666"
+    - role: "Production Stage Manager"
+      name: "Beverley Randolph"
+      person_id: "10917"
+    - role: "Stage Manager"
       name: "Steven Kelley"
       person_id: "101666"
   orchestra: []
@@ -248,12 +338,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -281,7 +368,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1984-05-06 |
-| Previewed from | — |
+| Previewed from | 1984-04-28 |
+| Previews | 13 |
 | Closed | 1984-06-02 |
 | Performances | 33 |
 | Intermissions | 0 |
@@ -298,10 +386,14 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ann | Elaine Petricoff |
+| Ann; Ensemble; Stella | Elaine Petricoff |
 | Audrey Wood | "i" Lee Bryant |
 | Audrey Wood | Linda Hunt |
 | Ensemble | Frank Hankey |
 | Ensemble | Larry Pine |
+| Ensemble; Jim | Nathaniel Ritch |
+| Ensemble; Pete | Peter Zapp |
+| General Wilmer; Merv Rosenblatt | David O'Brien |
 | Jim | Nathaniel Ritch |
 | Merv Rosenblatt | David O'Brien |
 | Michael Trent | John Shea |
@@ -315,18 +407,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Audrey Wood | Lee Bryant | Understudy/Swing |
+| General Wilmer; Merv Rosenblatt; Paul Cowan; Stanley Berent | Larry Pine | Understudy/Swing |
+| Jim; Michael Trent | Frank Hankey | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Larry Grossman |
 | composer (incidental music) | Larry Grossman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Prince |
 | assistant to the director | Ruth Mitchell |
 | director | Harold Prince |
 
@@ -334,6 +436,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | William Ivey Long |
+| Hair Design | Richard Allen |
+| Lighting Design | Ken Billington |
+| Projection Consultant | Westerfield / Quitt Productions, Ltd. |
+| Scenic Design | Clarke Dunham |
+| Sound Design | Rob Gorton |
 | costume designer | William Ivey Long |
 | hair designer | Richard Allen |
 | lighting designer | Ken Billington |
@@ -345,6 +453,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
+| General Manager | Howard Haines |
+| General Press Representative | Mary Bryant |
+| Press Representative | Becky Flora |
+| Producer | Michael Frazier, The John F. Kennedy Center for the Performing Arts |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Joanna Merlin |
 | company manager | John Caruso |
@@ -357,6 +472,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Beverley Randolph |
+| Stage Manager | Steven Kelley |
 | production stage manager | Beverley Randolph |
 | stage manager | Steven Kelley |
 
@@ -368,6 +485,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on an idea initiated by | Leonard Davis |
+| Photographer | Martha Swope |
+| Projected Media Design Consultant | Lisa Podgur |
+| Writer | Arthur Kopit |
 | playwright | Arthur Kopit |
 | production photographer | Martha Swope |
 | theatre owner / operator | Irving Berlin |
@@ -398,15 +519,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

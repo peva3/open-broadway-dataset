@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1978-12-03"
       end: "1978-12-03"
@@ -38,8 +38,15 @@ people:
       role: "lighting designer"
       name: "Richard Winkler"
       person_id: "93268"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
   producers:
     - role: "producer"
+      name: "Playhouse Repertory Co"
+      person_id: "90250"
+    - role: "Producer"
       name: "Playhouse Repertory Co"
       person_id: "90250"
   crew: []
@@ -101,7 +108,7 @@ sources:
 
 # The Neighborhood Playhouse at 50
 
-*Original production · opened 03 December 1978 at the Shubert Theatre (Broadway), New York*
+*Original production · opened 03 December 1978 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -109,11 +116,12 @@ sources:
 | --- | --- |
 | Opened | 1978-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1978-12-03 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -128,6 +136,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,12 +152,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Richard Winkler |
 | lighting designer | Richard Winkler |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Playhouse Repertory Co |
 | producer | Playhouse Repertory Co |
 
 ## Stage Crew

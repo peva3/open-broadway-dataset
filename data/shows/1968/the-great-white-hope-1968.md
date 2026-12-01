@@ -13,7 +13,7 @@ dates:
   opening: "1968-10-03"
   closing: "1970-01-31"
 counts:
-  previews: null
+  previews: 23
   performances: 546
   intermissions: 0
 runtime_minutes: null
@@ -464,7 +464,496 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Yaphet Kotto"
+      person_id: "112234"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir William Griswold; Civic Marcher; Fight Fan; Man at Fight"
+      performer: "Thomas Barbour"
+      person_id: "104350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Mourner; Pailman"
+      performer: "David Connell"
+      person_id: "21633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Kimball; Civic Leader; Civic Marcher"
+      performer: "Sheila Coonan"
+      person_id: "99620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Farlow; Civic Marcher; Fight Fan; Photographer; Stage Hand; Weigher-in"
+      performer: "George Curley"
+      person_id: "38561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Klossowski; Mr. Cameron (D.A.); Fight Fan; Man at Fight"
+      performer: "Jon Cypher"
+      person_id: "59020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ragosy; Civic Marcher; Fight Fan; Man at Fight"
+      performer: "Marshall Efron"
+      person_id: "74980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blackface; El Jefe; Deputy; French Handler; Trainer"
+      performer: "Hector Elizondo"
+      person_id: "44903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martin Wolfson"
+      person_id: "75392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bettor; Mr. M. Bratby; Ensemble"
+      performer: "Joseph Hamer"
+      person_id: "59649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edd K Gasper"
+      person_id: "26676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Hodge"
+      person_id: "pbp-roberthodge"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tout; Fight Fan; Mexican; Policeman; Reporter; Waiter"
+      performer: "George Harris II"
+      person_id: "38868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deacon; Contributor; Jack's Friend; Mourner"
+      performer: "Garwood Perkins"
+      person_id: "37667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Cox; 2nd Man on Ladder; Civic Marcher; Deputy"
+      performer: "Dan Priest"
+      person_id: "20726"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Donnelly; Crap Player; Reporter"
+      performer: "Michael Prince"
+      person_id: "79080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brady; Inspector Wainwright; Fight Fan; German Officer"
+      performer: "Gil Rogers"
+      person_id: "40448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Eubanks; Civic Leader; Civic Marcher; Handler; Photographer; Reporter"
+      performer: "Larry Swanson"
+      person_id: "64814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Treacher; Ensemble"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ted Tiller"
+      person_id: "103296"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Norma Donaldson"
+      person_id: "85285"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rudy; Contributor; Jack's Friend"
+      performer: "Mel Winkler"
+      person_id: "78030"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pop Weaver; Man at Fight"
+      performer: "Eugene R Wood"
+      person_id: "32423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Coates; German Officer; Reporter"
+      performer: "Max Wright"
+      person_id: "77444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contributor; Jack's Friend; Member of The Congregation; Mourner; Negro Man"
+      performer: "Thomas Anderson"
+      person_id: "104339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contributor; Jack's Friend; Member of The Congregation; Mourner"
+      performer: "Verona Barnes"
+      person_id: "107026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An African Student; Contributor; Jack's Friend; Mourner"
+      performer: "Don Blakely"
+      person_id: "23914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contributor; Jack's Friend; Member of The Congregation; Mourner"
+      performer: "Dave Brown"
+      person_id: "21391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Man on Ladder; Crap Player; Deputy; German Officer; Policeman; Reporter"
+      performer: "Burke Byrnes"
+      person_id: "13493"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Civic Leader; Civic Marcher; Fight Fan; Handler; Porter; Trainer"
+      performer: "Lance Cunard"
+      person_id: "64553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuban Boy; Jack's Friend; Mourner"
+      performer: "Luis Espinosa"
+      person_id: "70128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contributor; Jack's Friend; Member of The Congregation; Mourner"
+      performer: "Joanna Featherstone"
+      person_id: "56081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Civic Marcher; Deputy; German Officer; Government Agent; Ranger"
+      performer: "Edd K Gasper"
+      person_id: "26676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Civic Leader; Civic Marcher; Mexican; Official; Pinkerton Man; Promoter; Reporter"
+      performer: "Robert Horen"
+      person_id: "94261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer; Young Negro"
+      performer: "Woodie King"
+      person_id: "112102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crap Player; Photographer; Pinkerton Man; Policeman; Stage Hand"
+      performer: "Ed Lauter"
+      person_id: "26589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contributor; Jack's Friend; Member of The Congregation; Mourner"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contributor; Jack's Friend; Member of The Congregation; Mourner; Negro Man"
+      performer: "Philip Lindsay"
+      person_id: "89774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Detective; Ensemble; Roller"
+      performer: "Edward McNally"
+      person_id: "28129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Civic Marcher; Fight Fan; Juggler; Man at Fight"
+      performer: "Lou Meyer"
+      person_id: "68914"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Distinguished Negro; Ensemble"
+      performer: "Clark Morgan"
+      person_id: "18724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Civic Leader; Civic Marcher"
+      performer: "Terrence O'Connor"
+      person_id: "103494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Ensemble"
+      performer: "Terrance Phillips"
+      person_id: "103485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contributor; Jack's Friend; Member of The Congregation; Mourner"
+      performer: "Richard Pittman"
+      person_id: "93044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Civic Marcher; Contributor; Member of The Congregation; Mourner"
+      performer: "Danette Small"
+      person_id: "20842"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack's Friend; Member of The Congregation; Mourner; Signature Recorder"
+      performer: "Yvonne Southerland"
+      person_id: "112442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Civic Leader; Civic Marcher"
+      performer: "Christine Thomas"
+      person_id: "17980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contributor; Jack's Friend; Mourner"
+      performer: "Glory Van Scott"
+      person_id: "41172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Civic Marcher; Deputy; Photographer; Ranger; The Kid"
+      performer: "Sean J Walsh"
+      person_id: "99140"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack Jefferson"
+      performer: "J A Preston"
+      person_id: "49227"
+      covers: null
+      start: null
+      end: null
+    - character: "A Distinguished Negro"
+      performer: "Thomas Anderson"
+      person_id: "104339"
+      covers: null
+      start: null
+      end: null
+    - character: "Barker"
+      performer: "Dave Brown"
+      person_id: "21391"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Cameron (D.A.)"
+      performer: "Burke Byrnes"
+      person_id: "13493"
+      covers: null
+      start: null
+      end: null
+    - character: "Scipio"
+      performer: "David Connell"
+      person_id: "21633"
+      covers: null
+      start: null
+      end: null
+    - character: "Pop Weaver; Promoter"
+      performer: "Lance Cunard"
+      person_id: "64553"
+      covers: null
+      start: null
+      end: null
+    - character: "Government Agent"
+      performer: "Tom Ellis"
+      person_id: "105375"
+      covers: null
+      start: null
+      end: null
+    - character: "Paco"
+      performer: "Luis Espinosa"
+      person_id: "70128"
+      covers: null
+      start: null
+      end: null
+    - character: "El Jefe"
+      performer: "Edd K Gasper"
+      person_id: "26676"
+      covers: null
+      start: null
+      end: null
+    - character: "Cuban Boy"
+      performer: "Donald Girard"
+      person_id: "24252"
+      covers: null
+      start: null
+      end: null
+    - character: "Blackface; Goldie; Trainer"
+      performer: "George Harris II"
+      person_id: "38868"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Coates"
+      performer: "Robert Horen"
+      person_id: "94261"
+      covers: null
+      start: null
+      end: null
+    - character: "Smitty"
+      performer: "Ed Lauter"
+      person_id: "26589"
+      covers: null
+      start: null
+      end: null
+    - character: "Tick"
+      performer: "Jerry Laws"
+      person_id: "54963"
+      covers: null
+      start: null
+      end: null
+    - character: "Deacon"
+      performer: "Philip Lindsay"
+      person_id: "89774"
+      covers: null
+      start: null
+      end: null
+    - character: "Pastor"
+      performer: "Garwood Perkins"
+      person_id: "37667"
+      covers: null
+      start: null
+      end: null
+    - character: "Rudy"
+      performer: "Richard Pittman"
+      person_id: "93044"
+      covers: null
+      start: null
+      end: null
+    - character: "Fred"
+      performer: "Dan Priest"
+      person_id: "20726"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Dixon"
+      performer: "Michael Prince"
+      person_id: "79080"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bachman; Mrs. Kimball"
+      performer: "Christine Thomas"
+      person_id: "17980"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara"
+      performer: "Glory Van Scott"
+      person_id: "41172"
+      covers: null
+      start: null
+      end: null
+    - character: "Brady; Klossowski"
+      performer: "Sean J Walsh"
+      person_id: "99140"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -472,8 +961,20 @@ people:
       role: "music arranger"
       name: "Charles Gross"
       person_id: "16376"
+    - department: "music"
+      role: "Choral Leader"
+      name: "Jerry Laws"
+      person_id: "54963"
+    - department: "music"
+      role: "Choral Supervision and Arrangements"
+      name: "Howard A Roberts"
+      person_id: "47344"
     - department: "direction"
       role: "director"
+      name: "Edwin Sherin"
+      person_id: "28576"
+    - department: "direction"
+      role: "Director"
       name: "Edwin Sherin"
       person_id: "28576"
     - department: "design"
@@ -492,8 +993,27 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Hair Design"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer"
+      name: "Herman Levin"
+      person_id: "46811"
+    - role: "Producer"
       name: "Herman Levin"
       person_id: "46811"
   crew:
@@ -506,8 +1026,53 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Assistant Stage Manager"
+      name: "Jerry Laws"
+      person_id: "54963"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Tom Ellis"
+      person_id: "105375"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Carl Gordon"
+      person_id: "14278"
+      character: "A Distinguished Negro; Contributor; Mourner"
+    - role: "Replacement Performer"
+      name: "Robert Hodge"
+      person_id: "pbp-roberthodge"
+      character: "Civic Leader; Civic Marcher; Fight Fan; Reporter"
+    - role: "Replacement Performer"
+      name: "Ted Tiller"
+      person_id: "103296"
+      character: "Civic Marcher; Man at Fight; Pinkerton Man; Ragosy; Sir William Griswold"
+    - role: "Replacement Performer"
+      name: "Barbara Johnson"
+      person_id: "8269"
+      character: "Contributor; Jack's Friend; Member of The Congregation; Mourner"
+    - role: "Replacement Performer"
+      name: "Ruby Greene"
+      person_id: "96726"
+      character: "Contributor; Jack's Friend; Member of The Congregation; Mourner; Mrs. Jefferson"
+    - role: "Replacement Performer"
+      name: "John Byrd"
+      person_id: "57009"
+      character: "Contributor; Jack's Friend; Mourner; Rudy's Teammate; An African Student"
+    - role: "Replacement Performer"
+      name: "Ned Beatty"
+      person_id: "84030"
+      character: "Deputy; Detective; Fight Fan; Roller; Cap'n Dan"
+    - role: "Replacement Performer"
+      name: "Nathan George"
+      person_id: "pbp-nathangeorge"
+      character: "Drummer; Jack's Friend; Mourner; Rudy's Teammate; Young Negro"
+    - role: "Replacement Performer"
+      name: "Edd K Gasper"
+      person_id: "26676"
+      character: "Trainer"
 box_office:
   source: null
   first_week: null
@@ -582,11 +1147,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -626,6 +1189,7 @@ The play is based on the true story of Jack Johnson (fictionalized under the cha
 | --- | --- |
 | Opened | 1968-10-03 |
 | Previewed from | — |
+| Previews | 23 |
 | Closed | 1970-01-31 |
 | Performances | 546 |
 | Intermissions | 0 |
@@ -642,25 +1206,55 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Man on Ladder | Burke Byrnes |
+| 1st Man on Ladder; Crap Player; Deputy; German Officer; Policeman; Reporter | Burke Byrnes |
 | 2nd Man on Ladder | Dan Priest |
 | A Distinguished Negro | Clark Morgan |
+| A Distinguished Negro; Ensemble | Clark Morgan |
+| An African Student; Contributor; Jack's Friend; Mourner | Don Blakely |
+| Barker; Mourner; Pailman | David Connell |
 | Bettor | Joseph Hamer |
+| Bettor; Mr. M. Bratby; Ensemble | Joseph Hamer |
+| Blackface; El Jefe; Deputy; French Handler; Trainer | Hector Elizondo |
 | Boy | Terrance Phillips |
+| Boy; Ensemble | Terrance Phillips |
+| Brady; Inspector Wainwright; Fight Fan; German Officer | Gil Rogers |
 | Cap'n Dan | George Mathews |
 | Civic Leader | Bob Horen |
 | Civic Leader | Larry Swanson |
 | Civic Leader | Sheila Coonan |
+| Civic Leader; Civic Marcher | Terrence O'Connor |
+| Civic Leader; Civic Marcher | Christine Thomas |
+| Civic Leader; Civic Marcher; Fight Fan; Handler; Porter; Trainer | Lance Cunard |
+| Civic Leader; Civic Marcher; Mexican; Official; Pinkerton Man; Promoter; Reporter | Robert Horen |
 | Civic Marcher | Terrence O'Connor |
 | Civic Marcher | Christine Thomas |
 | Civic Marcher | Edd K Gasper |
+| Civic Marcher; Contributor; Member of The Congregation; Mourner | Danette Small |
+| Civic Marcher; Deputy; German Officer; Government Agent; Ranger | Edd K Gasper |
+| Civic Marcher; Deputy; Photographer; Ranger; The Kid | Sean J Walsh |
+| Civic Marcher; Fight Fan; Juggler; Man at Fight | Lou Meyer |
 | Clara | Marlene Warfield |
+| Colonel Cox; 2nd Man on Ladder; Civic Marcher; Deputy | Dan Priest |
 | Contributor | Thomas Anderson |
 | Contributor | Danette Small |
 | Contributor | Don Blakely |
 | Contributor | Mel Winkler |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner | Verona Barnes |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner | Dave Brown |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner | Jerry Laws |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner | Joanna Featherstone |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner | Richard Pittman |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner; Negro Man | Thomas Anderson |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner; Negro Man | Philip Lindsay |
+| Contributor; Jack's Friend; Mourner | Glory Van Scott |
 | Crap Player | Ed Lauter |
+| Crap Player; Photographer; Pinkerton Man; Policeman; Stage Hand | Ed Lauter |
+| Cuban Boy; Jack's Friend; Mourner | Luis Espinosa |
+| Deacon; Contributor; Jack's Friend; Mourner | Garwood Perkins |
 | Deputy | Hector Elizondo |
+| Detective; Ensemble; Roller | Edward McNally |
 | Drummer | Woodie King |
+| Drummer; Young Negro | Woodie King |
 | Eleanor Bachman | Jane Alexander |
 | Ensemble | Dolores St Amand |
 | Ensemble | Judy Thames |
@@ -677,6 +1271,8 @@ No pre-Broadway engagement recorded.
 | Jack's Friend | Garwood Perkins |
 | Jack's Friend | Jerry Laws |
 | Jack's Friend | Luis Espinosa |
+| Jack's Friend; Member of The Congregation; Mourner; Signature Recorder | Yvonne Southerland |
+| Klossowski; Mr. Cameron (D.A.); Fight Fan; Man at Fight | Jon Cypher |
 | Man at Fight | Jon Cypher |
 | Member of The Congregation | Dave Brown |
 | Member of The Congregation | Joanna Featherstone |
@@ -685,47 +1281,110 @@ No pre-Broadway engagement recorded.
 | Mourner | Glory Van Scott |
 | Mourner | Philip Lindsay |
 | Mr. Coates | Max Wright |
+| Mr. Coates; German Officer; Reporter | Max Wright |
 | Mr. Dixon | Brooks Rogers |
 | Mr. Donnelly | Michael Prince |
+| Mr. Donnelly; Crap Player; Reporter | Michael Prince |
+| Mr. Eubanks; Civic Leader; Civic Marcher; Handler; Photographer; Reporter | Larry Swanson |
+| Mr. Farlow; Civic Marcher; Fight Fan; Photographer; Stage Hand; Weigher-in | George Curley |
 | Mr. Treacher | "ii" David Thomas |
+| Mr. Treacher; Ensemble | David Thomas |
 | Mrs. Bachman | Ruth Gregory |
 | Mrs. Jefferson | Hilda Haynes |
+| Mrs. Kimball; Civic Leader; Civic Marcher | Sheila Coonan |
 | Paco | Donald Girard |
 | Pastor | L Errol Jaye |
 | Pop Weaver | Eugene R Wood |
+| Pop Weaver; Man at Fight | Eugene R Wood |
 | Porter | Lance Cunard |
+| Ragosy; Civic Marcher; Fight Fan; Man at Fight | Marshall Efron |
 | Ranger | Sean J Walsh |
 | Reporter | George Harris II |
 | Roller | Edward McNally |
+| Rudy; Contributor; Jack's Friend | Mel Winkler |
 | Scipio | Antonio Fargas |
 | Signature Recorder | Yvonne Southerland |
 | Sir William Griswold | Thomas Barbour |
+| Sir William Griswold; Civic Marcher; Fight Fan; Man at Fight | Thomas Barbour |
 | Smitty | Peter Masterson |
 | Tick | Jimmy Pelham |
+| Tout; Fight Fan; Mexican; Policeman; Reporter; Waiter | George Harris II |
+| Unnamed role | Ted Tiller |
+| Unnamed role | Yaphet Kotto |
+| Unnamed role | Clark Morgan |
+| Unnamed role | Edd K Gasper |
+| Unnamed role | Maria Tucci |
+| Unnamed role | Martin Wolfson |
+| Unnamed role | Norma Donaldson |
+| Unnamed role | Robert Hodge |
 | Weigher-in | George Curley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Distinguished Negro | Thomas Anderson | Understudy/Swing |
+| Barker | Dave Brown | Understudy/Swing |
+| Blackface; Goldie; Trainer | George Harris II | Understudy/Swing |
+| Brady; Klossowski | Sean J Walsh | Understudy/Swing |
+| Clara | Glory Van Scott | Understudy/Swing |
+| Cuban Boy | Donald Girard | Understudy/Swing |
+| Deacon | Philip Lindsay | Understudy/Swing |
+| El Jefe | Edd K Gasper | Understudy/Swing |
+| Fred | Dan Priest | Understudy/Swing |
+| Government Agent | Tom Ellis | Understudy/Swing |
+| Jack Jefferson | J A Preston | Understudy/Swing |
+| Mr. Cameron (D.A.) | Burke Byrnes | Understudy/Swing |
+| Mr. Coates | Robert Horen | Understudy/Swing |
+| Mr. Dixon | Michael Prince | Understudy/Swing |
+| Mrs. Bachman; Mrs. Kimball | Christine Thomas | Understudy/Swing |
+| Paco | Luis Espinosa | Understudy/Swing |
+| Pastor | Garwood Perkins | Understudy/Swing |
+| Pop Weaver; Promoter | Lance Cunard | Understudy/Swing |
+| Rudy | Richard Pittman | Understudy/Swing |
+| Scipio | David Connell | Understudy/Swing |
+| Smitty | Ed Lauter | Understudy/Swing |
+| Tick | Jerry Laws | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Distinguished Negro; Contributor; Mourner | Carl Gordon | Replacement Performer |
+| Civic Leader; Civic Marcher; Fight Fan; Reporter | Robert Hodge | Replacement Performer |
+| Civic Marcher; Man at Fight; Pinkerton Man; Ragosy; Sir William Griswold | Ted Tiller | Replacement Performer |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner | Barbara Johnson | Replacement Performer |
+| Contributor; Jack's Friend; Member of The Congregation; Mourner; Mrs. Jefferson | Ruby Greene | Replacement Performer |
+| Contributor; Jack's Friend; Mourner; Rudy's Teammate; An African Student | John Byrd | Replacement Performer |
+| Deputy; Detective; Fight Fan; Roller; Cap'n Dan | Ned Beatty | Replacement Performer |
+| Drummer; Jack's Friend; Mourner; Rudy's Teammate; Young Negro | Nathan George | Replacement Performer |
+| Trainer | Edd K Gasper | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Leader | Jerry Laws |
+| Choral Supervision and Arrangements | Howard A Roberts |
 | music arranger | Charles Gross |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Edwin Sherin |
 | director | Edwin Sherin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Hair Design | Dorman Allison |
+| Lighting Design | John Gleason |
+| Scenic Design | Robin Wagner |
 | costume designer | David Toser |
 | hair designer | Dorman Allison |
 | lighting designer | John Gleason |
@@ -735,6 +1394,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Company Manager | Edward A Blatt |
+| General Manager | Philip Adler |
+| Press Representative | Martin Shwartz |
+| Producer | Herman Levin |
 | advertising | Lawrence Weiner And Associates |
 | company manager | Edward A Blatt |
 | general manager | Philip Adler |
@@ -745,6 +1409,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jerry Laws |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Tom Ellis |
 | assistant stage manager | Jerry Laws |
 | production stage manager | William Dodds |
 | stage manager | Tom Ellis |
@@ -757,6 +1424,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music Arrangements | Charles Gross |
+| Writer | Howard Sackler |
 | playwright | Howard Sackler |
 | theatre owner / operator | Herman Bernstein |
 
@@ -787,14 +1456,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Remi Martell"
+      person_id: "92103"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -215,6 +222,14 @@ people:
       role: "director"
       name: "Joseph C Pevney"
       person_id: "59457"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Pevney"
+      person_id: "59915"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Dan Eckley"
+      person_id: "20638"
     - department: "design"
       role: "scenic designer"
       name: "Herbert Andrews"
@@ -223,8 +238,19 @@ people:
       role: "costume designer"
       name: "Paul Du+Pont"
       person_id: "87569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Andrews"
+      person_id: "46516"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
+      name: "The Youth Theatre"
+      person_id: "103961"
+    - role: "Producer"
       name: "The Youth Theatre"
       person_id: "103961"
   crew: []
@@ -292,6 +318,7 @@ sources:
 | --- | --- |
 | Opened | 1942-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-10-11 |
 | Performances | 8 |
 | Intermissions | 1 |
@@ -327,6 +354,7 @@ No pre-Broadway engagement recorded.
 | Performer | Pat Shibley |
 | Performer | Phil Leeds |
 | Performer | Remi Martel |
+| Performer | Remi Martell |
 | Performer | Ruth Cavanaugh |
 | Performer | Berni Gould |
 | Performer | Sally Gracie |
@@ -336,6 +364,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -349,6 +381,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Dan Eckley |
+| Director | Joseph Pevney |
 | choreographer | Dan Eckley |
 | director | Joseph C Pevney |
 
@@ -356,6 +390,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Herbert Andrews |
 | costume designer | Paul Du+Pont |
 | scenic designer | Herbert Andrews |
 
@@ -363,6 +399,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Youth Theatre |
 | producer | The Youth Theatre |
 
 ## Stage Crew
@@ -377,6 +414,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Sam Locke |
+| Lyrics | Harold J Rome |
+| Music | Harold J Rome |
 | bookwriter | Sam Locke |
 
 ## Box Office

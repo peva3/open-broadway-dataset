@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-03-30"
   opening: "2006-04-27"
   closing: "2006-12-31"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Al Hirschfeld Theatre"
+      city: "New York"
+      start: "2006-04-27"
+      end: "2006-12-31"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Fifth Avenue Theatre"
-        city: "Seattle, WA"
-        start: "2006-04-27"
-        end: "2006-12-31"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -226,7 +226,165 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Julia Sullivan"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Benanti"
+      person_id: "64856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tina Maddigan"
+      person_id: "105136"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Constantine Maroulis"
+      person_id: "19632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Angie; Ensemble"
+      performer: "Adinah Alexander"
+      person_id: "1096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Impersonator; Ensemble"
+      performer: "Tracee Beazer"
+      person_id: "106041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Impersonator; Ensemble"
+      performer: "Cara Cooper"
+      person_id: "14171"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ashley Amber"
+      person_id: "7463"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David; Ensemble"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Impersonator; Ensemble"
+      performer: "Peter Kapetan"
+      person_id: "89261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Impersonator; Ensemble"
+      performer: "J Elaine Marcos"
+      person_id: "49394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Impersonator; Ensemble"
+      performer: "T+Oliver Reid"
+      person_id: "102823"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Impersonator; Ensemble"
+      performer: "Christina Sivrich"
+      person_id: "17878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Impersonator; Ensemble"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Angelique Ilo"
+      person_id: "5016"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; George; Glen Guglia"
+      performer: "Kevin Kern"
+      person_id: "63653"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joanne Manning"
+      person_id: "56135"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michael McGurk"
+      person_id: "78973"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Adam Zotovich"
+      person_id: "841"
+      covers: null
+      start: null
+      end: null
+    - character: "Robbie Hart"
+      performer: "Matthew Stocke"
+      person_id: "76780"
+      covers: null
+      start: null
+      end: null
+    - character: "Holly"
+      performer: "Cara Cooper"
+      person_id: "14171"
+      covers: null
+      start: null
+      end: null
+    - character: "Sammy"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda"
+      performer: "Nicolette Hart"
+      person_id: "84802"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosie"
+      performer: "Christina Sivrich"
+      person_id: "17878"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -250,6 +408,34 @@ people:
       role: "composer"
       name: "Matthew Sklar"
       person_id: "76775"
+    - department: "music"
+      role: "Music Director"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Conductor"
+      name: "James Sampliner"
+      person_id: "52125"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "John Samorian"
+      person_id: "58498"
+    - department: "music"
+      role: "Music Director"
+      name: "Jim Vukovich"
+      person_id: "55581"
+    - department: "music"
+      role: "Conductor"
+      name: "Jim Vukovich"
+      person_id: "55581"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Irwin Fisch"
+      person_id: "48829"
+    - department: "music"
+      role: "Incidental & Dance Music Arranger"
+      name: "David Chase"
+      person_id: "21615"
     - department: "direction"
       role: "assistant director"
       name: "Jen Bender"
@@ -266,6 +452,30 @@ people:
       role: "choreographer"
       name: "Rob Ashford"
       person_id: "93578"
+    - department: "direction"
+      role: "Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Ashford"
+      person_id: "93578"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "JoAnn M Hunter"
+      person_id: "55798"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jen Bender"
+      person_id: "54391"
+    - department: "direction"
+      role: "5th Avenue Theatre Producing Artistic Director"
+      name: "David Armstrong"
+      person_id: "21501"
+    - department: "direction"
+      role: "5th Avenue Theatre Managing Director"
+      name: "Marilynn Sheldon"
+      person_id: "pbp-marilynnsheldon"
     - department: "design"
       role: "associate costume designer"
       name: "Brian Russman"
@@ -306,6 +516,70 @@ people:
       role: "assistant sound designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gregory Gale"
+      person_id: "41967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Wig/Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Brian Russman"
+      person_id: "12943"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Charles Pennebaker"
+      person_id: "16828"
+    - department: "design"
+      role: "Associate Hair/Wig Designer"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Ted LeFevre"
+      person_id: "pbp-tedlefevre"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Janine McCabe"
+      person_id: "53023"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Rachel Eichorn"
+      person_id: "90838"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Anne McMills"
+      person_id: "5871"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "T J McEvoy"
+      person_id: "102803"
   producers:
     - role: "producer (in association with)"
       name: "Gary Winnick"
@@ -314,6 +588,36 @@ people:
       name: "JAM Theatricals"
       person_id: "50021"
     - role: "executive producer"
+      name: "Mark Kaufman"
+      person_id: "74684"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Margo Lion"
+      person_id: "72856"
+    - role: "Producer"
+      name: "New Line Cinema"
+      person_id: "pbp-newlinecinema"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Douglas L. Meyer"
+      person_id: "pbp-douglaslmeyer"
+    - role: "Producer"
+      name: "James D Stern"
+      person_id: "51385"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "The Osher, Staton, Bell Mayerson Group"
+      person_id: "pbp-theosherstatonbellmayersongroup"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Executive Producer"
       name: "Mark Kaufman"
       person_id: "74684"
   crew:
@@ -329,6 +633,18 @@ people:
     - role: "production stage manager"
       name: "Rolt Smith"
       person_id: "95559"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+    - role: "Production Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Assistant Stage Manager"
+      name: "Janet Takami"
+      person_id: "52955"
   orchestra:
     - instrument: "reeds"
       performer: "Clifford Lyons"
@@ -362,7 +678,119 @@ people:
       performer: "Warren Odze"
       person_id: "109541"
       chair: null
-  replacements: []
+    - instrument: "Keyboards"
+      performer: "James Sampliner"
+      person_id: "52125"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "John Samorian"
+      person_id: "58498"
+      chair: null
+    - instrument: "Bass"
+      performer: "Matthew Saldivar"
+      person_id: "76764"
+      chair: null
+    - instrument: "Bass"
+      performer: "Irio O'Farrill Jr."
+      person_id: "48605"
+      chair: null
+    - instrument: "Drums"
+      performer: "Warren Odze"
+      person_id: "109541"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Stephen Lynch"
+      person_id: "101328"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Gary Sieger"
+      person_id: "37766"
+      chair: null
+    - instrument: "Guitar"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Larry Saltzman"
+      person_id: "64790"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jon Werking"
+      person_id: "59074"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Saporito"
+      person_id: "52129"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jack Bashkow"
+      person_id: "50067"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Clifford Lyons"
+      person_id: "19092"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Trevor Neumann"
+      person_id: "106146"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jim Vukovich"
+      person_id: "55581"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Angelique Ilo"
+      person_id: "5016"
+      character: "Angie; China Clerk; Large Lady; Vegas Ticket Agent; Crystal"
+    - role: "Replacement Performer"
+      name: "Andy Karl"
+      person_id: "4877"
+      character: "Bad Haircut Guy; David; Ensemble; Glen Guglia"
+    - role: "Replacement Performer"
+      name: "Ashley Amber"
+      person_id: "7463"
+      character: "Debbie"
+    - role: "Replacement Performer"
+      name: "Robyn Hurder"
+      person_id: "95215"
+      character: "Donatella; Ensemble; Impersonator; Holly"
+    - role: "Replacement Performer"
+      name: "Spencer Liff"
+      person_id: "100685"
+      character: "Ensemble; Harold"
+    - role: "Replacement Performer"
+      name: "Nick Kenkel"
+      person_id: "84677"
+      character: "Ensemble; Harold"
+    - role: "Replacement Performer"
+      name: "Dennis Stowe"
+      person_id: "23085"
+      character: "Ensemble; Impersonator"
+    - role: "Replacement Performer"
+      name: "Jon Paul Mateo"
+      person_id: "59080"
+      character: "Ensemble; Impersonator"
+    - role: "Replacement Performer"
+      name: "David Eggers"
+      person_id: "21695"
+      character: "Ensemble; Shane"
+    - role: "Replacement Performer"
+      name: "Joanne Manning"
+      person_id: "56135"
+      character: "Impersonator; Donatella; Ensemble; Debbie"
+    - role: "Replacement Performer"
+      name: "Tina Maddigan"
+      person_id: "105136"
+      character: "Julia Sullivan"
+    - role: "Replacement Performer"
+      name: "Christina Sivrich"
+      person_id: "17878"
+      character: "Julia Sullivan"
+    - role: "Replacement Performer"
+      name: "Matthew Stocke"
+      person_id: "76780"
+      character: "Sammy"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-04-02"
@@ -666,16 +1094,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -699,7 +1122,7 @@ sources:
 
 # The Wedding Singer
 
-*Original musical · opened 27 April 2006 at the Fifth Avenue Theatre, Seattle, WA*
+*Original musical · opened 27 April 2006 at the Al Hirschfeld Theatre, New York*
 
 ## Summary
 
@@ -711,26 +1134,25 @@ The musical premiered on Broadway in 2006 and had several US tours starting in 2
 | Field | Value |
 | --- | --- |
 | Opened | 2006-04-27 |
-| Previewed from | — |
+| Previewed from | 2006-03-30 |
+| Previews | unknown |
 | Closed | 2006-12-31 |
 | Performances | 285 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Al Hirschfeld Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Fifth Avenue Theatre | Seattle, WA | 2006-04-27 | 2006-12-31 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| Angie; Ensemble | Adinah Alexander |
+| David; Ensemble | David Josefsberg |
 | Ensemble | Spencer Liff |
 | Ensemble | T+Oliver Reid |
 | Ensemble | Adinah Alexander |
@@ -738,6 +1160,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Ensemble | David Josefsberg |
 | Ensemble | Eric LaJuan Summers |
 | Ensemble | J Elaine Marcos |
+| Ensemble | Ashley Amber |
 | Ensemble | Ashley Amber Haase |
 | Ensemble | Matt Allen |
 | Ensemble | Matthew Stocke |
@@ -745,11 +1168,19 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | George | Kevin Cahoon |
 | Glen Guglia | Richard H Blake |
 | Holly | Amy Spanger |
+| Impersonator; Ensemble | T+Oliver Reid |
+| Impersonator; Ensemble | Tracee Beazer |
+| Impersonator; Ensemble | Cara Cooper |
+| Impersonator; Ensemble | Christina Sivrich |
+| Impersonator; Ensemble | J Elaine Marcos |
+| Impersonator; Ensemble | Matthew Stocke |
+| Impersonator; Ensemble | Peter Kapetan |
 | Imposter | Tracee Beazer |
 | Imposter | Cara Cooper |
 | Imposter | Peter Kapetan |
 | Julia | Tina Maddigan |
 | Julia | Laura Benanti |
+| Julia Sullivan | Laura Benanti |
 | Linda | Felicia Finley |
 | Performer | Angelique Ilo |
 | Performer | Joanne Manning |
@@ -759,17 +1190,54 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Robbie Hart | Stephen Lynch |
 | Rosie | Rita Gardner |
 | Sammy | Matthew Saldivar |
+| Unnamed role | Tina Maddigan |
+| Unnamed role | Constantine Maroulis |
+| Unnamed role | Laura Benanti |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Holly | Cara Cooper | Understudy/Swing |
+| Linda | Nicolette Hart | Understudy/Swing |
+| Robbie Hart | Matthew Stocke | Understudy/Swing |
+| Rosie | Christina Sivrich | Understudy/Swing |
+| Sammy | David Josefsberg | Understudy/Swing |
+| Swing | Angelique Ilo | Understudy/Swing |
+| Swing | Joanne Manning | Understudy/Swing |
+| Swing | Michael McGurk | Understudy/Swing |
+| Swing | Adam Zotovich | Understudy/Swing |
+| Swing; George; Glen Guglia | Kevin Kern | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Angie; China Clerk; Large Lady; Vegas Ticket Agent; Crystal | Angelique Ilo | Replacement Performer |
+| Bad Haircut Guy; David; Ensemble; Glen Guglia | Andy Karl | Replacement Performer |
+| Debbie | Ashley Amber | Replacement Performer |
+| Donatella; Ensemble; Impersonator; Holly | Robyn Hurder | Replacement Performer |
+| Ensemble; Harold | Spencer Liff | Replacement Performer |
+| Ensemble; Harold | Nick Kenkel | Replacement Performer |
+| Ensemble; Impersonator | Dennis Stowe | Replacement Performer |
+| Ensemble; Impersonator | Jon Paul Mateo | Replacement Performer |
+| Ensemble; Shane | David Eggers | Replacement Performer |
+| Impersonator; Donatella; Ensemble; Debbie | Joanne Manning | Replacement Performer |
+| Julia Sullivan | Tina Maddigan | Replacement Performer |
+| Julia Sullivan | Christina Sivrich | Replacement Performer |
+| Sammy | Matthew Stocke | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | John Samorian |
+| Conductor | James Sampliner, Jim Vukovich |
+| Incidental & Dance Music Arranger | David Chase |
+| Music Director | James Sampliner, Jim Vukovich |
+| Orchestrator | Irwin Fisch |
 | associate conductor | John Samorian |
 | composer | Matthew Sklar |
 | incidental & dance music arranger | David Chase |
@@ -780,6 +1248,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 5th Avenue Theatre Managing Director | Marilynn Sheldon |
+| 5th Avenue Theatre Producing Artistic Director | David Armstrong |
+| Assistant Director | Jen Bender |
+| Associate Choreographer | JoAnn M Hunter |
+| Choreographer | Rob Ashford |
+| Director | John Rando |
 | assistant director | Jen Bender |
 | associate choreographer | JoAnn M Hunter |
 | choreographer | Rob Ashford |
@@ -789,6 +1263,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Janine McCabe |
+| Assistant Lighting Designer | Anne McMills, Rachel Eichorn |
+| Assistant Scenic Designer | Lauren Alvarez, Ted LeFevre |
+| Assistant Sound Designer | T J McEvoy |
+| Associate Costume Designer | Brian Russman |
+| Associate Hair/Wig Designer | Josh Marquette |
+| Associate Lighting Designer | Charles Pennebaker |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Costume Design | Gregory Gale |
+| Lighting Design | Brian MacDevitt |
+| Make-Up Design | Joe Dulude II |
+| Scenic Design | Scott Pask |
+| Sound Design | Peter Hylenski |
+| Wig/Hair Design | David Brian Brown |
 | assistant costume designer | Janine McCabe |
 | assistant scenic designer | Edmund A LeFevre, |
 | assistant sound designer | T J McEvoy |
@@ -804,6 +1292,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Beverly Edwards |
+| Casting | Bernard Telsey |
+| Company Manager | Edward J Nelson |
+| Executive Producer | Mark Kaufman |
+| General Manager | The Charlotte Wilcox Company |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | The Araca Group |
+| Press Representative | Carrie Friedman, Don Summa, Richard Kornberg |
+| Producer | Douglas L. Meyer, JAM Theatricals, James D Stern, Margo Lion, New Line Cinema, Rick Steiner, Roy Furman, The Araca Group, The Osher, Staton, Bell Mayerson Group |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Beverly Edwards |
 | company manager | Edward Nelson |
@@ -817,6 +1315,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Janet Takami |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Rolt Smith |
+| Stage Manager | Julie Baldauff |
 | assistant stage manager | Janet Takami |
 | production manager | Juniper Street Productions |
 | production stage manager | Rolt Smith |
@@ -826,6 +1328,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Irio O'Farrill Jr., Matthew Saldivar |
+| Drums | Warren Odze |
+| Guitar | Gary Sieger, John Putnam, Larry Saltzman, Stephen Lynch |
+| Keyboards | James Sampliner, Jim Vukovich, John Samorian, Jon Werking |
+| Percussion | James Saporito |
+| Reeds | Clifford Lyons, Jack Bashkow |
+| Trumpet | Trevor Neumann |
 | bass | Matthew Saldivar |
 | drums | Warren Odze |
 | guitar | Gary Sieger |
@@ -839,6 +1348,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Michael McGurk |
+| Based upon the New Line Cinema film written by | Tim Herlihy |
+| Book | Chad Beguelin, Tim Herlihy |
+| Dance Captain | Angelique Ilo |
+| Dialogue Coach | Deborah Hecht |
+| Electronic Musical Instrument Programmer | Irwin Fisch |
+| Featured Songs ("Somebody Kill Me" and "Grow Old With You") | Adam Sandler, Tim Herlihy |
+| Lyrics | Chad Beguelin |
+| Music | Matthew Sklar |
+| Music Coordinator | John Miller |
+| Music Copying | Emily Grishman Music Preparation |
+| Produced in Association with | Adam Epstein, Allan S. Gordon, Dancap Productions, Inc., Elan McAllister, Gary Winnick, Jay Furman, Jujamcyn Theaters, Lawrence Horowitz, Marisa Sechrest, Michael Gill, Rhoda Mayerson |
+| Production Photography | Joan Marcus |
+| World Premiere of <i>The Wedding Singer</i> Presented by | The 5th Avenue Theatre |
 | assistant dance captain | Michael McGurk |
 | automated lighting programmer | Tim Rodgers |
 | dance captain | Angelique Ilo |
@@ -893,14 +1416,9 @@ Robbie realizes what he's done and drinks his sorrows away at a local bar ("All 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

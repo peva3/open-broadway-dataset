@@ -191,6 +191,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Ricki Fields"
+      person_id: "93372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Kurt Jons and His Dancers"
+      person_id: "pbp-kurtjonsandhisdancers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Rickie Layne and Velvel"
+      person_id: "pbp-rickielayneandvelvel"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -207,8 +228,16 @@ people:
       role: "composer/lyricist"
       name: "Sholom Secunda"
       person_id: "99988"
+    - department: "music"
+      role: "Conductor"
+      name: "Irv Carroll"
+      person_id: "48701"
     - department: "design"
       role: "lighting designer"
+      name: "Bruno Maine"
+      person_id: "13280"
+    - department: "design"
+      role: "Lighting Design"
       name: "Bruno Maine"
       person_id: "13280"
   producers:
@@ -218,6 +247,12 @@ people:
     - role: "producer (in association with)"
       name: "The Brandt Theatres"
       person_id: "103694"
+    - role: "Producer"
+      name: "Al Beckman"
+      person_id: "pbp-albeckman"
+    - role: "Producer"
+      name: "John Pransky"
+      person_id: "58359"
   crew:
     - role: "production manager"
       name: "Frank Tishman"
@@ -285,6 +320,7 @@ sources:
 | --- | --- |
 | Opened | 1951-09-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-02-12 |
 | Performances | 208 |
 | Intermissions | 1 |
@@ -303,6 +339,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ina Lerner |
 | Ensemble | Barbara Sobell |
 | Ensemble | Paula Stevens |
+| Ensemble | Ricki Fields |
 | Ensemble | Rosemary Fuhrman |
 | Ensemble | Roxanne Reed |
 | Performer | The Barton Brothers |
@@ -323,6 +360,8 @@ No pre-Broadway engagement recorded.
 | Performer | Paul Barton |
 | Performer | Ricki Fields |
 | Performer | Rickie Layne |
+| Performer | Kurt Jons and His Dancers |
+| Performer | Rickie Layne and Velvel |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -330,10 +369,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Irv Carroll |
 | composer/lyricist | Sholom Secunda |
 | conductor | Irv Carroll |
 | lyricist (additional) | Millie Alpert |
@@ -346,12 +390,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Bruno Maine |
 | lighting designer | Bruno Maine |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Levine |
+| General Manager | Arthur Sommer |
+| Press Representative | Charles Washburn, Max Ernest Hecht |
+| Producer | Al Beckman, John Pransky |
 | company manager | William Levine |
 | general manager | Arthur Sommer |
 | press representative | Charles Washburn |
@@ -372,6 +421,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Millie Alpert |
+| Conga Drummer | Dean Sheldon |
+| Featured Songs | Hy Jacobson, Sholom Secunda |
+| Lyrics | Millie Alpert |
+| Music Arrangements | Jerome Goldstein |
+| Produced in Association with | The Brandt Theatres |
+| Production Staff | Frank Tishman |
+| Promotional Manager | Alex Henig |
 | music arrangements | Jerome Goldstein |
 | theatre owner / operator | The Shubert Organization |
 

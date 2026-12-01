@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Young Hymie"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Benjamin Brownstein"
+      performer: "Harold Stone"
+      person_id: "43444"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,8 +143,20 @@ people:
       role: "composer (incidental music)"
       name: "Lee Wainer"
       person_id: "65759"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lee Wainer"
+      person_id: "65759"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Robert Sour"
+      person_id: "pbp-robertsour"
     - department: "direction"
       role: "director (staging)"
+      name: "Charles K Freeman"
+      person_id: "16543"
+    - department: "direction"
+      role: "Staging"
       name: "Charles K Freeman"
       person_id: "16543"
     - department: "design"
@@ -141,8 +167,19 @@ people:
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alexander Jones"
+      person_id: "2645"
   producers:
     - role: "producer"
+      name: "George Kondolf"
+      person_id: "38976"
+    - role: "Producer"
       name: "George Kondolf"
       person_id: "38976"
   crew: []
@@ -210,6 +247,7 @@ sources:
 | --- | --- |
 | Opened | 1940-04-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-06-08 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -228,6 +266,7 @@ No pre-Broadway engagement recorded.
 | Aaron Greenspan | Joseph Buloff |
 | Becky Felderman | Molly Picon |
 | Benjamin Brownstein | Harold J Stone |
+| Benjamin Brownstein | Harold Stone |
 | Esther | Cecila Evans |
 | Fanny | Jeanne Greene |
 | Harry Engel | Martin Blaine |
@@ -237,6 +276,7 @@ No pre-Broadway engagement recorded.
 | Myron Engel | Henry Sharp |
 | Pansy | Georgette Harvey |
 | Sadie | Ruth Yorke |
+| Young Hymie | Ken Leroy |
 | Young Hymie | Kenneth Le Roy |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -245,22 +285,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lee Wainer, Robert Sour |
 | composer (incidental music) | Lee Wainer |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles K Freeman |
 | director (staging) | Charles K Freeman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alexander Jones |
+| Scenic Design | Howard Bay |
 | costume designer | Alexander Jones |
 | scenic designer | Howard Bay |
 
@@ -268,6 +316,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | George Kondolf |
 | producer | George Kondolf |
 
 ## Stage Crew
@@ -282,6 +331,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sylvia Regan |
 | playwright | Sylvia Regan |
 
 ## Box Office

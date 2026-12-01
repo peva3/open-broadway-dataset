@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-10-22"
   opening: "1998-11-05"
   closing: "1999-01-02"
 counts:
-  previews: null
+  previews: 12
   performances: 51
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1998-11-05"
       end: "1999-01-02"
@@ -45,11 +45,36 @@ people:
     - role: "producer"
       name: "Arielle Tepper Madover"
       person_id: "6542"
+    - role: "Producer"
+      name: "Contemporary Productions, Inc., an SFX Entertainment company"
+      person_id: "pbp-contemporaryproductionsincansfxentertainmentcompany"
+    - role: "Producer"
+      name: "Arielle Tepper"
+      person_id: "pbp-arielletepper"
   crew:
     - role: "production manager"
       name: "Jerry Wortman"
       person_id: "55053"
-  orchestra: []
+    - role: "Production Manager"
+      name: "Jerry Wortman"
+      person_id: "55053"
+  orchestra:
+    - instrument: "Bass Guitar"
+      performer: "Michael Stanzilis"
+      person_id: "pbp-michaelstanzilis"
+      chair: null
+    - instrument: "Drums & Percussion"
+      performer: "Denise Fraser"
+      person_id: "pbp-denisefraser"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Dan Petty"
+      person_id: "pbp-danpetty"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Mitchell Kaplan"
+      person_id: "pbp-mitchellkaplan"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -138,9 +163,7 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -160,19 +183,20 @@ sources:
 
 # I'm Still Here...Damn It!
 
-*Original production · opened 05 November 1998 at the Booth Theatre (Broadway), New York*
+*Original production · opened 05 November 1998 at the Booth Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1998-11-05 |
-| Previewed from | — |
+| Previewed from | 1998-10-22 |
+| Previews | 12 |
 | Closed | 1999-01-02 |
 | Performances | 51 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -191,6 +215,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +235,12 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | James Lawson |
+| General Manager | Niko Companies, Ltd. |
+| Marketing | FourFront, Inc. |
+| Press Representative | Bob Fennell, Marc Thibodeau, Michael S Borowski, The Publicity Office |
+| Producer | Arielle Tepper, Contemporary Productions, Inc., an SFX Entertainment company |
 | advertising | Inc. Spotco |
 | company manager | James Lawson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -218,16 +252,31 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Jerry Wortman |
 | production manager | Jerry Wortman |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass Guitar | Michael Stanzilis |
+| Drums & Percussion | Denise Fraser |
+| Guitar | Dan Petty |
+| Keyboards | Mitchell Kaplan |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Artistic Consultant | Marty Callner |
+| Assistant Artistic Consultant | Randall Gladstein |
+| Assistant Lighting Consultant | Kevin Lawson |
+| Gembe & Vocals | Soumaya Akaaboune |
+| Lighting Consultant | Allen Branton |
+| Production Supervisor | Gene O'Donovan |
+| Scenic Consultant | Paul Holt |
+| Sound Consultant | Nelson &amp; O'Reilly Productions |
+| Writer | Sandra Bernhard |
 | playwright | Sandra Bernhard |
 | production supervisor | Gene O'Donovan |
 | scenic consultant | Paul Holt |
@@ -265,9 +314,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

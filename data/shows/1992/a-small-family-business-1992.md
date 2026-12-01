@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-31"
   opening: "1992-04-27"
   closing: "1992-06-07"
 counts:
-  previews: null
+  previews: 30
   performances: 48
   intermissions: 0
 runtime_minutes: null
@@ -177,12 +177,53 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lotario Rivetti; Giorgio Rivetti; Orlando Rivetti; Vincenzo Rivetti; Umberto Rivetti"
+      performer: "Jake Weber"
+      person_id: "51110"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jack McCracken"
+      performer: "John Curless"
+      person_id: "57198"
+      covers: null
+      start: null
+      end: null
+    - character: "Benedict Hough; Cliff; Giorgio Rivetti; Lotario Rivetti; Orlando Rivetti; Roy Ruston; Umberto Rivetti; Vincenzo Rivetti"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      covers: null
+      start: null
+      end: null
+    - character: "Desmond; Jack McCracken; Ken Ayres"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Samantha; Tina"
+      performer: "Kari McGee"
+      person_id: "61858"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita; Harriet; Poppy; Yvonne Doggett"
+      performer: "Robin Moseley"
+      person_id: "95163"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "composer (incidental music)"
+      name: "Jake Holmes"
+      person_id: "51095"
+    - department: "music"
+      role: "Incidental Music"
       name: "Jake Holmes"
       person_id: "51095"
     - department: "direction"
@@ -195,6 +236,26 @@ people:
       person_id: "70508"
     - department: "direction"
       role: "mtc associate artistic director"
+      name: "Michael Bush"
+      person_id: "78508"
+    - department: "direction"
+      role: "Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Barry Grove"
+      person_id: "8536"
+    - department: "direction"
+      role: "Associate Artistic Director"
       name: "Michael Bush"
       person_id: "78508"
     - department: "design"
@@ -217,6 +278,26 @@ people:
       role: "sound designer"
       name: "Tom Sorce"
       person_id: "105622"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tom Sorce"
+      person_id: "105622"
+    - department: "design"
+      role: "Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
   producers:
     - role: "executive producer"
       name: "Barry Grove"
@@ -227,6 +308,18 @@ people:
     - role: "producer"
       name: "Inc. Weissman Productions"
       person_id: "109646"
+    - role: "Producer"
+      name: "Weissman Productions, Inc."
+      person_id: "pbp-weissmanproductionsinc"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Associate Producer"
+      name: "Roger Alan Gindi"
+      person_id: "95340"
   crew:
     - role: "production stage manager"
       name: "James Harker"
@@ -237,6 +330,15 @@ people:
     - role: "production manager"
       name: "Michael R Moody"
       person_id: "79086"
+    - role: "Production Manager"
+      name: "Michael R Moody"
+      person_id: "79086"
+    - role: "Production Stage Manager"
+      name: "James Harker"
+      person_id: "51619"
+    - role: "Stage Manager"
+      name: "John M Atherlay"
+      person_id: "58015"
   orchestra: []
   replacements: []
 box_office:
@@ -332,11 +434,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -375,7 +474,8 @@ A Small Family Business is a play by Alan Ayckbourn about the eponymous business
 | Field | Value |
 | --- | --- |
 | Opened | 1992-04-27 |
-| Previewed from | — |
+| Previewed from | 1992-03-31 |
+| Previews | 30 |
 | Closed | 1992-06-07 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -402,6 +502,7 @@ No pre-Broadway engagement recorded.
 | Ken Ayres | Thomas Hill |
 | Ken Ayres | Philip LeStrange |
 | Lotario Rivetti | J Weak Beer |
+| Lotario Rivetti; Giorgio Rivetti; Orlando Rivetti; Vincenzo Rivetti; Umberto Rivetti | Jake Weber |
 | Orlando Rivetti | Jeré Kwabé |
 | Poppy | Jane Carr |
 | Roy Ruston | Robert Stanton |
@@ -417,18 +518,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anita; Harriet; Poppy; Yvonne Doggett | Robin Moseley | Understudy/Swing |
+| Benedict Hough; Cliff; Giorgio Rivetti; Lotario Rivetti; Orlando Rivetti; Roy Ruston; Umberto Rivetti; Vincenzo Rivetti | Edmund C Davys | Understudy/Swing |
+| Desmond; Jack McCracken; Ken Ayres | Philip LeStrange | Understudy/Swing |
+| Jack McCracken | John Curless | Understudy/Swing |
+| Samantha; Tina | Kari McGee | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jake Holmes |
 | composer (incidental music) | Jake Holmes |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Associate Artistic Director | Michael Bush |
+| Director | Lynne Meadow |
+| Fight Director | J Allen Suddeth |
+| Managing Director | Barry Grove |
 | director | Lynne Meadow |
 | fight director | J Allen Suddeth |
 | mtc associate artistic director | Michael Bush |
@@ -437,6 +554,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Hair Design | John D Quaglia |
+| Lighting Design | Peter Kaczorowski |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Tom Sorce |
 | costume designer | Ann Roth |
 | hair designer | John Quaglia |
 | lighting designer | Peter Kaczorowski |
@@ -447,6 +569,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Grey Entertainment, Inc. |
+| Associate Producer | Roger Alan Gindi |
+| Casting | Donna Isaacson, Randy Carrig |
+| Company Manager | Peter Bogyo |
+| Executive Producer | Barry Grove |
+| General Manager | Gindi Theatrical Management, Victoria Bailey |
+| General Press Representative | Helene Davis |
+| Producer | Manhattan+Theatre+Club, Weissman Productions, Inc. |
 | advertising | Grey Entertainment & Media |
 | associate producer | Roger Alan Gindi |
 | casting | Donna Isaacson |
@@ -461,6 +591,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael R Moody |
+| Production Stage Manager | James Harker |
+| Stage Manager | John M Atherlay |
 | production manager | Michael R Moody |
 | production stage manager | James Harker |
 | stage manager | John M Atherlay |
@@ -473,6 +606,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Elizabeth Smith |
+| Italian Consultant | Emma Marciano, Joseph Siravo |
+| Technical Supervisor | Fred Gallo Jr. |
+| Writer | Alan Ayckbourn |
 | dialect consultant | Elizabeth Smith |
 | playwright | Alan Ayckbourn |
 | technical supervisor | Fred Gallo Jr. |
@@ -515,14 +652,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

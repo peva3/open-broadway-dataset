@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madame Vellenaud"
+      performer: "Kathryn Givney"
+      person_id: "62621"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,12 +129,26 @@ people:
       role: "director"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Director"
+      name: "Melville Burke"
+      person_id: "78147"
     - department: "design"
       role: "scenic designer"
       name: "John Koenig"
       person_id: "57901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Koenig"
+      person_id: "90520"
   producers:
     - role: "producer"
+      name: "Raymond Curtis"
+      person_id: "91694"
+    - role: "Producer"
+      name: "Donald Blackwell"
+      person_id: "24178"
+    - role: "Producer"
       name: "Raymond Curtis"
       person_id: "91694"
   crew: []
@@ -195,6 +216,7 @@ sources:
 | --- | --- |
 | Opened | 1941-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1941-11-22 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -220,6 +242,7 @@ No pre-Broadway engagement recorded.
 | Madame Monfavet | Ann Mason |
 | Madame Onzain | Cecilia Loftus |
 | Madame Vellenaud | Katheryn Givney |
+| Madame Vellenaud | Kathryn Givney |
 | Noel | RV Whitaker |
 | Patrick (Patoche) | Edmund Abel |
 
@@ -229,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +264,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Melville Burke |
 | director | Melville Burke |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Koenig |
 | scenic designer | John Koenig |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald Blackwell, Raymond Curtis |
 | producer | Raymond Curtis |
 
 ## Stage Crew
@@ -263,6 +293,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a Work | Andre Birabeau |
+| Writer | Theresa Helburn |
 | playwright | Theresa Helburn |
 
 ## Box Office

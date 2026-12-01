@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1978-01-31"
-  closing: null
+  closing: "1978-04-30"
 counts:
   previews: null
   performances: 101
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Palace Theatre (Broadway)"
+    - name: "Palace Theatre"
       city: "New York"
       start: "1978-01-31"
-      end: null
+      end: "1978-04-30"
       note: null
   pre_broadway:
     flagged: false
@@ -38,12 +38,27 @@ people:
       role: "director"
       name: "Jim Sotos"
       person_id: "55561"
+    - department: "direction"
+      role: "Director"
+      name: "Jim Sotos"
+      person_id: "55561"
+    - department: "direction"
+      role: "Director"
+      name: "Henry Scarpelli"
+      person_id: "pbp-henryscarpelli"
     - department: "design"
       role: "lighting designer"
       name: "Barry Arnold"
       person_id: "8507"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Barry Arnold"
+      person_id: "8507"
   producers:
     - role: "producer"
+      name: "DL Theatrical Prods"
+      person_id: "20406"
+    - role: "Producer"
       name: "DL Theatrical Prods"
       person_id: "20406"
   crew: []
@@ -83,7 +98,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -106,7 +120,7 @@ sources:
 
 # Elvis: The Legend Lives!
 
-*Original production · opened 31 January 1978 at the Palace Theatre (Broadway), New York*
+*Original production · opened 31 January 1978 at the Palace Theatre, New York*
 
 ## Run
 
@@ -114,12 +128,13 @@ sources:
 | --- | --- |
 | Opened | 1978-01-31 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1978-04-30 |
 | Performances | 101 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Palace Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Palace Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -133,6 +148,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -141,18 +160,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Henry Scarpelli, Jim Sotos |
 | director | Jim Sotos |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Barry Arnold |
 | lighting designer | Barry Arnold |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | DL Theatrical Prods |
 | producer | DL Theatrical Prods |
 
 ## Stage Crew
@@ -185,7 +207,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

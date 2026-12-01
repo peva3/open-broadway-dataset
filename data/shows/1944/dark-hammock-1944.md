@@ -108,6 +108,10 @@ people:
       role: "director (staging)"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Staging"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "lighting designer"
       name: "Jack Daniels"
@@ -120,8 +124,26 @@ people:
       role: "scenic designer"
       name: "Samuel Leve"
       person_id: "98375"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Samuel Leve"
+      person_id: "98375"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kermit Love"
+      person_id: "63555"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jack Daniels"
+      person_id: "50178"
   producers:
     - role: "producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
+    - role: "Producer"
+      name: "Meyer Davis"
+      person_id: "78364"
+    - role: "Producer"
       name: "Sam H Grisman"
       person_id: "98097"
   crew: []
@@ -189,6 +211,7 @@ sources:
 | --- | --- |
 | Opened | 1944-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-12-12 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -221,6 +244,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,12 +256,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kermit Love |
+| Lighting Design | Jack Daniels |
+| Scenic Design | Samuel Leve |
 | costume designer | Kermit Love |
 | lighting designer | Jack Daniels |
 | scenic designer | Samuel Leve |
@@ -243,6 +274,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Meyer Davis, Sam H Grisman |
 | producer | Sam H Grisman |
 
 ## Stage Crew
@@ -257,6 +289,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mary Orr, Reginald Denham |
 | playwright | Mary Orr |
 
 ## Box Office

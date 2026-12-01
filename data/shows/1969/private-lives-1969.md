@@ -13,7 +13,7 @@ dates:
   opening: "1969-12-04"
   closing: "1970-05-30"
 counts:
-  previews: null
+  previews: 2
   performances: 198
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,48 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Victor Prynne"
+      performer: "William Glover"
+      person_id: "pbp-williamglover"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William Glover"
+      person_id: "pbp-williamglover"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Elyot Chase; Victor Prynne"
+      performer: "Bob Beard"
+      person_id: "11929"
+      covers: null
+      start: null
+      end: null
+    - character: "Amanda Prynne; Louise"
+      performer: "Katherine Helmond"
+      person_id: "62280"
+      covers: null
+      start: null
+      end: null
+    - character: "Sybil Chase"
+      performer: "J J Lewis"
+      person_id: "49542"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Director"
       name: "Stephen Porter"
       person_id: "101373"
     - department: "design"
@@ -93,6 +129,18 @@ people:
       person_id: "52223"
     - department: "design"
       role: "costume designer"
+      name: "Joe Eula"
+      person_id: "56312"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
       name: "Joe Eula"
       person_id: "56312"
   producers:
@@ -105,6 +153,15 @@ people:
     - role: "associate producer"
       name: "Samuel Liff"
       person_id: "98381"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Associate Producer"
+      name: "Samuel Liff"
+      person_id: "98381"
+    - role: "Original Producer"
+      name: "APA"
+      person_id: "pbp-apa"
   crew:
     - role: "assistant stage manager"
       name: "Bob Beard"
@@ -112,6 +169,15 @@ people:
     - role: "production stage manager"
       name: "Lo Hardin"
       person_id: "68270"
+    - role: "Production Stage Manager"
+      name: "Lo Hardin"
+      person_id: "68270"
+    - role: "Assistant Stage Manager"
+      name: "Bob Beard"
+      person_id: "11929"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
   orchestra: []
   replacements: []
 box_office:
@@ -158,11 +224,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -200,6 +264,7 @@ After touring the British provinces, the play opened the new Phoenix Theatre in 
 | --- | --- |
 | Opened | 1969-12-04 |
 | Previewed from | — |
+| Previews | 2 |
 | Closed | 1970-05-30 |
 | Performances | 198 |
 | Intermissions | 0 |
@@ -220,14 +285,24 @@ No pre-Broadway engagement recorded.
 | Louise | J J Lewis |
 | Louise | Katherine Helmond |
 | Sybil Chase | Suzanne Grossman |
+| Unnamed role | William Glover |
 | Victor Prynne | Bob Beard |
 | Victor Prynne | David Glover |
+| Victor Prynne | William Glover |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amanda Prynne; Louise | Katherine Helmond | Understudy/Swing |
+| Elyot Chase; Victor Prynne | Bob Beard | Understudy/Swing |
+| Sybil Chase | J J Lewis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -237,12 +312,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Joe Eula |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Joe Eula |
 | scenic designer | James Tilton |
 
@@ -250,6 +329,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Associate Producer | Samuel Liff |
+| Company Manager | David Lawlor |
+| General Manager | Jack Schlissel |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Original Producer | APA |
+| Press Representative | Ted Goldsmith |
+| Producer | David Merrick |
 | advertising | Blaine Thompson |
 | associate producer | Samuel Liff |
 | company manager | David Lawlor |
@@ -263,6 +350,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob Beard |
+| Production Stage Manager | Alan Hall, Lo Hardin |
 | assistant stage manager | Bob Beard |
 | production stage manager | Lo Hardin |
 
@@ -274,6 +363,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Grimes' Costumes | Barbara Matera |
+| Photographer | Carl Samrock |
+| Writer | Noel Coward |
 | playwright | Noel Coward |
 | production photographer | Carl Samrock |
 
@@ -310,13 +402,12 @@ The next morning Amanda tries to sneak away early but is surprised to find Sibyl
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-20"
-  closing: null
+  closing: "1930-05-01"
 counts:
   previews: null
   performances: 101
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1930-02-20"
-      end: null
+      end: "1930-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Earl Tinker"
+      performer: "Charles Coburn"
+      person_id: "82667"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,10 +157,24 @@ people:
       role: "director"
       name: "Arthur Goodrich"
       person_id: "7022"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Goodrich"
+      person_id: "7022"
+    - department: "direction"
+      role: "Director"
+      name: "Charles Coburn"
+      person_id: "82667"
   producers:
     - role: "producer"
       name: "Charles Coburn"
       person_id: "82667"
+    - role: "Producer"
+      name: "Charles Coburn"
+      person_id: "82667"
+    - role: "Producer"
+      name: "Ivah Wills Coburn"
+      person_id: "49089"
   crew: []
   orchestra: []
   replacements: []
@@ -190,7 +211,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +240,13 @@ sources:
 | --- | --- |
 | Opened | 1930-02-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-05-01 |
 | Performances | 101 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -240,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Cayzac | Armand Cortes |
 | Doc Taylor | Billy Fay |
 | Earl Tinker | Charles Douville Coburn |
+| Earl Tinker | Charles Coburn |
 | Hyacinthe Momoro | John Brewster |
 | Lady Broadfeather | Iseth Munro |
 | Lawrence Ogle | Fairfax Burgher |
@@ -258,6 +280,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -266,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Goodrich, Charles Coburn |
 | director | Arthur Goodrich |
 
 ## Design
@@ -276,6 +303,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Coburn, Ivah Wills Coburn |
 | producer | Charles Coburn |
 
 ## Stage Crew
@@ -290,6 +318,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Novel by | Booth Tarkington |
+| Writer | Arthur Goodrich |
 | playwright | Arthur Goodrich |
 
 ## Box Office
@@ -310,7 +340,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

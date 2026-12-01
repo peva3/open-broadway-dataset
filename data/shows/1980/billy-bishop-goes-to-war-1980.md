@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-05-22"
   opening: "1980-05-29"
   closing: "1980-06-07"
 counts:
-  previews: null
+  previews: 7
   performances: 12
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Morosco Theatre"
+      city: "New York"
+      start: "1980-05-29"
+      end: "1980-06-07"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Kreeger Theatre"
-        city: "Washington"
-        start: "1980-05-29"
-        end: "1980-06-07"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -59,6 +59,14 @@ people:
       role: "composer/lyricist"
       name: "\"ii\" Eric Peterson"
       person_id: "31225"
+    - department: "music"
+      role: "Collaborating Lyricist"
+      name: "Eric Peterson"
+      person_id: "31224"
+    - department: "direction"
+      role: "Director"
+      name: "John Gray"
+      person_id: "57584"
     - department: "design"
       role: "scenic designer"
       name: "David Gropman"
@@ -71,6 +79,14 @@ people:
       role: "sound designer"
       name: "Robert Kerzman"
       person_id: "94346"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gropman"
+      person_id: "21800"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jennifer Tipton"
+      person_id: "54612"
   producers:
     - role: "producer (co-producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -78,8 +94,20 @@ people:
     - role: "producer"
       name: "Mike Nichols"
       person_id: "79625"
+    - role: "Producer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - role: "Co-Producer"
+      name: "Vancouver East Cultural Center"
+      person_id: "pbp-vancouvereastculturalcenter"
   crew:
     - role: "production stage manager"
+      name: "George Gracey"
+      person_id: "38801"
+    - role: "Stage Manager"
       name: "George Gracey"
       person_id: "38801"
   orchestra: []
@@ -113,12 +141,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -126,7 +151,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -144,7 +168,7 @@ sources:
 
 # Billy Bishop Goes to War
 
-*Original musical · opened 29 May 1980 at the Kreeger Theatre, Washington*
+*Original musical · opened 29 May 1980 at the Morosco Theatre, New York*
 
 ## Summary
 
@@ -155,21 +179,18 @@ Billy Bishop Goes to War is a Canadian musical, written by John MacLachlan Gray 
 | Field | Value |
 | --- | --- |
 | Opened | 1980-05-29 |
-| Previewed from | — |
+| Previewed from | 1980-05-22 |
+| Previews | 7 |
 | Closed | 1980-06-07 |
 | Performances | 12 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Morosco Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Kreeger Theatre | Washington | 1980-05-29 | 1980-06-07 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -185,20 +206,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Collaborating Lyricist | Eric Peterson |
 | composer/lyricist | "ii" Eric Peterson |
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | John Gray |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jennifer Tipton |
+| Scenic Design | David Gropman |
 | lighting designer | Jennifer Tipton |
 | scenic designer | David Gropman |
 | sound designer | Robert Kerzman |
@@ -207,6 +237,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Co-Producer | Vancouver East Cultural Center |
+| Press Representative | Barbara Carroll, David Powers |
+| Producer | Lewis Allen, Mike Nichols |
 | press representative | David Powers |
 | producer | Mike Nichols |
 | producer (co-producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -215,6 +248,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Gracey |
 | production stage manager | George Gracey |
 
 ## Orchestra
@@ -225,6 +259,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Gray |
+| Lyrics | John Gray |
+| Music | John Gray |
+| Music In Collaboration With | Eric Peterson |
+| Produced In Association With | Ventures West Capital, Inc. |
+| Produced In Association with | Stephen Graham |
+| Written in collaboration | Eric Peterson |
 | playwright | Eric Peterson |
 
 ## Box Office
@@ -245,8 +286,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -254,9 +293,8 @@ No plot summary recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

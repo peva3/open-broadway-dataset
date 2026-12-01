@@ -219,6 +219,55 @@ people:
       start: null
       end: null
       note: null
+    - character: "2nd Conspirator; 2nd Guard; 7th Citizen; Lieut. to Aufidius"
+      performer: "Allan Dailey"
+      person_id: "3661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Citizen; 1st Lord"
+      performer: "Willard Foster"
+      person_id: "110094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "6th Citizen; Messenger"
+      performer: "Edward Hankel"
+      person_id: "27951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Volscian Senator; 3rd Conspirator"
+      performer: "Dann Malloy"
+      person_id: "21139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Conspirator; 4th Citizen"
+      performer: "George McSweeney"
+      person_id: "39122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Citizen; 2nd Volscian Senator"
+      performer: "Henry Pemberton"
+      person_id: "46315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Guard; 1st Serving Man"
+      performer: "Wayland Strong"
+      person_id: "109582"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,11 +276,33 @@ people:
       role: "director (staging)"
       name: "Charles Hopkins"
       person_id: "16485"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Hopkins"
+      person_id: "82668"
     - department: "design"
       role: "costume designer"
       name: "Ben Edwards"
       person_id: "9169"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
+  producers:
+    - role: "Producer"
+      name: "Charles Hopkins"
+      person_id: "82668"
+    - role: "Producer"
+      name: "Federal Theatre Project of The WPA"
+      person_id: "pbp-federaltheatreprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -305,6 +376,7 @@ Coriolanus is the name given to a Roman general after his military feats against
 | --- | --- |
 | Opened | 1938-01-25 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1938-02-12 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -321,15 +393,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Citizen | Willard Foster |
+| 1st Citizen; 1st Lord | Willard Foster |
 | 1st Conspirator | George McSweeney |
+| 1st Conspirator; 4th Citizen | George McSweeney |
 | 1st Guard | Wayland Strong |
+| 1st Guard; 1st Serving Man | Wayland Strong |
 | 1st Volscian Senator | Dann Malloy |
+| 1st Volscian Senator; 3rd Conspirator | Dann Malloy |
 | 2nd Citizen | Henry Pemberton |
+| 2nd Citizen; 2nd Volscian Senator | Henry Pemberton |
+| 2nd Conspirator; 2nd Guard; 7th Citizen; Lieut. to Aufidius | Allan Dailey |
 | 2nd Lord | Frank Miller |
 | 2nd Serving Man | Gene Webber |
 | 3rd Citizen | Harry Jenkins |
 | 3rd Serving Man | Douglas Campbell |
 | 5th Citizen | Victor Casmore |
+| 6th Citizen; Messenger | Edward Hankel |
 | 7th Citizen | Allan Dailey |
 | Aedile | Robert Youmans |
 | Cominius | W O McWatters |
@@ -354,6 +433,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -362,17 +445,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles Hopkins |
 | director (staging) | Charles Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | Feder |
+| Scenic Design | Ben Edwards |
 | costume designer | Ben Edwards |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Charles Hopkins, Federal Theatre Project of The WPA |
 
 ## Stage Crew
 
@@ -386,6 +475,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Acting version | Charles Hopkins |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

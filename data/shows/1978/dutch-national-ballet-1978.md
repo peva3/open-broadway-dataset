@@ -14,7 +14,7 @@ dates:
   closing: "1978-04-30"
 counts:
   previews: null
-  performances: 0
+  performances: 14
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -29,7 +29,14 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
+  cast:
+    - character: "Unnamed role"
+      performer: "David Loring"
+      person_id: "22006"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -67,13 +74,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
   - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No cast credits recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -102,8 +107,9 @@ sources:
 | --- | --- |
 | Opened | 1978-04-18 |
 | Previewed from | 1978-04-18 |
+| Previews | unknown |
 | Closed | 1978-04-30 |
-| Performances | unknown |
+| Performances | 14 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Minskoff Theatre, New York |
@@ -115,11 +121,19 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Unnamed role | David Loring |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -167,7 +181,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No cast credits recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -177,7 +191,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

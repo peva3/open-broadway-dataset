@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-12-23"
   opening: "1978-12-28"
   closing: "1978-12-31"
 counts:
-  previews: null
+  previews: 7
   performances: 6
   intermissions: 0
 runtime_minutes: null
@@ -86,12 +86,70 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lovely - Tripper's Taxi; Mandy, Lorna, Joanna - Taffy's Taxi; MimiToddy's Taxi; Sister Serena - Teaser's Taxi"
+      performer: "Paula Christopher"
+      person_id: "88121"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy, Laddie - Taffy's Taxi; Teaser - Teaser's Taxi; Tripper - Tripper's Taxi"
+      performer: "Al Corley"
+      person_id: "1555"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Betsy - Mr. Tucker's Taxi; Gigi - Toddy's Taxi; Taffy - Taffy's Taxi"
+      performer: "Julie DeLaurier"
+      person_id: "61162"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Contessa Drake - Teaser's Taxi; Mommy - Tripper's Taxi; Mrs. Tucker - Mr. Tucker's Taxi"
+      performer: "Dolly Jonah"
+      person_id: "23756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lefty - Mr. Tucker's Taxi; Spike Horn - Teaser's Taxi; Toddy - Toddy's Taxi"
+      performer: "Ken Olin"
+      person_id: "63209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daddy - Tripper's Taxi; Mr. Tucker - Mr. Tucker's Taxi; Speed - Toddy's Taxi"
+      performer: "Michael Strong"
+      person_id: "79214"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Understudy"
+      performer: "Paul Diaz"
+      person_id: "87556"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy"
+      performer: "Barbara Marchant"
+      person_id: "8307"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Edward Berkeley"
+      person_id: "27699"
+    - department: "direction"
+      role: "Director"
       name: "Edward Berkeley"
       person_id: "27699"
     - department: "design"
@@ -110,8 +168,27 @@ people:
       role: "scenic designer"
       name: "Hugh Landwehr"
       person_id: "47695"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Landwehr"
+      person_id: "47695"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hilary Rosenfeld"
+      person_id: "46965"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Arden Fingerhut"
+      person_id: "6499"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary Harris"
+      person_id: "37712"
   producers:
     - role: "producer"
+      name: "Joe Regan"
+      person_id: "56481"
+    - role: "Producer"
       name: "Joe Regan"
       person_id: "56481"
   crew:
@@ -119,6 +196,12 @@ people:
       name: "Ellen Raphael"
       person_id: "29991"
     - role: "stage manager"
+      name: "Paul Diaz"
+      person_id: "87556"
+    - role: "Production Stage Manager"
+      name: "Ellen Raphael"
+      person_id: "29991"
+    - role: "Stage Manager"
       name: "Paul Diaz"
       person_id: "87556"
   orchestra: []
@@ -152,12 +235,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -183,7 +263,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1978-12-28 |
-| Previewed from | — |
+| Previewed from | 1978-12-23 |
+| Previews | 7 |
 | Closed | 1978-12-31 |
 | Performances | 6 |
 | Intermissions | 0 |
@@ -199,9 +280,15 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Andy, Laddie - Taffy's Taxi; Teaser - Teaser's Taxi; Tripper - Tripper's Taxi | Al Corley |
 | Betsy | Julie DeLaurier |
+| Betsy - Mr. Tucker's Taxi; Gigi - Toddy's Taxi; Taffy - Taffy's Taxi | Julie DeLaurier |
 | Contessa Drake | Dolly Jonah |
+| Contessa Drake - Teaser's Taxi; Mommy - Tripper's Taxi; Mrs. Tucker - Mr. Tucker's Taxi | Dolly Jonah |
+| Daddy - Tripper's Taxi; Mr. Tucker - Mr. Tucker's Taxi; Speed - Toddy's Taxi | Michael Strong |
+| Lefty - Mr. Tucker's Taxi; Spike Horn - Teaser's Taxi; Toddy - Toddy's Taxi | Ken Olin |
 | Lovely | Paula Christopher |
+| Lovely - Tripper's Taxi; Mandy, Lorna, Joanna - Taffy's Taxi; MimiToddy's Taxi; Sister Serena - Teaser's Taxi | Paula Christopher |
 | Mr. Tucker | Michael Strong |
 | Performer | Barbara Marchant |
 | Performer | Paul Diaz |
@@ -212,7 +299,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Understudy | Barbara Marchant | Understudy/Swing |
+| Understudy | Paul Diaz | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,12 +316,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Berkeley |
 | director | Edward Berkeley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hilary Rosenfeld |
+| Lighting Design | Arden Fingerhut |
+| Scenic Design | Hugh Landwehr |
+| Sound Design | Gary Harris |
 | costume designer | Hilary Rosenfeld |
 | lighting designer | Arden Fingerhut |
 | scenic designer | Hugh Landwehr |
@@ -237,6 +336,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ellen Levene, Tina Clarke, Victoria Heslin |
+| Producer | Joe Regan |
 | press representative | Ellen Levene |
 | producer | Joe Regan |
 
@@ -244,6 +345,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Ellen Raphael |
+| Stage Manager | Paul Diaz |
 | production stage manager | Ellen Raphael |
 | stage manager | Paul Diaz |
 
@@ -255,6 +358,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Song "Taxi" | Jonathan Hogan |
+| Writer | Leonard Melfi |
 | playwright | Leonard Melfi |
 
 ## Box Office
@@ -275,8 +380,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -284,7 +387,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

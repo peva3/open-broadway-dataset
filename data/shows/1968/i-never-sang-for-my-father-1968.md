@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1968-01-24"
   opening: "1968-01-25"
   closing: "1968-05-11"
 counts:
-  previews: null
+  previews: 1
   performances: 124
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Marvin Scott"
+      performer: "Matthew Crowley"
+      person_id: "76676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Mayberry"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gene Garrison"
+      performer: "Thomas Coley"
+      person_id: "104399"
+      covers: null
+      start: null
+      end: null
+    - character: "Margaret Garrison"
+      performer: "Lois Wilson"
+      person_id: "68393"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice"
+      performer: "Laurinda Barrett"
+      person_id: "65213"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Mayberry; Marvin Scott; Reverend Pell"
+      performer: "William Callan"
+      person_id: "110349"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Garrison"
+      performer: "Daniel Keyes"
+      person_id: "20968"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Director"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -148,11 +202,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
   producers:
     - role: "producer (in association with)"
       name: "Doris Vidor"
       person_id: "24765"
     - role: "producer"
+      name: "Gilbert Cates"
+      person_id: "40460"
+    - role: "Producer"
       name: "Gilbert Cates"
       person_id: "40460"
   crew:
@@ -165,6 +234,15 @@ people:
     - role: "stage manager"
       name: "William Callan"
       person_id: "110349"
+    - role: "Production Stage Manager"
+      name: "Paul Foley"
+      person_id: "87606"
+    - role: "Stage Manager"
+      name: "William Callan"
+      person_id: "110349"
+    - role: "Assistant Stage Manager"
+      name: "Earl Sydnor"
+      person_id: "26444"
   orchestra: []
   replacements: []
 box_office:
@@ -211,11 +289,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -253,7 +328,8 @@ It was nominated for Academy Awards for Best Actor in a Leading Role (Melvyn Dou
 | Field | Value |
 | --- | --- |
 | Opened | 1968-01-25 |
-| Previewed from | — |
+| Previewed from | 1968-01-24 |
+| Previews | 1 |
 | Closed | 1968-05-11 |
 | Performances | 124 |
 | Intermissions | 0 |
@@ -271,12 +347,14 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Alice | Teresa Wright |
 | Dr. Mayberry | Daniel Keyes |
+| Dr. Mayberry | Daniel Keyes |
 | Gene Garrison | Thomas Coley |
 | Gene Garrison | Hal Holbrook |
 | Margaret Garrison | Lillian Gish |
 | Margaret Garrison | Lois Wilson |
 | Marvin Scott | William Callan |
 | Marvin Scott | Matt Crowley |
+| Marvin Scott | Matthew Crowley |
 | Mary | Sloane Shelton |
 | Nurse | Laurinda Barrett |
 | Porter | Earl Sydnor |
@@ -288,7 +366,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice | Laurinda Barrett | Understudy/Swing |
+| Dr. Mayberry; Marvin Scott; Reverend Pell | William Callan | Understudy/Swing |
+| Gene Garrison | Thomas Coley | Understudy/Swing |
+| Margaret Garrison | Lois Wilson | Understudy/Swing |
+| Nurse | Sloane Shelton | Understudy/Swing |
+| Tom Garrison | Daniel Keyes | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -298,12 +387,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alan Schneider |
 | director | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | associate designer | Paul Trautvetter |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jo Mielziner |
@@ -312,6 +405,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | Peter Neufeld |
+| General Manager | Robert Kamlot |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro |
+| Producer | Gilbert Cates |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peter Neufeld |
 | general manager | Robert Kamlot |
@@ -324,6 +423,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Earl Sydnor |
+| Production Stage Manager | Paul Foley |
+| Stage Manager | William Callan |
 | assistant stage manager | Earl Sydnor |
 | production stage manager | Paul A Foley |
 | stage manager | William Callan |
@@ -336,6 +438,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Doris Vidor |
+| Writer | Robert Anderson |
 | assistant to alan schneider | Joy Small |
 | assistant to mr. mielziner | Leor C Warner |
 | assistant to theoni aldredge | Harry Curtis |
@@ -368,14 +472,12 @@ Gene's girlfriend Peggy arrives for a visit. She is charmed by Tom and offers to
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

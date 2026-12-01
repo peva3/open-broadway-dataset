@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-11-11"
-  closing: null
+  closing: "1938-05-28"
 counts:
   previews: null
   performances: 157
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1937-11-11"
-      end: null
+      end: "1938-05-28"
       note: null
   pre_broadway:
     flagged: false
@@ -197,89 +197,19 @@ people:
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "2005-03-13"
-  last_week: "2005-06-12"
-  weeks: 14
-  total_gross: 8543103
-  total_attendance: 102854
-  total_performances: 81
-  average_ticket: 83.06
-  average_capacity_pct: 92.1
-  best_week: "2005-06-12"
-  best_week_gross: 699180
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "2005-03-13"
-      gross: 545149
-      attendance: 6732
-      capacity_pct: 84.4
-      performances: 0
-    - week: "2005-03-20"
-      gross: 561950
-      attendance: 6946
-      capacity_pct: 87.09
-      performances: 0
-    - week: "2005-03-27"
-      gross: 613320
-      attendance: 7468
-      capacity_pct: 93.63
-      performances: 0
-    - week: "2005-04-03"
-      gross: 512782
-      attendance: 6220
-      capacity_pct: 77.98
-      performances: 1
-    - week: "2005-04-10"
-      gross: 560833
-      attendance: 6981
-      capacity_pct: 87.53
-      performances: 8
-    - week: "2005-04-17"
-      gross: 603471
-      attendance: 7459
-      capacity_pct: 93.52
-      performances: 8
-    - week: "2005-04-24"
-      gross: 605952
-      attendance: 7528
-      capacity_pct: 94.38
-      performances: 8
-    - week: "2005-05-01"
-      gross: 593957
-      attendance: 7339
-      capacity_pct: 92.01
-      performances: 8
-    - week: "2005-05-08"
-      gross: 625293
-      attendance: 7350
-      capacity_pct: 92.15
-      performances: 8
-    - week: "2005-05-15"
-      gross: 635161
-      attendance: 7498
-      capacity_pct: 94.01
-      performances: 8
-    - week: "2005-05-22"
-      gross: 651215
-      attendance: 7667
-      capacity_pct: 96.13
-      performances: 8
-    - week: "2005-05-29"
-      gross: 660454
-      attendance: 7707
-      capacity_pct: 96.63
-      performances: 8
-    - week: "2005-06-05"
-      gross: 674386
-      attendance: 7898
-      capacity_pct: 99.02
-      performances: 8
-    - week: "2005-06-12"
-      gross: 699180
-      attendance: 8061
-      capacity_pct: 101.07
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Julius Caesar (play)"
   url: "https://en.wikipedia.org/wiki/Julius_Caesar_%28play%29"
@@ -296,11 +226,12 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -317,9 +248,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Julius Caesar
@@ -338,12 +266,13 @@ Julius Caesar was among the first plays performed at the Globe Theatre and has r
 | --- | --- |
 | Opened | 1937-11-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-05-28 |
 | Performances | 157 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -378,6 +307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -424,20 +357,7 @@ No orchestra credits recorded.
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 14 |
-| First report | 2005-03-13 |
-| Last report | 2005-06-12 |
-| Total gross | $8,543,103 |
-| Paid attendance | 102,854 |
-| Reported performances | 81 |
-| Average ticket | $83.06 |
-| Average capacity | 92.1% |
-| Best week | 2005-06-12 · $699,180 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -460,18 +380,17 @@ At the Battle of Philippi, Cassius and Brutus, knowing that they will probably �
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Julius Caesar (play)](https://en.wikipedia.org/wiki/Julius_Caesar_%28play%29) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

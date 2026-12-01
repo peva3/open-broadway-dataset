@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1939-11-28"
       end: "1940-01-06"
@@ -93,14 +93,29 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Wallace Rooney"
+      person_id: "108848"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer (in association with)"
       name: "Arthur Hopkins"
@@ -108,8 +123,14 @@ people:
     - role: "producer"
       name: "Victor Payne Jennings"
       person_id: "107218"
+    - role: "Producer"
+      name: "Victor Payne Jennings"
+      person_id: "107218"
   crew:
     - role: "stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
   orchestra: []
@@ -167,7 +188,7 @@ sources:
 
 # Farm of Three Echoes
 
-*Original play · opened 28 November 1939 at the Cort Theatre (Broadway), New York*
+*Original play · opened 28 November 1939 at the Cort Theatre, New York*
 
 ## Run
 
@@ -175,11 +196,12 @@ sources:
 | --- | --- |
 | Opened | 1939-11-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-06 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -199,6 +221,7 @@ No pre-Broadway engagement recorded.
 | Naomi deMeer | Priscilla Newton |
 | Ouma Gerart | Ethel Barrymore |
 | Saul Portenaar | Eduard Franz |
+| Unnamed role | Wallace Rooney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -206,24 +229,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Peter Davis |
+| Press Representative | Willard Keefe |
+| Producer | Victor Payne Jennings |
 | general manager | Peter Davis |
 | press representative | Willard Keefe |
 | producer | Victor Payne Jennings |
@@ -233,6 +266,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward McHugh |
 | stage manager | Edward McHugh |
 
 ## Orchestra
@@ -243,6 +277,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Arthur Hopkins |
+| Writer | Noel Langley |
 | playwright | Noel Langley |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

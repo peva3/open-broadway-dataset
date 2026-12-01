@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1950-11-21"
       end: "1950-12-02"
@@ -58,12 +58,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gregory Black"
+      performer: "Robert Harris"
+      person_id: "pbp-robertharris"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "David Alexander"
+      person_id: "21487"
+    - department: "direction"
+      role: "Staging"
       name: "David Alexander"
       person_id: "21487"
     - department: "design"
@@ -74,6 +85,14 @@ people:
       role: "scenic designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Elfi Von Kantzow"
+      person_id: "29283"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -81,8 +100,14 @@ people:
     - role: "producer"
       name: "Donald Flamm"
       person_id: "24239"
+    - role: "Producer"
+      name: "Donald Flamm"
+      person_id: "24239"
   crew:
     - role: "stage manager"
+      name: "Hugh Rennie"
+      person_id: "47727"
+    - role: "Stage Manager"
       name: "Hugh Rennie"
       person_id: "47727"
   orchestra: []
@@ -140,7 +165,7 @@ sources:
 
 # Edwina Black
 
-*Original play · opened 21 November 1950 at the Booth Theatre (Broadway), New York*
+*Original play · opened 21 November 1950 at the Booth Theatre, New York*
 
 ## Run
 
@@ -148,11 +173,12 @@ sources:
 | --- | --- |
 | Opened | 1950-11-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-12-02 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -166,6 +192,7 @@ No pre-Broadway engagement recorded.
 | Elizabeth Graham | Signe Hasso |
 | Ellen | Marjorie Rhodes |
 | Gregory Black | "iii" Robert Harris |
+| Gregory Black | Robert Harris |
 | Henry Martin | Michael Shepley |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -173,6 +200,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -182,12 +213,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | David Alexander |
 | director (staging) | David Alexander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Elfi Von Kantzow |
+| Scenic Design | Leo Kerz |
 | costume designer | Elfi Von Kantzow |
 | scenic designer | Leo Kerz |
 
@@ -195,6 +229,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald Flamm |
 | producer | Donald Flamm |
 | producer (by arrangement with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -202,6 +237,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Hugh Rennie |
 | stage manager | Hugh Rennie |
 
 ## Orchestra
@@ -212,6 +248,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original London production Staged | Chloe Gibson |
+| Produced by arrangement with | Peter Daubney Productions, Ltd. |
+| Writer | William Dunner, William Morum |
 | playwright | William Morum |
 
 ## Box Office

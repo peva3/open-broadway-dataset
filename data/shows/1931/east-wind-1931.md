@@ -618,6 +618,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tsoi Tsing"
+      performer: "Ahi"
+      person_id: "pbp-ahi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of Cambodia; Male Singer"
+      performer: "Frank Dobert"
+      person_id: "35391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jacques; Male Singer"
+      performer: "Vance Elliott"
+      person_id: "106697"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of Luang-Prabang; Male Singer"
+      performer: "Ivan Izmailov"
+      person_id: "49113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gabrielle; Dancer"
+      performer: "Betty Junod"
+      person_id: "10669"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimi; Dancer"
+      performer: "Sherry Pelham"
+      person_id: "99830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Gervais; Male Singer"
+      performer: "Gladstone Waldrip"
+      person_id: "40704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Rénè Beauvais"
+      performer: "William Williams"
+      person_id: "111714"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Compére"
+      performer: "Emile Ladoux"
+      person_id: "30613"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -638,10 +701,26 @@ people:
       role: "composer"
       name: "Sigmund Romberg"
       person_id: "100216"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Bradley"
+      person_id: "86209"
+    - department: "music"
+      role: "Orchestration"
+      name: "Hans Spialek"
+      person_id: "43127"
     - department: "direction"
       role: "director (staging)"
       name: "Oscar Hammerstein II"
       person_id: "86224"
+    - department: "direction"
+      role: "Staging"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Dance Staging"
+      name: "Bobby Connolly"
+      person_id: "12262"
     - department: "design"
       role: "costume designer"
       name: "Charles Le Maire"
@@ -650,8 +729,22 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
+      name: "Laurence Schwab"
+      person_id: "65142"
+    - role: "Producer"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - role: "Producer"
       name: "Laurence Schwab"
       person_id: "65142"
   crew: []
@@ -719,6 +812,7 @@ sources:
 | --- | --- |
 | Opened | 1931-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-11-14 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -738,6 +832,7 @@ No pre-Broadway engagement recorded.
 | A Tourist | Gus Howard |
 | Captain Dejan | Thomas Chadwick |
 | Captain Gervais | Gladstone Waldrip |
+| Captain Gervais; Male Singer | Gladstone Waldrip |
 | Captain Paul Beauvais | J Harold Murray |
 | Cellist | Blanche Stepner |
 | Claire | Rose Mullen |
@@ -769,17 +864,21 @@ No pre-Broadway engagement recorded.
 | Female Singer | Olga Leigh |
 | Female Singer | Peggy Strickland |
 | Gabrielle | Betty Junod |
+| Gabrielle; Dancer | Betty Junod |
 | Hop Sing | JC Donsu |
 | International Gypsy | Alada Sio |
 | International Gypsy | Fred Orbowski |
 | International Gypsy | Harry Sacher |
 | International Gypsy | Milton Stecker |
 | International Gypsy | Bennie Ladner |
+| Jacques; Male Singer | Vance Elliott |
 | Julie | Francis Markey |
 | King in Ballet | Alex Yakovleff |
 | King of Cambodia's Interpreter | S Wong |
+| King of Cambodia; Male Singer | Frank Dobert |
 | King of Luang-Prabang | Ivan Izmailov |
 | King of Luang-Prabang's Interpreter | Y Y Hsu |
+| King of Luang-Prabang; Male Singer | Ivan Izmailov |
 | Lorraine Fortier | Dennie Moore |
 | Male Singer | Tom Chadwick |
 | Male Singer | Vance Elliott |
@@ -806,14 +905,18 @@ No pre-Broadway engagement recorded.
 | Male Singer | Paul Aines |
 | Male Singer | Bert LeRoy |
 | Marie Martel | Vera Marsh |
+| Mimi; Dancer | Sherry Pelham |
 | Monsieur Granier | Greek Evans |
 | Papa Gouli | Raymond Bramley |
 | Pierre Fortier | Jules Epailly |
 | Prince in Ballet | Aron Tamaroff |
+| Rénè Beauvais | William Williams |
 | Taxi Driver | I Anchong |
+| The Compére | Emile Ladoux |
 | The McNulty Sisters | Leatrice Pearl |
 | The McNulty Sisters | Lorraine Pearl |
 | The Stage Manager | O J Vanasse |
+| Tsoi Tsing | Ahi |
 | Unnamed role | William Williams |
 | Unnamed role | Emile Ladoux |
 | Victor Cliquot | Joe Penner |
@@ -825,10 +928,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Oscar Bradley |
+| Orchestration | Hans Spialek |
 | composer | Sigmund Romberg |
 | lyricist | Oscar Hammerstein II |
 | musical director | Oscar Bradley |
@@ -838,12 +947,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Staging | Bobby Connolly |
+| Staging | Oscar Hammerstein II |
 | director (staging) | Oscar Hammerstein II |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Donald Oenslager |
 | costume designer | Charles Le Maire |
 | scenic designer | Donald Oenslager |
 
@@ -851,6 +964,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frank Mandel, Laurence Schwab |
 | producer | Laurence Schwab |
 
 ## Stage Crew
@@ -865,6 +979,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Frank Mandel, Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Sigmund Romberg |
+| Pianist | John Tomney, Robert Emmett Dolan |
 | bookwriter | Frank Mandel |
 | pianist | Robert Emmett Dolan |
 

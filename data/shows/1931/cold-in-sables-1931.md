@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-12-23"
-  closing: null
+  closing: "1932-01-02"
 counts:
   previews: null
   performances: 15
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1931-12-23"
-      end: null
+      end: "1932-01-02"
       note: null
   pre_broadway:
     flagged: false
@@ -101,7 +101,14 @@ people:
       role: "director (staging)"
       name: "Arthur Greville Collins"
       person_id: "7032"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Greville Collins"
+      person_id: "7032"
+  producers:
+    - role: "Producer"
+      name: "Arthur Greville Collins"
+      person_id: "7032"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +145,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -160,7 +166,7 @@ sources:
 
 # Cold in Sables
 
-*Original play · opened 23 December 1931 at the Cort Theatre (Broadway), New York*
+*Original play · opened 23 December 1931 at the Cort Theatre, New York*
 
 ## Run
 
@@ -168,12 +174,13 @@ sources:
 | --- | --- |
 | Opened | 1931-12-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-01-02 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,6 +206,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +218,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Greville Collins |
 | director (staging) | Arthur Greville Collins |
 
 ## Design
@@ -215,7 +227,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Greville Collins |
 
 ## Stage Crew
 
@@ -229,6 +243,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Doris Anderson, Joseph Jackson |
 | playwright | Joseph Jackson |
 
 ## Box Office
@@ -249,7 +264,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

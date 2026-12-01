@@ -87,6 +87,9 @@ people:
     - role: "producer"
       name: "Robert V Newman"
       person_id: "94919"
+    - role: "Producer"
+      name: "Robert V Newman"
+      person_id: "94919"
   crew: []
   orchestra: []
   replacements: []
@@ -166,6 +169,7 @@ Off Key (2001 film), a Spanish-British-Italian comedy film directed by Manuel GÃ
 | --- | --- |
 | Opened | 1927-02-08 |
 | Previewed from | â€” |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -195,6 +199,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -211,6 +219,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert V Newman |
 | producer | Robert V Newman |
 
 ## Stage Crew
@@ -225,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Caesar |
 | playwright | Arthur Caesar |
 
 ## Box Office

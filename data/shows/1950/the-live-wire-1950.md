@@ -142,12 +142,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Michael Shannon"
+      performer: "Pat Harrington Sr."
+      person_id: "86804"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Garson Kanin"
+      person_id: "37660"
+    - department: "direction"
+      role: "Director"
       name: "Garson Kanin"
       person_id: "37660"
     - department: "design"
@@ -158,8 +169,19 @@ people:
       role: "costume designer"
       name: "Forrest Thayer"
       person_id: "34450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Forrest Thayer"
+      person_id: "34450"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew:
@@ -167,6 +189,12 @@ people:
       name: "David Perdoll"
       person_id: "22132"
     - role: "stage manager"
+      name: "Richard Martin"
+      person_id: "92961"
+    - role: "Production Stage Manager"
+      name: "David Perdoll"
+      person_id: "22132"
+    - role: "Stage Manager"
       name: "Richard Martin"
       person_id: "92961"
   orchestra: []
@@ -232,6 +260,7 @@ sources:
 | --- | --- |
 | Opened | 1950-08-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-09-09 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -257,6 +286,7 @@ No pre-Broadway engagement recorded.
 | Leo Mack | Scott McKay |
 | Liz Fargo | Peggy Cass |
 | Michael Shannon | Pat Harrington |
+| Michael Shannon | Pat Harrington Sr. |
 | Mitchell Mack | Ned Wertimer |
 | Mr. Finch | Douglas Chandler |
 | Rip Hulett | John Drew Colt |
@@ -270,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,12 +312,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Forrest Thayer |
+| Scenic Design | Donald Oenslager |
 | costume designer | Forrest Thayer |
 | scenic designer | Donald Oenslager |
 
@@ -291,12 +328,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Michael Todd |
 | producer | Michael Todd |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Perdoll |
+| Stage Manager | Richard Martin |
 | production stage manager | David Perdoll |
 | stage manager | Richard Martin |
 
@@ -308,6 +348,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Kip Good |
+| Writer | Garson Kanin |
 | playwright | Garson Kanin |
 | production supervisor | Kip Good |
 

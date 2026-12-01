@@ -13,8 +13,8 @@ dates:
   opening: "2015-04-14"
   closing: "2015-08-09"
 counts:
-  previews: null
-  performances: 0
+  previews: 31
+  performances: 135
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -149,7 +149,77 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Georgette Howard"
+      performer: "Harriet Harris"
+      person_id: "43544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron C. Finley"
+      person_id: "pbp-aaroncfinley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walt; Uncle Morty"
+      performer: "Adam Heller"
+      person_id: "786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mimsy; Aunt Sheila"
+      performer: "Anne L Nathan"
+      person_id: "5851"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Judy Steinberg; Georgette Howard; Aunt Sheila"
+      performer: "Gina Ferrall"
+      person_id: "40584"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Steinberg"
+      performer: "Anne L Nathan"
+      person_id: "5851"
+      covers: null
+      start: null
+      end: null
+    - character: "Jenny Steinberg; Annie Shepard; Aunt Sheila"
+      performer: "Farah Alvin"
+      person_id: "33473"
+      covers: null
+      start: null
+      end: null
+    - character: "Rebecca Steinberg; Annie Shepard"
+      performer: "Jillian Louis"
+      person_id: "55425"
+      covers: null
+      start: null
+      end: null
+    - character: "Brian Howard; Marty Kaufman; Greg Madison"
+      performer: "Aaron C. Finley"
+      person_id: "pbp-aaroncfinley"
+      covers: null
+      start: null
+      end: null
+    - character: "Brian Howard; Marty Kaufman"
+      performer: "Nick Spangler"
+      person_id: "84716"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert; George Howard; Murray Steinberg; Uncle Morty"
+      performer: "Mitchell Greenberg"
+      person_id: "81192"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +229,18 @@ people:
       person_id: "8116"
     - department: "music"
       role: "orchestrator"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Conductor"
+      name: "Lawrence Yurman"
+      person_id: "65415"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Masse"
+      person_id: "87818"
+    - department: "music"
+      role: "Orchestrator"
       name: "Doug Besterman"
       person_id: "25574"
     - department: "direction"
@@ -173,6 +255,22 @@ people:
       role: "associate choreographer"
       name: "Lee Wilkins"
       person_id: "65766"
+    - department: "direction"
+      role: "Director"
+      name: "David Hyde Pierce"
+      person_id: "21872"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Josh Rhodes"
+      person_id: "60323"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Shelley Butler"
+      person_id: "99711"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Lee A Wilkins"
+      person_id: "65545"
     - department: "design"
       role: "lighting design"
       name: "Ken Billington"
@@ -185,13 +283,183 @@ people:
       role: "costume design"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Anna Louizos"
+      person_id: "5609"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Nevin Steinberg"
+      person_id: "84483"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Anne Ford Coates"
+      person_id: "5818"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Adam Karavatakis"
+      person_id: "pbp-adamkaravatakis"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "David Kaley"
+      person_id: "21897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Associate Hair and Wig Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Kayla D. Nault"
+      person_id: "pbp-kayladnault"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Hilary Noxon"
+      person_id: "46963"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Benjamin Travis"
+      person_id: "9453"
+    - department: "design"
+      role: "Assistant Hair and Wig Designer"
+      name: "Jeannette Harrington"
+      person_id: "54083"
   producers:
     - role: "producer"
       name: "Sara Beth Zivitz"
       person_id: "98604"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Jane Bergère"
+      person_id: "pbp-janebergere"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Co-Producer"
+      name: "Patty Baker"
+      person_id: "pbp-pattybaker"
+    - role: "Producer"
+      name: "Broadway+Across+America"
+      person_id: "13039"
+    - role: "Producer"
+      name: "Clear Channel Spectacolor"
+      person_id: "pbp-clearchannelspectacolor"
+    - role: "Producer"
+      name: "Gloken"
+      person_id: "pbp-gloken"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "John O'Boyle"
+      person_id: "pbp-johnoboyle"
+    - role: "Producer"
+      name: "Judith Ann Abrams/Jacki Barlia Florin"
+      person_id: "pbp-judithannabramsjackibarliaflorin"
+    - role: "Producer"
+      name: "Old Campus Productions/Ready to Play"
+      person_id: "pbp-oldcampusproductionsreadytoplay"
+    - role: "Producer"
+      name: "Sara Beth Zivitz/Passero Productions"
+      person_id: "pbp-sarabethzivitzpasseroproductions"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bess Marie Glorioso"
+      person_id: "10148"
+    - role: "Stage Manager"
+      name: "Ana M Garcia"
+      person_id: "4466"
+    - role: "Assistant Stage Manager"
+      name: "Katherine Shea"
+      person_id: "62381"
+    - role: "Stage Manager"
+      name: "Katherine Shea"
+      person_id: "62381"
+    - role: "Assistant Stage Manager"
+      name: "Melanie T Morgan"
+      person_id: "78050"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Lawrence Yurman"
+      person_id: "65415"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Paul Masse"
+      person_id: "87818"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Tom Murray"
+      person_id: "105529"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Rick Heckman"
+      person_id: "93327"
+      chair: null
+    - instrument: "Trombone/Bass Trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Jared Schonig"
+      person_id: "53073"
+      chair: null
+    - instrument: "Violin (Concertmistress)"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Cello"
+      performer: "Vivian Israel"
+      person_id: "108165"
+      chair: null
+    - instrument: "Bass"
+      performer: "Steve Millhouse"
+      person_id: "101557"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Jeremy King"
+      person_id: "pbp-jeremyking"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Matthew Hydzik"
+      person_id: "76711"
+      character: "Standby"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2015-03-22"
@@ -325,12 +593,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -366,8 +630,9 @@ It Shoulda Been You is a musical with music by Barbara Anselmi and book and lyri
 | --- | --- |
 | Opened | 2015-04-14 |
 | Previewed from | 2015-03-17 |
+| Previews | 31 |
 | Closed | 2015-08-09 |
-| Performances | unknown |
+| Performances | 135 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Brooks Atkinson Theatre, New York |
@@ -387,6 +652,7 @@ No pre-Broadway engagement recorded.
 | Brian Howard | David Burtka |
 | Brian, Marty, Greg | Aaron Finley |
 | George Howard | Michael X Martin |
+| Georgette Howard | Harriet Harris |
 | Greg Madison | Nick Spangler |
 | Jenny Steinberg | Lisa Howard |
 | Jenny, Annie, Aunt Sheila | Farah Alvin |
@@ -394,21 +660,41 @@ No pre-Broadway engagement recorded.
 | Judy, Georgette, Aunt Sheila | Gina Farrell |
 | Marty Kaufman | Josh Grisetti |
 | Mimsy | Anne L Nathan |
+| Mimsy; Aunt Sheila | Anne L Nathan |
 | Murray Steinberg | Chip Zien |
 | Rebecca Steinberg | Sierra Boggess |
 | Rebecca, Annie | Jillian Louis |
 | Uncle Morty | Adam Heller |
+| Unnamed role | Aaron C. Finley |
+| Walt; Uncle Morty | Adam Heller |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert; George Howard; Murray Steinberg; Uncle Morty | Mitchell Greenberg | Understudy/Swing |
+| Brian Howard; Marty Kaufman | Nick Spangler | Understudy/Swing |
+| Brian Howard; Marty Kaufman; Greg Madison | Aaron C. Finley | Understudy/Swing |
+| Jenny Steinberg; Annie Shepard; Aunt Sheila | Farah Alvin | Understudy/Swing |
+| Judy Steinberg | Anne L Nathan | Understudy/Swing |
+| Judy Steinberg; Georgette Howard; Aunt Sheila | Gina Ferrall | Understudy/Swing |
+| Rebecca Steinberg; Annie Shepard | Jillian Louis | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Standby | Matthew Hydzik | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Paul Masse |
+| Conductor | Lawrence Yurman |
+| Orchestrator | Doug Besterman |
 | composer | Barbara Anselmi |
 | orchestrator | Doug Besterman |
 
@@ -416,6 +702,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Lee A Wilkins |
+| Associate Director | Shelley Butler |
+| Choreographer | Josh Rhodes |
+| Director | David Hyde Pierce |
 | associate choreographer | Lee Wilkins |
 | choreographer | Josh Rhodes |
 | director | David Hyde Pierce |
@@ -424,6 +714,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair and Wig Designer | Jeannette Harrington |
+| Assistant Lighting Designer | Benjamin Travis |
+| Assistant Scenic Designer | Hilary Noxon, Kayla D. Nault |
+| Associate Costume Designer | David Kaley |
+| Associate Hair and Wig Designer | Giovanna Calabretta |
+| Associate Lighting Designer | John Demous |
+| Associate Scenic Designer | Adam Karavatakis |
+| Associate Sound Designer | Jason Crystal |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Ken Billington |
+| Make-up Design | Anne Ford Coates |
+| Scenic Design | Anna Louizos |
+| Sound Design | Nevin Steinberg |
 | costume design | William Ivey Long |
 | lighting design | Ken Billington |
 | sound design | Nevin Steinberg |
@@ -432,21 +736,60 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Jenny Peek |
+| Casting | Jay Binder, Merri Sugarman, The TRC Company |
+| Co-Producer | Patty Baker |
+| Company Manager | Thom Clay |
+| Marketing | Type A Marketing |
+| National Press Representative | DKC/O&amp;M |
+| Press Representative | Chelsea Nachman, Molly Barnett, Rick Miramontez, Ryan Ratelle |
+| Producer | Broadway+Across+America, Clear Channel Spectacolor, Daryl Roth, Gloken, James L Nederlander, Jane Bergère, Jayne Baron Sherman, John O'Boyle, Judith Ann Abrams/Jacki Barlia Florin, Old Campus Productions/Ready to Play, Sara Beth Zivitz/Passero Productions, Scott Landis |
 | general manager | Allan Williams |
 | producer | Sara Beth Zivitz |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Katherine Shea, Melanie T Morgan |
+| Production Stage Manager | Bess Marie Glorioso |
+| Stage Manager | Ana M Garcia, Katherine Shea |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Keyboard Programmer | Jeremy King, Taylor Williams, Tim Crook |
+| Bass | Steve Millhouse |
+| Cello | Vivian Israel |
+| Drums/Percussion | Jared Schonig |
+| Keyboard Programmer | Randy Cohen |
+| Keyboards | Lawrence Yurman, Paul Masse |
+| Reeds | Rick Heckman, Tom Murray |
+| Trombone/Bass Trombone | Dan Levine |
+| Violin (Concertmistress) | Cenovia Cummins |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Carla Rose Fisher, Ernie Lijoi, Jill Abramovitz, Michael Cooper, Will Randall |
+| Arrangements | Lawrence Yurman |
+| Book | Brian Hargrove |
+| Concept | Barbara Anselmi |
+| Dance Captain | Farah Alvin |
+| General Management | Aaron Lustbader, Alan Wasser, Allan Williams, Foresight Theatrical, Mark Shacket |
+| Head Properties Supervisor | Scott Monroe |
+| Lyrics | Brian Hargrove |
+| Music | Barbara Anselmi |
+| Music Direction | Lawrence Yurman |
+| Music Preparation | Anixter Rice Music Services |
+| Orchestra Coordinator | John Miller |
+| Originally Produced by | George Street Playhouse |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Christopher M. Pantuso |
+| Technical Supervision | Juniper Street Productions |
 | additional lyrics | Will Randall |
 | book and lyrics | Brian Hargrove |
 | bookwriter | Brian Hargrove |
@@ -490,14 +833,9 @@ Brian tries to confide in Georgette and tells her that he owes everything he has
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

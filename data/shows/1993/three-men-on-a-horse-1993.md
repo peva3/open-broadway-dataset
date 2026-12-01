@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1993-03-23"
   opening: "1993-04-13"
   closing: "1993-05-16"
 counts:
-  previews: null
+  previews: 24
   performances: 39
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1993-04-13"
       end: "1993-05-16"
@@ -184,7 +184,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hotel Maid"
+      performer: "Heather Randall"
+      person_id: "44885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Racetrack Announcer"
+      performer: "Dave Johnson"
+      person_id: "pbp-davejohnson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; Radio Announcer"
+      performer: "Michael Stuhlbarg"
+      person_id: "79217"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Charlie; Harry; Patsy"
+      performer: "Andrew Bloch"
+      person_id: "4649"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; The Tailor"
+      performer: "Danny Burstein"
+      person_id: "21151"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarence Dobbins; Erwin Trowbridge; Mr. Carver"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      covers: null
+      start: null
+      end: null
+    - character: "Moses; The Tailor"
+      performer: "Rand Mitchell"
+      person_id: "91279"
+      covers: null
+      start: null
+      end: null
+    - character: "Audrey Trowbridge; Mabel"
+      performer: "Margery Murray"
+      person_id: "72788"
+      covers: null
+      start: null
+      end: null
+    - character: "Delivery Boy; Frankie"
+      performer: "Michael Stuhlbarg"
+      person_id: "79217"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -192,10 +249,26 @@ people:
       role: "musical director"
       name: "John Kander"
       person_id: "57857"
+    - department: "music"
+      role: "Musical Director"
+      name: "John Kander"
+      person_id: "57857"
     - department: "direction"
       role: "director"
       name: "John Tillinger"
       person_id: "58682"
+    - department: "direction"
+      role: "Director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Fight Choreography"
+      name: "Jerry Mitchell"
+      person_id: "54992"
+    - department: "direction"
+      role: "Founding Director"
+      name: "Tony Randall"
+      person_id: "105952"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -216,6 +289,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marjorie Kellogg"
+      person_id: "74422"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Hair Design"
+      name: "Robert Fama"
+      person_id: "94086"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -223,6 +316,12 @@ people:
     - role: "executive producer"
       name: "Manny Kladitis"
       person_id: "71881"
+    - role: "Executive Producer"
+      name: "Manny Kladitis"
+      person_id: "71881"
+    - role: "Producer"
+      name: "National Actors Theatre"
+      person_id: "pbp-nationalactorstheatre"
   crew:
     - role: "stage manager"
       name: "Bob Borod"
@@ -230,8 +329,21 @@ people:
     - role: "assistant stage manager"
       name: "David John O'Brien"
       person_id: "21889"
+    - role: "Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Assistant Stage Manager"
+      name: "Glen Gardali"
+      person_id: "40919"
+    - role: "Assistant Stage Manager"
+      name: "David O'Brien"
+      person_id: "22110"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Roslyn Cohn"
+      person_id: "96363"
+      character: "Gloria; Hotel Maid"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1993-03-28"
@@ -300,11 +412,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -329,7 +438,7 @@ sources:
 
 # Three Men on a Horse
 
-*Revival play · opened 13 April 1993 at the Lyceum Theatre (Broadway), New York*
+*Revival play · opened 13 April 1993 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -340,12 +449,13 @@ Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and Geo
 | Field | Value |
 | --- | --- |
 | Opened | 1993-04-13 |
-| Previewed from | — |
+| Previewed from | 1993-03-23 |
+| Previews | 24 |
 | Closed | 1993-05-16 |
 | Performances | 39 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -357,6 +467,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Al | Michael Stuhlbarg |
+| Al; Radio Announcer | Michael Stuhlbarg |
 | Audrey Trowbridge | Julie Hagerty |
 | Charlie | Jerry Stiller |
 | Clarence Dobbins | Edmund C Davys |
@@ -369,12 +480,14 @@ No pre-Broadway engagement recorded.
 | Harry | Andrew Bloch |
 | Harry | Joey Faye |
 | Hotel Maid | Heather Harlan |
+| Hotel Maid | Heather Randall |
 | Mabel | Ellen Greene |
 | Mabel | Margery Murray |
 | Moses | Helmar Augustus Cooper |
 | Mr. Carver | John Franklyn Robbins |
 | Patsy | Jack Klugman |
 | Racetrack Announcer | "ii" Dave Johnson |
+| Racetrack Announcer | Dave Johnson |
 | Sylvia | Nora Mae Lyng |
 | The Tailor | John Beal |
 | The Tailor | Rand Mitchell |
@@ -383,24 +496,46 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al; The Tailor | Danny Burstein | Understudy/Swing |
+| Audrey Trowbridge; Mabel | Margery Murray | Understudy/Swing |
+| Charlie; Harry; Patsy | Andrew Bloch | Understudy/Swing |
+| Clarence Dobbins; Erwin Trowbridge; Mr. Carver | Edmund C Davys | Understudy/Swing |
+| Delivery Boy; Frankie | Michael Stuhlbarg | Understudy/Swing |
+| Moses; The Tailor | Rand Mitchell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Gloria; Hotel Maid | Roslyn Cohn | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | John Kander |
 | musical director | John Kander |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
+| Fight Choreography | Jerry Mitchell |
+| Founding Director | Tony Randall |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Hould Ward |
+| Hair Design | Robert Fama |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Marjorie Kellogg |
+| Sound Design | T Richard Fitzgerald |
 | costume designer | Ann Hould Ward |
 | hair designer | Robert Fama |
 | lighting designer | Richard Nelson |
@@ -411,6 +546,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Georgianne Walken, Sheila Jaffe |
+| Executive Producer | Manny Kladitis |
+| General Manager | Niko Companies, Ltd. |
+| General Press Representative | Springer Associates PR |
+| National Actors Theatre Advertising | Ziff Marketing |
+| Producer | National Actors Theatre |
 | associate company manager | Brig Berney |
 | casting | Georgianne Walken |
 | executive producer | Manny Kladitis |
@@ -422,6 +563,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David O'Brien, Glen Gardali |
+| Stage Manager | Robert L Borod |
 | assistant stage manager | David John O'Brien |
 | stage manager | Bob Borod |
 
@@ -433,6 +576,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Bonnie Panson |
+| Technical | Christopher C Smith |
+| Writer | George Abbott, John Cecil Holm |
 | playwright | John Cecil Holm |
 | production supervisor | Bonnie Panson |
 | technical advisor | Christopher C Smith |
@@ -469,14 +615,10 @@ Mild-mannered Erwin Trowbridge, bored with his suburban New Jersey life with his
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

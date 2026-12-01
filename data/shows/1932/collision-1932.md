@@ -156,6 +156,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Second Waiter"
+      performer: "Franklyn Munnell"
+      person_id: "36227"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orchestra Leader"
+      performer: "Charles Palazzi"
+      person_id: "16820"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,8 +178,15 @@ people:
       role: "director (staging)"
       name: "Melville Burke"
       person_id: "78147"
+    - department: "direction"
+      role: "Staging"
+      name: "Melville Burke"
+      person_id: "78147"
   producers:
     - role: "producer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
+    - role: "Producer"
       name: "Lewis E Gensler"
       person_id: "67013"
   crew: []
@@ -234,6 +255,7 @@ sources:
 | --- | --- |
 | Opened | 1932-02-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -263,16 +285,22 @@ No pre-Broadway engagement recorded.
 | Lia | Eva Condon |
 | Milk Woman | Patsy Klein |
 | Olga | June Walker |
+| Orchestra Leader | Charles Palazzi |
 | Orchestra Leader | M Charles Palazzi |
 | Passenger | James Hagan |
 | Porter | Stanley Harrison |
 | Second Waiter | Franklin Munnell |
+| Second Waiter | Franklyn Munnell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,6 +310,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Melville Burke |
 | director (staging) | Melville Burke |
 
 ## Design
@@ -292,6 +321,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lewis E Gensler |
 | producer | Lewis E Gensler |
 
 ## Stage Crew
@@ -306,6 +336,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Source Material (from the German) | István Sebesi, Rudolf Lothar |
+| Writer | John Anderson |
 | playwright | John Anderson |
 
 ## Box Office

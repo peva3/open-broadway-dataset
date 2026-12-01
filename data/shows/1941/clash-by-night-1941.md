@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Potter"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,11 +136,22 @@ people:
       role: "director"
       name: "Lee Strasberg"
       person_id: "65741"
+    - department: "direction"
+      role: "Director"
+      name: "Lee Strasberg"
+      person_id: "65741"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+  producers:
+    - role: "Producer"
+      name: "Billy Rose"
+      person_id: "pbp-billyrose"
   crew: []
   orchestra: []
   replacements: []
@@ -217,6 +235,7 @@ Where ignorant armies clash by night.
 | --- | --- |
 | Opened | 1941-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-07 |
 | Performances | 49 |
 | Intermissions | 0 |
@@ -240,6 +259,7 @@ No pre-Broadway engagement recorded.
 | Mae Wilenski | Tallulah Bankhead |
 | Man | Harold Grau |
 | Mr. Potter | Ralph Chambers |
+| Mr. Potter | Ralph W Chambers |
 | Peggy Coffey | Katherine Locke |
 | Tom | Art Smith |
 | Usher | Stephan Eugene Cole |
@@ -252,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -260,17 +284,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lee Strasberg |
 | director | Lee Strasberg |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Billy Rose |
 
 ## Stage Crew
 
@@ -284,6 +312,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Clifford Odets |
 | playwright | Clifford Odets |
 
 ## Box Office

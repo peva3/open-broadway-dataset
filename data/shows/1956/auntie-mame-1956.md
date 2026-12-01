@@ -247,6 +247,195 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Greer Garson"
+      person_id: "41871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beatrice Lillie"
+      person_id: "8829"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Huntsman; Mr. Loomis; Osbert"
+      performer: "Cris Alexander"
+      person_id: "20036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Pell"
+      person_id: "89377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barry Towsen"
+      person_id: "8603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stanley Vincent"
+      person_id: "pbp-stanleyvincent"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Shurr; Mr. Waldo"
+      performer: "Geoffrey Bryant"
+      person_id: "38185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Florence MacMichael"
+      person_id: "34142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Spivy"
+      person_id: "pbp-spivy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leading Man; Sam"
+      performer: "James Field"
+      person_id: "51509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sellwyn Myers"
+      person_id: "99232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Dennis; Patrick Dennis, as a boy"
+      performer: "Jan Handzlik"
+      person_id: "52392"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Joel"
+      person_id: "pbp-dennisjoel"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Fulmer"
+      person_id: "pbp-rayfulmer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Hickman"
+      person_id: "51649"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Kirkwood"
+      person_id: "51756"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guy Arbury"
+      person_id: "42305"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Walter Greaza"
+      person_id: "109081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Fred"
+      performer: "Paul Lilly"
+      person_id: "87784"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bishop ElefTharosees; Cousin Jeff; Theatre Manager"
+      performer: "William Martel"
+      person_id: "111128"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer; Maid"
+      performer: "Kip McArdle"
+      person_id: "63900"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Isabel Price"
+      person_id: "pbp-isabelprice"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Dudley; Mr. Loomis"
+      performer: "Walter Riemer"
+      person_id: "109280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Lee"
+      person_id: "57963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Lee"
+      person_id: "pbp-marklee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eugene Wilson"
+      person_id: "pbp-eugenewilson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Summers"
+      person_id: "pbp-annsummers"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -255,10 +444,18 @@ people:
       role: "composer (incidental music)"
       name: "Saul Schechtman"
       person_id: "98875"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Saul Schechtman"
+      person_id: "98875"
     - department: "direction"
       role: "director"
       name: "Morton Da Costa"
       person_id: "81929"
+    - department: "direction"
+      role: "Director"
+      name: "Morton DaCosta"
+      person_id: "81930"
     - department: "design"
       role: "costume designer"
       name: "Noel Taylor"
@@ -275,10 +472,28 @@ people:
       role: "hair designer"
       name: "Ronald De Mann"
       person_id: "95742"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ronald Demann"
+      person_id: "95743"
   producers:
     - role: "producer"
       name: "Robert Fryer"
       person_id: "94126"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
   crew:
     - role: "stage manager"
       name: "Duane Camp"
@@ -292,6 +507,21 @@ people:
     - role: "production manager"
       name: "Robert Linden"
       person_id: "94425"
+    - role: "Production Manager"
+      name: "Robert Linden"
+      person_id: "94425"
+    - role: "Stage Manager"
+      name: "Duane Camp"
+      person_id: "25859"
+    - role: "Assistant Stage Manager"
+      name: "Walter Riemer"
+      person_id: "109280"
+    - role: "Assistant Stage Manager"
+      name: "Wally Mohr"
+      person_id: "108879"
+    - role: "Assistant Stage Manager"
+      name: "Frank Roberts"
+      person_id: "35903"
   orchestra: []
   replacements: []
 box_office:
@@ -354,7 +584,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "A Clearing in the Woods"
       - "Candide"
@@ -435,6 +665,7 @@ Auntie Mame is a comedic stage play written by American playwrights Jerome Lawre
 | --- | --- |
 | Opened | 1956-10-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-06-28 |
 | Performances | 639 |
 | Intermissions | 0 |
@@ -456,21 +687,29 @@ No pre-Broadway engagement recorded.
 | Auntie Mame | Rosalind Russell |
 | Beauregard Jackson Pickett Burnside | Robert Smith |
 | Bishop ElefTharosees | William Martel |
+| Bishop ElefTharosees; Cousin Jeff; Theatre Manager | William Martel |
 | Brian O'Bannion | James Monks |
+| Butler; Fred | Paul Lilly |
 | Claude Upson | Walter Klavun |
 | Cousin Fan | Nan McFarland |
 | Cousin Moultrie | Frank Roberts |
 | Customer | Kip McArdle |
 | Customer's Son | Barry Towsen |
+| Customer; Maid | Kip McArdle |
 | Doris Upson | Dorothy Blackburn |
 | Dr. Shurr | Geoffrey Bryant |
+| Dr. Shurr; Mr. Waldo | Geoffrey Bryant |
 | Emory Macdougal | Barry Blake |
 | Fred | Paul Lilly |
 | Gloria Upson | Joyce Lear |
+| Huntsman; Mr. Loomis; Osbert | Cris Alexander |
 | Ito | Yuki Shimoda |
 | Leading Man | James Field |
+| Leading Man; Sam | James Field |
 | Lord Dudley | Walter Riemer |
+| Lord Dudley; Mr. Loomis | Walter Riemer |
 | M. Lindsay Woolsey | John O'Hare |
+| Michael Dennis; Patrick Dennis, as a boy | Jan Handzlik |
 | Mother Burnside | Ethel Cody |
 | Mr. Babcock | Robert Allen |
 | Norah Muldoon | Beulah Garrick |
@@ -480,6 +719,25 @@ No pre-Broadway engagement recorded.
 | Pegeen Ryan | Patricia Jenkins |
 | Ralph Devine | Grant Sullivan |
 | Sally Cato MacDougal | Marian Winters |
+| Unnamed role | Walter Greaza |
+| Unnamed role | Florence MacMichael |
+| Unnamed role | Greer Garson |
+| Unnamed role | Guy Arbury |
+| Unnamed role | James Hickman |
+| Unnamed role | James Kirkwood |
+| Unnamed role | John Lee |
+| Unnamed role | Barry Towsen |
+| Unnamed role | Beatrice Lillie |
+| Unnamed role | Peter Pell |
+| Unnamed role | Sellwyn Myers |
+| Unnamed role | Ann Summers |
+| Unnamed role | Dennis Joel |
+| Unnamed role | Eugene Wilson |
+| Unnamed role | Isabel Price |
+| Unnamed role | Mark Lee |
+| Unnamed role | Ray Fulmer |
+| Unnamed role | Spivy |
+| Unnamed role | Stanley Vincent |
 | Vera Charles | Polly Rowles |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -488,22 +746,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Saul Schechtman |
 | composer (incidental music) | Saul Schechtman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Morton DaCosta |
 | director | Morton Da Costa |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Hair Design | Ronald Demann |
+| Lighting Design | Peggy Clark |
 | costume designer | Noel Taylor |
 | hair designer | Ronald De Mann |
 | lighting designer | Peggy Clark |
@@ -513,6 +780,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden |
+| General Manager | Ben F Stein |
+| Press Representative | Arthur Cantor |
+| Producer | Lawrence Carr, Robert Fryer |
 | advertising | Fred Golden |
 | general manager | Ben F Stein |
 | press representative | Arthur Cantor |
@@ -522,6 +793,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Roberts, Wally Mohr, Walter Riemer |
+| Production Manager | Robert Linden |
+| Stage Manager | Duane Camp |
 | assistant stage manager | Frank Roberts |
 | master carpenter | Joseph Harbach |
 | production manager | Robert Linden |
@@ -535,6 +809,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel by | Patrick Dennis |
+| Miss Russell\'s clothes | Travis Banton |
+| Production Design | Oliver Smith |
+| Writer | Jerome Lawrence, Robert E Lee |
 | assistant to mr. taylor | George Sullivan |
 | playwright | Robert E Lee |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

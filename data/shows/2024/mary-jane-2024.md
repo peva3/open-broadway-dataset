@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2024-04-02"
   opening: "2024-04-23"
   closing: "2024-06-30"
 counts:
@@ -29,15 +29,182 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Mary Jane"
+      performer: "Rachel McAdams"
+      person_id: "pbp-rachelmcadams"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sherry; Dr. Toros"
+      performer: "April Matthis"
+      person_id: "pbp-aprilmatthis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brianne; Chaya"
+      performer: "Susan Pourfar"
+      person_id: "pbp-susanpourfar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amelia; Kat"
+      performer: "Lily Santiago"
+      person_id: "pbp-lilysantiago"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Megumi Nakamura"
+      person_id: "pbp-meguminakamura"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ruthie; Tenkei"
+      performer: "Brenda Wehle"
+      person_id: "12730"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mary Jane; Brianne/Chaya"
+      performer: "Katya Campbell"
+      person_id: "62798"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruthie/Tenkei; Sherry/Dr.Toros"
+      performer: "Susanna Guzmán"
+      person_id: "pbp-susannaguzman"
+      covers: null
+      start: null
+      end: null
+    - character: "Amelia/Kat"
+      performer: "Megumi Nakamura"
+      person_id: "pbp-meguminakamura"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Anne Kauffman"
+      person_id: "5845"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nana Dakin"
+      person_id: "pbp-nanadakin"
+    - department: "direction"
+      role: "Director of Artistic Operations & Communication, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Associate Artistic Director, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - department: "direction"
+      role: "Director of Artistic Producing, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "Director of Play Development, Manhattan Theatre Club"
+      name: "Scott Kaplan"
+      person_id: "pbp-scottkaplan"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Interim Director of Development, Manhattan Theatre Club"
+      name: "Ben Lasser"
+      person_id: "pbp-benlasser"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Chris Batstone"
+      person_id: "pbp-chrisbatstone"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Executive Director, Manhattan Theatre Club"
+      name: "Chris Jennings"
+      person_id: "pbp-chrisjennings"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brenda Abbandandolo"
+      person_id: "pbp-brendaabbandandolo"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Sound Design"
+      name: "Leah Gelpe"
+      person_id: "pbp-leahgelpe"
+    - department: "design"
+      role: "Hair, Wig & Make-up Design"
+      name: "J Jared Janas"
+      person_id: "49556"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Emmie Finckel"
+      person_id: "pbp-emmiefinckel"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Donald Sanders"
+      person_id: "24366"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Elliott"
+      person_id: "63155"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Erica Lauren Maholmes"
+      person_id: "pbp-ericalaurenmaholmes"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Sam Kusnetz"
+      person_id: "pbp-samkusnetz"
+    - department: "design"
+      role: "Associate Hair, Wig & Makeup Designer"
+      name: "Dotty Petersen"
+      person_id: "pbp-dottypetersen"
+  producers:
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer Emeritus, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+  crew:
+    - role: "Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Production Stage Manager"
+      name: "Narda Alcorn"
+      person_id: "83699"
+    - role: "Stage Manager"
+      name: "Abbie Betts"
+      person_id: "pbp-abbiebetts"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nimene Sierra Wureh"
+      person_id: "pbp-nimenesierrawureh"
+      character: "Amelia/Kat"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2024-04-07"
@@ -148,7 +315,7 @@ awards:
     result: "nominated"
     recipient: "Rachel McAdams"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-rachelmcadams"
     productions:
       - "Mary Jane"
     production_ids:
@@ -163,7 +330,7 @@ awards:
     result: "nominated"
     recipient: "Leah Gelpe"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-leahgelpe"
     productions:
       - "Mary Jane"
     production_ids:
@@ -178,7 +345,7 @@ awards:
     result: "nominated"
     recipient: "Anne Kauffman"
     recipient_type: "person"
-    person_id: null
+    person_id: "5845"
     productions:
       - "Mary Jane"
     production_ids:
@@ -192,17 +359,11 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -231,7 +392,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2024-04-23 |
-| Previewed from | — |
+| Previewed from | 2024-04-02 |
+| Previews | unknown |
 | Closed | 2024-06-30 |
 | Performances | 78 |
 | Intermissions | unknown |
@@ -245,11 +407,30 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Amelia; Kat | Lily Santiago |
+| Brianne; Chaya | Susan Pourfar |
+| Mary Jane | Rachel McAdams |
+| Ruthie; Tenkei | Brenda Wehle |
+| Sherry; Dr. Toros | April Matthis |
+| Unnamed role | Megumi Nakamura |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amelia/Kat | Megumi Nakamura | Understudy/Swing |
+| Mary Jane; Brianne/Chaya | Katya Campbell | Understudy/Swing |
+| Ruthie/Tenkei; Sherry/Dr.Toros | Susanna Guzmán | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amelia/Kat | Nimene Sierra Wureh | Replacement Performer |
 
 ## Music
 
@@ -257,19 +438,54 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Associate Artistic Director, Manhattan Theatre Club | Nicki Hunter |
+| Associate Director | Nana Dakin |
+| Director | Anne Kauffman |
+| Director of Artistic Operations & Communication, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Artistic Producing, Manhattan Theatre Club | Stephen M Kaus |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Play Development, Manhattan Theatre Club | Scott Kaplan |
+| Director of Production, Manhattan Theatre Club | Chris Batstone |
+| Executive Director, Manhattan Theatre Club | Chris Jennings |
+| Interim Director of Development, Manhattan Theatre Club | Ben Lasser |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Costume Designer | Donald Sanders |
+| Associate Hair, Wig & Makeup Designer | Dotty Petersen |
+| Associate Lighting Designer | Erica Lauren Maholmes, Ken Elliott |
+| Associate Scenic Designer | Emmie Finckel, Grace Laubacher |
+| Associate Sound Designer | Sam Kusnetz |
+| Costume Design | Brenda Abbandandolo |
+| Hair, Wig & Make-up Design | J Jared Janas |
+| Lighting Design | Ben Stanton |
+| Sound Design | Leah Gelpe |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Caparelliotis Casting, Kelly Gillespie |
+| Company Manager | Lady del Castillo |
+| Executive Producer Emeritus, Manhattan Theatre Club | Barry Grove |
+| General Manager, Manhattan Theatre Club | Robert Carroll |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Amy Kass, Chris Boneau, Colleen Donahue, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Celeste Lagrotteria |
+| Production Stage Manager | Narda Alcorn |
+| Stage Manager | Abbie Betts |
 
 ## Orchestra
 
@@ -277,7 +493,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Artistic Advisor, Manhattan Theatre Club | Kwame Kwei Armah |
+| Playwright | Amy Herzog |
+| Production Photography | Matthew Murphy |
+| Properties Supervisor | Jessica Zivny |
+| Set Design | Lee Jellinek |
+| Vocal Coach | Kate Wilson |
+| Website Design | AKA |
 
 ## Box Office
 
@@ -319,18 +543,15 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

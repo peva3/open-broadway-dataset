@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Harvester"
+      performer: "John Davenport Seymour"
+      person_id: "57231"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,27 @@ people:
       role: "director (staging)"
       name: "John Reich"
       person_id: "58420"
+    - department: "direction"
+      role: "Staging"
+      name: "John Reich"
+      person_id: "58420"
     - department: "design"
       role: "scenic designer"
       name: "Leo Kerz"
       person_id: "66098"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
+      name: "Anthony Parella"
+      person_id: "6230"
+    - role: "Producer"
       name: "Anthony Parella"
       person_id: "6230"
   crew: []
@@ -175,6 +197,7 @@ The play, written as three acts, is unique within the total of Maugham's list of
 | --- | --- |
 | Opened | 1952-10-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-10-25 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -193,6 +216,7 @@ No pre-Broadway engagement recorded.
 | Alice | Joanna Vischer |
 | Colin Tabret | Mark Roberts |
 | Dr. Harvester | John D Seymour |
+| Dr. Harvester | John Davenport Seymour |
 | Major Liconda | Noel Leslie |
 | Maurice Tabret | Charles H McCawley |
 | Mrs. Tabret | Frances Starr |
@@ -205,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +241,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Reich |
 | director (staging) | John Reich |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | scenic designer | Leo Kerz |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Anthony Parella |
 | producer | Anthony Parella |
 
 ## Stage Crew
@@ -239,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | W Somerset Maugham |
 | playwright | W Somerset Maugham |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1948-11-11"
       end: "1948-12-18"
@@ -142,12 +142,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Wallace"
+      performer: "King Calder"
+      person_id: "pbp-kingcalder"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kurt Heger"
+      performer: "Kevin Mccarthy"
+      person_id: "99437"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -158,8 +176,19 @@ people:
       role: "costume designer"
       name: "Rose Bogdanoff"
       person_id: "96060"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Bogdanoff"
+      person_id: "96060"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew:
@@ -167,6 +196,12 @@ people:
       name: "Barbara Adams"
       person_id: "8104"
     - role: "assistant stage manager"
+      name: "Lee Parry"
+      person_id: "65698"
+    - role: "Stage Manager"
+      name: "Barbara Adams"
+      person_id: "8104"
+    - role: "Assistant Stage Manager"
       name: "Lee Parry"
       person_id: "65698"
   orchestra: []
@@ -224,7 +259,7 @@ sources:
 
 # Bravo!
 
-*Original play · opened 11 November 1948 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 11 November 1948 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -232,11 +267,12 @@ sources:
 | --- | --- |
 | Opened | 1948-11-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-12-18 |
 | Performances | 44 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -253,6 +289,7 @@ No pre-Broadway engagement recorded.
 | Jeffrey Crandall | Frank Conroy |
 | Jimmy Flint | Arthur Havel |
 | Kurt Heger | Kevin McCarthy |
+| Kurt Heger | Kevin Mccarthy |
 | Lew Gilbert | Morton Havel |
 | Lisa Kemper | Christiane Grautoff |
 | Martin Link | Edgar Stehli |
@@ -262,6 +299,7 @@ No pre-Broadway engagement recorded.
 | Stephanie | Zolya Talma |
 | Vilna Prager | Janet Fox |
 | Wallace | Calder |
+| Wallace | King Calder |
 | Zoltan Lazko | Oscar Homolka |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -269,6 +307,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -278,12 +320,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Bogdanoff |
+| Scenic Design | Leo Kerz |
 | costume designer | Rose Bogdanoff |
 | scenic designer | Leo Kerz |
 
@@ -291,6 +336,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Kenneth Gray |
+| General Manager | Ben A Boyar |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Mary Ward |
+| Producer | Max Gordon |
 | advertising | Kenneth Gray |
 | general manager | Ben A Boyar |
 | general press representative | Nat Dorfman |
@@ -301,6 +351,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lee Parry |
+| Stage Manager | Barbara Adams |
 | assistant stage manager | Lee Parry |
 | stage manager | Barbara Adams |
 
@@ -312,6 +364,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edna Ferber, George S Kaufman |
 | playwright | George S Kaufman |
 
 ## Box Office

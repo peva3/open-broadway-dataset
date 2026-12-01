@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-03-19"
-  closing: null
+  closing: "1934-04-01"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1934-03-19"
-      end: null
+      end: "1934-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -101,7 +101,17 @@ people:
       role: "director (staging)"
       name: "Milton Stiefel"
       person_id: "80150"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Stiefel"
+      person_id: "80150"
+  producers:
+    - role: "Producer"
+      name: "Milton Stiefel"
+      person_id: "80150"
+    - role: "Producer"
+      name: "Frank Lewis"
+      person_id: "35678"
   crew: []
   orchestra: []
   replacements: []
@@ -138,7 +148,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -168,12 +177,13 @@ sources:
 | --- | --- |
 | Opened | 1934-03-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-04-01 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -199,6 +209,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -207,6 +221,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Milton Stiefel |
 | director (staging) | Milton Stiefel |
 
 ## Design
@@ -215,7 +230,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Frank Lewis, Milton Stiefel |
 
 ## Stage Crew
 
@@ -229,6 +246,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | George Oppenheimer |
+| Translation | George Oppenheimer |
+| Writer | Jacques Deval |
 | playwright | Jacques Deval |
 
 ## Box Office
@@ -249,7 +269,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

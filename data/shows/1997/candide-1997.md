@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1997-04-19"
   opening: "1997-04-29"
   closing: "1997-07-27"
 counts:
-  previews: null
+  previews: 10
   performances: 104
   intermissions: 1
 runtime_minutes: null
@@ -275,7 +275,205 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Businessman; Dr. Pangloss; Governor; Police Chief; Sage; Voltaire"
+      performer: "Jim Dale"
+      person_id: "55467"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cunegonde [at certain performances]"
+      performer: "Glenda Balkan"
+      person_id: "40940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aristocrat; Baron Von Thunder; Columbo; Grand Inquisitor; Pasha-Prefect of Constantinople"
+      performer: "Mal Z Lawrence"
+      person_id: "71735"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Avery Saltzman"
+      person_id: "pbp-averysaltzman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Issachar; Father Bernard; Hugo; Judge Gomez; Radu; Turhan Bey"
+      performer: "Arte Johnson"
+      person_id: "6804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sheep"
+      performer: "D'Vorah Bailey"
+      person_id: "20301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Heresy Agent"
+      performer: "David Girolmo"
+      person_id: "21771"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Bulgarian Soldier; Ensemble"
+      performer: "Paul Harman"
+      person_id: "87672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Governor's Aide"
+      performer: "Allen Hidalgo"
+      person_id: "3774"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baroness Von Thunder; Ensemble"
+      performer: "Julie Johnson"
+      person_id: "61199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Huntsman; Lion"
+      performer: "Seth Malkin"
+      person_id: "99342"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Sheep"
+      performer: "Nanne Puritz"
+      person_id: "83643"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Standby for Jim Dale"
+      performer: "John Lankston"
+      person_id: "57944"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; 2nd Bulgarian; Heresy Agent"
+      performer: "Matthew Aibel"
+      person_id: "76653"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Baroness Von Thunder; Sheep"
+      performer: "Rachel Coloff"
+      person_id: "90834"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Huntsman; Lion"
+      performer: "Joseph P McDonnell"
+      person_id: "59901"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Starla Pace"
+      person_id: "100998"
+      covers: null
+      start: null
+      end: null
+    - character: "Businessman; Dr. Pangloss; Governor; Police Chief; Sage; Voltaire"
+      performer: "Mal Z Lawrence"
+      person_id: "71735"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Von Thunder; Businessman; Columbo; Don Issachar; Dr. Pangloss; Father Bernard; Governor; Grand Inquisitor; Hugo; Judge Gomez; Pasha-Prefect of Constantinople; Police Chief; Radu; Sage; Turhan Bey; Voltaire"
+      performer: "Paul Harman"
+      person_id: "87672"
+      covers: null
+      start: null
+      end: null
+    - character: "Candide"
+      performer: "Chad Larget"
+      person_id: "15772"
+      covers: null
+      start: null
+      end: null
+    - character: "Candide"
+      performer: "Eric van Hoven"
+      person_id: "31291"
+      covers: null
+      start: null
+      end: null
+    - character: "Cunegonde; Paquette"
+      performer: "Nanne Puritz"
+      person_id: "83643"
+      covers: null
+      start: null
+      end: null
+    - character: "Cunegonde; Sheep"
+      performer: "Mary Kate Boulware"
+      person_id: "75944"
+      covers: null
+      start: null
+      end: null
+    - character: "Old Lady"
+      performer: "Julie Johnson"
+      person_id: "61199"
+      covers: null
+      start: null
+      end: null
+    - character: "Baroness Von Thunder; Old Lady"
+      performer: "Joy Hermalyn"
+      person_id: "60449"
+      covers: null
+      start: null
+      end: null
+    - character: "Paquette"
+      performer: "Shannon Lewis"
+      person_id: "99494"
+      covers: null
+      start: null
+      end: null
+    - character: "Maximilian"
+      performer: "Ken Krugman"
+      person_id: "63179"
+      covers: null
+      start: null
+      end: null
+    - character: "Maximilian"
+      performer: "Seth Malkin"
+      person_id: "99342"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron Von Thunder; Columbo; Don Issachar; Father Bernard; Grand Inquisitor; Hugo; Judge Gomez; Pasha-Prefect of Constantinople; Radu; Turhan Bey"
+      performer: "David Girolmo"
+      person_id: "21771"
+      covers: null
+      start: null
+      end: null
+    - character: "Huntsman; Lion"
+      performer: "Alvin Crawford"
+      person_id: "4091"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheep"
+      performer: "Diana Brownstone"
+      person_id: "23253"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -307,6 +505,38 @@ people:
       role: "lyricist (additional lyrics)"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Conductor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Hostetter"
+      person_id: "87703"
+    - department: "music"
+      role: "Composer"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Eric Stern"
+      person_id: "31258"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Hershy Kay"
+      person_id: "46901"
+    - department: "music"
+      role: "Music Continuity and Additional Orchestrations"
+      name: "John Mauceri"
+      person_id: "58079"
     - department: "direction"
       role: "assistant to the director"
       name: "Arthur Masella"
@@ -319,6 +549,22 @@ people:
       role: "choreographer"
       name: "Patricia Birch"
       person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sherry Gilpin"
+      person_id: "pbp-sherrygilpin"
+    - department: "direction"
+      role: "Production & Technical Director"
+      name: "Don Finlayson"
+      person_id: "23960"
     - department: "design"
       role: "hair designer"
       name: "Bobby H Grayson"
@@ -339,10 +585,53 @@ people:
       role: "lighting designer"
       name: "Ken Billington"
       person_id: "63139"
+    - department: "design"
+      role: "Costume Design"
+      name: "Judith Dolan"
+      person_id: "60683"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Hair Design"
+      name: "Bobby H Grayson"
+      person_id: "12285"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Sheila Kehoe"
+      person_id: "pbp-sheilakehoe"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Benjamin Pearcy"
+      person_id: "9435"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Ron Sinko"
+      person_id: "95692"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Rand Angelicola"
+      person_id: "pbp-randangelicola"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Jean Block"
+      person_id: "53445"
   producers:
     - role: "producer"
       name: "Inc. Livent"
       person_id: "68120"
+    - role: "Producer"
+      name: "Livent, Inc."
+      person_id: "pbp-liventinc"
   crew:
     - role: "stage manager"
       name: "Bonnie Panson"
@@ -350,6 +639,18 @@ people:
     - role: "assistant stage manager"
       name: "Robbie Young"
       person_id: "93648"
+    - role: "Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Assistant Stage Manager"
+      name: "Robbie Young"
+      person_id: "93648"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Aibel"
+      person_id: "76653"
+    - role: "Stage Manager"
+      name: "Andrew Fenton"
+      person_id: "4696"
   orchestra:
     - instrument: "flute"
       performer: "Brian Miller"
@@ -403,7 +704,123 @@ people:
       performer: "Steven Hartman"
       person_id: "101657"
       chair: null
-  replacements: []
+    - instrument: "Percussion"
+      performer: "Paul Hostetter"
+      person_id: "87703"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Erica Kiesewetter"
+      person_id: "31300"
+      chair: null
+    - instrument: "Bass"
+      performer: "Judith Sugarman"
+      person_id: "60742"
+      chair: null
+    - instrument: "Bassoon"
+      performer: "Jeffrey Marchand"
+      person_id: "54329"
+      chair: null
+    - instrument: "Cello"
+      performer: "Adam Grabois"
+      person_id: "779"
+      chair: null
+    - instrument: "Cello"
+      performer: "Roger Shell"
+      person_id: "95462"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Meryl Abt"
+      person_id: "pbp-merylabt"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Steven Hartman"
+      person_id: "101657"
+      chair: null
+    - instrument: "Flute"
+      performer: "Brian Miller"
+      person_id: "12914"
+      chair: null
+    - instrument: "Flute"
+      performer: "Laura Conwesser"
+      person_id: "pbp-lauraconwesser"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Leise Anschuetz Paer"
+      person_id: "65867"
+      chair: null
+    - instrument: "Harp"
+      performer: "Grace Paradise"
+      person_id: "41657"
+      chair: null
+    - instrument: "Oboe"
+      performer: "Robert Ingliss"
+      person_id: "94282"
+      chair: null
+    - instrument: "Percussion"
+      performer: "James Preiss"
+      person_id: "52033"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Tom Partington"
+      person_id: "105551"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Kenneth Finn"
+      person_id: "63335"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Carl Albach"
+      person_id: "pbp-carlalbach"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Dent"
+      person_id: "57263"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Marcus Rojas"
+      person_id: "72234"
+      chair: null
+    - instrument: "Viola"
+      performer: "Sarah Adams"
+      person_id: "98677"
+      chair: null
+    - instrument: "Viola"
+      performer: "Shelley Holland Moritz"
+      person_id: "99715"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Lim Dutton"
+      person_id: "29655"
+      chair: null
+    - instrument: "Violin"
+      performer: "Aloysia Friedmann"
+      person_id: "pbp-aloysiafriedmann"
+      chair: null
+    - instrument: "Violin"
+      performer: "Elizabeth Chang"
+      person_id: "pbp-elizabethchang"
+      chair: null
+    - instrument: "Violin"
+      performer: "Laura Frautschi"
+      person_id: "pbp-laurafrautschi"
+      chair: null
+    - instrument: "Violin"
+      performer: "John Connelly"
+      person_id: "pbp-johnconnelly"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Melissa Hart"
+      person_id: "78102"
+      character: "Baroness Von Thunder; Ensemble; Old Lady"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1997-04-20"
@@ -568,11 +985,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -601,7 +1015,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1997-04-29 |
-| Previewed from | — |
+| Previewed from | 1997-04-19 |
+| Previews | 10 |
 | Closed | 1997-07-27 |
 | Performances | 104 |
 | Intermissions | 1 |
@@ -617,11 +1032,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 2nd Bulgarian Soldier; Ensemble | Paul Harman |
+| Aristocrat; Baron Von Thunder; Columbo; Grand Inquisitor; Pasha-Prefect of Constantinople | Mal Z Lawrence |
 | Baroness Von Thunder | Julie Johnson |
+| Baroness Von Thunder; Ensemble | Julie Johnson |
+| Businessman; Dr. Pangloss; Governor; Police Chief; Sage; Voltaire | Jim Dale |
 | Candide | Jason Danieley |
 | Columbo | Mal Z Lawrence |
 | Cunegonde | Glenda Balkan |
 | Cunegonde | Harolyn Blackwell |
+| Cunegonde [at certain performances] | Glenda Balkan |
+| Don Issachar; Father Bernard; Hugo; Judge Gomez; Radu; Turhan Bey | Arte Johnson |
 | Ensemble | Wendy Hilliard |
 | Ensemble | Chad Larget |
 | Ensemble | Christopher F Davis |
@@ -639,6 +1060,11 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paul Harman |
 | Ensemble | Shannon Lewis |
 | Ensemble | Sherrita Duran |
+| Ensemble; Governor's Aide | Allen Hidalgo |
+| Ensemble; Heresy Agent | David Girolmo |
+| Ensemble; Huntsman; Lion | Seth Malkin |
+| Ensemble; Sheep | D'Vorah Bailey |
+| Ensemble; Sheep | Nanne Puritz |
 | Governor | Jim Dale |
 | Governor's Aide | Allen Hidalgo |
 | Heresy Agent | David Girolmo |
@@ -652,17 +1078,51 @@ No pre-Broadway engagement recorded.
 | Performer | Rachel Coloff |
 | Radu | Arte Johnson |
 | Sheep | D'Vorah Bailey |
+| Unnamed role | Avery Saltzman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baron Von Thunder; Businessman; Columbo; Don Issachar; Dr. Pangloss; Father Bernard; Governor; Grand Inquisitor; Hugo; Judge Gomez; Pasha-Prefect of Constantinople; Police Chief; Radu; Sage; Turhan Bey; Voltaire | Paul Harman | Understudy/Swing |
+| Baron Von Thunder; Columbo; Don Issachar; Father Bernard; Grand Inquisitor; Hugo; Judge Gomez; Pasha-Prefect of Constantinople; Radu; Turhan Bey | David Girolmo | Understudy/Swing |
+| Baroness Von Thunder; Old Lady | Joy Hermalyn | Understudy/Swing |
+| Businessman; Dr. Pangloss; Governor; Police Chief; Sage; Voltaire | Mal Z Lawrence | Understudy/Swing |
+| Candide | Chad Larget | Understudy/Swing |
+| Candide | Eric van Hoven | Understudy/Swing |
+| Cunegonde; Paquette | Nanne Puritz | Understudy/Swing |
+| Cunegonde; Sheep | Mary Kate Boulware | Understudy/Swing |
+| Huntsman; Lion | Alvin Crawford | Understudy/Swing |
+| Maximilian | Ken Krugman | Understudy/Swing |
+| Maximilian | Seth Malkin | Understudy/Swing |
+| Old Lady | Julie Johnson | Understudy/Swing |
+| Paquette | Shannon Lewis | Understudy/Swing |
+| Sheep | Diana Brownstone | Understudy/Swing |
+| Standby for Jim Dale | John Lankston | Understudy/Swing |
+| Swing | Starla Pace | Understudy/Swing |
+| Swing; 2nd Bulgarian; Heresy Agent | Matthew Aibel | Understudy/Swing |
+| Swing; Baroness Von Thunder; Sheep | Rachel Coloff | Understudy/Swing |
+| Swing; Huntsman; Lion | Joseph P McDonnell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Baroness Von Thunder; Ensemble; Old Lady | Melissa Hart | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Paul Hostetter |
+| Composer | Leonard Bernstein |
+| Conductor | Eric Stern |
+| Music Continuity and Additional Orchestrations | John Mauceri |
+| Musical Director | Eric Stern |
+| Musical Supervisor | Eric Stern |
+| Orchestrations | Hershy Kay, Leonard Bernstein |
 | associate conductor | Paul Hostetter |
 | composer | Leonard Bernstein |
 | conductor | Eric Stern |
@@ -675,6 +1135,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Sherry Gilpin |
+| Choreographer | Patricia Birch |
+| Director | Harold Prince |
+| Production & Technical Director | Don Finlayson |
 | assistant to the director | Arthur Masella |
 | choreographer | Patricia Birch |
 | director | Harold Prince |
@@ -683,6 +1147,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair Design | Jean Block |
+| Assistant Scenic Design | Rand Angelicola |
+| Assistant Sound Design | Peter Hylenski |
+| Associate Costume Design | Sheila Kehoe |
+| Associate Lighting Design | Benjamin Pearcy |
+| Associate Sound Design | Ron Sinko |
+| Costume Design | Judith Dolan |
+| Hair Design | Bobby H Grayson |
+| Lighting Design | Ken Billington |
+| Sound Design | Jonathan Deans |
 | costume designer | Judith Dolan |
 | hair designer | Bobby H Grayson |
 | lighting designer | Ken Billington |
@@ -693,6 +1167,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne, Wilner &amp; Weiner, Inc. |
+| Associate Company Manager | Ken Davenport |
+| Associate Press Representative | Wayne Wolfe |
+| Casting | Arnold J. Mungioli, Beth Russell |
+| Company Manager | Jim Brandeberry |
+| General Manager | Frank Scardino |
+| General Press Representative | Mary Bryant |
+| Producer | Livent, Inc. |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Beth Russell |
 | company manager | Jim Brandeberry |
@@ -704,6 +1186,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Matthew Aibel, Robbie Young |
+| Stage Manager | Andrew Fenton, Bonnie Panson |
 | assistant stage manager | Robbie Young |
 | stage manager | Bonnie Panson |
 
@@ -711,6 +1195,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Judith Sugarman |
+| Bassoon | Jeffrey Marchand |
+| Cello | Adam Grabois, Roger Shell |
+| Clarinet | Meryl Abt, Steven Hartman |
+| Concertmaster | Erica Kiesewetter |
+| Flute | Brian Miller, Laura Conwesser |
+| French Horn | Chris Komer, Leise Anschuetz Paer |
+| Harp | Grace Paradise |
+| Oboe | Robert Ingliss |
+| Percussion | James Preiss, Paul Hostetter, Tom Partington |
+| Trombone | Dick Clark, Kenneth Finn |
+| Trumpet | Carl Albach, John Dent |
+| Tuba | Marcus Rojas |
+| Viola | Sarah Adams, Shelley Holland Moritz |
+| Violin | Aloysia Friedmann, Elizabeth Chang, Elizabeth Lim Dutton, John Connelly, Laura Frautschi |
 | bass | Judith Sugarman |
 | bassoon | Jeffrey Marchand |
 | cello | Roger Shell |
@@ -729,6 +1228,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | John Latouche, Stephen Sondheim |
+| Assistant to Mr. Prince | Arthur Masella |
+| Book | Hugh Wheeler |
+| Book Adapted from Voltaire | Hugh Wheeler |
+| Dance Captain | Deanna Dys |
+| Lyrics | Richard Wilbur |
+| Musical Coordinator | John Miller |
+| Photographer | Catherine Ashmore, Michael Cooper |
+| Production Supervisor | Clayton Phillips |
+| Provided Acrobatic Dancers | Antigravity, Inc. |
+| Set Design | Clarke Dunham |
 | adaptation | Hugh Wheeler |
 | bookwriter | Lillian Hellman |
 | concert master | Erica Kiesewetter |
@@ -779,13 +1289,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

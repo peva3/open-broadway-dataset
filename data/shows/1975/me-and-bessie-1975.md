@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-18"
   opening: "1975-10-22"
   closing: "1976-12-05"
 counts:
-  previews: null
+  previews: 2
   performances: 453
   intermissions: 1
 runtime_minutes: null
@@ -65,7 +65,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bessie Smith"
+      performer: "Linda Hopkins"
+      person_id: "67764"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas M Pollard"
+      person_id: "104621"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Man"
+      performer: "Thomas M Pollard"
+      person_id: "104621"
+      covers: null
+      start: null
+      end: null
+    - character: "Woman"
+      performer: "Alfre Woodard"
+      person_id: "2852"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -73,8 +99,44 @@ people:
       role: "musical director"
       name: "Howlett Smith"
       person_id: "47584"
+    - department: "music"
+      role: "Composer"
+      name: "D. Akers"
+      person_id: "pbp-dakers"
+    - department: "music"
+      role: "Composer"
+      name: "Eddie Green"
+      person_id: "26745"
+    - department: "music"
+      role: "Composer"
+      name: "Graham Prince"
+      person_id: "pbp-grahamprince"
+    - department: "music"
+      role: "Composer"
+      name: "J. Henry"
+      person_id: "pbp-jhenry"
+    - department: "music"
+      role: "Composer"
+      name: "Joseph Hayden"
+      person_id: "pbp-josephhayden"
+    - department: "music"
+      role: "Composer"
+      name: "Lil Green"
+      person_id: "pbp-lilgreen"
+    - department: "music"
+      role: "Composer"
+      name: "Theodore M Metz"
+      person_id: "104163"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howlett Smith"
+      person_id: "47584"
     - department: "direction"
       role: "director"
+      name: "Robert Greenwald"
+      person_id: "94174"
+    - department: "direction"
+      role: "Director"
       name: "Robert Greenwald"
       person_id: "94174"
     - department: "design"
@@ -89,10 +151,31 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Harris"
+      person_id: "24263"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pete Menefee"
+      person_id: "88980"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Lee Apostoleris"
       person_id: "65550"
+    - role: "Producer"
+      name: "Lee Apostoleris"
+      person_id: "65550"
+    - role: "Original Producer"
+      name: "Lee Apostoleris"
+      person_id: "65550"
+    - role: "Original Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
   crew:
     - role: "stage manager"
       name: "Bethe Ward"
@@ -100,6 +183,18 @@ people:
     - role: "production stage manager"
       name: "Lani Sundsten"
       person_id: "64597"
+    - role: "Production Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Stage Manager"
+      name: "Bethe Ward"
+      person_id: "10365"
+    - role: "Production Stage Manager"
+      name: "Lani Sundsten"
+      person_id: "64597"
+    - role: "Stage Manager"
+      name: "Sam Stickler"
+      person_id: "98209"
   orchestra: []
   replacements: []
 box_office:
@@ -131,11 +226,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -174,7 +266,8 @@ In and Around Town, a weekly critical guide for entertainment in New …
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-22 |
-| Previewed from | — |
+| Previewed from | 1975-10-18 |
+| Previews | 2 |
 | Closed | 1976-12-05 |
 | Performances | 453 |
 | Intermissions | 1 |
@@ -190,9 +283,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bessie Smith | Linda Hopkins |
 | Man | Thomas M Pollard |
 | Man | Lester Wilson |
 | Performer | Linda Hopkins |
+| Unnamed role | Thomas M Pollard |
 | Woman | Alfre Woodard |
 | Woman | Gerri Dean |
 
@@ -200,24 +295,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Man | Thomas M Pollard | Understudy/Swing |
+| Woman | Alfre Woodard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | D. Akers, Eddie Green, Graham Prince, J. Henry, Joseph Hayden, Lil Green, Theodore M Metz |
+| Musical Director | Howlett Smith |
 | musical director | Howlett Smith |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Greenwald |
 | director | Robert Greenwald |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pete Menefee |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Donald Harris |
 | costume designer | Pete Menefee |
 | lighting designer | Tharon Musser |
 | scenic designer | Donald Harris |
@@ -226,6 +334,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | James Fiore, Jose Véga, Susan Bell |
+| General Manager | Emanuel Azenberg, Maria Di Dia |
+| General Press Representative | Les Schecter Associates, The Merlin Group, Ltd. |
+| Original Producer | Center Theatre Group, Lee Apostoleris |
+| Press Representative | Sandra Manley |
+| Producer | Lee Apostoleris |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Jose Véga |
 | general manager | Emanuel Azenberg |
@@ -237,6 +352,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lani Sundsten, Martin Herzer |
+| Stage Manager | Bethe Ward, Sam Stickler |
 | production stage manager | Lani Sundsten |
 | stage manager | Bethe Ward |
 
@@ -248,6 +365,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Linda Hopkins, Will Holt |
+| Conception | Linda Hopkins, Will Holt |
+| Conducted | Howlett Smith |
+| Musical Coordinator | Earl Shendell |
+| Special Dance Sequences | Lester Wilson |
 | conceiver | Linda Hopkins |
 | musical coordinator | Earl Shendell |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -270,8 +392,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -279,7 +399,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

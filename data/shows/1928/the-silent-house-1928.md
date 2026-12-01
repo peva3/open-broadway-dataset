@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-02-07"
-  closing: null
+  closing: "1928-10-01"
 counts:
   previews: null
   performances: 277
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1928-02-07"
-      end: null
+      end: "1928-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Señor Leon Peroda"
+      performer: "Luis Alberni"
+      person_id: "70117"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mateo"
+      performer: "James Macdonald"
+      person_id: "51852"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +122,19 @@ people:
       role: "director (staging)"
       name: "C W Hunt"
       person_id: "13859"
+    - department: "direction"
+      role: "Director"
+      name: "C W Hunt"
+      person_id: "13859"
+    - department: "direction"
+      role: "Staging"
+      name: "C W Hunt"
+      person_id: "13859"
   producers:
     - role: "producer"
+      name: "Lee Shubert"
+      person_id: "65730"
+    - role: "Producer"
       name: "Lee Shubert"
       person_id: "65730"
   crew: []
@@ -148,7 +173,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,12 +202,13 @@ sources:
 | --- | --- |
 | Opened | 1928-02-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-10-01 |
 | Performances | 277 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -200,7 +225,9 @@ No pre-Broadway engagement recorded.
 | Ho-Fang | Clarke Silvernail |
 | Jacob Herrington | Wyrley Birch |
 | Mateo | "ii" James Macdonald |
+| Mateo | James Macdonald |
 | Philip Barty | Gerald Oliver Smith |
+| Señor Leon Peroda | Luis Alberni |
 | T'mala | Helen Chandler |
 | Unnamed role | Luis Alberni |
 
@@ -210,6 +237,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +249,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | C W Hunt |
+| Staging | C W Hunt |
 | director (staging) | C W Hunt |
 
 ## Design
@@ -228,6 +261,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lee Shubert |
 | producer | Lee Shubert |
 
 ## Stage Crew
@@ -242,6 +276,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Pickett, John G. Brandon |
 | playwright | George Pickett |
 
 ## Box Office
@@ -262,7 +297,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

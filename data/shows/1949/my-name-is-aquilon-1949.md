@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1949-02-09"
       end: "1949-03-07"
@@ -101,6 +101,10 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -109,10 +113,25 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Valentina"
+      person_id: "pbp-valentina"
+    - department: "design"
+      role: "Costume Design"
+      name: "Castillo"
+      person_id: "pbp-castillo"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -170,7 +189,7 @@ sources:
 
 # My Name Is Aquilon
 
-*Original play · opened 09 February 1949 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 09 February 1949 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -178,11 +197,12 @@ sources:
 | --- | --- |
 | Opened | 1949-02-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-03-07 |
 | Performances | 31 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -209,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -217,12 +241,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Castillo, Valentina |
+| Scenic Design | Stewart Chaney |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Stewart Chaney |
 
@@ -230,6 +257,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -244,6 +272,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Play by | Jean Pierre Aumont |
+| Writer | Philip Barry |
 | playwright | Philip Barry |
 
 ## Box Office

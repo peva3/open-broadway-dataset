@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-07-04"
   opening: "2001-07-11"
   closing: "2001-09-23"
 counts:
-  previews: null
+  previews: 7
   performances: 83
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Sandra Markowitz"
+      performer: "Lauren Bone"
+      person_id: "65062"
+      covers: null
+      start: null
+      end: null
+    - character: "Albert Amundson; Arnold Burns; Leo Herman"
+      performer: "Eric Siegel"
+      person_id: "31252"
+      covers: null
+      start: null
+      end: null
+    - character: "Murray Burns"
+      performer: "Russ Anderson"
+      person_id: "96896"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick Burns"
+      performer: "Ricky Ashley"
+      person_id: "93377"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +132,14 @@ people:
       role: "director"
       name: "John Rando"
       person_id: "58401"
+    - department: "direction"
+      role: "Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Producing Director, Theatre Previews at Duke"
+      name: "Zannie Voss"
+      person_id: "pbp-zannievoss"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -144,6 +176,30 @@ people:
       role: "assistant to the set designer"
       name: "Warren Karp"
       person_id: "109519"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Allen Moyer"
+      person_id: "3796"
+    - department: "design"
+      role: "Costume Design"
+      name: "Martin Pakledinaz"
+      person_id: "75332"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian MacDevitt"
+      person_id: "12901"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -154,11 +210,35 @@ people:
     - role: "producer (in association with)"
       name: "Previews At Duke"
       person_id: "103989"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Raymond J Greenwald"
+      person_id: "91730"
+    - role: "Producer"
+      name: "Norma Langworthy"
+      person_id: "pbp-normalangworthy"
+    - role: "Producer"
+      name: "James Fuld Jr."
+      person_id: "51533"
+    - role: "Producer"
+      name: "Irving Welzer"
+      person_id: "48814"
   crew:
     - role: "production manager"
       name: "Arthur Siccardi"
       person_id: "7303"
     - role: "stage manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
   orchestra: []
@@ -251,11 +331,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -292,7 +369,8 @@ A Thousand Clowns is a comedic stage play written by American playwright Herb Ga
 | Field | Value |
 | --- | --- |
 | Opened | 2001-07-11 |
-| Previewed from | — |
+| Previewed from | 2001-07-04 |
+| Previews | 7 |
 | Closed | 2001-09-23 |
 | Performances | 83 |
 | Intermissions | 0 |
@@ -323,7 +401,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Albert Amundson; Arnold Burns; Leo Herman | Eric Siegel | Understudy/Swing |
+| Murray Burns | Russ Anderson | Understudy/Swing |
+| Nick Burns | Ricky Ashley | Understudy/Swing |
+| Sandra Markowitz | Lauren Bone | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -333,12 +420,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Rando |
+| Producing Director, Theatre Previews at Duke | Zannie Voss |
 | director | John Rando |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Jason Lyons |
+| Costume Design | Martin Pakledinaz |
+| Lighting Design | Brian MacDevitt |
+| Scenic Design | Allen Moyer |
+| Sound Design | Peter Fitzgerald |
+| Wig Design | Paul Huntley |
 | assistant to the costume designer | Kate Carroll |
 | assistant to the set designer | Warren Karp |
 | assistant to the sound designer | Randy Hansen |
@@ -353,6 +448,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Liz Woodman Casting |
+| Company Manager | Maggie Edelman |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | The Nancy Richards Group |
+| Press Representative | Irene Gandy |
+| Producer | Irving Welzer, James Fuld Jr., Jeffrey Richards, Norma Langworthy, Raymond J Greenwald |
 | advertising | Inc. Serino Coyne |
 | casting | Elizabeth R Woodman |
 | company manager | Maggie Edelman |
@@ -366,6 +469,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Robert Kellogg |
 | production manager | Arthur Siccardi |
 | stage manager | Robert Kellogg |
 
@@ -377,6 +483,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| In Association with | Theatre Previews at Duke |
+| Promotions | The Nancy Richards Group |
+| Writer | Herb Gardner |
 | playwright | Herb Gardner |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -411,15 +520,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

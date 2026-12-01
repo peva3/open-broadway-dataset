@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-01-10"
-  closing: null
+  closing: "1938-01-31"
 counts:
   previews: null
   performances: 8
@@ -22,7 +22,7 @@ venues:
     - name: "Broadhurst Theatre"
       city: "New York"
       start: "1938-01-10"
-      end: null
+      end: "1938-01-31"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Scurlock"
+      performer: "Dame May Whitty"
+      person_id: "pbp-damemaywhitty"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,14 +164,25 @@ people:
       role: "director (staging)"
       name: "John Cromwell"
       person_id: "57187"
+    - department: "direction"
+      role: "Staging"
+      name: "John Cromwell"
+      person_id: "57187"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Inc. Marwell Production"
       person_id: "75502"
+    - role: "Producer"
+      name: "Marwell Production, Inc."
+      person_id: "pbp-marwellproductioninc"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1938-01-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-01-31 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Broadhurst Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -256,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Mistress Binns | Brenda Forbes |
 | Mrs. Howe | Ethel Morrison |
 | Mrs. Scurlock | May Whitty |
+| Mrs. Scurlock | Dame May Whitty |
 | Partridge | Martin Wolfson |
 | Patrick | Harold Thomas |
 | Podd | Frieda Altman |
@@ -270,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -278,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Cromwell |
 | director (staging) | John Cromwell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Marwell Production, Inc. |
 | producer | Inc. Marwell Production |
 
 ## Stage Crew
@@ -304,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Horace Jackson |
 | playwright | Horace Jackson |
 
 ## Box Office
@@ -324,7 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

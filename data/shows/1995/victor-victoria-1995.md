@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-10-03"
   opening: "1995-10-25"
   closing: "1997-07-27"
 counts:
@@ -268,7 +268,258 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Liza Minnelli"
+      person_id: "68158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raquel Welch"
+      person_id: "pbp-raquelwelch"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tara O'Brien"
+      person_id: "103087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Sardinia"
+      person_id: "pbp-tomsardinia"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Hot Musician; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble"
+      performer: "Michael Demby Cain"
+      person_id: "79314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble"
+      performer: "Caitlin Carter"
+      person_id: "13971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble"
+      performer: "Pascale Faye"
+      person_id: "86753"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble"
+      performer: "Angelo Fraboni"
+      person_id: "5022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble"
+      performer: "Amy Heggins"
+      person_id: "4373"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Choreographer"
+      performer: "Christopher Innvar"
+      person_id: "18093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble"
+      performer: "Darren Lee"
+      person_id: "21328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble"
+      performer: "Aixa M. Rosario Medina"
+      person_id: "pbp-aixamrosariomedina"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gregor; Jazz Hot Ensemble; Juke"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Street Singer; Victor / Victoria Ensemble"
+      performer: "Tara O'Brien"
+      person_id: "103087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble"
+      performer: "Michael O'Donnell"
+      person_id: "79020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble"
+      performer: "Cynthia Onrubia"
+      person_id: "20226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble"
+      performer: "Vince Pesce"
+      person_id: "107385"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Dancer; Jazz Hot Musician; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble"
+      performer: "Arte Phillips"
+      person_id: "6805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jazz Singer; Louis Says Ensemble; Victor / Victoria Ensemble"
+      performer: "Devin Richards"
+      person_id: "23204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chambermaid; Louis Says Ensemble; Madame Roget; Victor / Victoria Ensemble"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Selmer; Louis Says Ensemble"
+      performer: "Cynthia Sophiea"
+      person_id: "20235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Apache Dancer; Jazz Hot Musician; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble"
+      performer: "Rocker Verastique"
+      person_id: "95244"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Victoria Grant"
+      performer: "Anne Runolfsson"
+      person_id: "5906"
+      covers: null
+      start: null
+      end: null
+    - character: "Carroll Todd"
+      performer: "Alex Wipf"
+      person_id: "2558"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mark S Hoebee"
+      person_id: "74784"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Elizabeth Mozer"
+      person_id: "29689"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Scott Taylor"
+      person_id: "99071"
+      covers: null
+      start: null
+      end: null
+    - character: "Victoria Grant"
+      performer: "Tara O'Brien"
+      person_id: "103087"
+      covers: null
+      start: null
+      end: null
+    - character: "Carroll Todd"
+      performer: "Ken Land"
+      person_id: "63182"
+      covers: null
+      start: null
+      end: null
+    - character: "King Marchan"
+      performer: "Christopher Innvar"
+      person_id: "18093"
+      covers: null
+      start: null
+      end: null
+    - character: "Norma Cassidy"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      covers: null
+      start: null
+      end: null
+    - character: "Norma Cassidy"
+      performer: "Caitlin Carter"
+      person_id: "13971"
+      covers: null
+      start: null
+      end: null
+    - character: "Sal Andretti; Squash (Mr. Bernstein)"
+      performer: "Mark Lotito"
+      person_id: "74713"
+      covers: null
+      start: null
+      end: null
+    - character: "Henri Labisse"
+      performer: "Casey Nicholaw"
+      person_id: "15244"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Di Nardo"
+      performer: "Angelo Fraboni"
+      person_id: "5022"
+      covers: null
+      start: null
+      end: null
+    - character: "Jazz Singer"
+      performer: "Michael Demby Cain"
+      person_id: "79314"
+      covers: null
+      start: null
+      end: null
+    - character: "Street Singer"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -304,6 +555,42 @@ people:
       role: "lyricist"
       name: "Leslie Bricusse"
       person_id: "66657"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
+      role: "Conductor"
+      name: "Ian Fraser"
+      person_id: "47915"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Joseph Thalken"
+      person_id: "60054"
+    - department: "music"
+      role: "Conductor"
+      name: "Joseph Thalken"
+      person_id: "60054"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ethyl Will"
+      person_id: "32267"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bill Byers"
+      person_id: "11063"
+    - department: "music"
+      role: "Dance Music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Incidental Music"
+      name: "David Krane"
+      person_id: "21932"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ian Fraser"
+      person_id: "47915"
     - department: "direction"
       role: "fight director"
       name: "BH Barry"
@@ -324,6 +611,34 @@ people:
       role: "choreographer"
       name: "Rob Marshall"
       person_id: "93609"
+    - department: "direction"
+      role: "Director"
+      name: "Blake Edwards"
+      person_id: "11711"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kirsten Sanderson"
+      person_id: "63944"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Sarah Miles"
+      person_id: "98774"
+    - department: "direction"
+      role: "Fight Director"
+      name: "BH Barry"
+      person_id: "7994"
+    - department: "direction"
+      role: "Director of Promotions and Sponsorship"
+      name: "Keith Hurd"
+      person_id: "62987"
     - department: "design"
       role: "hair designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -372,6 +687,66 @@ people:
       role: "costume designer"
       name: "Willa Kim"
       person_id: "110069"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Willa Kim"
+      person_id: "110069"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael John"
+      person_id: "78816"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Douglas Huszti"
+      person_id: "25695"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daniele Hollywood"
+      person_id: "21107"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Jeffrey Whitsett"
+      person_id: "54368"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Janet Smith"
+      person_id: "52948"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
   producers:
     - role: "producer (co-producer)"
       name: "Jeff Rowland"
@@ -385,6 +760,45 @@ people:
     - role: "associate producer"
       name: "Tina Vanderheyden"
       person_id: "105149"
+    - role: "Producer"
+      name: "Blake Edwards"
+      person_id: "11711"
+    - role: "Producer"
+      name: "Tony Adams"
+      person_id: "pbp-tonyadams"
+    - role: "Producer"
+      name: "John Scher"
+      person_id: "pbp-johnscher"
+    - role: "Producer"
+      name: "Endemol Theatre Productions"
+      person_id: "pbp-endemoltheatreproductions"
+    - role: "Producer"
+      name: "PolyGram Diversified Entertainment"
+      person_id: "pbp-polygramdiversifiedentertainment"
+    - role: "Producer"
+      name: "Edwards-Adams Theatrical Inc."
+      person_id: "pbp-edwardsadamstheatricalinc"
+    - role: "Producer"
+      name: "Metropolitan Entertainment Group"
+      person_id: "pbp-metropolitanentertainmentgroup"
+    - role: "Executive Producer"
+      name: "Robin De Levita"
+      person_id: "95128"
+    - role: "Co-Producer"
+      name: "Jeff Rowland"
+      person_id: "54219"
+    - role: "Associate Producer"
+      name: "Joop Van+Den+Ende"
+      person_id: "59240"
+    - role: "Associate Producer"
+      name: "Tina Vanderheyden"
+      person_id: "105149"
+    - role: "Associate Producer"
+      name: "TDI Inc"
+      person_id: "pbp-tdiinc"
+    - role: "Associate Producer"
+      name: "Ogden Entertainment"
+      person_id: "pbp-ogdenentertainment"
   crew:
     - role: "production stage manager"
       name: "Arturo E Porazzi"
@@ -395,8 +809,207 @@ people:
     - role: "assistant stage manager"
       name: "Terrence J Witter"
       person_id: "103490"
-  orchestra: []
-  replacements: []
+    - role: "Production Stage Manager"
+      name: "Arturo E Porazzi"
+      person_id: "7435"
+    - role: "Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Assistant Stage Manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "Assistant Stage Manager"
+      name: "Mireya Hepner"
+      person_id: "80367"
+    - role: "Assistant Stage Manager"
+      name: "Terrence J Witter"
+      person_id: "103490"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Joseph Thalken"
+      person_id: "60054"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Dale Stuckenbruck"
+      person_id: "20546"
+      chair: null
+    - instrument: "Bass"
+      performer: "Richard Sarpola"
+      person_id: "93119"
+      chair: null
+    - instrument: "Cello"
+      performer: "Diane Barere"
+      person_id: "23341"
+      chair: null
+    - instrument: "Drums"
+      performer: "Perry Cavari"
+      person_id: "88932"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bob Rose"
+      person_id: "12137"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Benjamin Herman"
+      person_id: "9405"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Trombone"
+      performer: "George Flynn"
+      person_id: "38730"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Frosk"
+      person_id: "pbp-johnfrosk"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Spencer"
+      person_id: "93164"
+      chair: null
+    - instrument: "Viola"
+      performer: "Anne-Marie Bedney"
+      person_id: "pbp-annemariebedney"
+      chair: null
+    - instrument: "Violin"
+      performer: "Rebekah Johnson"
+      person_id: "pbp-rebekahjohnson"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karl Kawahara"
+      person_id: "61900"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karen Karlsrud"
+      person_id: "pbp-karenkarlsrud"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Joffe"
+      person_id: "28024"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Albert Regni"
+      person_id: "2209"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Dan Wieloszynski"
+      person_id: "pbp-danwieloszynski"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Kenneth Dybisz"
+      person_id: "pbp-kennethdybisz"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "John Campo"
+      person_id: "57068"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Scott Taylor"
+      person_id: "99071"
+      character: "Apache Dancer; Jazz Hot Ensemble; Les Boy"
+    - role: "Replacement Performer"
+      name: "Peter Lentz"
+      person_id: "pbp-peterlentz"
+      character: "Apache Dancer; Jazz Hot Ensemble; Les Boy"
+    - role: "Replacement Performer"
+      name: "Bill Burns"
+      person_id: "11061"
+      character: "Apache Dancer; Jazz Hot Musician; Les Boy"
+    - role: "Replacement Performer"
+      name: "Linda Romoff"
+      person_id: "67816"
+      character: "Chambermaid; Madame Roget; Reporter; Victor / Victoria Ensemble; Woman Guest #1"
+    - role: "Replacement Performer"
+      name: "Paul Schoeffler"
+      person_id: "87975"
+      character: "Choreographer; King Marchan"
+    - role: "Replacement Performer"
+      name: "Brian Sutherland"
+      person_id: "12961"
+      character: "Choreographer; Man Guest"
+    - role: "Replacement Performer"
+      name: "George Dudley"
+      person_id: "pbp-georgedudley"
+      character: "Clam; Reporter"
+    - role: "Replacement Performer"
+      name: "Cynthia Sophiea"
+      person_id: "20235"
+      character: "Cosmetic Company President; Woman Guest #2"
+    - role: "Replacement Performer"
+      name: "Ken Land"
+      person_id: "63182"
+      character: "Deviant Husband; Reporter"
+    - role: "Replacement Performer"
+      name: "Mason Roberts"
+      person_id: "76429"
+      character: "Gregor; Jazz Hot Ensemble; Juke; Stagehand"
+    - role: "Replacement Performer"
+      name: "Scott Wise"
+      person_id: "99089"
+      character: "Jazz Hot Ensemble"
+    - role: "Replacement Performer"
+      name: "Leslie Stevens"
+      person_id: "66771"
+      character: "Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble"
+    - role: "Replacement Performer"
+      name: "Christiane Farr Wersinger"
+      person_id: "17841"
+      character: "Jazz Hot Ensemble; Norma's Girl"
+    - role: "Replacement Performer"
+      name: "Kimberly Lyon"
+      person_id: "63856"
+      character: "Jazz Hot Ensemble; Norma's Girl"
+    - role: "Replacement Performer"
+      name: "Leslie Bell"
+      person_id: "66655"
+      character: "Jazz Hot Ensemble; Norma's Girl"
+    - role: "Replacement Performer"
+      name: "Michele Lynch"
+      person_id: "79385"
+      character: "Jazz Hot Ensemble; Simone Kalisto"
+    - role: "Replacement Performer"
+      name: "Todd Hunter"
+      person_id: "105232"
+      character: "Jazz Singer"
+    - role: "Replacement Performer"
+      name: "Sally Ann Tumas"
+      person_id: "pbp-sallyanntumas"
+      character: "Street Singer"
+    - role: "Replacement Performer"
+      name: "Joanne Manning"
+      person_id: "56135"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rob Ashford"
+      person_id: "93578"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Robert M Armitage"
+      person_id: "94464"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Troy Myers"
+      person_id: "106233"
+      character: "Victor / Victoria Ensemble"
+    - role: "Replacement Performer"
+      name: "Julio Monge"
+      person_id: "61321"
+      character: "Victor / Victoria Ensemble"
+    - role: "Replacement Performer"
+      name: "Neal Benari"
+      person_id: "84002"
+      character: "Victor / Victoria Ensemble; King Marchan"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1995-10-08"
@@ -915,12 +1528,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -958,7 +1568,8 @@ Mancini died before he could complete the music, and Wildhorn was brought in to 
 | Field | Value |
 | --- | --- |
 | Opened | 1995-10-25 |
-| Previewed from | — |
+| Previewed from | 1995-10-03 |
+| Previews | unknown |
 | Closed | 1997-07-27 |
 | Performances | 734 |
 | Intermissions | 1 |
@@ -976,18 +1587,35 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | André Cassell | Richard B Shull |
 | Apache Dancer | Michael O'Donnell |
+| Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Vince Pesce |
+| Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Darren Lee |
+| Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Angelo Fraboni |
+| Apache Dancer; Jazz Hot Ensemble; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Michael O'Donnell |
+| Apache Dancer; Jazz Hot Musician; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Arte Phillips |
+| Apache Dancer; Jazz Hot Musician; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Rocker Verastique |
 | Carroll Todd | Tony Roberts |
 | Carroll Todd | Alex Wipf |
+| Chambermaid; Louis Says Ensemble; Madame Roget; Victor / Victoria Ensemble | Jennifer Smith |
+| Choreographer | Christopher Innvar |
 | Clam | Mark Lotito |
 | Ensemble/Other Roles | Casey Nicholaw |
 | Ensemble/Other Roles | Christopher Innvar |
 | Ensemble/Other Roles | Darren Lee |
 | Ensemble/Other Roles | Rocker Verastique |
 | Ensemble/Other Roles | Roxane Barlow |
+| Gregor; Jazz Hot Ensemble; Juke | Casey Nicholaw |
 | Henri Labisse | Adam Heller |
 | Jazz Hot Ensemble | Vince Pesce |
 | Jazz Hot Ensemble | Angelo Fraboni |
+| Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Caitlin Carter |
+| Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Cynthia Onrubia |
+| Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Amy Heggins |
+| Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Pascale Faye |
+| Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Roxane Barlow |
+| Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Aixa M. Rosario Medina |
 | Jazz Hot Musician | Arte Phillips |
+| Jazz Hot Musician; Les Boy; Louis Says Ensemble; Victor / Victoria Ensemble | Michael Demby Cain |
+| Jazz Singer; Louis Says Ensemble; Victor / Victoria Ensemble | Devin Richards |
 | King Marchan | Michael Nouri |
 | Les Boy | Michael Demby Cain |
 | Louis Says Ensemble | Caitlin Carter |
@@ -995,6 +1623,7 @@ No pre-Broadway engagement recorded.
 | Louis Says Ensemble | Cynthia Sophiea |
 | Louis Says Ensemble | Amy Heggins |
 | Madame Roget | Jennifer Smith |
+| Miss Selmer; Louis Says Ensemble | Cynthia Sophiea |
 | Norma Cassidy | Rachel York |
 | Norma's Girl | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Norma's Girl | Pascale Faye |
@@ -1005,6 +1634,11 @@ No pre-Broadway engagement recorded.
 | Sal Andretti | Ken Land |
 | Squash (Mr. Bernstein) | Gregory Jbara |
 | Street Singer | Tara O'Brien |
+| Street Singer; Victor / Victoria Ensemble | Tara O'Brien |
+| Unnamed role | Tara O'Brien |
+| Unnamed role | Liza Minnelli |
+| Unnamed role | Raquel Welch |
+| Unnamed role | Tom Sardinia |
 | Victor / Victoria Ensemble | Devin Richards |
 | Victoria Grant | Anne Runolfsson |
 | Victoria Grant | Julie Andrews |
@@ -1013,12 +1647,64 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Carroll Todd | Alex Wipf | Understudy/Swing |
+| Carroll Todd | Ken Land | Understudy/Swing |
+| Henri Labisse | Casey Nicholaw | Understudy/Swing |
+| Jazz Singer | Michael Demby Cain | Understudy/Swing |
+| King Marchan | Christopher Innvar | Understudy/Swing |
+| Norma Cassidy | Caitlin Carter | Understudy/Swing |
+| Norma Cassidy | Roxane Barlow | Understudy/Swing |
+| Richard Di Nardo | Angelo Fraboni | Understudy/Swing |
+| Sal Andretti; Squash (Mr. Bernstein) | Mark Lotito | Understudy/Swing |
+| Street Singer | Jennifer Smith | Understudy/Swing |
+| Swing | Elizabeth Mozer | Understudy/Swing |
+| Swing | Mark S Hoebee | Understudy/Swing |
+| Swing | Scott Taylor | Understudy/Swing |
+| Victoria Grant | Tara O'Brien | Understudy/Swing |
+| Victoria Grant | Anne Runolfsson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Apache Dancer; Jazz Hot Ensemble; Les Boy | Scott Taylor | Replacement Performer |
+| Apache Dancer; Jazz Hot Ensemble; Les Boy | Peter Lentz | Replacement Performer |
+| Apache Dancer; Jazz Hot Musician; Les Boy | Bill Burns | Replacement Performer |
+| Chambermaid; Madame Roget; Reporter; Victor / Victoria Ensemble; Woman Guest #1 | Linda Romoff | Replacement Performer |
+| Choreographer; King Marchan | Paul Schoeffler | Replacement Performer |
+| Choreographer; Man Guest | Brian Sutherland | Replacement Performer |
+| Clam; Reporter | George Dudley | Replacement Performer |
+| Cosmetic Company President; Woman Guest #2 | Cynthia Sophiea | Replacement Performer |
+| Deviant Husband; Reporter | Ken Land | Replacement Performer |
+| Gregor; Jazz Hot Ensemble; Juke; Stagehand | Mason Roberts | Replacement Performer |
+| Jazz Hot Ensemble | Scott Wise | Replacement Performer |
+| Jazz Hot Ensemble; Louis Says Ensemble; Norma's Girl; Victor / Victoria Ensemble | Leslie Stevens | Replacement Performer |
+| Jazz Hot Ensemble; Norma's Girl | Christiane Farr Wersinger | Replacement Performer |
+| Jazz Hot Ensemble; Norma's Girl | Kimberly Lyon | Replacement Performer |
+| Jazz Hot Ensemble; Norma's Girl | Leslie Bell | Replacement Performer |
+| Jazz Hot Ensemble; Simone Kalisto | Michele Lynch | Replacement Performer |
+| Jazz Singer | Todd Hunter | Replacement Performer |
+| Street Singer | Sally Ann Tumas | Replacement Performer |
+| Swing | Joanne Manning | Replacement Performer |
+| Swing | Rob Ashford | Replacement Performer |
+| Swing | Robert M Armitage | Replacement Performer |
+| Victor / Victoria Ensemble | Troy Myers | Replacement Performer |
+| Victor / Victoria Ensemble | Julio Monge | Replacement Performer |
+| Victor / Victoria Ensemble; King Marchan | Neal Benari | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Ethyl Will, Joseph Thalken |
+| Conductor | Ian Fraser, Joseph Thalken |
+| Dance Music | David Krane |
+| Incidental Music | David Krane |
+| Musical Director | Ian Fraser |
+| Orchestrations | Bill Byers |
+| Vocal Arrangements | Ian Fraser |
 | associate conductor | Ethyl Will |
 | composer | Henry Mancini |
 | composer (additional) | Frank Wildhorn |
@@ -1032,6 +1718,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Cynthia Onrubia, Sarah Miles |
+| Assistant Director | Kirsten Sanderson |
+| Choreographer | Rob Marshall |
+| Director | Blake Edwards |
+| Director of Promotions and Sponsorship | Keith Hurd |
+| Fight Director | BH Barry |
 | assistant choreographer | Cynthia Onrubia |
 | assistant director | Kirsten Sanderson |
 | choreographer | Rob Marshall |
@@ -1042,6 +1734,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Daniele Hollywood |
+| Assistant Lighting Design | David Lander, Jeffrey Whitsett |
+| Assistant Scenic Design | Atkin Pace, David Peterson, Douglas Huszti |
+| Assistant Sound Design | Janet Smith |
+| Associate Costume Design | Frank Krenz |
+| Costume Design | Willa Kim |
+| Hair Design | Michael John |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Scenic Design | Atkin Pace, Robin Wagner |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | Emma Stevenson |
 | assistant lighting designer | Jeffrey Whitsett |
 | assistant scenic designer | Thomas Peter Sarr |
@@ -1059,6 +1761,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Carl Pasbjerg |
+| Associate Producer | Joop Van+Den+Ende, Ogden Entertainment, TDI Inc, Tina Vanderheyden |
+| Casting | Johnson Liff Associates |
+| Co-Producer | Jeff Rowland |
+| Company Manager | Bruce Klinger, Erich Hamner |
+| Executive Producer | Robin De Levita |
+| General Manager | Niko Companies, Ltd. |
+| National Press Representative | Cromarty and Company |
+| Press Representative | Bill Klemm, Hugh Hayes |
+| Producer | Blake Edwards, Edwards-Adams Theatrical Inc., Endemol Theatre Productions, John Scher, Metropolitan Entertainment Group, PolyGram Diversified Entertainment, Tony Adams |
+| Production Company Manager | Alexander Holt |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Carl Pasbjerg |
 | associate producer | Tina Vanderheyden |
@@ -1074,18 +1788,47 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kimberly Russell, Mireya Hepner, Terrence J Witter |
+| Production Stage Manager | Arturo E Porazzi |
+| Stage Manager | Bonnie L Becker |
 | assistant stage manager | Terrence J Witter |
 | production stage manager | Arturo E Porazzi |
 | stage manager | Bonnie L Becker |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Richard Sarpola |
+| Cello | Diane Barere |
+| Concertmaster | Dale Stuckenbruck |
+| Drums | Perry Cavari |
+| Guitar | Bob Rose |
+| Keyboards | Joseph Thalken |
+| Percussion | Benjamin Herman |
+| Trombone | George Flynn, Jim Pugh |
+| Trumpet | Bud Burridge, Danny Cahn, John Frosk |
+| Viola | Anne-Marie Bedney, Richard Spencer |
+| Violin | Karen Karlsrud, Karl Kawahara, Rebekah Johnson |
+| Woodwinds | Albert Regni, Dan Wieloszynski, Edward Joffe, John Campo, Kenneth Dybisz |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Accordian | Charlie Giordano |
+| Additional Songs | Frank Wildhorn |
+| Book | Blake Edwards |
+| Creative Assistant to Ms. Kim | Richard Schurkamp |
+| Creative Associate to Mr. Marshall | Kathleen Marshall |
+| Dance Captain | Mark S Hoebee, Rob Ashford |
+| Lyrics | Leslie Bricusse |
+| Music | Henry Mancini |
+| Music Copying Services | Larry H. Abel |
+| Musical Coordinator | John Miller |
+| Photographer | Carol Rosegg, Joan Marcus |
+| Production Supervisor | Arthur P Siccardi |
+| Special Effects | JC Brotherhood |
 | creative associate to mr. marshall | Kathleen Marshall |
 | dance captain | Mark S Hoebee |
 | musical coordinator | John Miller |
@@ -1138,13 +1881,9 @@ Back in Chicago, Norma is performing in a night club (Chicago, Illinois). She in
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

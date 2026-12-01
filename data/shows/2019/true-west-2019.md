@@ -13,8 +13,8 @@ dates:
   opening: "2019-01-24"
   closing: "2019-03-17"
 counts:
-  previews: null
-  performances: 0
+  previews: 30
+  performances: 61
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -79,7 +79,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Lee; Saul Kimmer"
+      performer: "Adam Greer"
+      person_id: "782"
+      covers: null
+      start: null
+      end: null
+    - character: "Mom"
+      performer: "Anne Lange"
+      person_id: "5852"
+      covers: null
+      start: null
+      end: null
+    - character: "Austin"
+      performer: "Alex Mickiewicz"
+      person_id: "2523"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,6 +105,42 @@ people:
       role: "director"
       name: "James Macdonald"
       person_id: "51852"
+    - department: "direction"
+      role: "Director"
+      name: "James Macdonald"
+      person_id: "51852"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Kathleen Capdesuner"
+      person_id: "pbp-kathleencapdesuner"
+    - department: "direction"
+      role: "Fight Choreographer"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Director of Marketing, Roundabout Theatre Company"
+      name: "Elizabeth Kandel"
+      person_id: "pbp-elizabethkandel"
+    - department: "direction"
+      role: "Adams Associate Artistic Director, Roundabout Theatre Company"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Director of Development, Roundabout Theatre Company"
+      name: "Christopher Nave"
+      person_id: "pbp-christophernave"
+    - department: "direction"
+      role: "Founding Director, Roundabout Theatre Company"
+      name: "Gene Feist"
+      person_id: "37932"
+    - department: "direction"
+      role: "Artistic Director/CEO, Roundabout Theatre Company"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Executive Director, Roundabout Theatre Company"
+      name: "Julia C Levy"
+      person_id: "60922"
     - department: "design"
       role: "lighting design"
       name: "Jane Cox"
@@ -95,8 +149,63 @@ people:
       role: "costume design"
       name: "Kaye Voyce"
       person_id: "62912"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mimi Lien"
+      person_id: "80182"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kaye Voyce"
+      person_id: "62912"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jane Cox"
+      person_id: "52524"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Tommy Kurzman"
+      person_id: "105742"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Abby J. Smith"
+      person_id: "pbp-abbyjsmith"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Alice Tavener"
+      person_id: "pbp-alicetavener"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Tess James"
+      person_id: "pbp-tessjames"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "John Daniel McKenna"
+      person_id: "pbp-johndanielmckenna"
+  producers:
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+  crew:
+    - role: "Production Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
+    - role: "Assistant Stage Manager"
+      name: "Stephen Milosevich"
+      person_id: "101349"
+    - role: "Production Stage Manager"
+      name: "Stephen Milosevich"
+      person_id: "101349"
+    - role: "Assistant Stage Manager"
+      name: "Rachel A. Zucker"
+      person_id: "pbp-rachelazucker"
   orchestra: []
   replacements: []
 box_office:
@@ -187,12 +296,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -229,8 +335,9 @@ Shephard's writing in True West is characterized by its raw, gritty realism, as 
 | --- | --- |
 | Opened | 2019-01-24 |
 | Previewed from | 2018-12-27 |
+| Previews | 30 |
 | Closed | 2019-03-17 |
-| Performances | unknown |
+| Performances | 61 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -256,7 +363,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Austin | Alex Mickiewicz | Understudy/Swing |
+| Lee; Saul Kimmer | Adam Greer | Understudy/Swing |
+| Mom | Anne Lange | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -266,22 +381,52 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adams Associate Artistic Director, Roundabout Theatre Company | Scott Ellis |
+| Artistic Director/CEO, Roundabout Theatre Company | Todd Haimes |
+| Assistant Director | Kathleen Capdesuner |
+| Director | James Macdonald |
+| Director of Development, Roundabout Theatre Company | Christopher Nave |
+| Director of Marketing, Roundabout Theatre Company | Elizabeth Kandel |
+| Executive Director, Roundabout Theatre Company | Julia C Levy |
+| Fight Choreographer | Thomas Schall |
+| Founding Director, Roundabout Theatre Company | Gene Feist |
 | director | James Macdonald |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Alice Tavener |
+| Associate Lighting Designer | Tess James |
+| Associate Set Designer | Abby J. Smith |
+| Associate Sound Designer | John Daniel McKenna |
+| Costume Design | Kaye Voyce |
+| Hair and Wig Design | Tom Watson |
+| Lighting Design | Jane Cox |
+| Makeup Designer | Tommy Kurzman |
+| Scenic Design | Mimi Lien |
+| Sound Design | Bray Poor |
 | costume design | Kaye Voyce |
 | lighting design | Jane Cox |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Casting | Jim Carnahan |
+| Company Manager | Lee Poulin |
+| General Manager | Denise Cooper |
+| General Manager, Roundabout Theatre Company | Sydney Beers |
+| General Press Representative | Polk &amp; Co. |
+| Press Representative | Jeffrey Fauver, Jessica Johnson, Maral Chouljian, Matt Polk |
+| Producer | Roundabout Theatre Company |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Rachel A. Zucker, Stephen Milosevich |
+| Production Stage Manager | James Latus, Stephen Milosevich |
 
 ## Orchestra
 
@@ -291,6 +436,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Prop Supervisor | John Estep |
+| Chief Administrative Officer, Roundabout Theatre Company | Steve Dow |
+| Dialect Consultant | Kate Wilson |
+| Fight Captain | Stephen Milosevich |
+| Playwright | Sam Shepard |
+| Production Management | Aurora Productions |
+| Production Photographer | Joan Marcus |
+| Production Properties Supervisor | Kathy FabianPropstar |
 | playwright | Sam Shepard |
 | set design | Mimi Lien |
 
@@ -332,14 +485,10 @@ Austin is drunk and annoying Lee, who is now at the typewriter, laboriously tryi
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

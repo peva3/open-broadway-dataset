@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2000-03-10"
   opening: "2000-04-13"
   closing: "2000-06-11"
 counts:
@@ -198,7 +198,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Miss Madelaine True"
+      performer: "Jane Summerhays"
+      person_id: "52771"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Queenie"
+      performer: "Nicole Van Giesen"
+      person_id: "84798"
+      covers: null
+      start: null
+      end: null
+    - character: "Queenie; Kate"
+      performer: "Dominique Plaisant"
+      person_id: "23892"
+      covers: null
+      start: null
+      end: null
+    - character: "Burrs"
+      performer: "David Masenheimer"
+      person_id: "22043"
+      covers: null
+      start: null
+      end: null
+    - character: "Burrs; Gold; Goldberg"
+      performer: "Jeff Gardner"
+      person_id: "54175"
+      covers: null
+      start: null
+      end: null
+    - character: "Dolores"
+      performer: "Ching Valdes Aran"
+      person_id: "17625"
+      covers: null
+      start: null
+      end: null
+    - character: "Black; Jackie"
+      performer: "René Millán"
+      person_id: "92265"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate; Mae; Miss Madelaine True"
+      performer: "Jennifer Frankel"
+      person_id: "54524"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Mackrel; Oscar D'Armano; Phil D'Armano"
+      performer: "Adrian Bailey"
+      person_id: "1153"
+      covers: null
+      start: null
+      end: null
+    - character: "Nadine; Sally"
+      performer: "Jennifer Hall"
+      person_id: "54535"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -218,6 +279,22 @@ people:
       role: "musical director"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Musical Director"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Conductor"
+      name: "Todd Ellison"
+      person_id: "105223"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Linda Twine"
+      person_id: "67833"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -250,6 +327,38 @@ people:
       role: "assistant director"
       name: "Robert Castro"
       person_id: "93865"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joey McKneely"
+      person_id: "56662"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Robert Castro"
+      person_id: "93865"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Joy Tomasko"
+      person_id: "60474"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Marisha Ploski"
+      person_id: "74269"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Luis Perez"
+      person_id: "70137"
+    - department: "direction"
+      role: "NYSF Senior Director, External Affairs"
+      name: "Margaret M Lioi"
+      person_id: "72538"
+    - department: "direction"
+      role: "NYSF Managing Director"
+      name: "Mark Litvin"
+      person_id: "74711"
     - department: "design"
       role: "assistant lighting designer"
       name: "Bobby Harrell"
@@ -290,6 +399,54 @@ people:
       role: "associate costume designer"
       name: "Veronica Worts"
       person_id: "107047"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Tony Meola"
+      person_id: "105935"
+    - department: "design"
+      role: "Make-Up and Hair Design"
+      name: "Jeffrey Frank"
+      person_id: "54294"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Veronica Worts"
+      person_id: "107047"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Bobby Harrell"
+      person_id: "12287"
   producers:
     - role: "producer"
       name: "Elizabeth Williams"
@@ -300,6 +457,33 @@ people:
     - role: "nysf associate producer"
       name: "Wiley Hausam"
       person_id: "109858"
+    - role: "Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "NYSF Associate Producer"
+      name: "Wiley Hausam"
+      person_id: "109858"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
+      person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Paramount Pictures Corporation"
+      person_id: "86722"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Elizabeth Williams"
+      person_id: "29807"
+    - role: "Producer"
+      name: "Anita Waxman"
+      person_id: "5162"
+    - role: "NYSF Artistic Producer"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
   crew:
     - role: "production stage manager"
       name: "Gwendolyn M Gilliam"
@@ -310,6 +494,15 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Assistant Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
   orchestra:
     - instrument: "bass"
       performer: "Benjamin Franklin Brown"
@@ -342,6 +535,66 @@ people:
     - instrument: "trombone"
       performer: "Tim Sessions"
       person_id: "104998"
+      chair: null
+    - instrument: "Piano"
+      performer: "Linda Twine"
+      person_id: "67833"
+      chair: null
+    - instrument: "Bass"
+      performer: "Benjamin Franklin Brown"
+      person_id: "9396"
+      chair: null
+    - instrument: "Drums"
+      performer: "Brian Grice"
+      person_id: "12861"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Steve Bargonetti"
+      person_id: "101475"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bruce Doctor"
+      person_id: "13156"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Timothy Sessions"
+      person_id: "105100"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Kamau Adilifu"
+      person_id: "pbp-kamauadilifu"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian O'Flaherty"
+      person_id: "12923"
+      chair: null
+    - instrument: "Violin"
+      performer: "Julien Barber"
+      person_id: "61259"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Lesa Terry"
+      person_id: "66618"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Roger Rosenberg"
+      person_id: "95458"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven Kenyon"
+      person_id: "101668"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Bill Easley"
+      person_id: "pbp-billeasley"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jimmy Cozier"
+      person_id: "55649"
       chair: null
   replacements: []
 box_office:
@@ -547,11 +800,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -597,7 +848,8 @@ The Wild Party (Lippa musical), a 2000 off-Broadway musical based on March's poe
 | Field | Value |
 | --- | --- |
 | Opened | 2000-04-13 |
-| Previewed from | — |
+| Previewed from | 2000-03-10 |
+| Previews | unknown |
 | Closed | 2000-06-11 |
 | Performances | 68 |
 | Intermissions | 1 |
@@ -630,6 +882,7 @@ No pre-Broadway engagement recorded.
 | Kate | Jennifer Frankel |
 | Madelaine True | Jane Summerhays |
 | Mae | Leah Hocking |
+| Miss Madelaine True | Jane Summerhays |
 | Nadine | Brooke Sunny Moriber |
 | Oscar D'Armano | Michael McElroy |
 | Phil D'Armano | Nathan Lee Graham |
@@ -642,12 +895,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Black; Jackie | René Millán | Understudy/Swing |
+| Burrs | David Masenheimer | Understudy/Swing |
+| Burrs; Gold; Goldberg | Jeff Gardner | Understudy/Swing |
+| Dolores | Ching Valdes Aran | Understudy/Swing |
+| Eddie Mackrel; Oscar D'Armano; Phil D'Armano | Adrian Bailey | Understudy/Swing |
+| Kate; Mae; Miss Madelaine True | Jennifer Frankel | Understudy/Swing |
+| Nadine; Sally | Jennifer Hall | Understudy/Swing |
+| Queenie | Nicole Van Giesen | Understudy/Swing |
+| Queenie; Kate | Dominique Plaisant | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Linda Twine |
+| Conductor | Todd Ellison |
+| Musical Director | Todd Ellison |
+| Orchestrations | Bruce Coughlin |
 | associate conductor | Linda Twine |
 | composer | Michael John LaChiusa |
 | musical director | Todd Ellison |
@@ -657,6 +928,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Marisha Ploski |
+| Assistant Director | Robert Castro |
+| Assistant to the Director | Joy Tomasko |
+| Choreographer | Joey McKneely |
+| Director | George C Wolfe |
+| Fight Director | Luis Perez |
+| NYSF Managing Director | Mark Litvin |
+| NYSF Senior Director, External Affairs | Margaret M Lioi |
 | assistant choreographer | Marisha Ploski |
 | assistant director | Robert Castro |
 | assistant to the director | Joy Tomasko |
@@ -670,6 +949,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Bonnie McCoy |
+| Assistant Lighting Design | Bobby Harrell |
+| Associate Costume Design | Veronica Worts |
+| Associate Scenic Design | Atkin Pace, David Peterson |
+| Associate Sound Design | Kai Harada |
+| Costume Design | Toni Leslie James |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Make-Up and Hair Design | Jeffrey Frank |
+| Scenic Design | Robin Wagner |
+| Sound Design | Tony Meola |
 | assistant costume designer | Bonnie McCoy |
 | assistant lighting designer | Bobby Harrell |
 | associate costume designer | Veronica Worts |
@@ -685,6 +974,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Karl Baudendistel |
+| Assistant to the General Managers | Gregg Arst, Todd Shotz |
+| Associate General Manager | David Auster, Ron Gubin |
+| Company Manager | Charles Underhill |
+| General Manager | 101 Productions, Ltd. |
+| Marketing | The Karpel Group |
+| NYSF Artistic Producer | Rosemarie Tichler |
+| NYSF Associate Producer | Wiley Hausam |
+| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF General Manager | Michael Hurst |
+| NYSF Press Representative | Carol R Fineman, Thomas V Naro |
+| Press Representative | Andy Shearer, Barlow Hartman, John Barlow, Michael Hartman |
+| Producer | Anita Waxman, Elizabeth Williams, George C Wolfe, Paramount Pictures Corporation, Roger Berlind, Scott Rudin, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | assistant company manager | Karl Baudendistel |
 | associate general manager | Ron Gubin |
 | company manager | Charles Underhill |
@@ -702,6 +1005,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Lisa Dawn Cave |
+| Production Stage Manager | Gwendolyn M Gilliam |
+| Stage Manager | Rick Steiger |
 | assistant stage manager | Lisa Dawn Cave |
 | production stage manager | Gwendolyn M Gilliam |
 | stage manager | Rick Steiger |
@@ -710,6 +1016,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Benjamin Franklin Brown |
+| Drums | Brian Grice |
+| Guitar | Steve Bargonetti |
+| Percussion | Bruce Doctor |
+| Piano | Linda Twine |
+| Trombone | Timothy Sessions |
+| Trumpet | Brian O'Flaherty, Kamau Adilifu |
+| Violin | Ashley Horne, Julien Barber, Lesa Terry |
+| Woodwinds | Bill Easley, Jimmy Cozier, Roger Rosenberg, Steven Kenyon |
 | bass | Benjamin Franklin Brown |
 | drums | Brian Grice |
 | guitar | Steve Bargonetti |
@@ -723,6 +1038,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Poem | Joseph Moncure March |
+| Book | George C Wolfe, Michael John LaChiusa |
+| Dance Captain | Adrian Bailey |
+| Lyrics | Michael John LaChiusa |
+| Music | Michael John LaChiusa |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Seymour Red Press |
+| NYSF Dramaturg | Wiley Hausam |
+| Technical Supervisor | David Benken |
 | bookwriter | George C Wolfe |
 | dance captain | Adrian Bailey |
 | moving light programmer | Richard Tyndall |
@@ -775,13 +1099,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

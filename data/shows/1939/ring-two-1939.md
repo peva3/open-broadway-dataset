@@ -135,6 +135,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "White"
+      performer: "Richard N Gregg"
+      person_id: "93000"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,11 +150,22 @@ people:
       role: "director (staging)"
       name: "George Abbott"
       person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "Producer"
+      name: "George Abbott"
+      person_id: "38274"
   crew: []
   orchestra: []
   replacements: []
@@ -213,6 +231,7 @@ sources:
 | --- | --- |
 | Opened | 1939-11-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-11-25 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -243,12 +262,17 @@ No pre-Broadway engagement recorded.
 | The Two Chocolate Drops | Willamae Stapleton |
 | The Two Chocolate Drops | William Stapleton |
 | White | Richard Gregg |
+| White | Richard N Gregg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -258,17 +282,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott |
 | director (staging) | George Abbott |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | George Abbott |
 
 ## Stage Crew
 
@@ -282,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Gladys Hurlbut |
 | playwright | Gladys Hurlbut |
 
 ## Box Office

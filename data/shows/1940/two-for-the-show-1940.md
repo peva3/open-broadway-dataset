@@ -7,11 +7,11 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1940-02-08"
-  closing: null
+  closing: "1940-05-25"
 counts:
   previews: null
   performances: 124
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1940-02-08"
-      end: null
+      end: "1940-05-25"
       note: null
   pre_broadway:
     flagged: false
@@ -163,10 +163,141 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"At Last It's Love\" Dancer; \"Danse Macabre\" Dancer; \"Good Night, Miss Astor\" Singer; Assistant Director; Calypso Joe; Tailor; Visitor"
+      performer: "William Archibald"
+      person_id: "110185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Good Night, Miss Astor\" Singer; A Visitor; Marlene; Miss Caruthers; Miss Torrence; Mrs. Bullock; The Leader of the Band"
+      performer: "Eve Arden"
+      person_id: "32752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"At Last It's Love\" Dancer; \"Good Night, Miss Astor\" Singer; \"Strawberries\" Singer; A Maid; A Young Girl; Miss France; Miss Smith; Visitor"
+      performer: "Virginia Bolen"
+      person_id: "107802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Good Night, Miss Astor\" Singer; \"Sweet Lavender\" Singer; Aunt Lucy; Bessie Bee Keesee; Courtier; Miss Hungary; The Lady of the Favors; Visitor"
+      performer: "Frances Comstock"
+      person_id: "34577"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Good Night, Miss Astor\" Singer; An Air Raid Warden"
+      performer: "Norton Dean"
+      person_id: "85546"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"At Last It's Love\" Dancer; \"Good Night, Miss Astor\" Singer; \"The All-Girl Band\" Singer; Clifton Sharp; Piano Player; Rich Man; Tony; Visitor"
+      performer: "Alfred Drake"
+      person_id: "2918"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Good Night, Miss Astor\" Singer; \"This 'Merry' Christmas Singer; Madame Charlotte; Miss England; Mrs. Brewster; Mrs. Lilly Higgens; The Infanta; The Nurse"
+      performer: "Brenda Forbes"
+      person_id: "12713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"At Last It's Love\" Dancer; \"Calypso Joe\" Dancer; \"Danse Macabre\" Dancer; \"Fool For Luck\" Dancer; \"Good Night, Miss Astor\" Singer; \"Soft Shoe\" Dancer; Adele; Miss Ameican Indian; Visitor"
+      performer: "Nadine Gae"
+      person_id: "83304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Calypso Joe\" Dancer; \"Fool For Luck\" Dancer; \"Good Night, Miss Astor\" Singer; \"That Terrible Tune\" Singer; The Late-Comer; Visitor"
+      performer: "Willard Gary"
+      person_id: "110097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Good Night, Miss Astor\" Singer; Courtier; Herbert; Mr. Carp; The Man in the Stocks; The Mayor; The New Arrival; The Scout from Over-Seas"
+      performer: "Richard Haydn"
+      person_id: "92804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"At Last It's Love\" Dancer; \"Calypso Joe\" Dancer; \"Fool For Luck\" Dancer; \"Good Night, Miss Astor\" Singer; \"That Terrible Tune\" Dancer; \"That Terrible Tune\" Singer; Costermonger; Miss Scotland; Mistress Nell; Visitor"
+      performer: "Eunice Healey"
+      person_id: "32544"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A House With A Little Red Barn\" Swinger; \"At Last It's Love\" Dancer; \"Calypso Joe\" Singer; \"Fool For Luck\" Singer; \"Good Night, Miss Astor\" Singer; \"The Jitter Dance\" Dancer; Betty; Little Miss Muffet; Miss Ireland; Visitor"
+      performer: "Betty Hutton"
+      person_id: "10648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A House With A Little Red Barn\" Singer; \"At Last It's Love\" Singer; \"Cherry Ripe\" Singer; \"Fool For Luck\" Singer; \"Good Night, Miss Astor\" Singer; A \"Lady\" of the Town; Miss Norway; Una; Visitor"
+      performer: "Kathryn Kimber"
+      person_id: "62643"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A House With A Little Red Barn\" Singer; \"At Last It's Love\" Singer; \"Good Night, Miss Astor\" Singer; \"That Terrible Tune\" Singer; A Diplomat; Assistant Announcer; Make-Up Expert; The Doctor; Tinker"
+      performer: "Richard Smart"
+      person_id: "93158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"A House With A Little Red Barn\" Swinger; \"At Last It's Love\" Dancer; \"Fool For Luck\" Singer; \"Good Night, Miss Astor\" Singer; \"That Terrible Tune\" Singer; An Aviator; Cameraman; First Scout; Radio Announcer; Soldier; Visitor"
+      performer: "Robert Smith"
+      person_id: "94826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"At Last It's Love\" Dancer; \"Calypso Joe\" Dancer; \"Fool For Luck\" Dancer; \"Good Night, Miss Astor\" Singer; \"Hot Foot\" Dancer; \"That Terrible Tune\" Singer; \"The Jitter Dance\" Dancer; \"Waltz Variation\" Dancer; Costermonger; Sailor; Second Scout; Visitor"
+      performer: "Tommy Wonder"
+      person_id: "105778"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Good Night, Miss Astor\" Singer; Director; Dr. Fifer; George T. Barnswallow; The King; The Owner of the Band; The Patient; The Spider"
+      performer: "Keenan Wynn"
+      person_id: "pbp-keenanwynn"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Orchestrator"
+      name: "Hans Spialek"
+      person_id: "43127"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Harold Cooke"
+      person_id: "pbp-haroldcooke"
     - department: "direction"
       role: "technical director"
       name: "Carlton Winckler"
@@ -183,7 +314,37 @@ people:
       role: "choreographer"
       name: "\"i\" Robert Alton"
       person_id: "93689"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Carlton Winckler"
+      person_id: "14572"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Murray Anderson"
+      person_id: "58216"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "Producer"
+      name: "Gertrude Macy"
+      person_id: "40294"
+    - role: "Producer"
+      name: "Stanley Gilkey"
+      person_id: "100877"
   crew:
     - role: "assistant stage manager"
       name: "Frank Spencer"
@@ -191,6 +352,12 @@ people:
     - role: "stage manager"
       name: "Kurt Steinbart"
       person_id: "64237"
+    - role: "Stage Manager"
+      name: "Kurt Steinbart"
+      person_id: "64237"
+    - role: "Assistant Stage Manager"
+      name: "Frank Spencer"
+      person_id: "35974"
   orchestra: []
   replacements: []
 box_office:
@@ -225,7 +392,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -251,7 +417,7 @@ sources:
 
 # Two For The Show
 
-*Original revue · opened 08 February 1940 at the Booth Theatre (Broadway), New York*
+*Original revue · opened 08 February 1940 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -263,12 +429,13 @@ Two for the Show is a musical revue with sketches and lyrics by Nancy Hamilton a
 | --- | --- |
 | Opened | 1940-02-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1940-05-25 |
 | Performances | 124 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -279,10 +446,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "A House With A Little Red Barn" Singer | Richard Smart |
+| "A House With A Little Red Barn" Singer; "At Last It's Love" Singer; "Cherry Ripe" Singer; "Fool For Luck" Singer; "Good Night, Miss Astor" Singer; A "Lady" of the Town; Miss Norway; Una; Visitor | Kathryn Kimber |
+| "A House With A Little Red Barn" Singer; "At Last It's Love" Singer; "Good Night, Miss Astor" Singer; "That Terrible Tune" Singer; A Diplomat; Assistant Announcer; Make-Up Expert; The Doctor; Tinker | Richard Smart |
+| "A House With A Little Red Barn" Swinger; "At Last It's Love" Dancer; "Calypso Joe" Singer; "Fool For Luck" Singer; "Good Night, Miss Astor" Singer; "The Jitter Dance" Dancer; Betty; Little Miss Muffet; Miss Ireland; Visitor | Betty Hutton |
+| "A House With A Little Red Barn" Swinger; "At Last It's Love" Dancer; "Fool For Luck" Singer; "Good Night, Miss Astor" Singer; "That Terrible Tune" Singer; An Aviator; Cameraman; First Scout; Radio Announcer; Soldier; Visitor | Robert Smith |
 | "At Last It's Love" Dancer | Eunice Healy |
+| "At Last It's Love" Dancer; "Calypso Joe" Dancer; "Danse Macabre" Dancer; "Fool For Luck" Dancer; "Good Night, Miss Astor" Singer; "Soft Shoe" Dancer; Adele; Miss Ameican Indian; Visitor | Nadine Gae |
+| "At Last It's Love" Dancer; "Calypso Joe" Dancer; "Fool For Luck" Dancer; "Good Night, Miss Astor" Singer; "Hot Foot" Dancer; "That Terrible Tune" Singer; "The Jitter Dance" Dancer; "Waltz Variation" Dancer; Costermonger; Sailor; Second Scout; Visitor | Tommy Wonder |
+| "At Last It's Love" Dancer; "Calypso Joe" Dancer; "Fool For Luck" Dancer; "Good Night, Miss Astor" Singer; "That Terrible Tune" Dancer; "That Terrible Tune" Singer; Costermonger; Miss Scotland; Mistress Nell; Visitor | Eunice Healey |
+| "At Last It's Love" Dancer; "Danse Macabre" Dancer; "Good Night, Miss Astor" Singer; Assistant Director; Calypso Joe; Tailor; Visitor | William Archibald |
+| "At Last It's Love" Dancer; "Good Night, Miss Astor" Singer; "Strawberries" Singer; A Maid; A Young Girl; Miss France; Miss Smith; Visitor | Virginia Bolen |
+| "At Last It's Love" Dancer; "Good Night, Miss Astor" Singer; "The All-Girl Band" Singer; Clifton Sharp; Piano Player; Rich Man; Tony; Visitor | Alfred Drake |
 | "Calypso Joe" Dancer | Tommy Wonder |
 | "Calypso Joe" Dancer | Willard Gary |
+| "Calypso Joe" Dancer; "Fool For Luck" Dancer; "Good Night, Miss Astor" Singer; "That Terrible Tune" Singer; The Late-Comer; Visitor | Willard Gary |
 | "Good Night, Miss Astor" Singer | Norton Dean |
+| "Good Night, Miss Astor" Singer; "Sweet Lavender" Singer; Aunt Lucy; Bessie Bee Keesee; Courtier; Miss Hungary; The Lady of the Favors; Visitor | Frances Comstock |
+| "Good Night, Miss Astor" Singer; "This 'Merry' Christmas Singer; Madame Charlotte; Miss England; Mrs. Brewster; Mrs. Lilly Higgens; The Infanta; The Nurse | Brenda Forbes |
+| "Good Night, Miss Astor" Singer; A Visitor; Marlene; Miss Caruthers; Miss Torrence; Mrs. Bullock; The Leader of the Band | Eve Arden |
+| "Good Night, Miss Astor" Singer; An Air Raid Warden | Norton Dean |
+| "Good Night, Miss Astor" Singer; Courtier; Herbert; Mr. Carp; The Man in the Stocks; The Mayor; The New Arrival; The Scout from Over-Seas | Richard Haydn |
+| "Good Night, Miss Astor" Singer; Director; Dr. Fifer; George T. Barnswallow; The King; The Owner of the Band; The Patient; The Spider | Keenan Wynn |
 | "Soft Shoe" Dancer | Nadine Gae |
 | "Sweet Lavender" Singer | Frances Comstock |
 | "That Terrible Tune" Singer | Robert Smith |
@@ -304,14 +488,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Orchestrator | Don Walker, Hans Spialek |
+| Vocal Arrangements | Harold Cooke |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Robert Alton |
+| Staging | John Murray Anderson |
+| Technical Director | Carlton Winckler |
 | choreographer | "i" Robert Alton |
 | choreographer (musical staging) | Robert Alton |
 | director (sketches) | Joshua Logan |
@@ -319,18 +513,26 @@ No music credits recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Lighting Design | John Murray Anderson |
+| Scenic Design | Raoul Pène+Du+Bois |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Fred Spooner |
+| Producer | Gertrude Macy, Stanley Gilkey |
 | press representative | Fred Spooner |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Spencer |
+| Stage Manager | Kurt Steinbart |
 | assistant stage manager | Frank Spencer |
 | stage manager | Kurt Steinbart |
 
@@ -342,6 +544,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "The Age of Innocence" and "Cookery" | Richard Haydn |
+| Direction of Sketches | Joshua Logan |
+| Music | Morgan Lewis |
+| Orchestra Supervisor | Ray Kavanaugh |
+| Sketches and Lyrics | Nancy Hamilton |
 | assistant to mr. anderson | Lauretta Jefferson |
 | assistant to mr. du bois | Mary Grant |
 | bookwriter | Richard Haydn |
@@ -365,7 +572,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

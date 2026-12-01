@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-09-11"
-  closing: null
+  closing: "1934-10-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Avon Theatre"
       city: "New York"
       start: "1934-09-11"
-      end: null
+      end: "1934-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Brad Palmer"
+      performer: "Frank E Camp"
+      person_id: "35410"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +115,16 @@ people:
       role: "director (staging)"
       name: "Miriam Doyle"
       person_id: "80389"
+    - department: "direction"
+      role: "Staging"
+      name: "Miriam Doyle"
+      person_id: "80389"
     - department: "design"
       role: "scenic designer"
+      name: "G Bradford Ashworth"
+      person_id: "37272"
+    - department: "design"
+      role: "Scenic Designer"
       name: "G Bradford Ashworth"
       person_id: "37272"
   producers: []
@@ -149,7 +164,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -179,12 +193,13 @@ sources:
 | --- | --- |
 | Opened | 1934-09-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-10-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Avon Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -195,6 +210,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Brad Palmer | Frank Camp |
+| Brad Palmer | Frank E Camp |
 | Doctor Clem Hooper | Robert Harrison |
 | Fairdy Tabor | Kathleen Comegys |
 | Jarvie Tabor | Arthur Hughes |
@@ -211,6 +227,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -219,12 +239,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Miriam Doyle |
 | director (staging) | Miriam Doyle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | G Bradford Ashworth |
 | scenic designer | G Bradford Ashworth |
 
 ## Producing and Management
@@ -243,6 +265,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hubert Hayes, John Taintor Foote |
 | playwright | Hubert Hayes |
 
 ## Box Office
@@ -263,7 +286,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -401,6 +401,146 @@ people:
       start: null
       end: null
       note: null
+    - character: "Georgette; Singing Ensemble"
+      performer: "Phyllis Bateman"
+      person_id: "90007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Soloist; Girl of the Ballet"
+      performer: "Dorothy Bauer"
+      person_id: "24859"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dora; Singing Ensemble"
+      performer: "Mardi Bayne"
+      person_id: "72247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucette; Singing Ensemble"
+      performer: "Charlotte Christman"
+      person_id: "17278"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Govenor"
+      performer: "Edward Dew"
+      person_id: "27815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanette; Singing Ensemble"
+      performer: "Jacqueline Ellis"
+      person_id: "50949"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fleurette; Singing Ensemble"
+      performer: "Betty Fadden"
+      person_id: "10581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suzette; Singing Ensemble"
+      performer: "Nony Franklin"
+      person_id: "85168"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Soloist; Singing Ensemble"
+      performer: "Elton Howard"
+      person_id: "30466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Yvette; Singing Ensemble"
+      performer: "Joan Johnston"
+      person_id: "55940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill-Poster; Singing Ensemble"
+      performer: "Leland Ledford"
+      person_id: "65887"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Soloist; Girl of the Ballet"
+      performer: "Mildred Ann Mauldin"
+      person_id: "79699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Soloist; Singing Ensemble"
+      performer: "Wally Mohr"
+      person_id: "108879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora; Singing Ensemble"
+      performer: "Hope O'Brady"
+      person_id: "47252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Con Kidder; Performer"
+      performer: "Michael O'Shea"
+      person_id: "79027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lena; Singing Ensemble"
+      performer: "Lois Potter"
+      person_id: "68374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ballet Soloist; Girl of the Ballet"
+      performer: "Patricia Sims"
+      person_id: "87114"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Sailor; Singing Ensemble"
+      performer: "Calvin Swihart"
+      person_id: "14025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "John Michael King"
+      person_id: "58158"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl of the Ballet"
+      performer: "Georgia Reed"
+      person_id: "pbp-georgiareed"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -417,6 +557,10 @@ people:
       role: "choral director"
       name: "William Tryoler"
       person_id: "111626"
+    - department: "music"
+      role: "Choral Director"
+      name: "William Tryoler"
+      person_id: "111626"
     - department: "direction"
       role: "director (stage director)"
       name: "Billy Gilbert"
@@ -429,6 +573,18 @@ people:
       role: "choreographer"
       name: "George Cunningham"
       person_id: "38560"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Billy Gilbert"
+      person_id: "11521"
+    - department: "direction"
+      role: "Vocal Number Staging"
+      name: "George Cunningham"
+      person_id: "38560"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Aida Broadbent"
+      person_id: "1415"
     - department: "design"
       role: "scenic designer"
       name: "Adrian Awan"
@@ -437,8 +593,30 @@ people:
       role: "assistant costume designer"
       name: "Emile Santiago"
       person_id: "30619"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Adrian Awan"
+      person_id: "1152"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Adrian Awan"
+      person_id: "1152"
+    - department: "design"
+      role: "Costume Design"
+      name: "Walter Israel"
+      person_id: "pbp-walterisrael"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Emile Santiago"
+      person_id: "30619"
   producers:
     - role: "producer"
+      name: "Hunt Stromberg Jr."
+      person_id: "47799"
+    - role: "Producer"
+      name: "Paula Stone"
+      person_id: "88184"
+    - role: "Producer"
       name: "Hunt Stromberg Jr."
       person_id: "47799"
   crew:
@@ -448,6 +626,12 @@ people:
     - role: "stage manager"
       name: "Marvin Kline"
       person_id: "75470"
+    - role: "Stage Manager"
+      name: "Marvin Kline"
+      person_id: "75470"
+    - role: "Assistant Stage Manager"
+      name: "Erle Waltman"
+      person_id: "31406"
   orchestra: []
   replacements: []
 box_office:
@@ -518,6 +702,7 @@ The Red Mill is an operetta written by Victor Herbert, with a libretto by Henry 
 | --- | --- |
 | Opened | 1945-10-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-18 |
 | Performances | 531 |
 | Intermissions | 1 |
@@ -533,11 +718,23 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Sailor; Singing Ensemble | Calvin Swihart |
 | Ballet Soloist | Wally Mohr |
 | Ballet Soloist | Patricia Sims |
+| Ballet Soloist; Girl of the Ballet | Dorothy Bauer |
+| Ballet Soloist; Girl of the Ballet | Mildred Ann Mauldin |
+| Ballet Soloist; Girl of the Ballet | Patricia Sims |
+| Ballet Soloist; Singing Ensemble | Wally Mohr |
+| Ballet Soloist; Singing Ensemble | Elton Howard |
 | Bill-Poster | Leland Ledford |
+| Bill-Poster; Singing Ensemble | Leland Ledford |
+| Con Kidder; Performer | Michael O'Shea |
+| Dora; Singing Ensemble | Mardi Bayne |
+| Fleurette; Singing Ensemble | Betty Fadden |
+| Flora; Singing Ensemble | Hope O'Brady |
 | Franz | George Meader |
 | Gaston | Charles Collins |
+| Georgette; Singing Ensemble | Phyllis Bateman |
 | Girl of the Ballet | Donna Birock |
 | Girl of the Ballet | Dorothy Bauer |
 | Girl of the Ballet | Elaine Corbett |
@@ -550,13 +747,17 @@ No pre-Broadway engagement recorded.
 | Girl of the Ballet | Barbara Hallstone |
 | Girl of the Ballet | Barbara Penland |
 | Girl of the Ballet | Shirley Glickman |
+| Girl of the Ballet | Georgia Reed |
 | Gretchen | Ann Andre |
 | Hendrik Van Damn | Robert Hughes |
 | Jan Van Borkem | Frank Jaquet |
 | Juliana | Martha Errolle |
 | Kid Conner | Eddie Foy Jr. |
 | Lena | Lois Potter |
+| Lena; Singing Ensemble | Lois Potter |
+| Lucette; Singing Ensemble | Charlotte Christman |
 | Madame La Fleur | Odette Myrtil |
+| Nanette; Singing Ensemble | Jacqueline Ellis |
 | Pennyfeather | Billy Griffith |
 | Performer | Michael O'Shea |
 | Singing Ensemble | Betty Bursher |
@@ -572,6 +773,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Elton Howard |
 | Singing Ensemble | Hope O'Brady |
 | Singing Ensemble | Jack Garland |
+| Singing Ensemble | John Michael King |
 | Singing Ensemble | Kenneth Davies |
 | Singing Ensemble | Lloyd R Bell |
 | Singing Ensemble | Lynn Alden |
@@ -581,11 +783,14 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Pete Civello |
 | Singing Ensemble | Phyllis Bateman |
 | Suzette | Nony Franklin |
+| Suzette; Singing Ensemble | Nony Franklin |
+| The Govenor | Edward Dew |
 | The Governor | Edward Dew |
 | Tina | Dorothy Stone |
 | Town Crier | Erle Waltman |
 | Willem | Hal Price |
 | Yvette | Joan Johnston |
+| Yvette; Singing Ensemble | Joan Johnston |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -593,10 +798,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | William Tryoler |
 | bookwriter/lyricist | Henry Blossom |
 | choral director | William Tryoler |
 | lyricist | Forman Brown |
@@ -605,6 +815,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Aida Broadbent |
+| Stage Director | Billy Gilbert |
+| Vocal Number Staging | George Cunningham |
 | choreographer | George Cunningham |
 | director (stage director) | Billy Gilbert |
 | orchestra director | Edward Ward |
@@ -613,6 +826,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Emile Santiago |
+| Costume Design | Walter Israel |
+| Lighting Design | Adrian Awan |
+| Scenic Design | Adrian Awan |
 | assistant costume designer | Emile Santiago |
 | scenic designer | Adrian Awan |
 
@@ -620,6 +837,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Tuerk |
+| General Manager | Irving Cooper |
+| Press Representative | Bernard Simon, Dorothy Ross |
+| Producer | Hunt Stromberg Jr., Paula Stone |
 | company manager | John Tuerk |
 | general manager | Irving Cooper |
 | press representative | Bernard Simon |
@@ -629,6 +850,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Erle Waltman |
+| Stage Manager | Marvin Kline |
 | assistant stage manager | Erle Waltman |
 | stage manager | Marvin Kline |
 
@@ -640,6 +863,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Forman Brown |
+| Book | Henry Blossom |
+| Lyrics | Henry Blossom |
+| Music | Victor Herbert |
+| Music Contractor | Morris Stonzek |
+| Orchestra Under the Direction Of | Edward Ward |
 | lyrics (additional) | Forman Brown |
 | music contractor | Morris Stonzek |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

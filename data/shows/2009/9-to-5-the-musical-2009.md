@@ -15,7 +15,7 @@ dates:
   closing: "2009-09-06"
 counts:
   previews: null
-  performances: 0
+  performances: 148
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -241,7 +241,275 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Joe"
+      performer: "Andy Karl"
+      person_id: "4877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roz"
+      performer: "Kathy Fitzgerald"
+      person_id: "62717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Maria"
+      performer: "Ioana Alfonso"
+      person_id: "48317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Timothy George Anderson"
+      person_id: "105056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Justin Bohon"
+      person_id: "61558"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Paul Castree"
+      person_id: "87505"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dick; Ensemble"
+      performer: "Daniel Cooney"
+      person_id: "pbp-danielcooney"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bob Enright; Ensemble"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Autumn Guzzardi"
+      person_id: "7815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Kathy"
+      performer: "Ann Harada"
+      person_id: "5286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Neil Haskell"
+      person_id: "84130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Missy"
+      performer: "Lisa Howard"
+      person_id: "67996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Josh"
+      performer: "Van Hughes"
+      person_id: "106674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Tinsworthy"
+      performer: "Michael X Martin"
+      person_id: "79304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michael Mindlin"
+      person_id: "78992"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Margaret"
+      performer: "Karen Murphy"
+      person_id: "61819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dwayne; Ensemble"
+      performer: "Charlie Pollock"
+      person_id: "17229"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne; Ensemble"
+      performer: "Tory Ross"
+      person_id: "106020"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wayne Schroder"
+      person_id: "109620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anita; Ensemble"
+      performer: "Maia Nkenge Wilson"
+      person_id: "71680"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brandi Wooten"
+      person_id: "12642"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Maria"
+      performer: "Jennifer Balagna"
+      person_id: "54501"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Mark Myars"
+      person_id: "74743"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dwayne; Joe"
+      performer: "Justin Patterson"
+      person_id: "61589"
+      covers: null
+      start: null
+      end: null
+    - character: "Dwayne; Josh"
+      performer: "Justin Bohon"
+      person_id: "61558"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Paul Castree"
+      person_id: "87505"
+      covers: null
+      start: null
+      end: null
+    - character: "Tinsworthy"
+      performer: "Daniel Cooney"
+      person_id: "pbp-danielcooney"
+      covers: null
+      start: null
+      end: null
+    - character: "Dick"
+      performer: "Jeremy Davis"
+      person_id: "54724"
+      covers: null
+      start: null
+      end: null
+    - character: "Doralee Rhodes; Judy Bernly; Margaret; Missy"
+      performer: "Gaelen Gilliland"
+      person_id: "37490"
+      covers: null
+      start: null
+      end: null
+    - character: "Doralee Rhodes"
+      performer: "Autumn Guzzardi"
+      person_id: "7815"
+      covers: null
+      start: null
+      end: null
+    - character: "Roz; Violet Newstead"
+      performer: "Ann Harada"
+      person_id: "5286"
+      covers: null
+      start: null
+      end: null
+    - character: "Violet Newstead"
+      performer: "Lisa Howard"
+      person_id: "67996"
+      covers: null
+      start: null
+      end: null
+    - character: "Franklin Hart, Jr."
+      performer: "Michael X Martin"
+      person_id: "79304"
+      covers: null
+      start: null
+      end: null
+    - character: "Josh"
+      performer: "Michael Mindlin"
+      person_id: "78992"
+      covers: null
+      start: null
+      end: null
+    - character: "Roz"
+      performer: "Karen Murphy"
+      person_id: "61819"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Bernly; Maria"
+      performer: "Jessica Lea Patty"
+      person_id: "55177"
+      covers: null
+      start: null
+      end: null
+    - character: "Judy Bernly; Kathy; Margaret; Roz"
+      performer: "Tory Ross"
+      person_id: "106020"
+      covers: null
+      start: null
+      end: null
+    - character: "Dick; Franklin Hart, Jr.; Tinsworthy"
+      performer: "Wayne Schroder"
+      person_id: "109620"
+      covers: null
+      start: null
+      end: null
+    - character: "Kathy"
+      performer: "Maia Nkenge Wilson"
+      person_id: "71680"
+      covers: null
+      start: null
+      end: null
+    - character: "Missy"
+      performer: "Brandi Wooten"
+      person_id: "12642"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -253,6 +521,46 @@ people:
       role: "musical supervisor"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Conductor"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Matt Gallagher"
+      person_id: "76580"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Jodie Moore"
+      person_id: "pbp-jodiemoore"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Alex Lacamoire"
+      person_id: "2509"
+    - department: "music"
+      role: "Incidental Music Arrangements"
+      name: "Alex Lacamoire"
+      person_id: "2509"
     - department: "direction"
       role: "choreographer"
       name: "Andy Blankenbuehler"
@@ -261,6 +569,26 @@ people:
       role: "director"
       name: "Joe Mantello"
       person_id: "56401"
+    - department: "direction"
+      role: "Co-Writer and Director of the Motion Picture"
+      name: "Colin Higgins"
+      person_id: "19320"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Mantello"
+      person_id: "56401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Andy Blankenbuehler"
+      person_id: "4859"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rachel Bress"
+      person_id: "90831"
     - department: "design"
       role: "sound designer"
       name: "John Shivers"
@@ -281,17 +609,291 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Scenic Design Associate"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nick Francone"
+      person_id: "84663"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Scott Traugott"
+      person_id: "99074"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "David Patridge"
+      person_id: "22123"
+    - department: "design"
+      role: "Associate Wig and Hair Designer"
+      name: "Giovanna Calabretta"
+      person_id: "40659"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Frank McCullough"
+      person_id: "35747"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Lauren Alvarez"
+      person_id: "65057"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Jeffrey Hinchee"
+      person_id: "54304"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Robert J Martin"
+      person_id: "94291"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Carl Faber"
+      person_id: "14269"
   producers:
     - role: "producer"
       name: "Robert Greenblatt"
       person_id: "94173"
-  crew: []
+    - role: "Producer"
+      name: "Green State Productions"
+      person_id: "pbp-greenstateproductions"
+    - role: "Producer"
+      name: "Robert Greenblatt"
+      person_id: "94173"
+    - role: "Producer"
+      name: "Richard Levi"
+      person_id: "pbp-richardlevi"
+    - role: "Producer"
+      name: "John McColgan"
+      person_id: "58099"
+    - role: "Producer"
+      name: "Moya Doherty"
+      person_id: "pbp-moyadoherty"
+    - role: "Producer"
+      name: "Edgar Dobie"
+      person_id: "pbp-edgardobie"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "Bud Martin"
+      person_id: "13380"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "Weinstein Live Entertainment"
+      person_id: "pbp-weinsteinliveentertainment"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Dede Harris"
+      person_id: "pbp-dedeharris"
+    - role: "Producer"
+      name: "Norton Herrick"
+      person_id: "85547"
+    - role: "Producer"
+      name: "Matthew C. Blank"
+      person_id: "pbp-matthewcblank"
+    - role: "Producer"
+      name: "Joan Stein"
+      person_id: "56028"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Toni Dowgiallo"
+      person_id: "pbp-tonidowgiallo"
+    - role: "Producer"
+      name: "GFOUR Productions"
+      person_id: "37418"
+    - role: "Assistant Producer"
+      name: "Brian Salb"
+      person_id: "pbp-briansalb"
+  crew:
+    - role: "Production Stage Manager"
+      name: "C Randall White"
+      person_id: "13826"
+    - role: "Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
+    - role: "Assistant Stage Manager"
+      name: "Chris Zaccardi"
+      person_id: "17787"
+    - role: "Assistant Stage Manager"
+      name: "Kathryn L McKee"
+      person_id: "62646"
   orchestra:
     - instrument: "keyboard 2 and organ"
       performer: "Matt Gallagher"
       person_id: "76580"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Stephen Oremus"
+      person_id: "101358"
+      chair: null
+    - instrument: "Keyboard 2 and Organ"
+      performer: "Matt Gallagher"
+      person_id: "76580"
+      chair: null
+    - instrument: "Keyboard 3"
+      performer: "Jodie Moore"
+      person_id: "pbp-jodiemoore"
+      chair: null
+    - instrument: "Bass"
+      performer: "Dave Phillips"
+      person_id: "21435"
+      chair: null
+    - instrument: "Cello"
+      performer: "Amy Ralske"
+      person_id: "4419"
+      chair: null
+    - instrument: "Drums"
+      performer: "Sean McDaniel"
+      person_id: "99153"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Jake Schwartz"
+      person_id: "51103"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Michael Aarons"
+      person_id: "78404"
+      chair: null
+    - instrument: "Guitars/Pedal Steel"
+      performer: "John Putnam"
+      person_id: "58368"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Dave Mancuso"
+      person_id: "21422"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Dave Riekenberg"
+      person_id: "21442"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Aaron Heick"
+      person_id: "479"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Robert Millikan"
+      person_id: "pbp-robertmillikan"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzy Perelman"
+      person_id: "102417"
+      chair: null
+    - instrument: "Violin"
+      performer: "Christopher Cardona"
+      person_id: "pbp-christophercardona"
+      chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Daniel Cooney"
+      person_id: "pbp-danielcooney"
+      character: "Detective"
+    - role: "Replacement Performer"
+      name: "Justin Patterson"
+      person_id: "61589"
+      character: "Dick; Tinsworthy"
+    - role: "Replacement Performer"
+      name: "Spencer Liff"
+      person_id: "100685"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rachel Bress"
+      person_id: "90831"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Herman Payne"
+      person_id: "pbp-hermanpayne"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jill Abramovitz"
+      person_id: "55361"
+      character: "Ensemble; Kathy; Violet Newstead"
+    - role: "Replacement Performer"
+      name: "Jessica Lea Patty"
+      person_id: "55177"
+      character: "Maria; Maria"
+    - role: "Replacement Performer"
+      name: "Nathan Balser"
+      person_id: "83910"
+      character: "Swing; Detective; Dick; Tinsworthy"
 box_office:
   source: null
   first_week: null
@@ -381,11 +983,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -421,8 +1021,9 @@ sources:
 | --- | --- |
 | Opened | 2009-04-30 |
 | Previewed from | 2009-04-07 |
+| Previews | unknown |
 | Closed | 2009-09-06 |
-| Performances | unknown |
+| Performances | 148 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -436,9 +1037,30 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anita; Ensemble | Maia Nkenge Wilson |
+| Bob Enright; Ensemble | Jeremy Davis |
+| Daphne; Ensemble | Tory Ross |
 | Dick | Dan Cooney |
+| Dick; Ensemble | Daniel Cooney |
 | Doralee Rhodes | Megan Hilty |
+| Dwayne; Ensemble | Charlie Pollock |
+| Ensemble | Timothy George Anderson |
+| Ensemble | Wayne Schroder |
+| Ensemble | Brandi Wooten |
+| Ensemble | Jessica Lea Patty |
+| Ensemble | Justin Bohon |
+| Ensemble | Autumn Guzzardi |
+| Ensemble | Michael Mindlin |
+| Ensemble | Neil Haskell |
+| Ensemble | Paul Castree |
+| Ensemble; Josh | Van Hughes |
+| Ensemble; Kathy | Ann Harada |
+| Ensemble; Margaret | Karen Murphy |
+| Ensemble; Maria | Ioana Alfonso |
+| Ensemble; Missy | Lisa Howard |
+| Ensemble; Tinsworthy | Michael X Martin |
 | Franklin Hart, Jr. | Marc Kudisch |
+| Joe | Andy Karl |
 | Judy Bernly | Stephanie J Block |
 | Performer | Timothy George Anderson |
 | Performer | Tory Ross |
@@ -465,18 +1087,60 @@ No pre-Broadway engagement recorded.
 | Performer | Michael Mindlin |
 | Performer | Michael X Martin |
 | Performer | Paul Castree |
+| Roz | Kathy Fitzgerald |
 | Violet Newstead | Allison Janney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dick | Jeremy Davis | Understudy/Swing |
+| Dick; Franklin Hart, Jr.; Tinsworthy | Wayne Schroder | Understudy/Swing |
+| Doralee Rhodes | Autumn Guzzardi | Understudy/Swing |
+| Doralee Rhodes; Judy Bernly; Margaret; Missy | Gaelen Gilliland | Understudy/Swing |
+| Dwayne; Josh | Justin Bohon | Understudy/Swing |
+| Franklin Hart, Jr. | Michael X Martin | Understudy/Swing |
+| Joe | Paul Castree | Understudy/Swing |
+| Josh | Michael Mindlin | Understudy/Swing |
+| Judy Bernly; Kathy; Margaret; Roz | Tory Ross | Understudy/Swing |
+| Judy Bernly; Maria | Jessica Lea Patty | Understudy/Swing |
+| Kathy | Maia Nkenge Wilson | Understudy/Swing |
+| Missy | Brandi Wooten | Understudy/Swing |
+| Roz | Karen Murphy | Understudy/Swing |
+| Roz; Violet Newstead | Ann Harada | Understudy/Swing |
+| Swing | Mark Myars | Understudy/Swing |
+| Swing; Dwayne; Joe | Justin Patterson | Understudy/Swing |
+| Swing; Maria | Jennifer Balagna | Understudy/Swing |
+| Tinsworthy | Daniel Cooney | Understudy/Swing |
+| Violet Newstead | Lisa Howard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Detective | Daniel Cooney | Replacement Performer |
+| Dick; Tinsworthy | Justin Patterson | Replacement Performer |
+| Ensemble | Spencer Liff | Replacement Performer |
+| Ensemble | Rachel Bress | Replacement Performer |
+| Ensemble | Herman Payne | Replacement Performer |
+| Ensemble; Kathy; Violet Newstead | Jill Abramovitz | Replacement Performer |
+| Maria; Maria | Jessica Lea Patty | Replacement Performer |
+| Swing; Detective; Dick; Tinsworthy | Nathan Balser | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Alex Lacamoire, Stephen Oremus |
+| Assistant Conductor | Jodie Moore |
+| Associate Conductor | Matt Gallagher |
+| Conductor | Stephen Oremus |
+| Dance Music Arrangements | Alex Lacamoire |
+| Incidental Music Arrangements | Alex Lacamoire, Stephen Oremus |
+| Musical Director | Stephen Oremus |
+| Orchestrations | Bruce Coughlin |
 | composer | Dolly Parton |
 | musical supervisor | Stephen Oremus |
 
@@ -484,6 +1148,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Rachel Bress |
+| Associate Director | Dave Solomon |
+| Choreographer | Andy Blankenbuehler |
+| Co-Writer and Director of the Motion Picture | Colin Higgins |
+| Director | Joe Mantello |
 | choreographer | Andy Blankenbuehler |
 | director | Joe Mantello |
 
@@ -491,6 +1160,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Robert J Martin |
+| Assistant Lighting Design | Aaron Spivey, Carl Faber |
+| Assistant Scenic Design | Frank McCullough, Jeffrey Hinchee, Lauren Alvarez, Orit Jacoby Carroll |
+| Associate Costume Design | Scott Traugott |
+| Associate Lighting Design | Philip S Rosenberg |
+| Associate Scenic Design | Nick Francone |
+| Associate Sound Design | David Patridge |
+| Associate Wig and Hair Designer | Giovanna Calabretta |
+| Costume Design | William Ivey Long |
+| Hair Design | Paul Huntley |
+| Lighting Design | Jules Fisher, Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | Scott Pask |
+| Scenic Design Associate | Edward Pierce |
+| Sound Design | John Shivers |
+| Wig Design | Paul Huntley |
 | costume designer | William Ivey Long |
 | lighting designer | Jules Fisher |
 | projection designer | Peter Nigrini |
@@ -501,22 +1186,66 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Producer | Brian Salb |
+| Associate Company Manager | Adam Jackson |
+| Casting | Telsey + Company |
+| Company Manager | Kimberly Kelley |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | Barlow Hartman |
+| Interactive Marketing | Situation Interactive |
+| Marketing | Type A Marketing |
+| Press Representative | John Barlow, Melissa Bixler, Michael Hartman, Wayne Wolfe |
+| Producer | Bud Martin, Center Theatre Group, Dede Harris, Edgar Dobie, GFOUR Productions, Green State Productions, Independent Presenters Network, JAM Theatricals, James L Nederlander, Joan Stein, John McColgan, Matthew C. Blank, Michael Watt, Moya Doherty, Norton Herrick, Richard Levi, Robert Greenblatt, Sonia Friedman Productions, Terry Allen Kramer, Toni Dowgiallo, Weinstein Live Entertainment |
 | producer | Robert Greenblatt |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Chris Zaccardi, Kathryn L McKee |
+| Production Stage Manager | C Randall White |
+| Stage Manager | Timothy R Semon |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Bass | Dave Phillips |
+| Cello | Amy Ralske |
+| Drums | Sean McDaniel |
+| Guitar | Jake Schwartz, Michael Aarons |
+| Guitars/Pedal Steel | John Putnam |
+| Keyboard 1 | Stephen Oremus |
+| Keyboard 2 and Organ | Matt Gallagher |
+| Keyboard 3 | Jodie Moore |
+| Keyboard Programming | Randy Cohen |
+| Percussion | Dave Mancuso |
+| Reeds | Aaron Heick, Dave Riekenberg, Vincent DellaRocca |
+| Trombone | Jennifer Wharton, Keith O'Quinn |
+| Trumpet | Brian Pareschi, Robert Millikan |
+| Violin | Christopher Cardona, Suzy Perelman |
 | keyboard 2 and organ | Matt Gallagher |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Musical Arrangements | Charles duChateau, Kevin Stites |
+| Assistant Dance Captain | Jennifer Balagna |
+| Based on the Motion Picture | 20th Century Fox |
+| Book | Patricia Resnick |
+| Dance Captain | Mark Myars |
+| Imaging | Peggy Eisenhauer, Peter Nigrini |
+| Imaging Assistant | Dan Scully |
+| Imaging Associate | C. Andrew Bauer |
+| Lyrics | Dolly Parton |
+| Music | Dolly Parton |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | Michael Keller |
+| Production Photographer | Joan Marcus |
+| Production Supervisor | William Joseph Barnes |
+| Technical Supervisor | Hudson Theatrical Associates, Neil A Mazzella |
 | bookwriter | Patricia Resnick |
 
 ## Box Office
@@ -549,13 +1278,12 @@ After the Entr'acte, in Hart's office, the three women are pondering on how they
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

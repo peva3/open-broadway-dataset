@@ -100,7 +100,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Grover; Mr. D; Chiron"
+      performer: "Izzy Figuero"
+      person_id: "pbp-izzyfiguero"
+      covers: null
+      start: null
+      end: null
+    - character: "Percy Jackson; Luke"
+      performer: "Sam Leicht"
+      person_id: "98136"
+      covers: null
+      start: null
+      end: null
+    - character: "Clarisse; Sally"
+      performer: "T Shyvonne Stewart"
+      person_id: "102841"
+      covers: null
+      start: null
+      end: null
+    - character: "Annabeth"
+      performer: "Sarah Beth Pfeifer"
+      person_id: "98688"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -108,6 +132,26 @@ people:
       role: "orchestrations"
       name: "Rob Rokicki"
       person_id: "93622"
+    - department: "music"
+      role: "Conductor"
+      name: "Wiley DeWeese"
+      person_id: "pbp-wileydeweese"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mike Rosengarten"
+      person_id: "pbp-mikerosengarten"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Rob Rokicki"
+      person_id: "93622"
+    - department: "music"
+      role: "Music Supervisor/Music Director"
+      name: "Wiley DeWeese"
+      person_id: "pbp-wileydeweese"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Wiley DeWeese"
+      person_id: "pbp-wileydeweese"
     - department: "direction"
       role: "choreographer"
       name: "Patrick McCollum"
@@ -116,6 +160,26 @@ people:
       role: "director"
       name: "Stephen Brackett"
       person_id: "101209"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Brackett"
+      person_id: "101209"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Patrick McCollum"
+      person_id: "87226"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Nic Cory"
+      person_id: "pbp-niccory"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Francine Espiritu"
+      person_id: "pbp-francineespiritu"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rod Kinter"
+      person_id: "95259"
     - department: "design"
       role: "hair, wigs & makeup design"
       name: "Dave Bova"
@@ -136,9 +200,123 @@ people:
       role: "costume design"
       name: "Sydney Maresca"
       person_id: "102555"
-  producers: []
-  crew: []
-  orchestra: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Savage"
+      person_id: "65724"
+    - department: "design"
+      role: "Costume Design"
+      name: "Sydney Maresca"
+      person_id: "102555"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ryan Rumery"
+      person_id: "97556"
+    - department: "design"
+      role: "Hair, Wig, and Makeup Design"
+      name: "Dave Bova"
+      person_id: "21389"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Greg Solomon"
+      person_id: "pbp-gregsolomon"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Hidenori Nakajo"
+      person_id: "46940"
+  producers:
+    - role: "Producer"
+      name: "Martian Entertainment"
+      person_id: "pbp-martianentertainment"
+    - role: "Producer"
+      name: "TheaterWorks USA"
+      person_id: "pbp-theaterworksusa"
+    - role: "Co-Producer"
+      name: "Victoria Lang"
+      person_id: "pbp-victorialang"
+    - role: "Co-Producer"
+      name: "Lisa Chanel"
+      person_id: "pbp-lisachanel"
+    - role: "Co-Producer"
+      name: "Jennifer Doyle &amp; Roy Lennox"
+      person_id: "pbp-jenniferdoyleamproylennox"
+    - role: "Co-Producer"
+      name: "Van Dean/Meredith Lucio"
+      person_id: "pbp-vandeanmeredithlucio"
+    - role: "Co-Producer"
+      name: "O'Hara/Rae/Zurcher"
+      person_id: "pbp-ohararaezurcher"
+    - role: "Co-Producer"
+      name: "Wei-Hwa Huang"
+      person_id: "pbp-weihwahuang"
+    - role: "Co-Producer"
+      name: "Tosha Martin"
+      person_id: "pbp-toshamartin"
+    - role: "Co-Producer"
+      name: "Cara Talty"
+      person_id: "pbp-caratalty"
+    - role: "Co-Producer"
+      name: "Fisher/Jacobs Baker/Masotti/Prince"
+      person_id: "pbp-fisherjacobsbakermasottiprince"
+    - role: "Co-Producer"
+      name: "SJGH Productions"
+      person_id: "pbp-sjghproductions"
+    - role: "Co-Producer"
+      name: "Schroeder Shapiro Productions/Retsios Boghosian"
+      person_id: "pbp-schroedershapiroproductionsretsiosboghosian"
+    - role: "Co-Producer"
+      name: "Stewart F. Lane/Bonnie Comley/Leah Lane"
+      person_id: "pbp-stewartflanebonniecomleyleahlane"
+  crew:
+    - role: "Production Manager"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - role: "Production Stage Manager"
+      name: "Veronica Aglow"
+      person_id: "pbp-veronicaaglow"
+    - role: "Stage Manager"
+      name: "T.J. Kearney"
+      person_id: "pbp-tjkearney"
+    - role: "Assistant Stage Manager"
+      name: "Hollace Jeffords"
+      person_id: "pbp-hollacejeffords"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "Wiley DeWeese"
+      person_id: "pbp-wileydeweese"
+      chair: null
+    - instrument: "Guitar 2/Melodica"
+      performer: "Mike Rosengarten"
+      person_id: "pbp-mikerosengarten"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jeff Fernandes"
+      person_id: "pbp-jefffernandes"
+      chair: null
+    - instrument: "Guitar 1"
+      performer: "Kevin Wunderlich"
+      person_id: "pbp-kevinwunderlich"
+      chair: null
+    - instrument: "Bass"
+      performer: "Yuka Tadano"
+      person_id: "pbp-yukatadano"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -249,12 +427,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -282,6 +457,7 @@ sources:
 | --- | --- |
 | Opened | 2019-10-16 |
 | Previewed from | 2019-09-20 |
+| Previews | unknown |
 | Closed | 2020-01-05 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -312,18 +488,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annabeth | Sarah Beth Pfeifer | Understudy/Swing |
+| Clarisse; Sally | T Shyvonne Stewart | Understudy/Swing |
+| Grover; Mr. D; Chiron | Izzy Figuero | Understudy/Swing |
+| Percy Jackson; Luke | Sam Leicht | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Mike Rosengarten |
+| Conductor | Wiley DeWeese |
+| Music Supervisor/Music Director | Wiley DeWeese |
+| Orchestrations | Rob Rokicki, Wiley DeWeese |
 | orchestrations | Rob Rokicki |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Francine Espiritu |
+| Associate Director | Nic Cory |
+| Choreographer | Patrick McCollum |
+| Director | Stephen Brackett |
+| Fight Director | Rod Kinter |
 | choreographer | Patrick McCollum |
 | director | Stephen Brackett |
 
@@ -331,6 +525,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Hidenori Nakajo |
+| Associate Lighting Designer | Greg Solomon |
+| Associate Sound Designer | Josh Samuels |
+| Costume Design | Sydney Maresca |
+| Hair, Wig, and Makeup Design | Dave Bova |
+| Lighting Design | David Lander |
+| Scenic Design | Lee Savage |
+| Sound Design | Ryan Rumery |
 | costume design | Sydney Maresca |
 | hair, wigs & makeup design | Dave Bova |
 | lighting design | David Lander |
@@ -339,20 +541,62 @@ No understudies, standbys or swings recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising and Marketing | The Pekoe Group |
+| Assistant Company Managerr | Michael Guariglia |
+| Casting | Benton Whitley, Duncan Stewart, StewartWhitley |
+| Co-Producer | Cara Talty, Fisher/Jacobs Baker/Masotti/Prince, Jennifer Doyle &amp; Roy Lennox, Lisa Chanel, O'Hara/Rae/Zurcher, SJGH Productions, Schroeder Shapiro Productions/Retsios Boghosian, Stewart F. Lane/Bonnie Comley/Leah Lane, Tosha Martin, Van Dean/Meredith Lucio, Victoria Lang, Wei-Hwa Huang |
+| Company Manager | Jim Brady |
+| General Press Representative | Aperture Public Relations |
+| Marketing and Promotions | Leanne Schanzer Promotions |
+| Press Representative | Adrian Bryan Brown, Imani Punch, Michelle Farabaugh |
+| Producer | Martian Entertainment, TheaterWorks USA |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Hollace Jeffords |
+| Production Manager | Brian Lynch |
+| Production Stage Manager | Veronica Aglow |
+| Stage Manager | T.J. Kearney |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Yuka Tadano |
+| Drums | Jeff Fernandes |
+| Guitar 1 | Kevin Wunderlich |
+| Guitar 2/Melodica | Mike Rosengarten |
+| Keyboard | Wiley DeWeese |
+| Keyboard Programmer | Randy Cohen, Taylor Williams |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Adapted from the Book by | Rick Riordan |
+| Annabeth | Kristin Stokes |
+| Book | Joe Tracz |
+| Brand Strategist | Ashlee Latimer |
+| Chiron and others | Ryan Knowles |
+| Clarisse and others | Sarah Beth Pfeifer |
+| Dance Captain | Kristin Stokes |
+| Fight Captain | James Hayden Rodriguez |
+| General Management | Martian Entertainment |
+| Grover | Jorrel Javier |
+| Luke and others | James Hayden Rodriguez |
+| Lyrics | Rob Rokicki |
+| Mr. D | Jorrel Javier |
+| Music | Rob Rokicki |
+| Music Copyist | Christopher Deschene |
+| New Puppetry Design | AchesonWalsh Studios |
+| Percy Jackson | Chris McCarrell |
+| Photographer | Jeremy Daniel |
+| Sally and others | Jalynn Steele |
+| Vocal Coach | Amanda Flynn |
 | fight direction | Rod Kinter |
 | puppet design | Acheson Walsh |
 
@@ -387,15 +631,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

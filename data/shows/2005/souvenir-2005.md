@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-10-28"
   opening: "2005-11-10"
   closing: "2006-01-08"
 counts:
-  previews: null
+  previews: 14
   performances: 68
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "2005-11-10"
       end: "2006-01-08"
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Florence Foster Jenkins"
+      performer: "Meg Bussert"
+      person_id: "77939"
+      covers: null
+      start: null
+      end: null
+    - character: "Cosme McMoon"
+      performer: "Bob Stillman"
+      person_id: "12160"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -68,6 +80,10 @@ people:
       person_id: "105437"
     - department: "direction"
       role: "director"
+      name: "Vivian Matalon"
+      person_id: "108185"
+    - department: "direction"
+      role: "Director"
       name: "Vivian Matalon"
       person_id: "108185"
     - department: "design"
@@ -106,6 +122,42 @@ people:
       role: "costume designer"
       name: "Tracy Christensen"
       person_id: "106065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "R Michael Miller"
+      person_id: "90719"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ann G Wrightson"
+      person_id: "5272"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Budries"
+      person_id: "21570"
+    - department: "design"
+      role: "Wig Design"
+      name: "David H Lawrence"
+      person_id: "21808"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Robert Monaco"
+      person_id: "94560"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Colleen Kesterson"
+      person_id: "19359"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Aaron Spivey"
+      person_id: "504"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Phillip Peglow"
+      person_id: "89928"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -116,6 +168,12 @@ people:
     - role: "producer (in association with)"
       name: "York Theatre Company"
       person_id: "112309"
+    - role: "Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Associate Producer"
+      name: "Janice Montana"
+      person_id: "pbp-janicemontana"
   crew:
     - role: "stage manager"
       name: "\"ii\" Alex Finch"
@@ -126,6 +184,15 @@ people:
     - role: "production manager"
       name: "Showman Fabricators"
       person_id: "100000"
+    - role: "Production Manager"
+      name: "Showman Fabricators"
+      person_id: "100000"
+    - role: "Production Stage Manager"
+      name: "Jack Gianino"
+      person_id: "50267"
+    - role: "Stage Manager"
+      name: "Alex Finch"
+      person_id: "pbp-alexfinch"
   orchestra: []
   replacements: []
 box_office:
@@ -226,11 +293,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -258,7 +322,7 @@ sources:
 
 # Souvenir
 
-*Original play · opened 10 November 2005 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 10 November 2005 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -269,12 +333,13 @@ Souvenir is a two-character play, with incidental music, by Stephen Temperley.
 | Field | Value |
 | --- | --- |
 | Opened | 2005-11-10 |
-| Previewed from | — |
+| Previewed from | 2005-10-28 |
+| Previews | 14 |
 | Closed | 2006-01-08 |
 | Performances | 68 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -294,7 +359,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Cosme McMoon | Bob Stillman | Understudy/Swing |
+| Florence Foster Jenkins | Meg Bussert | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -306,12 +378,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vivian Matalon |
 | director | Vivian Matalon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Colleen Kesterson |
+| Assistant Lighting Designer | Aaron Spivey |
+| Assistant Set Designer | Robert Monaco |
+| Assistant Sound Designer | Phillip Peglow |
+| Costume Design | Tracy Christensen |
+| Lighting Design | Ann G Wrightson |
+| Scenic Design | R Michael Miller |
+| Sound Design | David Budries |
+| Wig Design | David H Lawrence |
 | assistant costume designer | Colleen Kesterson |
 | assistant lighting designer | Aaron Spivey |
 | assistant scenic designer | Robert Monaco |
@@ -326,6 +408,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Associate Producer | Janice Montana |
+| Casting | Barry Moss, Bob Kale |
+| Company Manager | Bruce Klinger |
+| General Manager | Roy Gabay |
+| General Press Representative | Richard Kornberg &amp; Associates |
+| Marketing | HHC Marketing |
+| Press Representative | Laura Kaplow-Goldman, Tom D'Ambrosio |
+| Producer | Ted Snowdon |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Barry Moss |
 | company manager | Bruce Klinger |
@@ -338,6 +429,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Showman Fabricators |
+| Production Stage Manager | Jack Gianino |
+| Stage Manager | Alex Finch |
 | production manager | Showman Fabricators |
 | production stage manager | Jack Gianino |
 | stage manager | "ii" Alex Finch |
@@ -350,6 +444,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Stephen Temperley |
+| Costume Assistant | Jonathan Solari |
+| Musical Supervision | Tom Helm |
+| Original New York Production | The York Theatre Company |
+| Photographer | Carol Rosegg |
+| Produced by Arrangement with | The York Theatre Company |
+| Subsequently Presented by | Berkshire Theatre Festival |
 | assistant to ms. christensen | Jonathan Solari |
 | bookwriter | Stephen Temperley |
 | photographer | Carol Rosegg |
@@ -392,14 +493,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

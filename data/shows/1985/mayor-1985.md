@@ -100,7 +100,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bess Meyerson"
+      performer: "Nancy Giles"
+      person_id: "83487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Douglas Bernstein"
+      person_id: "25633"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ken Jennings"
+      person_id: "63174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathryn McAteer"
+      person_id: "62659"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ensemble"
+      performer: "Krista Neumann"
+      person_id: "64124"
+      covers: null
+      start: null
+      end: null
+    - character: "Mayor Koch"
+      performer: "Scott Robertson"
+      person_id: "99047"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,6 +152,14 @@ people:
       role: "musical director"
       name: "Michael Kosarin"
       person_id: "78859"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Kosarin"
+      person_id: "78859"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Christopher Bankey"
+      person_id: "18010"
     - department: "direction"
       role: "choreographer"
       name: "Barbara Siman"
@@ -120,12 +168,32 @@ people:
       role: "director"
       name: "Jeffrey B Moss"
       person_id: "54272"
+    - department: "direction"
+      role: "Director"
+      name: "Jeffrey B Moss"
+      person_id: "54272"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Barbara Siman"
+      person_id: "8387"
     - department: "design"
       role: "costume designer"
       name: "Randy Barcelo"
       person_id: "91349"
     - department: "design"
       role: "lighting designer"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Costume Design"
+      name: "Randy Barcelo"
+      person_id: "91349"
+    - department: "design"
+      role: "Lighting Design"
       name: "Richard Winkler"
       person_id: "93268"
   producers:
@@ -135,8 +203,26 @@ people:
     - role: "associate producer"
       name: "Sam Crothers"
       person_id: "98065"
+    - role: "Producer"
+      name: "Martin Richards"
+      person_id: "75342"
+    - role: "Producer"
+      name: "Jerry Kravat"
+      person_id: "54958"
+    - role: "Producer"
+      name: "Mary Lea Johnson"
+      person_id: "pbp-maryleajohnson"
+    - role: "Producer"
+      name: "The New York Music Co."
+      person_id: "pbp-thenewyorkmusicco"
+    - role: "Associate Producer"
+      name: "Sam Crothers"
+      person_id: "98065"
   crew:
     - role: "production stage manager"
+      name: "Marc Schlackman"
+      person_id: "72054"
+    - role: "Production Stage Manager"
       name: "Marc Schlackman"
       person_id: "72054"
   orchestra: []
@@ -170,11 +256,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -210,6 +294,7 @@ Mayor is a musical with a book by Warren Leight and music  and lyrics by Charles
 | --- | --- |
 | Opened | 1985-10-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1986-01-05 |
 | Performances | 70 |
 | Intermissions | 1 |
@@ -225,7 +310,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bess Meyerson | Nancy Giles |
+| Ensemble | Douglas Bernstein |
 | Ensemble | John Sloman |
+| Ensemble | Kathryn McAteer |
+| Ensemble | Ken Jennings |
 | Ensemble | Krista Neumann |
 | Ensemble | Marion J Caffey |
 | Leona Helmsley | Ilene Kristen |
@@ -240,12 +329,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Krista Neumann | Understudy/Swing |
+| Mayor Koch | Scott Robertson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Michael Kosarin |
+| Music Orchestrations | Christopher Bankey |
 | musical director | Michael Kosarin |
 | orchestrator | Christopher Bankey |
 
@@ -253,6 +351,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Barbara Siman |
+| Director | Jeffrey B Moss |
 | choreographer | Barbara Siman |
 | director | Jeffrey B Moss |
 
@@ -260,6 +360,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Randy Barcelo |
+| Lighting Design | Richard Winkler |
+| Scenic Design | Randy Barcelo |
 | costume designer | Randy Barcelo |
 | lighting designer | Richard Winkler |
 
@@ -267,6 +370,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Sam Crothers |
+| Press Representative | Henry Luhrman Associates |
+| Producer | Jerry Kravat, Martin Richards, Mary Lea Johnson, The New York Music Co. |
 | associate producer | Sam Crothers |
 | press representative | Henry Luhrman Associates |
 | producer | Martin Richards |
@@ -275,6 +381,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marc Schlackman |
 | production stage manager | Marc Schlackman |
 
 ## Orchestra
@@ -285,6 +392,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Warren Leight |
+| First produced off Broadway for 185 performances (5/13/85-10/21/85) at | Top of the Gate |
+| Lyrics | Charles Strouse |
+| Music | Charles Strouse |
 | source material (based on book) | Edward I Koch |
 
 ## Box Office
@@ -306,7 +417,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -314,7 +424,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

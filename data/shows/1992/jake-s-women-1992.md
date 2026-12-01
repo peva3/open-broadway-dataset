@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1992-03-12"
   opening: "1992-03-24"
   closing: "1992-10-25"
 counts:
-  previews: null
+  previews: 14
   performances: 245
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,66 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Molly (at 12)"
+      performer: "Genia Sewell Michaela"
+      person_id: "38149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maura Russo"
+      person_id: "77052"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Edith; Karen"
+      performer: "Linda Atkinson"
+      person_id: "67715"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly (at 12)"
+      performer: "Beau Dakota Berdahl"
+      person_id: "8940"
+      covers: null
+      start: null
+      end: null
+    - character: "Jake"
+      performer: "Munson Hicks"
+      person_id: "82882"
+      covers: null
+      start: null
+      end: null
+    - character: "Julie; Sheila"
+      performer: "Ilana Levine"
+      person_id: "48124"
+      covers: null
+      start: null
+      end: null
+    - character: "Molly (at 21)"
+      performer: "Maura Russo"
+      person_id: "77052"
+      covers: null
+      start: null
+      end: null
+    - character: "Maggie"
+      performer: "Marsha Waterbury"
+      person_id: "74962"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gene Saks"
+      person_id: "38031"
+    - department: "direction"
+      role: "Director"
       name: "Gene Saks"
       person_id: "38031"
     - department: "design"
@@ -148,8 +202,43 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Associate Costume Design"
+      name: "Claudia Stephens"
+      person_id: "18863"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Peter Eastman"
+      person_id: "89124"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Serge Ossorguine"
+      person_id: "99288"
   producers:
     - role: "producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
       name: "Emanuel Azenberg"
       person_id: "30525"
   crew:
@@ -159,6 +248,12 @@ people:
     - role: "production stage manager"
       name: "John Brigleb"
       person_id: "56967"
+    - role: "Production Stage Manager"
+      name: "John Brigleb"
+      person_id: "56967"
+    - role: "Stage Manager"
+      name: "Greta Minsky"
+      person_id: "42049"
   orchestra: []
   replacements: []
 box_office:
@@ -369,11 +464,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -411,7 +503,8 @@ Jake's Women is a 1992 play by Neil Simon. The play centers on Jake, a writer su
 | Field | Value |
 | --- | --- |
 | Opened | 1992-03-24 |
-| Previewed from | — |
+| Previewed from | 1992-03-12 |
+| Previews | 14 |
 | Closed | 1992-10-25 |
 | Performances | 245 |
 | Intermissions | 0 |
@@ -437,16 +530,29 @@ No pre-Broadway engagement recorded.
 | Maggie | Helen Shaver |
 | Maggie | Marsha Waterbury |
 | Molly (at 12) | Genia Michaela |
+| Molly (at 12) | Genia Sewell Michaela |
 | Molly (at 12) | Beau Dakota Berdahl |
 | Molly (at 21) | Tracy Pollan |
 | Molly (at 21) | Maura Russo |
 | Sheila | Talia Balsam |
+| Unnamed role | Maura Russo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Edith; Karen | Linda Atkinson | Understudy/Swing |
+| Jake | Munson Hicks | Understudy/Swing |
+| Julie; Sheila | Ilana Levine | Understudy/Swing |
+| Maggie | Marsha Waterbury | Understudy/Swing |
+| Molly (at 12) | Beau Dakota Berdahl | Understudy/Swing |
+| Molly (at 21) | Maura Russo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -456,12 +562,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gene Saks |
 | director | Gene Saks |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Douglas Cox |
+| Assistant Scenic Design | Peter Eastman |
+| Assistant Sound Design | Serge Ossorguine |
+| Associate Costume Design | Claudia Stephens |
+| Costume Design | Santo Loquasto |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Thomas Morse |
 | costume designer | Santo Loquasto |
 | lighting designer | Tharon Musser |
 | sound designer | Tom Morse |
@@ -470,6 +585,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Neil Turton, Serino Coyne |
+| Assistant General Manager | Laura Green |
+| Casting | Jay Binder |
+| Company Manager | Sammy Ledbetter |
+| General Manager | Leonard Soloway |
+| Press Representative | Bill Evans &amp; Associates |
+| Producer | Emanuel Azenberg |
 | advertising | Inc. Serino Coyne |
 | casting | Jay Binder |
 | company manager | Sammy Ledbetter |
@@ -481,6 +603,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Brigleb |
+| Stage Manager | Greta Minsky |
 | production stage manager | John Brigleb |
 | stage manager | Greta Minsky |
 
@@ -492,6 +616,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Peter Lawrence |
+| Writer | Neil Simon |
 | playwright | Neil Simon |
 | production supervisor | Peter Lawrence |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -543,13 +669,9 @@ Suddenly, Jake hears the voice of his late mother. She informs him of her forgiv
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

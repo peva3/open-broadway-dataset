@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1933-05-08"
       end: "1933-05-20"
@@ -261,6 +261,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Foreman of the Jury"
+      performer: "Frederic Persson"
+      person_id: "36828"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juror"
+      performer: "Tom Green"
+      person_id: "pbp-tomgreen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Gus Loring"
+      person_id: "42195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chorus"
+      performer: "Bert Melrose"
+      person_id: "9895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olga Schumacher"
+      person_id: "85797"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,12 +304,31 @@ people:
       role: "musical director"
       name: "Louis Kroll"
       person_id: "69156"
+    - department: "music"
+      role: "Conductor"
+      name: "Louis Kroll"
+      person_id: "69156"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "J Albert Hurley"
+      person_id: "49240"
     - department: "direction"
       role: "director"
       name: "Lee Daly"
       person_id: "65593"
+    - department: "direction"
+      role: "Staging"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Lee Daly"
+      person_id: "65593"
   producers:
     - role: "producer"
+      name: "Milton Aborn"
+      person_id: "80047"
+    - role: "Producer"
       name: "Milton Aborn"
       person_id: "80047"
   crew: []
@@ -334,7 +388,7 @@ sources:
 
 # Trial by Jury
 
-*Revival musical · opened 08 May 1933 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 08 May 1933 at the St. James Theatre, New York*
 
 ## Run
 
@@ -342,11 +396,12 @@ sources:
 | --- | --- |
 | Opened | 1933-05-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-05-20 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -371,7 +426,11 @@ No pre-Broadway engagement recorded.
 | Bridesmaid | Adel DeSyova |
 | Bridesmaid | Paula Rodes |
 | Bridesmaid | Rebecca Wilkison |
+| Chorus | Gus Loring |
+| Chorus | Bert Melrose |
 | Counsel for the Plaintiff | Allen Waterous |
+| Ensemble | Olga Schumacher |
+| Foreman of the Jury | Frederic Persson |
 | Foreman of the Jury | Frederick Persson |
 | Juror | "i" Tom Green |
 | Juror | Donald Smith |
@@ -386,6 +445,7 @@ No pre-Broadway engagement recorded.
 | Juror | Basil Prock |
 | Juror | Rudolph Glaisek |
 | Juror | Bert Melrose |
+| Juror | Tom Green |
 | Plaintiff | Ruth Altman |
 | The Defendant | Roy Cropper |
 | The Learned Judge | Frank Moulan |
@@ -397,16 +457,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | J Albert Hurley |
+| Conductor | Louis Kroll |
 | musical director | Louis Kroll |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Stage Director | Lee Daly |
+| Staging | Milton Aborn |
 | director | Lee Daly |
 
 ## Design
@@ -417,6 +485,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | William G Tisdale |
+| Press Representative | Charles Baker |
+| Producer | Milton Aborn |
 | producer | Milton Aborn |
 
 ## Stage Crew
@@ -431,6 +502,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | bookwriter | William S Gilbert |
 | librettist | W S Gilbert |
 

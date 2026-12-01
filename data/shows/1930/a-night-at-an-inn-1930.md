@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "First Priest of Klesh"
+      performer: "David Thomas"
+      person_id: "pbp-davidthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,11 +101,18 @@ people:
       role: "director"
       name: "HP Cooper"
       person_id: "42813"
+    - department: "direction"
+      role: "Director"
+      name: "HP Cooper"
+      person_id: "42813"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -166,6 +180,7 @@ sources:
 | --- | --- |
 | Opened | 1930-05-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-05-09 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -184,6 +199,7 @@ No pre-Broadway engagement recorded.
 | A. E. Scott-Fortescue | HS Chilton |
 | Albert Thomas | Newton Townsend |
 | First Priest of Klesh | "ii" David Thomas |
+| First Priest of Klesh | David Thomas |
 | Jacob Smith | H G Brannon |
 | Klesh | J A Ruffin |
 | Second Priest of Klesh | E P Williams |
@@ -196,6 +212,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -204,6 +224,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | HP Cooper |
 | director | HP Cooper |
 
 ## Design
@@ -214,6 +235,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 | producer (in association with) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -229,6 +251,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | The Manhattan Little Theatre Club, Inc. |
 | playwright | Dunsany |
 
 ## Box Office

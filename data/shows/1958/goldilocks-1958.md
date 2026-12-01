@@ -345,7 +345,97 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Deputy; Singer"
+      performer: "Delbert Anderson"
+      person_id: "22834"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy; Singer"
+      performer: "Richard Armbruster"
+      person_id: "92478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max's Assistant; Singer"
+      performer: "Sam Greene"
+      person_id: "98093"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ilona Murai"
+      person_id: "48149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Evelyn Taylor"
+      person_id: "33016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max's Assistant; Singer"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Max Grady"
+      performer: "Martin Brooks"
+      person_id: "75223"
+      covers: null
+      start: null
+      end: null
+    - character: "Bessie"
+      performer: "Jane Carlyle"
+      person_id: "52503"
+      covers: null
+      start: null
+      end: null
+    - character: "Andy; Max's Assistant"
+      performer: "John Carter"
+      person_id: "57094"
+      covers: null
+      start: null
+      end: null
+    - character: "George Randolph Brown"
+      performer: "Sam Greene"
+      person_id: "98093"
+      covers: null
+      start: null
+      end: null
+    - character: "Lois Lee"
+      performer: "Jan Norris"
+      person_id: "52424"
+      covers: null
+      start: null
+      end: null
+    - character: "Max's Assistant"
+      performer: "Ben Parrish"
+      person_id: "9268"
+      covers: null
+      start: null
+      end: null
+    - character: "Pete"
+      performer: "Rufus Smith"
+      person_id: "96853"
+      covers: null
+      start: null
+      end: null
+    - character: "J.C."
+      performer: "Beau Tilden"
+      person_id: "8943"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -373,6 +463,22 @@ people:
       role: "lyricist"
       name: "Walter Kerr"
       person_id: "109151"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lehman Engel"
+      person_id: "65787"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John Passaretti"
+      person_id: "58307"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Leroy Anderson"
+      person_id: "66586"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
     - department: "direction"
       role: "choreographer"
       name: "Agnes de+Mille"
@@ -381,6 +487,14 @@ people:
       role: "director"
       name: "Walter Kerr"
       person_id: "109151"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Kerr"
+      person_id: "109151"
+    - department: "direction"
+      role: "Dances and Musical Number Staging"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -389,8 +503,26 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Castillo"
+      person_id: "pbp-castillo"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "The Producers Theatre"
+      person_id: "103880"
+    - role: "Producer"
       name: "Robert Whitehead"
       person_id: "94992"
   crew:
@@ -403,8 +535,38 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+    - role: "Assistant Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
+    - role: "Assistant Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+      character: "Andy"
+    - role: "Replacement Performer"
+      name: "Delbert Anderson"
+      person_id: "22834"
+      character: "Clown"
+    - role: "Replacement Performer"
+      name: "Joan Lindsay"
+      person_id: "55956"
+      character: "Dancer"
 box_office:
   source: null
   first_week: null
@@ -495,7 +657,7 @@ awards:
     result: "nominated"
     recipient: "Castillo"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-castillo"
     productions:
       - "Goldilocks"
     production_ids:
@@ -509,11 +671,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -551,6 +711,7 @@ Goldilocks is a musical with a book by Jean and Walter Kerr, music by Leroy Ande
 | --- | --- |
 | Opened | 1958-10-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-02-28 |
 | Performances | 161 |
 | Intermissions | 1 |
@@ -567,6 +728,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Andy | Richard Armbruster |
+| Andy; Singer | Richard Armbruster |
 | Bessie | Margaret Hamilton |
 | Chauffeur | Samye Van |
 | Dancer | Bunty Kelley |
@@ -574,8 +736,10 @@ No pre-Broadway engagement recorded.
 | Dancer | David Nillo |
 | Dancer | Diana Turner |
 | Dancer | Donald Barton |
+| Dancer | Evelyn Taylor |
 | Dancer | George Jack |
 | Dancer | Illona Murai |
+| Dancer | Ilona Murai |
 | Dancer | Imelda De Martin |
 | Dancer | Judith Chazin |
 | Dancer | Kelly Brown |
@@ -590,6 +754,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Ron Stratton |
 | Dancer | Ronnie Landry |
 | Deputy | Beau Tilden |
+| Deputy; Singer | Delbert Anderson |
 | George Randolph Brown | Russell Nype |
 | J.C. | Martin Wolfson |
 | Lois Lee | Jan Norris |
@@ -597,6 +762,8 @@ No pre-Broadway engagement recorded.
 | Maggie Harris | Elaine Stritch |
 | Max Grady | Don Ameche |
 | Max Grady | Martin Brooks |
+| Max's Assistant; Singer | Gene Varrone |
+| Max's Assistant; Singer | Sam Greene |
 | Pete | Nathaniel Frey |
 | Singer | Suzanne Stahl |
 | Singer | Del Anderson |
@@ -616,12 +783,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andy; Max's Assistant | John Carter | Understudy/Swing |
+| Bessie | Jane Carlyle | Understudy/Swing |
+| George Randolph Brown | Sam Greene | Understudy/Swing |
+| J.C. | Beau Tilden | Understudy/Swing |
+| Lois Lee | Jan Norris | Understudy/Swing |
+| Max Grady | Martin Brooks | Understudy/Swing |
+| Max's Assistant | Ben Parrish | Understudy/Swing |
+| Pete | Rufus Smith | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Andy | Jonathan Anderson | Replacement Performer |
+| Clown | Delbert Anderson | Replacement Performer |
+| Dancer | Joan Lindsay | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | John Passaretti |
+| Musical Director | Lehman Engel |
+| Orchestrations | Leroy Anderson, Philip J Lang |
 | assistant conductor | John Passaretti |
 | composer | Leroy Anderson |
 | dance music arranger | Laurence Rosenthal |
@@ -633,6 +820,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances and Musical Number Staging | Agnes de+Mille |
+| Director | Walter Kerr |
 | choreographer | Agnes de+Mille |
 | director | Walter Kerr |
 
@@ -640,6 +829,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Castillo |
+| Lighting Design | Feder |
+| Scenic Design | Peter Larkin |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Peter Larkin |
 
@@ -647,6 +839,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Lila Glaser King |
+| Casting | Terry Fay |
+| Company Manager | Richard Horner |
+| General Manager | Oscar E Olesen |
+| Press Associate | Theatrical Interests Plan, Inc. |
+| Press Representative | Barry Hyams, Bob Ullman |
+| Press Secretary | Edith L. Kean |
+| Producer | Robert Whitehead, The Producers Theatre |
 | advertising | Lawrence Weiner |
 | associate press representative | Lila Glaser |
 | casting | Terry Fay |
@@ -660,6 +861,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beau Tilden, Howard Fischer |
+| Production Stage Manager | Frederic de Wilde, James S Gelb |
+| Stage Manager | Frederic de Wilde, Jonathan Anderson |
 | assistant stage manager | Beau Tilden |
 | production stage manager | James Gelb |
 | stage manager | Frederic de Wilde |
@@ -672,6 +876,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Jean Kerr, Walter Kerr |
+| Dance Arrangements | Laurence Rosenthal |
+| Lyrics | Jean Kerr, Joan Ford, Walter Kerr |
+| Music | Leroy Anderson |
+| Music Contractor | Morris Stonzek |
+| Production Associate | Joseph I Levine |
 | assistant to miss de mille | Mavis Ray |
 | assistant to mr. castillo | Joy Small |
 | assistant to mr. engel | Karen Gustafson |
@@ -708,14 +918,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

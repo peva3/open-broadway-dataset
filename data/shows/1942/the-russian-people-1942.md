@@ -261,6 +261,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major General Lukonin; Morozov"
+      performer: "Robert F Simon"
+      person_id: "94080"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Army Man; Sentry"
+      performer: "Jon Dawson"
+      person_id: "59022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Army Man; Unknown Man"
+      performer: "Harro Meller"
+      person_id: "43697"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -269,17 +290,32 @@ people:
       role: "director (staging)"
       name: "Harold Clurman"
       person_id: "43235"
+    - department: "direction"
+      role: "Staging"
+      name: "Harold Clurman"
+      person_id: "43235"
     - department: "design"
       role: "scenic designer"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
       name: "Boris Aronson"
       person_id: "12475"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "David Tuchinoff"
+      person_id: "22361"
+      character: "Russian Singer"
 box_office:
   source: null
   first_week: null
@@ -350,6 +386,7 @@ The Russian People is a 1942 play by Clifford Odets adapted from a Russian origi
 | --- | --- |
 | Opened | 1942-12-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-01-31 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -374,6 +411,7 @@ No pre-Broadway engagement recorded.
 | Krause | Walter Kohler |
 | Lieut. Vasilyev | Peter Hobbs |
 | Major General Lukonin | Robert Simon |
+| Major General Lukonin; Morozov | Robert F Simon |
 | Maria Kharitonova | Eleonora Mendelssohn |
 | Martha Safonova | Margaret Waller |
 | Old Man | Joseph Shattuck |
@@ -382,6 +420,8 @@ No pre-Broadway engagement recorded.
 | Red Army Man | Jon Dawson |
 | Red Army Man | Ad Karns |
 | Red Army Man | Michael Strong |
+| Red Army Man; Sentry | Jon Dawson |
+| Red Army Man; Unknown Man | Harro Meller |
 | Rosenberg | Rudolph Anders |
 | Russian Singer | Boris Belostozky |
 | Russian Singer | David Tuchinoff |
@@ -405,6 +445,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Russian Singer | David Tuchinoff | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -413,18 +459,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -439,6 +488,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Clifford Odets |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Writer | Konstantine Simonov |
 | playwright | Konstantine Simonov |
 | production supervisor | Lawrence Langner |
 

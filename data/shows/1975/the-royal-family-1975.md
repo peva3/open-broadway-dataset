@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1975-12-30"
       end: "1976-07-18"
@@ -156,7 +156,85 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Richard Council"
+      person_id: "92622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ellis Rabb"
+      person_id: "30110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanny Cavendish"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peg Murray"
+      person_id: "88454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gunga; Hall boy"
+      performer: "James C Burge"
+      person_id: "51276"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chauffeur; Hall boy"
+      performer: "Miller Lide"
+      person_id: "79962"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Perry Stewart; Tony Cavendish"
+      performer: "James C Burge"
+      person_id: "51276"
+      covers: null
+      start: null
+      end: null
+    - character: "Della; Julie Cavendish; Kitty Dean; Miss Peake"
+      performer: "Maria Cellario"
+      person_id: "73065"
+      covers: null
+      start: null
+      end: null
+    - character: "Gwen Cavendish; Miss Peake"
+      performer: "Pat DeRousie"
+      person_id: "86784"
+      covers: null
+      start: null
+      end: null
+    - character: "Jo; McDermott"
+      performer: "Mark Fleischman"
+      person_id: "74630"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilbert Marshall; Herbert Dean; Oscar Wolfe"
+      performer: "Miller Lide"
+      person_id: "79962"
+      covers: null
+      start: null
+      end: null
+    - character: "Fanny Cavendish"
+      performer: "Eleanor Phelps"
+      person_id: "29131"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -164,8 +242,16 @@ people:
       role: "composer (incidental music)"
       name: "Claibe Richardson"
       person_id: "18307"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Claibe Richardson"
+      person_id: "18307"
     - department: "direction"
       role: "director"
+      name: "Ellis Rabb"
+      person_id: "30110"
+    - department: "direction"
+      role: "Director"
       name: "Ellis Rabb"
       person_id: "30110"
     - department: "design"
@@ -184,6 +270,22 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Wig Design"
+      name: "Lyn Quiyou"
+      person_id: "70367"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -194,6 +296,21 @@ people:
     - role: "producer"
       name: "Sally Sears"
       person_id: "97982"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Producer"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Producer"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Producer"
+      name: "Sally Sears"
+      person_id: "97982"
+    - role: "Original Producer"
+      name: "The Kennedy Center Xerox American Bicentennial Theatre"
+      person_id: "pbp-thekennedycenterxeroxamericanbicentennialtheatre"
   crew:
     - role: "stage manager"
       name: "Andre Love"
@@ -204,8 +321,21 @@ people:
     - role: "assistant stage manager"
       name: "Pat DeRousie"
       person_id: "86784"
+    - role: "Production Stage Manager"
+      name: "Helaine Head"
+      person_id: "44958"
+    - role: "Stage Manager"
+      name: "Andre Love"
+      person_id: "4540"
+    - role: "Assistant Stage Manager"
+      name: "Pat DeRousie"
+      person_id: "86784"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Margot Stevenson"
+      person_id: "72895"
+      character: "Miss Peake; Della; Fanny Cavendish"
 box_office:
   source: null
   first_week: null
@@ -280,11 +410,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -309,7 +437,7 @@ sources:
 
 # The Royal Family
 
-*Revival play · opened 30 December 1975 at the Hayes Theatre, New York*
+*Revival play · opened 30 December 1975 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -321,11 +449,12 @@ The Royal Family is a play written by George S. Kaufman and Edna Ferber. Its pre
 | --- | --- |
 | Opened | 1975-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-07-18 |
 | Performances | 233 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -336,9 +465,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Chauffeur; Hall boy | Miller Lide |
 | Della | Rosetta LeNoire |
 | Fanny Cavendish | Eva Le Gallienne |
+| Fanny Cavendish | Eva LeGallienne |
 | Gilbert Marshall | Donald Barton |
+| Gunga; Hall boy | James C Burge |
 | Gwen Cavendish | Mary Layne |
 | Hall boy | James C Burge |
 | Hall boy | Mark Fleischman |
@@ -354,29 +486,51 @@ No pre-Broadway engagement recorded.
 | Oscar Wolfe | Sam Levene |
 | Perry Stewart | Forrest Buckman |
 | Tony Cavendish | George Grizzard |
+| Unnamed role | Ellis Rabb |
+| Unnamed role | Peg Murray |
+| Unnamed role | Richard Council |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Della; Julie Cavendish; Kitty Dean; Miss Peake | Maria Cellario | Understudy/Swing |
+| Fanny Cavendish | Eleanor Phelps | Understudy/Swing |
+| Gilbert Marshall; Herbert Dean; Oscar Wolfe | Miller Lide | Understudy/Swing |
+| Gwen Cavendish; Miss Peake | Pat DeRousie | Understudy/Swing |
+| Jo; McDermott | Mark Fleischman | Understudy/Swing |
+| Perry Stewart; Tony Cavendish | James C Burge | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Miss Peake; Della; Fanny Cavendish | Margot Stevenson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Claibe Richardson |
 | composer (incidental music) | Claibe Richardson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Ellis Rabb |
 | director | Ellis Rabb |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | John Gleason |
+| Scenic Design | Oliver Smith |
+| Wig Design | Lyn Quiyou |
 | costume designer | Ann Roth |
 | lighting designer | John Gleason |
 | scenic designer | Oliver Smith |
@@ -386,6 +540,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Blaine Thompson Agency |
+| Company Manager | David Lawlor |
+| General Manager | David Lawlor |
+| General Press Representative | Shirley Herz |
+| Original Producer | The Kennedy Center Xerox American Bicentennial Theatre |
+| Producer | Barry M Brown, Burry Fredrik, Fritz Holt, Sally Sears |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | David Lawlor |
 | general press representative | Shirley Herz |
@@ -397,6 +557,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Pat DeRousie |
+| Production Stage Manager | Helaine Head |
+| Stage Manager | Andre Love |
 | assistant stage manager | Pat DeRousie |
 | production stage manager | Helaine Head |
 | stage manager | Andre Love |
@@ -409,6 +572,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced for The Kennedy Center & Xerox Corporation | Richmond Crinkley, Roger L Stevens |
+| Produced in Association with | Brooklyn Academy of Music, McCarter Theatre |
+| Writer | Edna Ferber, George S Kaufman |
 | playwright | George S Kaufman |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -439,13 +605,12 @@ The exploits of the Barrymore-Drew family are parodied in this George S. Kaufman
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

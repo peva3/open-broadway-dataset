@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1977-02-08"
   opening: "1977-02-16"
   closing: "1977-06-11"
 counts:
-  previews: null
+  previews: 13
   performances: 122
   intermissions: 0
 runtime_minutes: null
@@ -72,12 +72,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Walter Cole"
+      performer: "Floyd Levine"
+      person_id: "34390"
+      covers: null
+      start: null
+      end: null
+    - character: "Donny Dubrow"
+      performer: "Jon Polito"
+      person_id: "59057"
+      covers: null
+      start: null
+      end: null
+    - character: "Bobby"
+      performer: "Jim Staskel"
+      person_id: "55564"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ulu Grosbard"
+      person_id: "106405"
+    - department: "direction"
+      role: "Director"
       name: "Ulu Grosbard"
       person_id: "106405"
     - department: "design"
@@ -88,6 +110,14 @@ people:
       role: "scenic designer"
       name: "Santo Loquasto"
       person_id: "98591"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Edgar Lansbury"
@@ -95,11 +125,29 @@ people:
     - role: "associate producer"
       name: "Nan Pearlman"
       person_id: "83374"
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Joseph Beruh"
+      person_id: "59423"
+    - role: "Associate Producer"
+      name: "Nan Pearlman"
+      person_id: "83374"
   crew:
     - role: "production stage manager"
       name: "Herb Vogler"
       person_id: "46505"
     - role: "stage manager"
+      name: "Joel Tropper"
+      person_id: "56625"
+    - role: "Production Stage Manager"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "Stage Manager"
+      name: "Herb Vogler"
+      person_id: "46505"
+    - role: "Stage Manager"
       name: "Joel Tropper"
       person_id: "56625"
   orchestra: []
@@ -163,11 +211,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -203,7 +248,8 @@ American Buffalo is a 1975 play by American playwright David Mamet that had its 
 | Field | Value |
 | --- | --- |
 | Opened | 1977-02-16 |
-| Previewed from | — |
+| Previewed from | 1977-02-08 |
+| Previews | 13 |
 | Closed | 1977-06-11 |
 | Performances | 122 |
 | Intermissions | 0 |
@@ -230,7 +276,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bobby | Jim Staskel | Understudy/Swing |
+| Donny Dubrow | Jon Polito | Understudy/Swing |
+| Walter Cole | Floyd Levine | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -240,12 +294,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ulu Grosbard |
 | director | Ulu Grosbard |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Santo Loquasto |
 | lighting designer | Jules Fisher |
 | scenic designer | Santo Loquasto |
 
@@ -253,6 +310,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Nan Pearlman |
+| Company Manager | Al J Isaac |
+| General Manager | Marvin A Krauss |
+| Press Representative | Gifford / Wallace, Inc., Glenna Freedman, Tom Trenkle |
+| Producer | Edgar Lansbury, Joseph Beruh |
 | advertising | Ash  LeDonne |
 | associate producer | Nan Pearlman |
 | company manager | Al J Isaac |
@@ -264,6 +327,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Herb Vogler |
+| Stage Manager | Herb Vogler, Joel Tropper |
 | production stage manager | Herb Vogler |
 | stage manager | Joel Tropper |
 
@@ -275,6 +340,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Logo Art | Frank Verlizzo |
+| Photographer | Roger Greenawalt |
+| Writer | David Mamet |
 | playwright | David Mamet |
 | production photographer | Roger Greenawalt |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -305,14 +373,12 @@ Act II takes place a little before midnight on the same day. Teach and Don make 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -80,6 +80,10 @@ people:
       role: "director"
       name: "Peter Glenville"
       person_id: "89174"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Glenville"
+      person_id: "89174"
     - department: "design"
       role: "assistant scenic designer"
       name: "Hugh Hardy"
@@ -92,10 +96,29 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Hugh Hardy"
+      person_id: "47673"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
       name: "Fred Baker"
@@ -103,6 +126,12 @@ people:
     - role: "production stage manager"
       name: "Keene Curtis"
       person_id: "62943"
+    - role: "Production Stage Manager"
+      name: "Keene Curtis"
+      person_id: "62943"
+    - role: "Stage Manager"
+      name: "Fred Baker"
+      person_id: "36298"
   orchestra: []
   replacements: []
 box_office:
@@ -166,6 +195,7 @@ sources:
 | --- | --- |
 | Opened | 1959-12-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-19 |
 | Performances | 124 |
 | Intermissions | 0 |
@@ -194,6 +224,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -202,12 +236,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Glenville |
 | director | Peter Glenville |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Hugh Hardy |
+| Costume Design | Theoni V Aldredge |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Hugh Hardy |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Jo Mielziner |
@@ -216,6 +255,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Ann Kingsbury, Terry Fay |
+| Company Manager | Ben Rosenberg |
+| Press Associate | Jane Tupper, Mae Lyons, Reginald Denenholz, Walter Alford |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company |
 | casting | Ann Kingsbury |
 | company manager | Ben Rosenberg |
 | press associate | Mae Lyons |
@@ -226,6 +270,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Keene Curtis |
+| Stage Manager | Fred Baker |
 | production stage manager | Keene Curtis |
 | stage manager | Fred Baker |
 
@@ -237,6 +283,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate to Mr. Mielziner | John Harvey |
+| Writer | Robert Anderson |
 | associate to mr. mielziner | John Harvey |
 | playwright | Robert Anderson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

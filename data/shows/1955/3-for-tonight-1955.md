@@ -229,8 +229,22 @@ people:
       role: "director"
       name: "Gower Champion"
       person_id: "41384"
+    - department: "direction"
+      role: "Director"
+      name: "Gower Champion"
+      person_id: "41384"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Gower Champion"
+      person_id: "41384"
   producers:
     - role: "producer"
+      name: "Charles Laughton"
+      person_id: "16624"
+    - role: "Producer"
+      name: "Paul Gregory"
+      person_id: "87649"
+    - role: "Producer"
       name: "Charles Laughton"
       person_id: "16624"
   crew:
@@ -240,6 +254,12 @@ people:
     - role: "assistant stage manager"
       name: "Thomas Wright"
       person_id: "104827"
+    - role: "Stage Manager"
+      name: "Irving Sudrow"
+      person_id: "48811"
+    - role: "Assistant Stage Manager"
+      name: "Tom Wright"
+      person_id: "105683"
   orchestra:
     - instrument: "percussion"
       performer: "Bob Morrison"
@@ -254,6 +274,22 @@ people:
       person_id: "80112"
       chair: null
     - instrument: "woodwinds"
+      performer: "Sherwin Lichtenfield"
+      person_id: "99840"
+      chair: null
+    - instrument: "Bass"
+      performer: "Milton Nadel"
+      person_id: "80112"
+      chair: null
+    - instrument: "Guitarist for Mr. Belafonte"
+      performer: "Millard Thomas"
+      person_id: "79958"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bob Morrison"
+      person_id: "12100"
+      chair: null
+    - instrument: "Woodwinds"
       performer: "Sherwin Lichtenfield"
       person_id: "99840"
       chair: null
@@ -325,6 +361,7 @@ sources:
 | --- | --- |
 | Opened | 1955-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-06-18 |
 | Performances | 85 |
 | Intermissions | 1 |
@@ -372,6 +409,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -385,6 +426,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gower Champion |
+| Musical Staging | Gower Champion |
 | director | Gower Champion |
 
 ## Design
@@ -395,6 +438,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Harvey B Sabinson, Robert Ganshaw |
+| Producer | Charles Laughton, Paul Gregory |
 | company manager | Emmett Callahan |
 | general press representative | Karl Bernstein |
 | press representative | Harvey B Sabinson |
@@ -404,6 +450,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tom Wright |
+| Stage Manager | Irving Sudrow |
 | assistant stage manager | Thomas Wright |
 | stage manager | Irving Sudrow |
 
@@ -411,6 +459,10 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Milton Nadel |
+| Guitarist for Mr. Belafonte | Millard Thomas |
+| Percussion | Bob Morrison |
+| Woodwinds | Sherwin Lichtenfield |
 | bass | Milton Nadel |
 | guitarist for mr. belafonte | Millard Thomas |
 | percussion | Bob Morrison |
@@ -420,6 +472,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Music | Jester Herston |
+| Additional music | Jack Norworth |
+| Conducted | Richard Pribor |
+| Lyrics | Robert Wells |
+| Music Arrangements | Nathan Scott |
+| Original Music | Walter Schumann |
+| Pianist | John Williams |
+| Presented | Paul Gregory |
+| Special Material | Robert Wells |
 | pianist | John Williams |
 | presenter | Paul Gregory |
 | theatre operator | Select Operating Corporation |

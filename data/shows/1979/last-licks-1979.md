@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-11-10"
   opening: "1979-11-20"
   closing: "1979-12-01"
 counts:
-  previews: null
+  previews: 10
   performances: 15
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,40 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dennis Quinlan"
+      performer: "Peter McRobbie"
+      person_id: "89334"
+      covers: null
+      start: null
+      end: null
+    - character: "Matt Quinlan"
+      performer: "Vince O'Brien"
+      person_id: "107383"
+      covers: null
+      start: null
+      end: null
+    - character: "Fiona Raymond"
+      performer: "Marie Wallace"
+      person_id: "73749"
+      covers: null
+      start: null
+      end: null
+    - character: "Dennis Quinlan"
+      performer: "Jonathan Weiss"
+      person_id: "59220"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tom Conti"
+      person_id: "105337"
+    - department: "direction"
+      role: "Director"
       name: "Tom Conti"
       person_id: "105337"
     - department: "design"
@@ -103,12 +131,43 @@ people:
       role: "scenic designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pearl Somner"
+      person_id: "88413"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Hair Design"
+      name: "Patrik D Moreton"
+      person_id: "87283"
   producers:
     - role: "producer"
       name: "Eugene V Wolsk"
       person_id: "32461"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Eugene V Wolsk"
+      person_id: "32461"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Dasha Epstein"
+      person_id: "21373"
   crew:
     - role: "stage manager"
+      name: "Jonathan Weiss"
+      person_id: "59220"
+    - role: "Stage Manager"
       name: "Jonathan Weiss"
       person_id: "59220"
   orchestra: []
@@ -142,12 +201,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -173,7 +229,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1979-11-20 |
-| Previewed from | — |
+| Previewed from | 1979-11-10 |
+| Previews | 10 |
 | Closed | 1979-12-01 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -201,7 +258,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dennis Quinlan | Jonathan Weiss | Understudy/Swing |
+| Dennis Quinlan | Peter McRobbie | Understudy/Swing |
+| Fiona Raymond | Marie Wallace | Understudy/Swing |
+| Matt Quinlan | Vince O'Brien | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -211,12 +277,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom Conti |
 | director | Tom Conti |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Pearl Somner |
+| Hair Design | Patrik D Moreton |
+| Lighting Design | Tharon Musser |
+| Scenic Design | William Ritman |
 | costume designer | Pearl Somner |
 | hair designer | Patrik D Moreton |
 | lighting designer | Tharon Musser |
@@ -226,6 +297,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Entertainment Group of J. W. Thompson |
+| Casting | Liz Woodman Casting |
+| Company Manager | Manny Kladitis |
+| General Manager | Jose Véga |
+| Press Representative | Bill Evans, Claudia McAllister, Howard Atlee, Jim Baldassare |
+| Producer | Dasha Epstein, Emanuel Azenberg, Eugene V Wolsk, The Shubert Organization |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Liz Woodman Casting |
 | company manager | Manny Kladitis |
@@ -237,6 +314,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jonathan Weiss |
 | stage manager | Jonathan Weiss |
 
 ## Orchestra
@@ -247,6 +325,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Martha Swope |
+| Production Supervisor | Jerry Adler |
+| Writer | Frank D Gilroy |
 | playwright | Frank D Gilroy |
 | production photographer | Martha Swope |
 | production supervisor | Jerry Adler |
@@ -269,8 +350,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -278,7 +357,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

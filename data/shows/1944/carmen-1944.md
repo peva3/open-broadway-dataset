@@ -151,6 +151,18 @@ people:
       role: "conductor"
       name: "Paolo Giaquinto"
       person_id: "86717"
+    - department: "music"
+      role: "Conductor"
+      name: "Emerson Buckley"
+      person_id: "pbp-emersonbuckley"
+    - department: "music"
+      role: "Conductor"
+      name: "Paolo Giaquinto"
+      person_id: "86717"
+    - department: "music"
+      role: "Musical Director"
+      name: "Hans Wolmut"
+      person_id: "43134"
     - department: "direction"
       role: "director"
       name: "G S Eyssell"
@@ -159,11 +171,22 @@ people:
       role: "director (staging)"
       name: "Laszlo Halasz"
       person_id: "64841"
+    - department: "direction"
+      role: "Director"
+      name: "G S Eyssell"
+      person_id: "37370"
+    - department: "direction"
+      role: "Staging"
+      name: "Laszlo Halasz"
+      person_id: "64841"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
     - role: "producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+    - role: "Producer"
       name: "Fortune Gallo"
       person_id: "34460"
   crew: []
@@ -231,6 +254,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-05-03 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -268,10 +292,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Emerson Buckley, Paolo Giaquinto |
+| Musical Director | Hans Wolmut |
 | composer | Georges Bizet |
 | conductor | Paolo Giaquinto |
 | musical director | Hans Wolmut |
@@ -280,6 +310,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | G S Eyssell |
+| Staging | Laszlo Halasz |
 | director | G S Eyssell |
 | director (staging) | Laszlo Halasz |
 
@@ -291,6 +323,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -304,7 +337,9 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Music | Georges Bizet |
 
 ## Box Office
 

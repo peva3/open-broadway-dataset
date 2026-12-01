@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-04-22"
   opening: "1971-04-28"
   closing: "1971-05-01"
 counts:
-  previews: null
+  previews: 6
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -66,8 +66,24 @@ people:
       role: "director"
       name: "Alfred Ryder"
       person_id: "3046"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Ryder"
+      person_id: "90486"
     - department: "design"
       role: "costume designer"
+      name: "Marjorie Slaiman"
+      person_id: "74494"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - department: "design"
+      role: "Costume Design"
       name: "Marjorie Slaiman"
       person_id: "74494"
   producers:
@@ -77,6 +93,15 @@ people:
     - role: "producer"
       name: "Stanley Snadowsky"
       person_id: "100961"
+    - role: "Producer"
+      name: "Leo Kerz"
+      person_id: "66098"
+    - role: "Producer"
+      name: "Allan Pepper"
+      person_id: "pbp-allanpepper"
+    - role: "Producer"
+      name: "Stanley Snadowsky"
+      person_id: "100961"
   crew:
     - role: "stage manager"
       name: "Robert O'Herron"
@@ -84,6 +109,12 @@ people:
     - role: "production stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Stage Manager"
+      name: "Robert O'Herron"
+      person_id: "94614"
   orchestra: []
   replacements: []
 box_office:
@@ -119,7 +150,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -146,7 +176,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1971-04-28 |
-| Previewed from | — |
+| Previewed from | 1971-04-22 |
+| Previews | 6 |
 | Closed | 1971-05-01 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -173,6 +204,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,18 +216,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Ryder |
 | director | Alfred Ryder |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Marjorie Slaiman |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Leo Kerz |
 | costume designer | Marjorie Slaiman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Allan Pepper, Leo Kerz, Stanley Snadowsky |
 | producer | Stanley Snadowsky |
 | producer (in association with) | Inc. Portales Productions |
 
@@ -200,6 +240,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | William Dodds |
+| Stage Manager | Robert O'Herron |
 | production stage manager | William Dodds |
 | stage manager | Robert O'Herron |
 
@@ -211,6 +253,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Paul Avila Mayer |
+| In association with | Portales Productions, Inc. |
+| Writer | August Strindberg |
 | playwright | August Strindberg |
 
 ## Box Office
@@ -231,7 +276,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

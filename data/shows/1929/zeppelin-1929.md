@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-01-14"
-  closing: null
+  closing: "1929-03-01"
 counts:
   previews: null
   performances: 72
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1929-01-14"
-      end: null
+      end: "1929-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -170,6 +170,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Prof. Philip Keane"
+      performer: "Charles S Abbe"
+      person_id: "16926"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Donald Vail"
+      performer: "C. W. Van Voorhis"
+      person_id: "pbp-cwvanvoorhis"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -178,8 +192,15 @@ people:
       role: "director"
       name: "Frank Merlin"
       person_id: "35770"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Merlin"
+      person_id: "35770"
   producers:
     - role: "producer"
+      name: "Jimmie Cooper"
+      person_id: "55609"
+    - role: "Producer"
       name: "Jimmie Cooper"
       person_id: "55609"
   crew: []
@@ -218,7 +239,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -248,12 +268,13 @@ sources:
 | --- | --- |
 | Opened | 1929-01-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-01 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -269,6 +290,7 @@ No pre-Broadway engagement recorded.
 | Connie Vail | Joan Marion |
 | Del Rodman | Edward Woods |
 | Dr. Donald Vail | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Dr. Donald Vail | C. W. Van Voorhis |
 | Ed Totten | Raymond Walburn |
 | Hans | John Gruenwald |
 | John Clayton | Paul Guilfoyle |
@@ -278,6 +300,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Burnham | Priscilla Knowles |
 | Otto | John M James |
 | Prof. Alexander MacKenzie | Julian Noa |
+| Prof. Philip Keane | Charles S Abbe |
 | Prof. Phillip Keane | Charles Abbe |
 | Radio Operator | Milton Krimes |
 | Roger Bates | Alden Chase |
@@ -290,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Merlin |
 | director | Frank Merlin |
 
 ## Design
@@ -308,6 +336,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jimmie Cooper |
 | producer | Jimmie Cooper |
 
 ## Stage Crew
@@ -322,6 +351,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Earle Crooker, Lowell Brentano, McElbert Moore |
 | playwright | McElbert Moore |
 
 ## Box Office
@@ -342,7 +372,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

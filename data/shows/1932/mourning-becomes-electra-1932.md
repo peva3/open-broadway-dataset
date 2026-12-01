@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-05-09"
-  closing: null
+  closing: "1932-05-21"
 counts:
   previews: null
   performances: 16
@@ -22,7 +22,7 @@ venues:
     - name: "Alvin Theatre"
       city: "New York"
       start: "1932-05-09"
-      end: null
+      end: "1932-05-21"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Abner Small; Dr. Joseph Blake"
+      performer: "George W Callahan"
+      person_id: "39536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Amos Ames; Josiah Borden"
+      performer: "Henry Hermsen"
+      person_id: "46182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chantyman; Joe Silva"
+      performer: "Cameron King"
+      person_id: "14045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Everett Hills; Ira Mackel"
+      performer: "Forrest Zimmer"
+      person_id: "34456"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,10 +157,17 @@ people:
       role: "director (staging)"
       name: "Philip Moeller"
       person_id: "89798"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Moeller"
+      person_id: "89798"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -168,7 +203,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,12 +240,13 @@ Mourning Becomes Electra is a play cycle written by American playwright Eugene O
 | --- | --- |
 | Opened | 1932-05-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-21 |
 | Performances | 16 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Alvin Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,13 +257,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Abner Small | George W Callahan |
+| Abner Small; Dr. Joseph Blake | George W Callahan |
 | Amos Ames | Henry Hermsen |
+| Amos Ames; Josiah Borden | Henry Hermsen |
 | Capt. Adam Brant | Crane Wilbur |
 | Capt. Peter Niles | Eric Kalkhurst |
 | Chantyman | Cameron King |
+| Chantyman; Joe Silva | Cameron King |
 | Christine Mannon | Florence Reed |
 | Emma Borden | Beatrice Moreland |
 | Everett Hills | Forrest Zimmer |
+| Everett Hills; Ira Mackel | Forrest Zimmer |
 | Hazel Niles | Bernice Elliott |
 | Lavinia Mannon | Judith Anderson |
 | Mrs. Hills | Beatrice Maude |
@@ -241,6 +280,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -249,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Philip Moeller |
 | director (staging) | Philip Moeller |
 
 ## Design
@@ -259,6 +303,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -273,6 +318,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eugene O'Neill |
 | playwright | Eugene O'Neill |
 
 ## Box Office
@@ -310,7 +356,6 @@ The night after Ezra's funeral, Brant's clipper ship …
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

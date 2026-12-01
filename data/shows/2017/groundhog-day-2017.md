@@ -14,7 +14,7 @@ dates:
   closing: "2017-09-17"
 counts:
   previews: null
-  performances: 0
+  performances: 176
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -205,7 +205,138 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nancy"
+      performer: "Rebecca Faulkenberry"
+      person_id: "91864"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gus; Billy the Bartender"
+      performer: "Andrew Call"
+      person_id: "4667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ralph"
+      performer: "Raymond J Lee"
+      person_id: "91731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hot Dog Vendor"
+      performer: "Kevin Bernard"
+      person_id: "63592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doris"
+      performer: "Rheaume Crenshaw"
+      person_id: "92362"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Storm Chaser"
+      performer: "Taylor Iman Jones"
+      person_id: "103139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Piano Teacher; Mrs. Cleveland"
+      performer: "Tari Kelly"
+      person_id: "103097"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buster"
+      performer: "Josh Lamon"
+      person_id: "60311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deputy; Mr. Cleveland"
+      performer: "Joseph Medeiros"
+      person_id: "59844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sheriff"
+      performer: "Sean Montgomery"
+      person_id: "99157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Joelle; Doctor"
+      performer: "Jenna Rubaii"
+      person_id: "54419"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kevin Bernard"
+      person_id: "63592"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Camden Gonzales"
+      person_id: "14032"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jordan Grubb"
+      person_id: "59255"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Natalie Wisdom"
+      person_id: "83862"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned Ryerson"
+      performer: "Joseph Medeiros"
+      person_id: "59844"
+      covers: null
+      start: null
+      end: null
+    - character: "Ned Ryerson; Phil Connors"
+      performer: "Sean Montgomery"
+      person_id: "99157"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy; Rita Hanson"
+      performer: "Taylor Iman Jones"
+      person_id: "103139"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy; Rita Hanson"
+      performer: "Jenna Rubaii"
+      person_id: "54419"
+      covers: null
+      start: null
+      end: null
+    - character: "Phil Connors"
+      performer: "Andrew Call"
+      person_id: "4667"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -221,6 +352,38 @@ people:
       role: "composer, lyricist"
       name: "Tim Minchin"
       person_id: "104972"
+    - department: "music"
+      role: "Conductor"
+      name: "David Holcenberg"
+      person_id: "21853"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Michael Gacetta"
+      person_id: "78682"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Andy Grobengieser"
+      person_id: "4870"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Tim Minchin"
+      person_id: "104972"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Chris Nightingale"
+      person_id: "pbp-chrisnightingale"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Chris Nightingale"
+      person_id: "pbp-chrisnightingale"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Chris Nightingale"
+      person_id: "pbp-chrisnightingale"
+    - department: "music"
+      role: "Music Director"
+      name: "David Holcenberg"
+      person_id: "21853"
     - department: "direction"
       role: "co-choreographer"
       name: "Ellen Kane"
@@ -233,6 +396,46 @@ people:
       role: "choreography"
       name: "Peter Darling"
       person_id: "89096"
+    - department: "direction"
+      role: "Director"
+      name: "Matthew Warchus"
+      person_id: "76790"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Darling"
+      person_id: "89096"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Ellen Kane"
+      person_id: "29951"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Thomas Caruso"
+      person_id: "104391"
+    - department: "direction"
+      role: "Associate Director (UK)"
+      name: "Paul Warwick Griffin"
+      person_id: "pbp-paulwarwickgriffin"
+    - department: "direction"
+      role: "Associate Director (UK)"
+      name: "Katy Rudd"
+      person_id: "pbp-katyrudd"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ryan Emmons"
+      person_id: "97530"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Kate Dunn"
+      person_id: "pbp-katedunn"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Leanne Pinder"
+      person_id: "65524"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
     - department: "design"
       role: "video designer"
       name: "Andrzej Goulding"
@@ -253,10 +456,135 @@ people:
       role: "sound designer"
       name: "Simon Baker"
       person_id: "100271"
+    - department: "design"
+      role: "Scenic and Costume Design"
+      name: "Rob Howell"
+      person_id: "93602"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Hair, Wig & Make-Up Design"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Carnahan"
+      person_id: "78522"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Daryl A Stone"
+      person_id: "21358"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "U.S. Assistant Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "U.K. Assistant Lighting Designer"
+      name: "Tim v'ant Hof"
+      person_id: "pbp-timvanthof"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Assistant Hair, Wigs & Makeup Designer"
+      name: "Helen Keane"
+      person_id: "pbp-helenkeane"
   producers:
     - role: "producer"
       name: "Tony Wheeler"
       person_id: "105991"
+    - role: "Producer"
+      name: "Whistle Pig"
+      person_id: "pbp-whistlepig"
+    - role: "Producer"
+      name: "Columbia Live Stage"
+      person_id: "19393"
+    - role: "Producer"
+      name: "The+Dodgers"
+      person_id: "103739"
+    - role: "Producer"
+      name: "Michael Watt"
+      person_id: "79281"
+    - role: "Producer"
+      name: "The Araca Group"
+      person_id: "103674"
+    - role: "Producer"
+      name: "Len Blavatnik"
+      person_id: "pbp-lenblavatnik"
+    - role: "Producer"
+      name: "Burnt Umber Productions"
+      person_id: "13526"
+    - role: "Producer"
+      name: "Michael Coppel"
+      person_id: "pbp-michaelcoppel"
+    - role: "Producer"
+      name: "Ken Davenport"
+      person_id: "63151"
+    - role: "Producer"
+      name: "Stephen Found"
+      person_id: "pbp-stephenfound"
+    - role: "Producer"
+      name: "Greenleaf Productions"
+      person_id: "pbp-greenleafproductions"
+    - role: "Producer"
+      name: "David Harris"
+      person_id: "21819"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "Stephanie P McClelland"
+      person_id: "101159"
+    - role: "Producer"
+      name: "Just For Laughs Theatricals/Glass Half Full Productions"
+      person_id: "pbp-justforlaughstheatricalsglasshalffullproductions"
+    - role: "Producer"
+      name: "Marriner Group"
+      person_id: "pbp-marrinergroup"
+    - role: "Producer"
+      name: "Marion Alden Badway"
+      person_id: "pbp-marionaldenbadway"
+    - role: "Producer"
+      name: "Tommy Mottola"
+      person_id: "pbp-tommymottola"
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Daryl Roth"
+      person_id: "21367"
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Theater Mogul"
+      person_id: "pbp-theatermogul"
+    - role: "Producer"
+      name: "TulchinBartner Productions"
+      person_id: "106307"
+    - role: "Producer"
+      name: "David Walsh"
+      person_id: "pbp-davidwalsh"
+    - role: "Producer"
+      name: "Tony &amp; Maureen Wheeler"
+      person_id: "pbp-tonyampmaureenwheeler"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
   crew:
     - role: "production stage manager"
       name: "David Lober"
@@ -267,7 +595,67 @@ people:
     - role: "stage manager"
       name: "Michael Krug"
       person_id: "78865"
-  orchestra: []
+    - role: "Production Stage Manager"
+      name: "David Lober"
+      person_id: "22000"
+    - role: "Stage Manager"
+      name: "Michael Krug"
+      person_id: "78865"
+    - role: "Assistant Stage Manager"
+      name: "Melissa M Spengler"
+      person_id: "78105"
+    - role: "Assistant Stage Manager"
+      name: "Emily Hayes"
+      person_id: "pbp-emilyhayes"
+  orchestra:
+    - instrument: "Keyboard"
+      performer: "David Holcenberg"
+      person_id: "21853"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Michael Gacetta"
+      person_id: "78682"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Deborah Avery"
+      person_id: "pbp-deborahavery"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Scott Wendholt"
+      person_id: "99084"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Bass Trombone/Euphonium"
+      performer: "James Rogers"
+      person_id: "pbp-jamesrogers"
+      chair: null
+    - instrument: "Drums"
+      performer: "Howard Joines"
+      person_id: "47447"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Basses"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Violin/Guitar"
+      performer: "Olivier Manchon"
+      person_id: "pbp-oliviermanchon"
+      chair: null
+    - instrument: "Cello/Guitar"
+      performer: "Clara Kennedy"
+      person_id: "pbp-clarakennedy"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -537,11 +925,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -581,8 +967,9 @@ The musical made its world premiere at The Old Vic in London in summer 2016 and 
 | --- | --- |
 | Opened | 2017-04-17 |
 | Previewed from | 2017-03-16 |
+| Previews | unknown |
 | Closed | 2017-09-17 |
-| Performances | unknown |
+| Performances | 176 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | August Wilson Theatre, New York |
@@ -596,9 +983,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Buster | Josh Lamon |
 | Chubby Man | Michael Fatica |
 | Debbie | Katy Geraghty |
 | Deputy | Joseph Medeiros |
+| Deputy; Mr. Cleveland | Joseph Medeiros |
+| Doris | Rheaume Crenshaw |
 | Ensemble | Josh Lamon |
 | Ensemble | Kevin Bernard |
 | Ensemble | Raymond J Lee |
@@ -607,12 +997,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Sean Montgomery |
 | Fred | Gerard Canonico |
 | Gus | Andrew C Call |
+| Gus; Billy the Bartender | Andrew Call |
+| Hot Dog Vendor | Kevin Bernard |
 | Jeff | Travis Waldschmidt |
 | Jenson | William Parry |
 | Joelle | Jenna Rubaii |
+| Joelle; Doctor | Jenna Rubaii |
 | Lady Storm Catcher | Taylor Iman Jones |
+| Lady Storm Chaser | Taylor Iman Jones |
 | Larry | Vishal Vaidya |
 | Mrs. Lancaster | Heather Ayers |
+| Nancy | Rebecca Faulkenberry |
 | Ned Ryerson | John Sanders |
 | Performer | Camden Gonzales |
 | Performer | Jordan Grubb |
@@ -620,18 +1015,42 @@ No pre-Broadway engagement recorded.
 | Phil Connors | Andrew Call |
 | Phil Connors | Andy Karl |
 | Piano Teacher | Tari Kelly |
+| Piano Teacher; Mrs. Cleveland | Tari Kelly |
+| Ralph | Raymond J Lee |
 | Rita Hanson | Barrett Doss |
+| Sheriff | Sean Montgomery |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Nancy; Rita Hanson | Taylor Iman Jones | Understudy/Swing |
+| Nancy; Rita Hanson | Jenna Rubaii | Understudy/Swing |
+| Ned Ryerson | Joseph Medeiros | Understudy/Swing |
+| Ned Ryerson; Phil Connors | Sean Montgomery | Understudy/Swing |
+| Phil Connors | Andrew Call | Understudy/Swing |
+| Swing | Camden Gonzales | Understudy/Swing |
+| Swing | Jordan Grubb | Understudy/Swing |
+| Swing | Kevin Bernard | Understudy/Swing |
+| Swing | Natalie Wisdom | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Andy Grobengieser |
+| Associate Conductor | Michael Gacetta |
+| Conductor | David Holcenberg |
+| Music Director | David Holcenberg |
+| Musical Supervisor | Chris Nightingale |
+| Orchestrations | Chris Nightingale |
+| Vocal Arrangements | Chris Nightingale, Tim Minchin |
 | composer, lyricist | Tim Minchin |
 | music director | David Holcenberg |
 | orchestrator, musical supervisor | Christopher Nightingale |
@@ -640,6 +1059,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Leanne Pinder |
+| Assistant Director | Ryan Emmons |
+| Associate Choreographer | Kate Dunn |
+| Associate Director | Thomas Caruso |
+| Associate Director (UK) | Katy Rudd, Paul Warwick Griffin |
+| Choreographer | Peter Darling |
+| Co-Choreographer | Ellen Kane |
+| Director | Matthew Warchus |
+| Fight Director | Thomas Schall |
 | choreography | Peter Darling |
 | co-choreographer | Ellen Kane |
 | director | Matthew Warchus |
@@ -648,6 +1076,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair, Wigs & Makeup Designer | Helen Keane |
+| Assistant Sound Designer | Ken Goodwin |
+| Associate Costume Designer | Daryl A Stone |
+| Associate Lighting Designer | Joel Shier |
+| Associate Scenic Designer | Michael Carnahan |
+| Hair, Wig & Make-Up Design | Campbell Young Associates |
+| Lighting Design | Hugh Vanstone |
+| Scenic and Costume Design | Rob Howell |
+| Sound Design | Simon Baker |
+| U.K. Assistant Lighting Designer | Tim v'ant Hof |
+| U.S. Assistant Lighting Designer | Jon Goldman |
 | hair and wig designer | Campbell Young Associates |
 | lighting designer | Hugh Vanstone |
 | scenic and costume designer | Rob Howell |
@@ -658,6 +1097,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Digital | AKA |
+| Assistant Company Manager | Susan Cody |
+| Associate Company Manager | Susan Cody |
+| Casting | Jim Carnahan |
+| Company Manager | Kate Egan |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Michelle Farabaugh |
+| Producer | Burnt Umber Productions, Columbia Live Stage, Daryl Roth, David Harris, David Walsh, Greenleaf Productions, Independent Presenters Network, John Gore Organization, Jujamcyn Theaters, Just For Laughs Theatricals/Glass Half Full Productions, Ken Davenport, Len Blavatnik, Marion Alden Badway, Marriner Group, Michael Coppel, Michael Watt, Nederlander Presentations Inc, Sonia Friedman Productions, Stephanie P McClelland, Stephen Found, The Araca Group, The+Dodgers, Theater Mogul, Tommy Mottola, Tony &amp; Maureen Wheeler, TulchinBartner Productions, Whistle Pig |
 | casting | Jim Carnahan |
 | producer | Tony Wheeler |
 
@@ -665,18 +1112,52 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Emily Hayes, Melissa M Spengler |
+| Production Stage Manager | David Lober |
+| Stage Manager | Michael Krug |
 | assistant stage manager | Melissa M Spengler |
 | production stage manager | David Lober |
 | stage manager | Michael Krug |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass Trombone/Euphonium | James Rogers |
+| Basses | Brian Hamm |
+| Cello/Guitar | Clara Kennedy |
+| Drums | Howard Joines |
+| Guitars | Eric B Davis |
+| Keyboard | David Holcenberg, Michael Gacetta |
+| Trumpet | Brian Pareschi, Scott Wendholt |
+| Violin/Guitar | Olivier Manchon |
+| Woodwinds | Deborah Avery, Greg Thymius |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Assistant Dance Captain | Michael Fatica |
+| Assistant Music Technology | Andy Grobengieser |
+| Book | Danny Rubin |
+| Car Chase Movement | Finn Caldwell |
+| Dance Arrangements | Chris Nightingale |
+| Dance Captain | Camden Gonzales |
+| Fight Captain | Joseph Medeiros |
+| General Management | Bespoke Theatricals |
+| Illusions | Paul Kieve |
+| Lyrics | Tim Minchin |
+| Music | Tim Minchin |
+| Music Coordinator | Howard Joines |
+| Music Technology | Phij Adams |
+| New York Music Copyist | Adriana Grace, Emily Grishman, Emily Grishman Music Preparation |
+| Produced for Columbia Live Stage by | Lia Vollack |
+| Produced for The Dodgers by | Michael David |
+| Produced for Whistle Pig by | André Ptaszynski, Matthew Warchus |
+| Production Management | Aurora Productions |
+| Production Photography | Joan Marcus |
+| Video Design | Andrzej Goulding |
+| Vocal Coach | Deborah Hecht |
 | additional movement | Finn Caldwell |
 | book | Danny Rubin |
 | illusions | Paul Kieve |
@@ -731,12 +1212,9 @@ The next morning, Phil wakes on 2 February, alone again and decides to engage wi
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

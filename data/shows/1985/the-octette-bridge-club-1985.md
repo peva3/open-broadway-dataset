@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-02-26"
   opening: "1985-03-05"
   closing: "1985-03-23"
 counts:
-  previews: null
+  previews: 8
   performances: 24
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Robert Foster"
+      performer: "William Fichtner"
+      person_id: "110607"
+      covers: null
+      start: null
+      end: null
+    - character: "Connie; Lil; Martha; Mary"
+      performer: "Jen Jones"
+      person_id: "54394"
+      covers: null
+      start: null
+      end: null
+    - character: "Alice; Ann; Mary; Nora"
+      performer: "Ruth Livingston"
+      person_id: "97275"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Tom Moore"
+      person_id: "105521"
+    - department: "direction"
+      role: "Director"
       name: "Tom Moore"
       person_id: "105521"
     - department: "design"
@@ -142,6 +164,26 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce D Cameron"
+      person_id: "13148"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Kenneth Waissman"
@@ -149,6 +191,12 @@ people:
     - role: "producer (in association with)"
       name: "Inc. Mtm Enterprises"
       person_id: "70900"
+    - role: "Producer"
+      name: "Kenneth Waissman"
+      person_id: "63471"
+    - role: "Producer"
+      name: "Lou Kramer"
+      person_id: "68900"
   crew:
     - role: "stage manager"
       name: "Lynne Guerra"
@@ -156,6 +204,12 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Lynne Guerra"
+      person_id: "70499"
   orchestra: []
   replacements: []
 box_office:
@@ -187,11 +241,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -228,7 +279,8 @@ The play premiered at the Humana …
 | Field | Value |
 | --- | --- |
 | Opened | 1985-03-05 |
-| Previewed from | — |
+| Previewed from | 1985-02-26 |
+| Previews | 8 |
 | Closed | 1985-03-23 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -261,7 +313,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice; Ann; Mary; Nora | Ruth Livingston | Understudy/Swing |
+| Connie; Lil; Martha; Mary | Jen Jones | Understudy/Swing |
+| Robert Foster | William Fichtner | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -271,12 +331,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tom Moore |
 | director | Tom Moore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Hair Design | Paul Huntley |
+| Lighting Design | Roger Morgan |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Bruce D Cameron |
 | costume designer | Carrie Robbins |
 | hair designer | Paul Huntley |
 | lighting designer | Roger Morgan |
@@ -287,6 +353,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Johnson Liff Associates |
+| Company Manager | Hans Hortig |
+| General Manager | Edward H Davis, Theatre Now, Inc. |
+| General Press Representative | Hunt / Pucci Associates |
+| Producer | Kenneth Waissman, Lou Kramer |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Johnson Liff Associates |
 | company manager | Hans Hortig |
@@ -299,6 +371,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Lynne Guerra |
 | production stage manager | Steve Beckler |
 | stage manager | Lynne Guerra |
 
@@ -310,6 +384,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Tim Monich |
+| Photographer | Gerry Goodstein |
+| Produced in association with | MTM Enterprises, Inc. |
+| Technical Supervisor | Jeremiah J Harris |
+| Writer | P J Barry |
 | dialect coach | Tim Monich |
 | playwright | P J Barry |
 | production photographer | Gerry Goodstein |
@@ -334,8 +413,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -343,7 +420,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

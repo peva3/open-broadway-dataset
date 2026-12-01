@@ -346,7 +346,253 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Abou Ben Atom"
+      performer: "Irwin Corey"
+      person_id: "90450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clayfoot Trowbridge; Evans"
+      performer: "Rowan Tudor"
+      person_id: "96440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde, F.D.R. Puppets Singing Voice; Singer"
+      performer: "Jonathan Anderson"
+      person_id: "59090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab; Lovingham; Singer"
+      performer: "Andy Aprea"
+      person_id: "4855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clyde; Marionette Operator"
+      performer: "Bil Baird"
+      person_id: "11019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marionette Operator; Mirabelle"
+      performer: "Cora Baird"
+      person_id: "19673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Switchboard Operator"
+      performer: "Vicki Barrett"
+      person_id: "107086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A March of Time Voice; Arab; Lincoln Puppet Singing Voice; Quimsy"
+      performer: "Stanley Carlson"
+      person_id: "100851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buyer; Citizen of Capsulanti; Singer"
+      performer: "Ray Cook"
+      person_id: "91491"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cat Puppet Singing Voice; Griselda"
+      performer: "Fay DeWitt"
+      person_id: "33510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hen Puppet Singing Voice; Singer"
+      performer: "Carol Donn"
+      person_id: "14708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lion Puppet Singing Voice; Marionette Operator"
+      performer: "Franz Fazakas"
+      person_id: "36247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buyer; Citizen of Capsulanti; Singer"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Switchboard Operator"
+      performer: "Jane Fischer"
+      person_id: "52568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marionette Operator; Tom Payne Puppet Singing Voice"
+      performer: "Carl Harms"
+      person_id: "14291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Switchboard Operator"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Capsulanti; Dancer"
+      performer: "Sheldon Ossosky"
+      person_id: "99687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mirabelle, Cinderella, Poodle Puppets Singing Voice; Singer"
+      performer: "Lois Shearer"
+      person_id: "68379"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buyer; Nurse; Singer; Switchboard Operator"
+      performer: "Laurel Shelby"
+      person_id: "65056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Buyer; Doctor Smith; Singer"
+      performer: "Franklin T Syme"
+      person_id: "36199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Radio Voice; Hastings; Singer"
+      performer: "Edgar F Thompson"
+      person_id: "26896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arab; Peabody; Rhino Puppet Singing Voice"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Citizen of Capsulanti; Singer"
+      performer: "Norval Tormsen"
+      person_id: "85551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Switchboard Operator; The Voice on the P.A."
+      performer: "Tafi Towers"
+      person_id: "102931"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arab"
+      performer: "Jonathan Anderson"
+      person_id: "59090"
+      covers: null
+      start: null
+      end: null
+    - character: "Arab; Quimsy"
+      performer: "Andy Aprea"
+      person_id: "4855"
+      covers: null
+      start: null
+      end: null
+    - character: "Griselda; Nurse"
+      performer: "Vicki Barrett"
+      person_id: "107086"
+      covers: null
+      start: null
+      end: null
+    - character: "Doctor Smith"
+      performer: "Lewis Bolyard"
+      person_id: "66997"
+      covers: null
+      start: null
+      end: null
+    - character: "Flahooley"
+      performer: "Jane Fischer"
+      person_id: "52568"
+      covers: null
+      start: null
+      end: null
+    - character: "Najla"
+      performer: "Urylee Leonardos"
+      person_id: "106476"
+      covers: null
+      start: null
+      end: null
+    - character: "Abou Ben Atom"
+      performer: "Nehemiah Persoff"
+      person_id: "84089"
+      covers: null
+      start: null
+      end: null
+    - character: "K.T. Pettigrew; Miss Buckley; The Voice on the P.A."
+      performer: "Laurel Shelby"
+      person_id: "65056"
+      covers: null
+      start: null
+      end: null
+    - character: "Clayfoot Trowbridge; Evans; Farquarson"
+      performer: "Franklin T Syme"
+      person_id: "36199"
+      covers: null
+      start: null
+      end: null
+    - character: "Peabody"
+      performer: "Edgar F Thompson"
+      person_id: "26896"
+      covers: null
+      start: null
+      end: null
+    - character: "B.G. Bigelow"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      covers: null
+      start: null
+      end: null
+    - character: "Sylvester"
+      performer: "Norval Tormsen"
+      person_id: "85551"
+      covers: null
+      start: null
+      end: null
+    - character: "Elsa Bullinger; Sandy"
+      performer: "Tafi Towers"
+      person_id: "102931"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -358,12 +604,32 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Levine"
+      person_id: "77183"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "direction"
       role: "director"
       name: "Fred Saidy"
       person_id: "36625"
     - department: "direction"
       role: "choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "direction"
+      role: "Director"
+      name: "EY Harburg"
+      person_id: "26327"
+    - department: "direction"
+      role: "Director"
+      name: "Fred Saidy"
+      person_id: "36625"
+    - department: "direction"
+      role: "Choreographer"
       name: "Helen Tamiris"
       person_id: "45632"
     - department: "design"
@@ -374,6 +640,22 @@ people:
       role: "lighting designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Ffolkes"
+      person_id: "21728"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
       name: "Cheryl Crawford"
@@ -381,6 +663,9 @@ people:
     - role: "producer (in association with)"
       name: "E Y Harburg"
       person_id: "26258"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
   crew:
     - role: "production stage manager"
       name: "Andy Anderson"
@@ -391,6 +676,15 @@ people:
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "Production Stage Manager"
+      name: "Andy Anderson"
+      person_id: "4854"
+    - role: "Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Assistant Stage Manager"
+      name: "Clifford Fearl"
+      person_id: "19076"
   orchestra: []
   replacements: []
 box_office:
@@ -422,11 +716,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -462,6 +754,7 @@ Flahooley is a musical with a book by E. Y. Harburg and Fred Saidy, lyrics by Ha
 | --- | --- |
 | Opened | 1951-05-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-06-16 |
 | Performances | 40 |
 | Intermissions | 1 |
@@ -477,24 +770,40 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A March of Time Voice; Arab; Lincoln Puppet Singing Voice; Quimsy | Stanley Carlson |
 | A Radio Voice | Edgar Thompson |
+| A Radio Voice; Hastings; Singer | Edgar F Thompson |
+| Abou Ben Atom | Irwin Corey |
 | Abou Ben Atom | Irwin Corey |
 | Arab | Andy Aprea |
 | Arab | Anthony Tudor |
+| Arab; Lovingham; Singer | Andy Aprea |
+| Arab; Peabody; Rhino Puppet Singing Voice | Ted Thurston |
 | B.G. Bigelow | Ernest Truex |
 | Buyer | Laurel Shelby |
 | Buyer | Lee Ballard |
 | Buyer | "i" Ray Cook |
+| Buyer; Citizen of Capsulanti; Singer | Clifford Fearl |
+| Buyer; Citizen of Capsulanti; Singer | Ray Cook |
+| Buyer; Doctor Smith; Singer | Franklin T Syme |
+| Buyer; Nurse; Singer; Switchboard Operator | Laurel Shelby |
 | Cat Puppet Singing Voice | Fay DeWitt |
+| Cat Puppet Singing Voice; Griselda | Fay DeWitt |
 | Cinderella | Lois Shearer |
 | Citizen of Capsulanti | Sheldon Ossosky |
+| Citizen of Capsulanti; Dancer | Sheldon Ossosky |
+| Citizen of Capsulanti; Singer | Norval Tormsen |
+| Clayfoot Trowbridge; Evans | Rowan Tudor |
 | Clyde | Bil Baird |
+| Clyde, F.D.R. Puppets Singing Voice; Singer | Jonathan Anderson |
+| Clyde; Marionette Operator | Bil Baird |
 | Dancer | James Tarbutton |
 | Dancer | Jane Fischer |
 | Dancer | Joe Nash |
 | Dancer | Annaliese Widman |
 | Dancer | Normand Maxon |
 | Dancer | Sara Aman |
+| Dancer; Switchboard Operator | Jane Fischer |
 | Doctor Smith | Franklin T Syme |
 | El-Akbar | Louis Nye |
 | Elsa Bullinger | Lulu Bates |
@@ -504,9 +813,14 @@ No pre-Broadway engagement recorded.
 | Flahooley | Elizabeth Logue |
 | Fowzi | Nehemiah Persoff |
 | Hen Puppet Singing Voice | Carol Donn |
+| Hen Puppet Singing Voice; Singer | Carol Donn |
 | K.T. Pettigrew | Edith Atwater |
 | Lion Puppet Singing Voice | Franz Fazakas |
+| Lion Puppet Singing Voice; Marionette Operator | Franz Fazakas |
 | Marionette Operator | Cora Baird |
+| Marionette Operator; Mirabelle | Cora Baird |
+| Marionette Operator; Tom Payne Puppet Singing Voice | Carl Harms |
+| Mirabelle, Cinderella, Poodle Puppets Singing Voice; Singer | Lois Shearer |
 | Miss Buckley | Marilyn Ross |
 | Najla | Yma Sumac |
 | Puppets | Bil Baird's Marionettes |
@@ -518,6 +832,9 @@ No pre-Broadway engagement recorded.
 | Singer | Lewis Bolyard |
 | Singer | Norval Tormsen |
 | Singer | Ray Cook |
+| Singer; Switchboard Operator | Urylee Leonardos |
+| Singer; Switchboard Operator | Vicki Barrett |
+| Singer; Switchboard Operator; The Voice on the P.A. | Tafi Towers |
 | Switchboard Operator | Urylee Leonardos |
 | Switchboard Operator | Vicki Barrett |
 | Sylvester | Jerome Courtland |
@@ -527,12 +844,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Abou Ben Atom | Nehemiah Persoff | Understudy/Swing |
+| Arab | Jonathan Anderson | Understudy/Swing |
+| Arab; Quimsy | Andy Aprea | Understudy/Swing |
+| B.G. Bigelow | Ted Thurston | Understudy/Swing |
+| Clayfoot Trowbridge; Evans; Farquarson | Franklin T Syme | Understudy/Swing |
+| Doctor Smith | Lewis Bolyard | Understudy/Swing |
+| Elsa Bullinger; Sandy | Tafi Towers | Understudy/Swing |
+| Flahooley | Jane Fischer | Understudy/Swing |
+| Griselda; Nurse | Vicki Barrett | Understudy/Swing |
+| K.T. Pettigrew; Miss Buckley; The Voice on the P.A. | Laurel Shelby | Understudy/Swing |
+| Najla | Urylee Leonardos | Understudy/Swing |
+| Peabody | Edgar F Thompson | Understudy/Swing |
+| Sylvester | Norval Tormsen | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrator | Ted Royal |
+| Musical Director | Maurice Levine |
 | lyricist | E Y Harburg |
 | orchestrator | Ted Royal |
 
@@ -540,6 +877,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamiris |
+| Director | EY Harburg, Fred Saidy |
 | choreographer | Helen Tamiris |
 | director | Fred Saidy |
 
@@ -547,6 +886,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Ffolkes, Lucinda Ballard |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | costume designer | David Ffolkes |
 | lighting designer | Howard Bay |
 
@@ -554,6 +896,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | John Yorke |
+| Press Representative | Abner D Klipstein |
+| Producer | Cheryl Crawford |
 | general manager | John Yorke |
 | press representative | Abner D Klipstein |
 | producer | Cheryl Crawford |
@@ -563,6 +908,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Clifford Fearl |
+| Production Stage Manager | Andy Anderson |
+| Stage Manager | Perry Bruskin |
 | assistant stage manager | Clifford Fearl |
 | production stage manager | Andy Anderson |
 | stage manager | Perry Bruskin |
@@ -575,6 +923,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | EY Harburg, Fred Saidy |
+| Lyrics | EY Harburg |
+| Music | Sammy Fain |
+| Produced in association with | EY Harburg, Fred Saidy |
+| Special material for Miss Sumac written by | Moises Vivanco |
 | bookwriter | Fred Saidy |
 | bookwriter (addional material) | Moises Vivanco |
 
@@ -597,7 +950,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -605,7 +957,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

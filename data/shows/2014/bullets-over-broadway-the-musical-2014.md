@@ -424,6 +424,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -462,6 +463,7 @@ Bullets Over Broadway the Musical is a jukebox musical written by Woody Allen, b
 | --- | --- |
 | Opened | 2014-04-10 |
 | Previewed from | 2014-03-11 |
+| Previews | unknown |
 | Closed | 2014-08-24 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -512,6 +514,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -599,6 +605,7 @@ In 1929, playwright David Shayne is finally getting his first play God of Our Fa
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.

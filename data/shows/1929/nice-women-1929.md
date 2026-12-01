@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-06-10"
-  closing: null
+  closing: "1929-08-03"
 counts:
   previews: null
   performances: 64
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1929-06-10"
-      end: null
+      end: "1929-08-03"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "William Wells"
+      performer: "Albert Hecht"
+      person_id: "2105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Girard"
+      performer: "Warren McCullom"
+      person_id: "109530"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,8 +122,15 @@ people:
       role: "director"
       name: "WB Friedlander"
       person_id: "108653"
+    - department: "direction"
+      role: "Director"
+      name: "William B Friedlander"
+      person_id: "110202"
   producers:
     - role: "producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
+    - role: "Producer"
       name: "L Lawrence Weber"
       person_id: "64357"
   crew: []
@@ -147,7 +168,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -186,12 +206,13 @@ The film is based on the Broadway play Nice Women by William A. Grew, which prem
 | --- | --- |
 | Opened | 1929-06-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-08-03 |
 | Performances | 64 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -207,16 +228,22 @@ No pre-Broadway engagement recorded.
 | Geraldine Girard | Hope Drown |
 | James Girard | George Barbier |
 | John Girard | Warren McCollum |
+| John Girard | Warren McCullom |
 | Mark Chandler | Robert Warwick |
 | Martha Girard | Lottie Linthicum |
 | Mary | Helen Joy |
 | William Wells | Albert Hayes |
+| William Wells | Albert Hecht |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William B Friedlander |
 | director | WB Friedlander |
 
 ## Design
@@ -236,6 +264,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | L Lawrence Weber |
 | producer | L Lawrence Weber |
 
 ## Stage Crew
@@ -250,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William A Grew |
 | playwright | William A Grew |
 
 ## Box Office
@@ -270,7 +300,6 @@ A young woman, Jerry Girard is pushed by her mother and family into accepting th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

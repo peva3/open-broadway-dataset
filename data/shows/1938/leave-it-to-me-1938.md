@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1938-11-09"
       end: "1939-07-15"
@@ -528,6 +528,223 @@ people:
       start: null
       end: null
       note: null
+    - character: "Colette; Colette"
+      performer: "Tamara"
+      person_id: "pbp-tamara"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mildred Fenton"
+      person_id: "79751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "French Ambassador; French Conductor; Stalin"
+      performer: "Walter Armin"
+      person_id: "108917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Les Girls"
+      performer: "Dorothy Benson"
+      person_id: "24870"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary"
+      performer: "Stanton Bier"
+      person_id: "100989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Secretary; One of Les Girls"
+      performer: "Ruth Bond"
+      person_id: "97063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Reporter"
+      performer: "Chet Bree"
+      person_id: "17568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Goodhue's Daughter"
+      performer: "Mildred Chenaval"
+      person_id: "79723"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of The Buccaneers; Waiter"
+      performer: "Don Cortez"
+      person_id: "23928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Military Attache; One of The Buccaneers"
+      performer: "John Eliot"
+      person_id: "57380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Decorator; One of The Buccaneers"
+      performer: "Michael J Forbes"
+      person_id: "78790"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Les Girls"
+      performer: "Pearl Harris"
+      person_id: "88377"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Les Girls; Second Secretary"
+      performer: "Beverly Hosier"
+      person_id: "10936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Les Girls"
+      performer: "Dorothea Jackson"
+      person_id: "24807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Decorator; Italian Ambassador; One of The Buccaneers"
+      performer: "Thomas Jafollo"
+      person_id: "104569"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Adele Jergens"
+      person_id: "1004"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Evelyn Kelly"
+      person_id: "32917"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Les Girls"
+      performer: "June Leroy"
+      person_id: "61453"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Les Girls"
+      performer: "Nancy Lee"
+      person_id: "83526"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Reporter; One of The Buccaneers"
+      performer: "William Lilling"
+      person_id: "111077"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Latvian Ambassador; Peasant"
+      performer: "Peter Lopoukin"
+      person_id: "89303"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Japanese Ambassador; Photographer"
+      performer: "George E Mack"
+      person_id: "38650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Reporter"
+      performer: "Walter Monroe"
+      person_id: "109209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Les Girls"
+      performer: "Evelyn Moser"
+      person_id: "32960"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Naval Attache; One of The Buccaneers"
+      performer: "John Panter"
+      person_id: "58298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Goodhue's Daughter"
+      performer: "Kay Picture"
+      person_id: "62875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "One of Les Girls"
+      performer: "Barbara Pond"
+      person_id: "8356"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary; Secretary to Mr. Goodhue"
+      performer: "Roy Ross"
+      person_id: "96621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guest"
+      performer: "Veva Selwood"
+      person_id: "107065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary; Secretary to Mr. Goodhue"
+      performer: "Jack Seymour"
+      person_id: "50646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prince Alexander Thomofsky"
+      performer: "Eugene Sigaloff"
+      person_id: "32449"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -540,6 +757,18 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Robert Emmett Dolan"
+      person_id: "94059"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director (stage director)"
       name: "Harry Howell"
@@ -552,13 +781,55 @@ people:
       role: "director (staging)"
       name: "Sam Spewack"
       person_id: "98206"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Sam Spewack"
+      person_id: "98206"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Robert Alton"
+      person_id: "93688"
+    - department: "direction"
+      role: "Stage Director"
+      name: "Harry Howell"
+      person_id: "44065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Design"
+      name: "Raoul Pène+Du+Bois"
+      person_id: "91409"
+  producers:
+    - role: "Producer"
+      name: "Vinton Freedley"
+      person_id: "107518"
   crew:
     - role: "stage manager"
       name: "James W Carr"
       person_id: "52254"
+    - role: "Stage Manager"
+      name: "James W Carr"
+      person_id: "52254"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Dorothy Compton"
+      person_id: "24961"
+      character: "Guest"
+    - role: "Replacement Performer"
+      name: "Grace Gillen"
+      person_id: "41518"
+      character: "One of Les Girls"
+    - role: "Replacement Performer"
+      name: "Joel Friend"
+      person_id: "56578"
+      character: "Secretary to Mr. Goodhue"
+    - role: "Replacement Performer"
+      name: "Paul Bartels"
+      person_id: "87447"
+      character: "Secretary to Mr. Goodhue"
 box_office:
   source: null
   first_week: null
@@ -615,7 +886,7 @@ sources:
 
 # Leave It to Me!
 
-*Original musical · opened 09 November 1938 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 09 November 1938 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -629,11 +900,12 @@ Mary Martin made her Broadway debut in this musical, which introduced the songs 
 | --- | --- |
 | Opened | 1938-11-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-07-15 |
 | Performances | 291 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -649,6 +921,9 @@ No pre-Broadway engagement recorded.
 | Buckley Joyce Thomas | William Gaxton |
 | Chauffeur | James W Carr |
 | Colette | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| Colette; Colette | Tamara |
+| Decorator; Italian Ambassador; One of The Buccaneers | Thomas Jafollo |
+| Decorator; One of The Buccaneers | Michael J Forbes |
 | Dolly Winslow | Mary Martin |
 | Dolly Winslow | Mildred Fenton |
 | Ensemble/Other Roles | Adele Jergens |
@@ -676,45 +951,73 @@ No pre-Broadway engagement recorded.
 | Ensemble/Other Roles | Paul Bartels |
 | Ensemble/Other Roles | Pearl Harris |
 | Ensemble/Other Roles | Peter Lopoukin |
+| First Reporter; One of The Buccaneers | William Lilling |
+| First Secretary; One of Les Girls | Ruth Bond |
 | Folkin | Ivan Izmailov |
 | Foreign Minister | Alexis Bolan |
+| French Ambassador; French Conductor; Stalin | Walter Armin |
 | German Ambassador | Hans Hansen |
 | Graustein | Matthew Vodnoy |
+| Guest | Adele Jergens |
+| Guest | Veva Selwood |
 | Guest | Evelyn Bonefine |
+| Guest | Evelyn Kelly |
 | Guest | Frances Tannehill |
 | Guest | Monica Bannister |
 | Guest | Ruth Joseph |
 | J.H. Brody | Edward H Robins |
+| Japanese Ambassador; Photographer | George E Mack |
 | Jerry Granger | Dean Carlton |
 | Kostya | Joseph Kallini |
+| Latvian Ambassador; Peasant | Peter Lopoukin |
 | Mackenzie | Charles Campbell |
+| Military Attache; One of The Buccaneers | John Eliot |
 | Mrs. Goodhue | Sophie Tucker |
+| Mrs. Goodhue's Daughter | Kay Picture |
 | Mrs. Goodhue's Daughter | Audrey Palmer |
+| Mrs. Goodhue's Daughter | Mildred Chenaval |
 | Mrs. Goodhue's Daughter | Ruth Daye |
 | Naval Attache | John Panter |
+| Naval Attache; One of The Buccaneers | John Panter |
 | One of Les Girls | Vicki Belling |
 | One of Les Girls | Zynaid Spencer |
+| One of Les Girls | Dorothea Jackson |
+| One of Les Girls | Dorothy Benson |
+| One of Les Girls | Evelyn Moser |
 | One of Les Girls | Jean Scott |
 | One of Les Girls | June Le Roy |
+| One of Les Girls | June Leroy |
 | One of Les Girls | Lawrie Shevlin |
 | One of Les Girls | Marie Vanneman |
 | One of Les Girls | Marie Vaughan |
 | One of Les Girls | Mary Ann Parker |
+| One of Les Girls | Nancy Lee |
+| One of Les Girls | Barbara Pond |
+| One of Les Girls | Pearl Harris |
 | One of Les Girls | Ruth Bond |
+| One of Les Girls; Second Secretary | Beverly Hosier |
 | One of The Buccaneers | Thomas Jafollo |
 | One of The Buccaneers | Walter Munroe |
 | One of The Buccaneers | Don Cortez |
 | One of The Buccaneers | Eddie Heisler |
 | One of The Buccaneers | Michael J Forbes |
+| One of The Buccaneers; Waiter | Don Cortez |
 | Photographer | George E Mack |
+| Prince Alexander Thomofsky | Eugene Sigaloff |
+| Reporter | Chet Bree |
+| Second Reporter | Walter Monroe |
 | Second Secretary | Beverly Hosier |
+| Secretary | Stanton Bier |
 | Secretary to Mr. Goodhue | Walter Long |
 | Secretary to Mr. Goodhue | Gene Kelly |
 | Secretary to Mr. Goodhue | Jack Stanton |
 | Secretary to Mr. Goodhue | Maurice Kelly |
 | Secretary to Mr. Goodhue | Roy Ross |
+| Secretary; Secretary to Mr. Goodhue | Jack Seymour |
+| Secretary; Secretary to Mr. Goodhue | Roy Ross |
 | Sozanoff | Alexander Asro |
 | Stalin | Walter Armin |
+| Unnamed role | Mildred Fenton |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -722,10 +1025,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Guest | Dorothy Compton | Replacement Performer |
+| One of Les Girls | Grace Gillen | Replacement Performer |
+| Secretary to Mr. Goodhue | Joel Friend | Replacement Performer |
+| Secretary to Mr. Goodhue | Paul Bartels | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth, Robert Emmett Dolan |
+| Orchestrations | Don Walker |
 | composer | Cole Porter |
 | musical director | Max Meth |
 
@@ -733,18 +1047,28 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Robert Alton |
+| Stage Director | Harry Howell |
+| Staging | Sam Spewack |
 | choreographer | "i" Robert Alton |
 | director (stage director) | Harry Howell |
 | director (staging) | Sam Spewack |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Raoul Pène+Du+Bois |
+| Scenic Design | Albert R Johnson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fred Golden, The Blaine Thompson Agency |
+| Business Manager | John Yorke |
+| Press Representative | Karl N Bernstein |
+| Producer | Vinton Freedley |
 | advertising | Fred Golden |
 | business manager | John Yorke |
 | press representative | Karl N Bernstein |
@@ -753,6 +1077,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | James W Carr |
 | stage manager | James W Carr |
 
 ## Orchestra
@@ -763,6 +1088,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Clear All Wires" | Sam Spewack |
+| Based on the play "Clear All Wires" by | Bella Spewack |
+| Book | Bella Spewack, Sam Spewack |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
 | music arrangements | Donald J Walker |
 | theatre owner / operator | Imperial Theatre Corporation |
 

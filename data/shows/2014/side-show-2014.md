@@ -13,13 +13,13 @@ dates:
   opening: "2014-11-17"
   closing: "2015-01-04"
 counts:
-  previews: null
-  performances: 0
+  previews: 21
+  performances: 56
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2014-11-17"
       end: "2015-01-04"
@@ -191,7 +191,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "3 Legged Man; Suitor; Ensemble"
+      performer: "Brandon Bieber"
+      person_id: "12645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geek; Doctor; Ensemble"
+      performer: "Matthew Patrick Davis"
+      person_id: "76750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fortune Teller; Ensemble"
+      performer: "Charity Angel Dawson"
+      person_id: "15826"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venus de Milo; Ensemble"
+      performer: "Lauren Elder"
+      person_id: "65068"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dog Boy; Houdini; Suitor; Ensemble"
+      performer: "Javier Ignacio"
+      person_id: "53222"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Female Cossack; Ensemble"
+      performer: "Jordanna James"
+      person_id: "59271"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Half-Man Half-Woman; Doctor; Ensemble"
+      performer: "Kelvin Moon Loh"
+      person_id: "63125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Human Pin Cushion; Judge; Ray; Suitor; Ensemble"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lizard Man; Doctor; Sir's Lawyer; Cameraman; Tod Browning; Ensemble"
+      performer: "Don Richard"
+      person_id: "24083"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bearded Lady; Auntie; Ensemble"
+      performer: "Blair Ross"
+      person_id: "11698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tattoo Girl; Ensemble"
+      performer: "Hannah Shankman"
+      person_id: "43076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Male Cossack; Ensemble"
+      performer: "Josh Walker"
+      person_id: "60330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout; Doctor; Suitor; Ensemble"
+      performer: "Derek Hanson"
+      person_id: "23119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roustabout; Suitor; Ensemble"
+      performer: "Con O'Shea Creal"
+      person_id: "19413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Suitor"
+      performer: "Michaeljon Slinger"
+      person_id: "79322"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Terry; Buddy; Sir"
+      performer: "Brandon Andrus"
+      person_id: "12643"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Jake"
+      performer: "Isaiah Johnson"
+      person_id: "49016"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Michaeljon Slinger"
+      person_id: "79322"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Violet; Daisy"
+      performer: "DeLaney Westfall"
+      person_id: "22529"
+      covers: null
+      start: null
+      end: null
+    - character: "Terry"
+      performer: "Barrett Martin"
+      person_id: "8494"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy"
+      performer: "Brandon Bieber"
+      person_id: "12645"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir"
+      performer: "Don Richard"
+      person_id: "24083"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,6 +350,26 @@ people:
       role: "composer"
       name: "Henry Krieger"
       person_id: "46221"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Conductor"
+      name: "Sam Davis"
+      person_id: "98068"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Greg Jarrett"
+      person_id: "pbp-gregjarrett"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "David Gardos"
+      person_id: "21757"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "choreographer"
       name: "Anthony Van+Laast"
@@ -219,6 +386,26 @@ people:
       role: "producer (managing director, la jolla playhouse)"
       name: "Michael S Rosenberg"
       person_id: "79139"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Condon"
+      person_id: "11082"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Anthony Van+Laast"
+      person_id: "6275"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Dave Solomon"
+      person_id: "21449"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Janet Rothermel"
+      person_id: "52939"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Brandon Bieber"
+      person_id: "12645"
     - department: "design"
       role: "hari and wig designer"
       name: "Charles LaPointe"
@@ -251,6 +438,74 @@ people:
       role: "sound designer"
       name: "Peter Hylenski"
       person_id: "89234"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Rockwell"
+      person_id: "22204"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Hylenski"
+      person_id: "89234"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Special F/X Makeup"
+      name: "Dave Elsey"
+      person_id: "pbp-daveelsey"
+    - department: "design"
+      role: "Special F/X Makeup"
+      name: "Lou Elsey"
+      person_id: "pbp-louelsey"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Sky Switser"
+      person_id: "100399"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Justin Stasiw"
+      person_id: "pbp-justinstasiw"
+    - department: "design"
+      role: "Associate Wig & Hair Designer"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "TJ Greenway"
+      person_id: "pbp-tjgreenway"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Justin Hall"
+      person_id: "61571"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Jennifer Reiser"
+      person_id: "pbp-jenniferreiser"
   producers:
     - role: "producer (senior vice president, jujamcyn theaters)"
       name: "Jack Viertel"
@@ -270,8 +525,158 @@ people:
     - role: "producer (president emeritus, jujamcyn theaters)"
       name: "Rocco Landesman"
       person_id: "95226"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Darren Bagert"
+      person_id: "pbp-darrenbagert"
+    - role: "Producer"
+      name: "Martin Massman"
+      person_id: "75314"
+    - role: "Producer"
+      name: "Jayne Baron Sherman"
+      person_id: "pbp-jaynebaronsherman"
+    - role: "Producer"
+      name: "Joan Raffe &amp; Jhett Tolentino"
+      person_id: "pbp-joanraffeampjhetttolentino"
+    - role: "Producer"
+      name: "Universal Theatrical Group"
+      person_id: "pbp-universaltheatricalgroup"
+    - role: "Producer"
+      name: "Joined At The Hip"
+      person_id: "pbp-joinedatthehip"
+    - role: "Producer"
+      name: "CJ E&amp;M/Mike Coolik"
+      person_id: "pbp-cjeampmmikecoolik"
+    - role: "Producer"
+      name: "ShadowCatcher Entertainment"
+      person_id: "pbp-shadowcatcherentertainment"
+    - role: "Producer"
+      name: "Michael M. Kaiser"
+      person_id: "pbp-michaelmkaiser"
+    - role: "Producer"
+      name: "Jim Kierstead"
+      person_id: "pbp-jimkierstead"
+    - role: "Producer"
+      name: "Marc David Levine"
+      person_id: "pbp-marcdavidlevine"
+    - role: "Producer"
+      name: "Catherine &amp; Fred Adler"
+      person_id: "pbp-catherineampfredadler"
+    - role: "Producer"
+      name: "Bredeweg &amp; Carlberg"
+      person_id: "pbp-bredewegampcarlberg"
+    - role: "Producer"
+      name: "Clear Channel Spectacolor"
+      person_id: "pbp-clearchannelspectacolor"
+    - role: "Producer"
+      name: "Curtis Forsythe"
+      person_id: "pbp-curtisforsythe"
+    - role: "Producer"
+      name: "Gloken"
+      person_id: "pbp-gloken"
+    - role: "Producer"
+      name: "Highbrow &amp; Nahem"
+      person_id: "pbp-highbrowampnahem"
+    - role: "Producer"
+      name: "Nobile Lehner Shea Productions"
+      person_id: "pbp-nobilelehnersheaproductions"
+    - role: "Producer"
+      name: "Pretty Freaks"
+      person_id: "pbp-prettyfreaks"
+    - role: "Producer"
+      name: "Weatherby &amp; Fishman Theatrical"
+      person_id: "pbp-weatherbyampfishmantheatrical"
+    - role: "Producer"
+      name: "Matthew Masten"
+      person_id: "pbp-matthewmasten"
+    - role: "Producer"
+      name: "Jujamcyn Theaters"
+      person_id: "pbp-jujamcyntheaters"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Linda Marvel"
+      person_id: "67791"
+    - role: "Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Assistant Stage Manager"
+      name: "CJ LaRoche"
+      person_id: "pbp-cjlaroche"
+    - role: "Production Manager"
+      name: "Juniper Street Productions"
+      person_id: "61541"
+  orchestra:
+    - instrument: "Keyboard 1"
+      performer: "Greg Jarrett"
+      person_id: "pbp-gregjarrett"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "David Gardos"
+      person_id: "21757"
+      chair: null
+    - instrument: "Violin-Concertmaster"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Keats Dieffenbach"
+      person_id: "pbp-keatsdieffenbach"
+      chair: null
+    - instrument: "Viola"
+      performer: "Todd Low"
+      person_id: "pbp-toddlow"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Drums"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Billy Miller"
+      person_id: "11581"
+      chair: null
+    - instrument: "Woodwind 1"
+      performer: "Greg Thymius"
+      person_id: "41918"
+      chair: null
+    - instrument: "Woodwind 2"
+      performer: "Deborah Avery"
+      person_id: "pbp-deborahavery"
+      chair: null
+    - instrument: "Horn"
+      performer: "Kyle Hoyt"
+      person_id: "pbp-kylehoyt"
+      chair: null
+    - instrument: "Trumpet/Flugelhorn"
+      performer: "Alex Bender"
+      person_id: "2456"
+      chair: null
+    - instrument: "Trombone/Tuba"
+      performer: "Nathan Mayland"
+      person_id: "pbp-nathanmayland"
+      chair: null
+    - instrument: "Guitars/Banjo"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Bass"
+      performer: "Steve Count"
+      person_id: "101504"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Cook"
+      person_id: "pbp-timcook"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -351,12 +756,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -380,7 +781,7 @@ sources:
 
 # Side Show
 
-*Revival musical · opened 17 November 2014 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 17 November 2014 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -393,11 +794,12 @@ The musical opened October 16, 1997, on Broadway; Robert Longbottom directed and
 | --- | --- |
 | Opened | 2014-11-17 |
 | Previewed from | 2014-10-28 |
+| Previews | 21 |
 | Closed | 2015-01-04 |
-| Performances | unknown |
+| Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -409,7 +811,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 3 Legged Man | Brandon Bieber |
+| 3 Legged Man; Suitor; Ensemble | Brandon Bieber |
 | Auntie | Blair Ross |
+| Bearded Lady; Auntie; Ensemble | Blair Ross |
 | Buddy Foster | Matthew Hydzik |
 | Cossack Woman | Jordanna James |
 | Cupid | Matthew Patrick Davis |
@@ -418,17 +822,30 @@ No pre-Broadway engagement recorded.
 | Doctor #2 | Derek Hanson |
 | Doctor #4 | Kelvin Moon Loh |
 | Dog Boy | Javier Ignacio |
+| Dog Boy; Houdini; Suitor; Ensemble | Javier Ignacio |
+| Female Cossack; Ensemble | Jordanna James |
 | Fortune Teller | Charity Dawson |
+| Fortune Teller; Ensemble | Charity Angel Dawson |
+| Geek; Doctor; Ensemble | Matthew Patrick Davis |
+| Half-Man Half-Woman; Doctor; Ensemble | Kelvin Moon Loh |
 | Hans | Josh Walker |
+| Human Pin Cushion; Judge; Ray; Suitor; Ensemble | Barrett Martin |
 | Jake | David St Louis |
+| Lizard Man; Doctor; Sir's Lawyer; Cameraman; Tod Browning; Ensemble | Don Richard |
+| Male Cossack; Ensemble | Josh Walker |
 | Peformer | Brandon Andrus |
 | Performer | DeLaney Westfall |
 | Performer | Michael Jon Slinger |
 | Ray | Barrett Martin |
 | Roustabout | Con O'Shea Creal |
+| Roustabout; Doctor; Suitor; Ensemble | Derek Hanson |
+| Roustabout; Suitor; Ensemble | Con O'Shea Creal |
 | Sir | Robert Joy |
+| Suitor | Michaeljon Slinger |
 | Tattoo Girl | Hannah Shankman |
+| Tattoo Girl; Ensemble | Hannah Shankman |
 | Terry Connor | Ryan Silverman |
+| Venus de Milo; Ensemble | Lauren Elder |
 | Venus di Milo | Lauren Elder |
 | Violet Hilton | Erin Davie |
 
@@ -436,12 +853,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Buddy | Brandon Bieber | Understudy/Swing |
+| Sir | Don Richard | Understudy/Swing |
+| Swing | Michaeljon Slinger | Understudy/Swing |
+| Swing; Jake | Isaiah Johnson | Understudy/Swing |
+| Swing; Terry; Buddy; Sir | Brandon Andrus | Understudy/Swing |
+| Swing; Violet; Daisy | DeLaney Westfall | Understudy/Swing |
+| Terry | Barrett Martin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | David Gardos |
+| Associate Conductor | Greg Jarrett |
+| Conductor | Sam Davis |
+| Musical Director | Sam Davis |
+| Orchestrations | Harold Wheeler |
 | composer | Henry Krieger |
 | orchestrations | Harold Wheeler |
 
@@ -449,6 +883,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Brandon Bieber |
+| Associate Choreographer | Janet Rothermel |
+| Associate Director | Dave Solomon |
+| Choreographer | Anthony Van+Laast |
+| Director | Bill Condon |
 | choreographer | Anthony Van+Laast |
 | director | Bill Condon |
 | producer (artistic director, la jolla playhouse) | Christopher Ashley |
@@ -458,6 +897,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Justin Hall |
+| Assistant Lighting Designer | Jennifer Reiser |
+| Assistant Scenic Designer | TJ Greenway |
+| Associate Costume Designer | Sky Switser |
+| Associate Lighting Designer | Jeanne Koenig |
+| Associate Scenic Designer | Richard Jaris |
+| Associate Sound Designer | Justin Stasiw |
+| Associate Wig & Hair Designer | Liz Printz |
+| Costume Design | Paul Tazewell |
+| Hair and Wig Design | Charles G LaPointe |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Make-up Design | Cookie Jordan |
+| Scenic Design | David Rockwell |
+| Sound Design | Peter Hylenski |
+| Special F/X Makeup | Dave Elsey, Lou Elsey |
 | costume designer | Paul Tazewell |
 | hari and wig designer | Charles LaPointe |
 | illusion designer | Paul Kieve |
@@ -471,6 +925,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Margaret Skoglund |
+| Casting | Laura Stanczyk |
+| Company Manager | Thom Clay |
+| General Manager | Foresight Theatrical |
+| General Press Representative | DKC/O&amp;M |
+| Marketing | Type A Marketing |
+| Press Representative | Andrew Esposito, Andy Snyder, Jaron Caldwell, Philip Carrubba, Rick Miramontez |
+| Producer | Bredeweg &amp; Carlberg, CJ E&amp;M/Mike Coolik, Catherine &amp; Fred Adler, Clear Channel Spectacolor, Curtis Forsythe, Darren Bagert, Gloken, Highbrow &amp; Nahem, Jayne Baron Sherman, Jim Kierstead, Joan Raffe &amp; Jhett Tolentino, Joined At The Hip, Jujamcyn Theaters, Marc David Levine, Martin Massman, Matthew Masten, Michael M. Kaiser, Nobile Lehner Shea Productions, Pretty Freaks, ShadowCatcher Entertainment, Universal Theatrical Group, Weatherby &amp; Fishman Theatrical |
 | general manager | Foresight Theatrical |
 | producer | Justin Weatherby |
 | producer (executive vice president, jujamcyn theaters) | Paul Libin |
@@ -481,16 +944,54 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | CJ LaRoche |
+| Production Manager | Juniper Street Productions |
+| Production Stage Manager | Linda Marvel |
+| Stage Manager | Matthew Aaron Stern |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Keyboard Programmer | Taylor Williams, Tim Cook |
+| Bass | Steve Count |
+| Cello | Stephanie Cummins |
+| Drums | Larry Lelli |
+| Guitars/Banjo | Brian Koonin |
+| Horn | Kyle Hoyt |
+| Keyboard 1 | Greg Jarrett |
+| Keyboard 2 | David Gardos |
+| Keyboard Programmer | Randy Cohen |
+| Percussion | Billy Miller |
+| Trombone/Tuba | Nathan Mayland |
+| Trumpet/Flugelhorn | Alex Bender |
+| Viola | Todd Low |
+| Violin | Keats Dieffenbach |
+| Violin-Concertmaster | Cenovia Cummins |
+| Woodwind 1 | Greg Thymius |
+| Woodwind 2 | Deborah Avery |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Book Material | Bill Condon |
+| Arrangements | Sam Davis |
+| Book | Bill Russell |
+| Creative Supervisor | Jack Tantleff |
+| Dance Captain | Brandon Bieber |
+| Dialect Coach | Ben Furey |
+| Illusion Consultant | Paul Kieve |
+| Lyrics | Bill Russell |
+| Music | Henry Krieger |
+| Music Coordinator | Howard Joines |
+| Music Copying | Emily Grishman, Emily Grishman Music Preparation, Katharine Edmonds |
+| Original Arrangements | David Chase |
+| Produced in Association with | LaJolla Playhouse, The John F. Kennedy Center for the Performing Arts |
+| Production Photographer | Joan Marcus |
+| Vocal Supervisor | Liz Caplan |
 | bookwriter | Bill Russell |
 | creative supervisor | Jack Tantleff |
 | musical direction and arrangements | Sam Davis |
@@ -537,14 +1038,9 @@ The big day arrives. Hawkers sell tickets and souvenirs ("Beautiful Day for a We
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

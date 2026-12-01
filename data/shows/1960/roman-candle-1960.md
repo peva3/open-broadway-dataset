@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1960-02-03"
       end: "1960-02-06"
@@ -128,12 +128,59 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Secretary of Defense; Sgt. Smitty"
+      performer: "Stan Watt"
+      person_id: "100816"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Eleanor Winston; Elizabeth Brown"
+      performer: "Elizabeth Ashley"
+      person_id: "29488"
+      covers: null
+      start: null
+      end: null
+    - character: "Sgt. Eddie Remick"
+      performer: "Lon Clark"
+      person_id: "68461"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Alden; Lieut. General Dayton"
+      performer: "Stephen Elliott"
+      person_id: "101254"
+      covers: null
+      start: null
+      end: null
+    - character: "Fire Control Officer"
+      performer: "Tony Kraber"
+      person_id: "105912"
+      covers: null
+      start: null
+      end: null
+    - character: "Mark Baxter"
+      performer: "John Lasell"
+      person_id: "57951"
+      covers: null
+      start: null
+      end: null
+    - character: "Admiral Trenton; Colonel Grey"
+      performer: "Stan Watt"
+      person_id: "100816"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "David Pressman"
+      person_id: "22155"
+    - department: "direction"
+      role: "Director"
       name: "David Pressman"
       person_id: "22155"
     - department: "design"
@@ -144,10 +191,25 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
       name: "Ethel Linder Reiner"
       person_id: "32100"
+    - role: "Producer"
+      name: "Ethel Reiner"
+      person_id: "32170"
   crew:
     - role: "production stage manager"
       name: "Bernard Gersten"
@@ -155,6 +217,15 @@ people:
     - role: "stage manager"
       name: "Leon Gersten"
       person_id: "66210"
+    - role: "Production Stage Manager"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Stage Manager"
+      name: "Leon Gersten"
+      person_id: "66210"
+    - role: "Stage Manager"
+      name: "Chester Doherty"
+      person_id: "17537"
   orchestra: []
   replacements: []
 box_office:
@@ -186,12 +257,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -210,7 +279,7 @@ sources:
 
 # Roman Candle
 
-*Original play · opened 03 February 1960 at the Cort Theatre (Broadway), New York*
+*Original play · opened 03 February 1960 at the Cort Theatre, New York*
 
 ## Run
 
@@ -218,11 +287,12 @@ sources:
 | --- | --- |
 | Opened | 1960-02-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-06 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -243,6 +313,7 @@ No pre-Broadway engagement recorded.
 | Mark Baxter | Robert Sterling |
 | Mrs. Otis | Mildred Chandler |
 | Range Officer | Chester Doherty |
+| Secretary of Defense; Sgt. Smitty | Stan Watt |
 | Senator John Winston | Lauren Gilbert |
 | Sgt. Eddie Remick | Eddie Firestone |
 | Sgt. Seidel | Tony Kraber |
@@ -252,7 +323,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Admiral Trenton; Colonel Grey | Stan Watt | Understudy/Swing |
+| Dr. Alden; Lieut. General Dayton | Stephen Elliott | Understudy/Swing |
+| Eleanor Winston; Elizabeth Brown | Elizabeth Ashley | Understudy/Swing |
+| Fire Control Officer | Tony Kraber | Understudy/Swing |
+| Mark Baxter | John Lasell | Understudy/Swing |
+| Sgt. Eddie Remick | Lon Clark | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,12 +344,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Pressman |
 | director | David Pressman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Ruth Morley |
 | scenic designer | David Hays |
 
@@ -275,6 +361,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Milton Baron |
+| Press Representative | Ben Washer, Frank Goodman, Ruth Cage |
+| Producer | Ethel Reiner |
 | press representative | Ben Washer |
 | producer | Ethel Linder Reiner |
 
@@ -282,6 +371,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bernard Gersten |
+| Stage Manager | Chester Doherty, Leon Gersten |
 | production stage manager | Bernard Gersten |
 | stage manager | Leon Gersten |
 
@@ -293,6 +384,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sidney Sheldon |
 | playwright | Sidney Sheldon |
 
 ## Box Office
@@ -314,7 +406,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -322,7 +413,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

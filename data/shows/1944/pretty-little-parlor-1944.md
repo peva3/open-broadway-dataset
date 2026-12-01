@@ -86,12 +86,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mr. Jonas"
+      performer: "Ed Begley"
+      person_id: "26531"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Ralph Bellamy"
+      person_id: "91001"
+    - department: "direction"
+      role: "Director"
       name: "Ralph Bellamy"
       person_id: "91001"
     - department: "design"
@@ -102,8 +113,22 @@ people:
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
   producers:
     - role: "producer"
+      name: "John H Moses"
+      person_id: "57623"
+    - role: "Producer"
+      name: "Ralph Bellamy"
+      person_id: "91001"
+    - role: "Producer"
       name: "John H Moses"
       person_id: "57623"
   crew: []
@@ -171,6 +196,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-22 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -192,6 +218,7 @@ No pre-Broadway engagement recorded.
 | Dora | Joan Tetzel |
 | Henry | Mel Roberts |
 | Jefferson Hilyard | Sidney Blackmer |
+| Mr. Jonas | Ed Begley |
 | Mr. Jonas | Edward Begley |
 | Mr. Kennedy | Paul Parks |
 
@@ -201,6 +228,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -209,12 +240,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ralph Bellamy |
 | director | Ralph Bellamy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Paul Du+Pont |
+| Scenic Design | Stewart Chaney |
 | costume designer | Paul Du+Pont |
 | scenic designer | Stewart Chaney |
 
@@ -222,6 +256,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | John H Moses, Ralph Bellamy |
 | producer | John H Moses |
 
 ## Stage Crew
@@ -236,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Claiborne Foster |
 | playwright | Claiborne Foster |
 
 ## Box Office

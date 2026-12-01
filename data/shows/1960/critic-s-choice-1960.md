@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1960-12-12"
   opening: "1960-12-14"
   closing: "1961-05-27"
 counts:
-  previews: null
+  previews: 2
   performances: 189
   intermissions: 0
 runtime_minutes: null
@@ -93,14 +93,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dion Kapakos"
+      performer: "Fred Baker"
+      person_id: "36298"
+      covers: null
+      start: null
+      end: null
+    - character: "John Ballantine"
+      performer: "Arthur Norden"
+      person_id: "pbp-arthurnorden"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "production designer"
       name: "George Jenkins"
       person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oleg Cassini"
+      person_id: "85710"
   producers:
     - role: "associate producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -108,11 +128,23 @@ people:
     - role: "producer"
       name: "Otto Preminger"
       person_id: "86374"
+    - role: "Producer"
+      name: "Otto Preminger"
+      person_id: "86374"
+    - role: "Associate Producer"
+      name: "Theatrical Interests Plan, Inc."
+      person_id: "pbp-theatricalinterestsplaninc"
   crew:
     - role: "production stage manager"
       name: "David Pardoll"
       person_id: "22121"
     - role: "stage manager"
+      name: "Fred Baker"
+      person_id: "36298"
+    - role: "Production Stage Manager"
+      name: "David M Pardoll"
+      person_id: "22017"
+    - role: "Stage Manager"
       name: "Fred Baker"
       person_id: "36298"
   orchestra: []
@@ -146,11 +178,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -188,7 +217,8 @@ In 1963, the play was made into a film of the same name starring Bob Hope and Lu
 | Field | Value |
 | --- | --- |
 | Opened | 1960-12-14 |
-| Previewed from | — |
+| Previewed from | 1960-12-12 |
+| Previews | 2 |
 | Closed | 1961-05-27 |
 | Performances | 189 |
 | Intermissions | 0 |
@@ -218,7 +248,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dion Kapakos | Fred Baker | Understudy/Swing |
+| John Ballantine | Arthur Norden | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -226,18 +263,26 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Otto Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Oleg Cassini |
 | production designer | George Jenkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Monroe Greenthal Co |
+| Associate Producer | Theatrical Interests Plan, Inc. |
+| General Manager | Al Goldin |
+| Press Representative | Ben Washer, Diane Judge, Frank Goodman, Leo Stern |
+| Producer | Otto Preminger |
 | advertising | Monroe Greenthal Co |
 | associate producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general manager | Al Goldin |
@@ -248,6 +293,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David M Pardoll |
+| Stage Manager | Fred Baker |
 | production stage manager | David Pardoll |
 | stage manager | Fred Baker |
 
@@ -259,6 +306,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | George Jenkins |
+| Writer | Ira Levin |
 | assistant to mr. preminger | Max Slater |
 | playwright | Ira Levin |
 | production assistant | Ida Martucci |
@@ -293,15 +342,13 @@ Parker finally …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

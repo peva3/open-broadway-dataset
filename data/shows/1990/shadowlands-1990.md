@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-11-02"
   opening: "1990-11-11"
   closing: "1991-04-07"
 counts:
-  previews: null
+  previews: 11
   performances: 169
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,94 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Major W.H. Lewis (\"Warnie\")"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alan Gregg; Doctor"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas [Alternate]"
+      performer: "Jonathan Gold"
+      person_id: "59139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nurse; Registrar"
+      performer: "Mary Layne"
+      person_id: "75979"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Douglas [Alternate]"
+      performer: "Lance Robinson"
+      person_id: "64563"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk; Dr. Oakley; Priest; Waiter"
+      performer: "Hugh A Rose"
+      person_id: "47633"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "C.S. Lewis"
+      performer: "Michael Allinson"
+      person_id: "78410"
+      covers: null
+      start: null
+      end: null
+    - character: "Christopher Riley"
+      performer: "Edmund C Davys"
+      person_id: "27281"
+      covers: null
+      start: null
+      end: null
+    - character: "Joy Davidman"
+      performer: "Mary Layne"
+      person_id: "75979"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Gregg; Doctor; Rev. Harry Harrington"
+      performer: "Hugh A Rose"
+      person_id: "47633"
+      covers: null
+      start: null
+      end: null
+    - character: "Nurse; Registrar"
+      performer: "Jennifer Sternberg"
+      person_id: "54608"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Oakley; Major W.H. Lewis (\"Warnie\"); Priest; Waiter"
+      performer: "Ian Sullivan"
+      person_id: "47960"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Elijah Moshinsky"
+      person_id: "29328"
+    - department: "direction"
+      role: "Director"
       name: "Elijah Moshinsky"
       person_id: "29328"
     - department: "design"
@@ -130,6 +212,18 @@ people:
       role: "costume designer"
       name: "Mark Thompson"
       person_id: "74821"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Michael Deegan"
+      person_id: "58155"
   producers:
     - role: "producer (by arrangement with)"
       name: "Armada Productions Limited"
@@ -137,11 +231,32 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Brian Eastman"
+      person_id: "pbp-brianeastman"
+    - role: "Producer"
+      name: "Terry Allen Kramer"
+      person_id: "103515"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Elliott Woodruff"
       person_id: "30093"
     - role: "stage manager"
+      name: "Wally Peterson"
+      person_id: "108881"
+    - role: "Production Stage Manager"
+      name: "Elliott Woodruff"
+      person_id: "30093"
+    - role: "Stage Manager"
       name: "Wally Peterson"
       person_id: "108881"
   orchestra: []
@@ -319,11 +434,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -361,7 +473,8 @@ Shadowlands is a play by William Nicholson adapted from his 1985 television film
 | Field | Value |
 | --- | --- |
 | Opened | 1990-11-11 |
-| Previewed from | — |
+| Previewed from | 1990-11-02 |
+| Previews | 11 |
 | Closed | 1991-04-07 |
 | Performances | 169 |
 | Intermissions | 0 |
@@ -378,14 +491,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alan Gregg | Edmund C Davys |
+| Alan Gregg; Doctor | Edmund C Davys |
 | C.S. Lewis | Nigel Hawthorne |
 | Christopher Riley | Paul Sparer |
+| Clerk; Dr. Oakley; Priest; Waiter | Hugh A Rose |
 | Douglas | Jonathan Gold |
 | Douglas | Lance Robinson |
+| Douglas [Alternate] | Jonathan Gold |
+| Douglas [Alternate] | Lance Robinson |
 | Joy Davidman | Jane Alexander |
 | Major W.H. Lewis ( "Warnie") | Ian Sullivan |
 | Major W.H. Lewis ( "Warnie") | Michael Allinson |
+| Major W.H. Lewis ("Warnie") | Michael Allinson |
 | Nurse | Jennifer Sternberg |
+| Nurse; Registrar | Mary Layne |
 | Registrar | Mary Layne |
 | Rev. Harry Harrington | Robin Chadwick |
 | Waiter | Hugh A Rose |
@@ -394,7 +513,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Gregg; Doctor; Rev. Harry Harrington | Hugh A Rose | Understudy/Swing |
+| C.S. Lewis | Michael Allinson | Understudy/Swing |
+| Christopher Riley | Edmund C Davys | Understudy/Swing |
+| Dr. Oakley; Major W.H. Lewis ("Warnie"); Priest; Waiter | Ian Sullivan | Understudy/Swing |
+| Joy Davidman | Mary Layne | Understudy/Swing |
+| Nurse; Registrar | Jennifer Sternberg | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -404,12 +534,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Elijah Moshinsky |
 | director | Elijah Moshinsky |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mark Thompson |
+| Lighting Design | John Michael Deegan |
+| Scenic Design | Mark Thompson |
 | costume designer | Mark Thompson |
 | lighting designer | John Michael Deegan |
 
@@ -417,6 +551,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Casting | Marjorie Martin |
+| General Manager | Ralph Roseman |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Brian Eastman, Elliot Martin, James M Nederlander, Roger L Stevens, Terry Allen Kramer |
 | advertising | LeDonne  Wilner |
 | casting | Marjorie Martin |
 | general manager | Ralph Roseman |
@@ -428,6 +567,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Elliott Woodruff |
+| Stage Manager | Wally Peterson |
 | production stage manager | Elliott Woodruff |
 | stage manager | Wally Peterson |
 
@@ -439,6 +580,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | William Nicholson |
+| Produced by Arrangement with | Armada Productions Limited, Brian Eastman, The Plymouth Theatre Royal |
 | playwright | William Nicholson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -480,13 +623,9 @@ The story follows Lewis as he meets an American fan, Joy Gresham, whom he befrie
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

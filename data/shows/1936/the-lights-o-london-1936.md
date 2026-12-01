@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-06-23"
-  closing: null
+  closing: "1936-07-04"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "Palm Garden Theatre"
       city: "New York"
       start: "1936-06-23"
-      end: null
+      end: "1936-07-04"
       note: null
   pre_broadway:
     flagged: false
@@ -122,10 +122,22 @@ people:
       role: "conductor"
       name: "Mildred Howard"
       person_id: "79780"
+    - department: "music"
+      role: "Conductor"
+      name: "Mildred Howard"
+      person_id: "79780"
     - department: "direction"
       role: "director (staging)"
       name: "Louis M Simon"
       person_id: "69179"
+    - department: "direction"
+      role: "Staging"
+      name: "Louis M Simon"
+      person_id: "69179"
+    - department: "direction"
+      role: "Staging"
+      name: "Earle Mitchell"
+      person_id: "26481"
     - department: "design"
       role: "scenic designer"
       name: "Cleon Throckmorton"
@@ -134,10 +146,25 @@ people:
       role: "costume designer"
       name: "Emily Stoner"
       person_id: "30791"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Nels Astner"
+      person_id: "pbp-nelsastner"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emily Stoner"
+      person_id: "30791"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Federal Music Project of the WPA"
+      person_id: "pbp-federalmusicprojectofthewpa"
   crew: []
   orchestra: []
   replacements: []
@@ -173,7 +200,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -212,12 +238,13 @@ The play was twice made into silent films, both titled Lights of London, in 1914
 | --- | --- |
 | Opened | 1936-06-23 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-07-04 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Palm Garden Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -246,22 +273,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Mildred Howard |
 | conductor | Mildred Howard |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Earle Mitchell, Louis M Simon |
 | director (staging) | Louis M Simon |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emily Stoner |
+| Scenic Design | Cleon Throckmorton, Nels Astner |
 | costume designer | Emily Stoner |
 | scenic designer | Cleon Throckmorton |
 
@@ -269,6 +304,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Federal Music Project of the WPA |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -283,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George R Sims |
 | playwright | George R Sims |
 
 ## Box Office
@@ -303,7 +340,6 @@ Harold Armytage and Bess Marks elope.  Harold's father is rich but after the elo
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -128,12 +128,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dr. Richard Morley"
+      performer: "Eddie Nugent"
+      person_id: "26793"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "William Castle"
+      person_id: "110372"
+    - department: "direction"
+      role: "Staging"
       name: "William Castle"
       person_id: "110372"
     - department: "design"
@@ -144,10 +155,24 @@ people:
       role: "costume designer"
       name: "Lou Eisele"
       person_id: "68881"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lou Eisele"
+      person_id: "68881"
   producers:
     - role: "producer"
       name: "Philip A Waxman"
       person_id: "89646"
+    - role: "Producer"
+      name: "Philip A Waxman"
+      person_id: "89646"
+    - role: "Producer"
+      name: "Joseph Kipness"
+      person_id: "59728"
   crew: []
   orchestra: []
   replacements: []
@@ -213,6 +238,7 @@ sources:
 | --- | --- |
 | Opened | 1945-04-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-04-13 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -230,6 +256,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Bud" Jones | Donald Devlin |
 | Dr. Newton | Bram Nossen |
+| Dr. Richard Morley | Eddie Nugent |
 | Dr. Richard Morley | Edward Nugent |
 | Glen | Jimmy Sommer |
 | Gwen Purchase | Dennie Moore |
@@ -249,6 +276,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -257,12 +288,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Castle |
 | director (staging) | William Castle |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lou Eisele |
+| Scenic Design | Edward Gilbert |
 | costume designer | Lou Eisele |
 | scenic designer | Edward Gilbert |
 
@@ -270,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Kipness, Philip A Waxman |
 | producer | Philip A Waxman |
 
 ## Stage Crew
@@ -284,6 +319,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | B Harrison Orkow |
 | playwright | B Harrison Orkow |
 
 ## Box Office

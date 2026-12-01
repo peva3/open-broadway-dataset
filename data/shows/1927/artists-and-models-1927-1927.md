@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-11-15"
-  closing: null
+  closing: "1928-03-24"
 counts:
   previews: null
   performances: 151
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1927-11-15"
-      end: null
+      end: "1928-03-24"
       note: null
   pre_broadway:
     flagged: false
@@ -716,6 +716,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Jscherey &amp; Hully"
+      person_id: "pbp-jschereyamphully"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "King, King &amp; King"
+      person_id: "pbp-kingkingampking"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -732,6 +746,10 @@ people:
       role: "musical director"
       name: "Max Meth"
       person_id: "77372"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
     - department: "direction"
       role: "director (staging)"
       name: "Charles Judels"
@@ -740,6 +758,26 @@ people:
       role: "choreographer"
       name: "Ralph Reader"
       person_id: "91157"
+    - department: "direction"
+      role: "Staging"
+      name: "JC Huffman"
+      person_id: "49872"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles Judels"
+      person_id: "16537"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ralph Reader"
+      person_id: "91157"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Earl Lindsey"
+      person_id: "26406"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jan Oyra"
+      person_id: "52426"
     - department: "design"
       role: "costume designer"
       name: "Ernest Schrapps"
@@ -748,10 +786,24 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schrapps"
+      person_id: "31577"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -787,7 +839,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -813,7 +864,7 @@ sources:
 
 # Artists and Models [1927]
 
-*Original musical · opened 15 November 1927 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 15 November 1927 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -825,12 +876,13 @@ Artists and Models is a 1955 American musical romantic comedy film in VistaVisio
 | --- | --- |
 | Opened | 1927-11-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-24 |
 | Performances | 151 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Winter Garden Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -938,6 +990,8 @@ No pre-Broadway engagement recorded.
 | Performer | Bee Walz |
 | Performer | Rosalind Rensing |
 | Performer | Ruth Grace |
+| Performer | Jscherey &amp; Hully |
+| Performer | King, King &amp; King |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -945,10 +999,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Max Meth |
 | composer | Harry Akst |
 | lyricist | Benny Davis |
 | musical director | Max Meth |
@@ -957,6 +1016,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Earl Lindsey, Jan Oyra, Ralph Reader |
+| Staging | Charles Judels, JC Huffman |
 | choreographer | Ralph Reader |
 | director (staging) | Charles Judels |
 
@@ -964,6 +1025,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schrapps |
+| Scenic Design | Watson Barratt |
 | costume designer | Ernest Schrapps |
 | scenic designer | Watson Barratt |
 
@@ -971,6 +1034,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -983,7 +1047,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Lyrics | Jack Osterman, Ted Lewis |
+| Featured Songs | Gus Kahn, Ray Henderson |
+| Featured Songs with Lyrics | Buddy DeSylva, Gus Kahn, Lew Brown |
+| Lyrics | Benny Davis, J Keirn Brennan |
+| Music | Harry Akst, Maurice Rubens |
 
 ## Box Office
 
@@ -1007,7 +1077,6 @@ Unbeknownst to all, Eugene's dreams also contain the real top-secret rocket form
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

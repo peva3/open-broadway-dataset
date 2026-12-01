@@ -318,6 +318,7 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
+  - "Preview start is known but the number of previews is not recorded."
   - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -356,6 +357,7 @@ Rent: Live is an American television special that was broadcast by Fox on Januar
 | --- | --- |
 | Opened | 2019-01-27 |
 | Previewed from | 2019-01-17 |
+| Previews | unknown |
 | Closed | 2019-01-27 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -407,6 +409,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -472,6 +478,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
+- Preview start is known but the number of previews is not recorded.
 - No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

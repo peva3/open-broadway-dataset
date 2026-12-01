@@ -87,12 +87,23 @@ people:
       role: "director (staging)"
       name: "Samson Raphaelson"
       person_id: "98291"
+    - department: "direction"
+      role: "Staging"
+      name: "Samson Raphaelson"
+      person_id: "98291"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
   producers:
     - role: "producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Producer"
       name: "Cheryl Crawford"
       person_id: "17495"
   crew: []
@@ -160,6 +171,7 @@ sources:
 | --- | --- |
 | Opened | 1944-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-01-13 |
 | Performances | 92 |
 | Intermissions | 0 |
@@ -189,6 +201,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,18 +213,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Samson Raphaelson |
 | director (staging) | Samson Raphaelson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Oliver Smith |
 | scenic designer | Oliver Smith |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Cheryl Crawford |
 | producer | Cheryl Crawford |
 
 ## Stage Crew
@@ -223,6 +242,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Samson Raphaelson |
 | playwright | Samson Raphaelson |
 
 ## Box Office

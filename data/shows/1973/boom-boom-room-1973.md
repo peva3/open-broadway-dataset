@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1973-10-25"
   opening: "1973-11-08"
   closing: "1973-12-09"
 counts:
-  previews: null
+  previews: 16
   performances: 37
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1973-11-08"
       end: "1973-12-09"
@@ -163,7 +163,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "LeRoy; Man"
+      performer: "Warren Finnerty"
+      person_id: "109502"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Harold"
+      performer: "Will Hare"
+      person_id: "109975"
+      covers: null
+      start: null
+      end: null
+    - character: "Melissa; Sally"
+      performer: "Margaret Davies"
+      person_id: "72367"
+      covers: null
+      start: null
+      end: null
+    - character: "Harold"
+      performer: "Warren Finnerty"
+      person_id: "109502"
+      covers: null
+      start: null
+      end: null
+    - character: "Chrissy"
+      performer: "Lynne Lipton"
+      person_id: "70504"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      covers: null
+      start: null
+      end: null
+    - character: "Al; Ralphie"
+      performer: "Jack Ryland"
+      person_id: "50627"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen"
+      performer: "Sloane Shelton"
+      person_id: "100420"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric; Guy"
+      performer: "John Spencer"
+      person_id: "58584"
+      covers: null
+      start: null
+      end: null
+    - character: "Vikki"
+      performer: "Madeleine Swift"
+      person_id: "71279"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -171,6 +232,14 @@ people:
       role: "director"
       name: "Joseph Papp"
       person_id: "59906"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - department: "direction"
+      role: "Go-go Dance Staging"
+      name: "Raymond Bussey"
+      person_id: "91682"
     - department: "design"
       role: "sound designer"
       name: "Roger Jay"
@@ -183,6 +252,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Sound Design"
+      name: "Roger Jay"
+      person_id: "95401"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -190,6 +279,15 @@ people:
     - role: "associate producer"
       name: "Bernard Gersten"
       person_id: "9601"
+    - role: "Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
   crew:
     - role: "production stage manager"
       name: "D W Koehler"
@@ -200,6 +298,15 @@ people:
     - role: "production manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "Production Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Production Stage Manager"
+      name: "D W Koehler"
+      person_id: "20376"
+    - role: "Stage Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
   orchestra: []
   replacements: []
 box_office:
@@ -276,12 +383,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -302,19 +406,20 @@ sources:
 
 # Boom Boom Room
 
-*Original play · opened 08 November 1973 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 08 November 1973 at the Vivian Beaumont Theater, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1973-11-08 |
-| Previewed from | — |
+| Previewed from | 1973-10-25 |
+| Previews | 16 |
 | Closed | 1973-12-09 |
 | Performances | 37 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -338,6 +443,7 @@ No pre-Broadway engagement recorded.
 | Harold | Charles Durning |
 | Helen | Sloane Shelton |
 | Helen | Charlotte Rae |
+| LeRoy; Man | Warren Finnerty |
 | Man | Warren Finnerty |
 | Melissa | Barbara Monte Britton |
 | Ralphie | Frederick Coffin |
@@ -349,7 +455,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Al; Ralphie | Jack Ryland | Understudy/Swing |
+| Chrissy | Lynne Lipton | Understudy/Swing |
+| Eric; Guy | John Spencer | Understudy/Swing |
+| Harold | Warren Finnerty | Understudy/Swing |
+| Harold | Will Hare | Understudy/Swing |
+| Helen | Sloane Shelton | Understudy/Swing |
+| Melissa; Sally | Margaret Davies | Understudy/Swing |
+| Susan | Barbara Monte Britton | Understudy/Swing |
+| Vikki | Madeleine Swift | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -359,12 +479,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Papp |
+| Go-go Dance Staging | Raymond Bussey |
 | director | Joseph Papp |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Styles | Dorman Allison |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Santo Loquasto |
+| Sound Design | Roger Jay |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Santo Loquasto |
 | sound designer | Roger Jay |
@@ -373,6 +500,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Bernard Gersten |
+| Company Manager | Charles Willard |
+| General Manager | Robert Kamlot |
+| General Press Representative | Merle Debuskey |
+| Original Producer | New York Shakespeare Festival |
+| Press Representative | Faith Geer |
+| Producer | Joseph Papp |
 | associate producer | Bernard Gersten |
 | company manager | Charles Willard |
 | general manager | Robert Kamlot |
@@ -384,6 +518,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Ron Abbott |
+| Production Stage Manager | D W Koehler |
+| Stage Manager | Jeff Hamlin |
 | production manager | Ron Abbott |
 | production stage manager | D W Koehler |
 | stage manager | Jeff Hamlin |
@@ -396,6 +533,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Supervisor | Martin Aronstein |
+| Writer | David Rabe |
 | assistant to mr. aronstein | Lawrence Metzler |
 | assistant to mr. loquasto | Edward Pisoni |
 | lighting supervisor | Martin Aronstein |
@@ -427,15 +566,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

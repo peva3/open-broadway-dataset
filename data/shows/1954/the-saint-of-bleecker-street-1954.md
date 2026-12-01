@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1954-12-27"
       end: "1955-04-02"
@@ -359,7 +359,127 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "A Young Priest; Neighbors, Friends, Policemen, Etc..."
+      performer: "Robert Barry"
+      person_id: "93745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Concettina"
+      performer: "Lucy Becque"
+      person_id: "70000"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Old Woman; Neighbors, Friends, Policemen, Etc..."
+      performer: "Elizabeth Carron"
+      person_id: "29516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Man; Neighbors, Friends, Policemen, Etc..."
+      performer: "Richard Cassilly"
+      person_id: "92586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carmela"
+      performer: "Maria Di Gerlando"
+      person_id: "73079"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bartender; Neighbors, Friends, Policemen, Etc..."
+      performer: "Russell Goodwin"
+      person_id: "96950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Guest; Neighbors, Friends, Policemen, Etc..."
+      performer: "Keith Kaldenberg"
+      person_id: "62989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Nun; Neighbors, Friends, Policemen, Etc..."
+      performer: "Dorothy Krebill"
+      person_id: "25210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Desideria"
+      performer: "Gloria Lane"
+      person_id: "41092"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Don Marco"
+      performer: "Leon Lischiner"
+      person_id: "pbp-leonlischiner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michele"
+      performer: "David Poleri"
+      person_id: "22148"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Neighbors, Friends, Policemen, Etc...; Second Guest"
+      performer: "John Reardon"
+      person_id: "58413"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Carmela"
+      performer: "Theodora Brandon"
+      person_id: "104099"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria Corona"
+      performer: "Elizabeth Carron"
+      person_id: "29516"
+      covers: null
+      start: null
+      end: null
+    - character: "Michele"
+      performer: "Richard Cassilly"
+      person_id: "92586"
+      covers: null
+      start: null
+      end: null
+    - character: "Assunta; Desideria"
+      performer: "Mignon Dunn"
+      person_id: "79530"
+      covers: null
+      start: null
+      end: null
+    - character: "Salvatore"
+      performer: "Chester Ludgin"
+      person_id: "17554"
+      covers: null
+      start: null
+      end: null
+    - character: "Don Marco"
+      performer: "William McCully"
+      person_id: "111145"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -367,12 +487,36 @@ people:
       role: "lyricist"
       name: "Gian Carlo Menotti"
       person_id: "40410"
+    - department: "music"
+      role: "Musical Director"
+      name: "Thomas Schippers"
+      person_id: "104741"
+    - department: "music"
+      role: "Conductor"
+      name: "Thomas Schippers"
+      person_id: "104741"
+    - department: "music"
+      role: "Musical Director"
+      name: "Samuel Krachmalnick"
+      person_id: "98367"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Paul Vermel"
+      person_id: "pbp-paulvermel"
+    - department: "music"
+      role: "Conductor"
+      name: "Samuel Krachmalnick"
+      person_id: "98367"
     - department: "direction"
       role: "assistant director"
       name: "Bill Butler"
       person_id: "11062"
     - department: "direction"
       role: "director"
+      name: "Gian Carlo Menotti"
+      person_id: "40410"
+    - department: "direction"
+      role: "Director"
       name: "Gian Carlo Menotti"
       person_id: "40410"
     - department: "design"
@@ -383,14 +527,35 @@ people:
       role: "costume designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
+      name: "Chandler Cowles"
+      person_id: "15796"
+    - role: "Producer"
       name: "Chandler Cowles"
       person_id: "15796"
   crew:
     - role: "production stage manager"
       name: "James Russo"
       person_id: "52109"
+    - role: "Production Stage Manager"
+      name: "James Russo"
+      person_id: "52109"
+    - role: "Stage Manager"
+      name: "Richard Evans"
+      person_id: "92697"
   orchestra: []
   replacements: []
 box_office:
@@ -423,7 +588,7 @@ awards:
     result: "won"
     recipient: "Thomas Schippers"
     recipient_type: "person"
-    person_id: null
+    person_id: "104741"
     productions:
       - "The Saint of Bleecker Street"
     production_ids:
@@ -437,11 +602,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -466,7 +629,7 @@ sources:
 
 # The Saint of Bleecker Street
 
-*Original opera · opened 27 December 1954 at the Broadway Theatre (Broadway), New York*
+*Original opera · opened 27 December 1954 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -482,11 +645,12 @@ The original set for The Saint of Bleecker Street was designed by the American s
 | --- | --- |
 | Opened | 1954-12-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-04-02 |
 | Performances | 92 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -498,16 +662,27 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Nun | Dorothy Krebill |
+| A Nun; Neighbors, Friends, Policemen, Etc... | Dorothy Krebill |
 | A Young Man | Richard Cassilly |
+| A Young Man; Neighbors, Friends, Policemen, Etc... | Richard Cassilly |
 | A Young Priest | Robert Barry |
+| A Young Priest; Neighbors, Friends, Policemen, Etc... | Robert Barry |
 | An Old Woman | Elizabeth Carron |
+| An Old Woman; Neighbors, Friends, Policemen, Etc... | Elizabeth Carron |
 | Annina | Virginia Copeland |
 | Annina | Gabrielle Ruggiero |
 | Assunta | Catherine Akos |
 | Bartender | Russell Goodwin |
+| Bartender; Neighbors, Friends, Policemen, Etc... | Russell Goodwin |
+| Carmela | Maria Di Gerlando |
+| Concettina | Lucy Becque |
+| Desideria | Gloria Lane |
 | Don Marco | William McCully |
+| Don Marco | Leon Lischiner |
+| First Guest; Neighbors, Friends, Policemen, Etc... | Keith Kaldenberg |
 | Maria Corona | Maria Marlo |
 | Maria Corona's Dumb Son | Ernesto Gonzales |
+| Michele | David Poleri |
 | Michele | Davis Cunningham |
 | Neighbors, Friends, Policemen, Etc... | Bessie Mijanovich |
 | Neighbors, Friends, Policemen, Etc... | Betsy Bridge |
@@ -537,6 +712,7 @@ No pre-Broadway engagement recorded.
 | Neighbors, Friends, Policemen, Etc... | Reid Shelton |
 | Neighbors, Friends, Policemen, Etc... | Rico Froelich |
 | Neighbors, Friends, Policemen, Etc... | Robert Watts |
+| Neighbors, Friends, Policemen, Etc...; Second Guest | John Reardon |
 | Performer | David Poleri |
 | Performer | Gloria Lane |
 | Performer | Keith Kaldenberg |
@@ -549,18 +725,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Assunta; Desideria | Mignon Dunn | Understudy/Swing |
+| Carmela | Theodora Brandon | Understudy/Swing |
+| Don Marco | William McCully | Understudy/Swing |
+| Maria Corona | Elizabeth Carron | Understudy/Swing |
+| Michele | Richard Cassilly | Understudy/Swing |
+| Salvatore | Chester Ludgin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Paul Vermel |
+| Conductor | Samuel Krachmalnick, Thomas Schippers |
+| Musical Director | Samuel Krachmalnick, Thomas Schippers |
 | lyricist | Gian Carlo Menotti |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Gian Carlo Menotti |
 | assistant director | Bill Butler |
 | director | Gian Carlo Menotti |
 
@@ -568,6 +759,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Randolph |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Robert Randolph |
 | costume designer | Robert Randolph |
 | lighting designer | Jean Rosenthal |
 
@@ -575,6 +769,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Bob Ullman, Merle Debuskey |
+| Company Manager | HH Light |
+| National Press Representative | Bill Doll |
+| Producer | Chandler Cowles |
 | advertising | Lawrence Weiner |
 | associate press representative | Robert Ullman |
 | company manager | HH Light |
@@ -585,6 +784,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James Russo |
+| Stage Manager | Richard Evans |
 | production stage manager | James Russo |
 
 ## Orchestra
@@ -595,6 +796,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Gian Carlo Menotti |
+| Lyrics | Gian Carlo Menotti |
+| Music | Gian Carlo Menotti |
+| Musical Contractor | Bernard Eichenbaum |
+| Orchestra | Equinox Symphony Orchestra |
+| Production Supervisor | Lincoln Kirstein |
 | orchestra contractor | Bernard Eichenbaum |
 | production supervisor | Lincoln Kirstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -628,13 +835,12 @@ Michele and Annina meet secretly in the subway ("You remember the time") and Ann
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

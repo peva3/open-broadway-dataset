@@ -51,6 +51,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Alan Baxter"
+      person_id: "90485"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Field"
+      person_id: "10582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Beatrice Pearson"
+      person_id: "8861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vicki Cummings"
+      person_id: "107095"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -59,8 +87,16 @@ people:
       role: "conductor"
       name: "Alexander Haas"
       person_id: "2634"
+    - department: "music"
+      role: "Conductor"
+      name: "Alexander Haas"
+      person_id: "2634"
     - department: "direction"
       role: "director (staging)"
+      name: "John Van+Druten"
+      person_id: "58724"
+    - department: "direction"
+      role: "Staging"
       name: "John Van+Druten"
       person_id: "58724"
     - department: "design"
@@ -71,16 +107,43 @@ people:
       role: "lighting designer"
       name: "William Richardson"
       person_id: "111392"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Richardson"
+      person_id: "111392"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
   crew:
     - role: "assistant stage manager"
       name: "Mary Dickson"
       person_id: "75702"
+    - role: "Stage Manager"
+      name: "William Richardson"
+      person_id: "111392"
+    - role: "Assistant Stage Manager"
+      name: "Mary Dickson"
+      person_id: "75702"
+    - role: "Stage Manager"
+      name: "Edwin Gordon"
+      person_id: "28489"
+    - role: "Assistant Stage Manager"
+      name: "Eileen Heckart"
+      person_id: "28759"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Eileen Heckart"
+      person_id: "28759"
+      character: "Olive Lashbrooke; Sally Middleton"
 box_office:
   source: null
   first_week: null
@@ -150,6 +213,7 @@ The Voice of the Turtle is a Broadway comedy by John William Van Druten dealing 
 | --- | --- |
 | Opened | 1943-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-01-03 |
 | Performances | 1,557 |
 | Intermissions | 0 |
@@ -168,6 +232,10 @@ No pre-Broadway engagement recorded.
 | Bill Page | Elliott Nugent |
 | Olive Lashbrooke | Audrey Christie |
 | Sally Middleton | Margaret Sullavan |
+| Unnamed role | Betty Field |
+| Unnamed role | Vicki Cummings |
+| Unnamed role | Beatrice Pearson |
+| Unnamed role | Alan Baxter |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -175,22 +243,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Olive Lashbrooke; Sally Middleton | Eileen Heckart | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Alexander Haas |
 | conductor | Alexander Haas |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | John Van+Druten |
 | director (staging) | John Van+Druten |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | William Richardson |
+| Scenic Design | Stewart Chaney |
 | lighting designer | William Richardson |
 | scenic designer | Stewart Chaney |
 
@@ -198,6 +276,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Anthony Buttitta |
+| General Manager | Samuel H Schwartz |
+| Press Representative | Jean Dalrymple, Phillip Bloom |
+| Producer | Alfred De Liagre, Jr. |
 | associate press representative | Anthony Buttitta |
 | general manager | Samuel H Schwartz |
 | press representative | Jean Dalrymple |
@@ -207,6 +289,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Eileen Heckart, Mary Dickson |
+| Stage Manager | Edwin Gordon, William Richardson |
 | assistant stage manager | Mary Dickson |
 
 ## Orchestra
@@ -217,6 +301,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Supervisor | Bianca Stroock |
+| Music Arrangements | Alexander Haas |
+| Writer | John Van+Druten |
 | costume supervisor | Bianca Stroock |
 | playwright | John Van+Druten |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

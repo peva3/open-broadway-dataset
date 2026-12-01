@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1984-05-17"
   opening: "1984-05-24"
   closing: "1984-06-03"
 counts:
-  previews: null
+  previews: 7
   performances: 13
   intermissions: 1
 runtime_minutes: null
@@ -240,7 +240,219 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Head of the Society of Emerald City; Poppy"
+      performer: "Sharon K Brooks"
+      person_id: "99529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow; Emerald City Citizen; Poppy"
+      performer: "Paula Anita Brown"
+      person_id: "88112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Munchkin; Stranger; Sunflower"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Yellow Brick Road"
+      performer: "Alfred L Dove"
+      person_id: "2995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chief of the Field Mice; Emerald City Citizen; Munchkin; Sunflower"
+      performer: "Ada Dyer"
+      person_id: "672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Poppy"
+      performer: "Carla Earle"
+      person_id: "14421"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Winged Monkey; Yellow Brick Road"
+      performer: "Germaine Edwards"
+      person_id: "40067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow; Emerald City Citizen; Kalidah; Soldier Messenger"
+      performer: "Marvin Engran"
+      person_id: "75462"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Poppy"
+      performer: "Tanya M Gibson"
+      person_id: "103064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Crow; Emerald City Citizen; Kalidah"
+      performer: "Jasmine Guy"
+      person_id: "pbp-jasmineguy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Field Mouse; Kalidah; Lord High Underling; Munchkin"
+      performer: "Lawrence Hamilton"
+      person_id: "65307"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Munchkin; Royal Gatekeeper; Stranger; Sunflower"
+      performer: "Sam Harkness"
+      person_id: "98101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Kalidah"
+      performer: "Raymond C Harris"
+      person_id: "91683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Kalidah; Poppy"
+      performer: "Gigi Hunter"
+      person_id: "40432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Yellow Brick Road"
+      performer: "Dwight Leon"
+      person_id: "25981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Poppy; Tornado"
+      performer: "Daryl Richardson"
+      person_id: "21366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Yellow Brick Road"
+      performer: "David Robertson"
+      person_id: "22201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Kalidah"
+      performer: "Martial Roumain"
+      person_id: "75201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Toto"
+      performer: "Toto"
+      person_id: "pbp-toto"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emerald City Citizen; Field Mouse; Munchkin; Stranger; Sunflower; Uncle Henry"
+      performer: "David Weatherspoon"
+      person_id: "22408"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Eugene Little"
+      person_id: "32385"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sheri Moore"
+      person_id: "99764"
+      covers: null
+      start: null
+      end: null
+    - character: "Glinda; Tornado"
+      performer: "Sharon K Brooks"
+      person_id: "99529"
+      covers: null
+      start: null
+      end: null
+    - character: "Addaperle"
+      performer: "Carol Dennis"
+      person_id: "14706"
+      covers: null
+      start: null
+      end: null
+    - character: "Winged Monkey"
+      performer: "Alfred L Dove"
+      person_id: "2995"
+      covers: null
+      start: null
+      end: null
+    - character: "Aunt Em"
+      performer: "Ann Duquesnay"
+      person_id: "5255"
+      covers: null
+      start: null
+      end: null
+    - character: "Dorothy"
+      performer: "Ada Dyer"
+      person_id: "672"
+      covers: null
+      start: null
+      end: null
+    - character: "Scarecrow"
+      performer: "Germaine Edwards"
+      person_id: "40067"
+      covers: null
+      start: null
+      end: null
+    - character: "Evillene"
+      performer: "Juanita Fleming"
+      person_id: "60617"
+      covers: null
+      start: null
+      end: null
+    - character: "Tinman"
+      performer: "Lawrence Hamilton"
+      person_id: "65307"
+      covers: null
+      start: null
+      end: null
+    - character: "Lion"
+      performer: "Sam Harkness"
+      person_id: "98101"
+      covers: null
+      start: null
+      end: null
+    - character: "The Wiz"
+      performer: "David Weatherspoon"
+      person_id: "22408"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -264,6 +476,22 @@ people:
       role: "dance music arranger"
       name: "Timothy Graphenreed"
       person_id: "105058"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles H Coleman"
+      person_id: "16392"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "John Simmons"
+      person_id: "58559"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Harold Wheeler"
+      person_id: "43476"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Charles H Coleman"
+      person_id: "16392"
     - department: "direction"
       role: "director"
       name: "Geoffrey Holder"
@@ -280,6 +508,14 @@ people:
       role: "assistant to the choreographer"
       name: "Roumel Reaux"
       person_id: "96435"
+    - department: "direction"
+      role: "Choreography and Musical Numbers Staged"
+      name: "George Faison"
+      person_id: "38704"
+    - department: "direction"
+      role: "Director"
+      name: "Geoffrey Holder"
+      person_id: "38199"
     - department: "design"
       role: "sound designer"
       name: "Gary M Stocker"
@@ -296,8 +532,41 @@ people:
       role: "hair and wig designer"
       name: "Ray Iagnocco"
       person_id: "91545"
+    - department: "design"
+      role: "Costume Design"
+      name: "Geoffrey Holder"
+      person_id: "38199"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Wolf"
+      person_id: "89484"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Sullivan"
+      person_id: "88034"
+    - department: "design"
+      role: "Sound Design"
+      name: "Gary M Stocker"
+      person_id: "37735"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Ray Iagnocco"
+      person_id: "91545"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joseph McDevitt"
+      person_id: "59835"
   producers:
     - role: "producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Tom Mallow"
+      person_id: "105496"
+    - role: "Producer"
+      name: "James Janek"
+      person_id: "51712"
+    - role: "Producer"
       name: "The Shubert Organization"
       person_id: "103908"
   crew:
@@ -308,6 +577,15 @@ people:
       name: "Luis Montero"
       person_id: "70135"
     - role: "assistant stage manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "Production Stage Manager"
+      name: "Jack Welles"
+      person_id: "50740"
+    - role: "Stage Manager"
+      name: "Luis Montero"
+      person_id: "70135"
+    - role: "Assistant Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
   orchestra: []
@@ -341,11 +619,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -380,7 +655,8 @@ The 1975 Broadway production was nominated for eight Tony Awards winning seven i
 | Field | Value |
 | --- | --- |
 | Opened | 1984-05-24 |
-| Previewed from | — |
+| Previewed from | 1984-05-17 |
+| Previews | 7 |
 | Closed | 1984-06-03 |
 | Performances | 13 |
 | Intermissions | 1 |
@@ -398,7 +674,11 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Addaperle | Juanita Fleming |
 | Aunt Em | Peggie Blue |
+| Chief of the Field Mice; Emerald City Citizen; Munchkin; Sunflower | Ada Dyer |
 | Crow | Marvin Engran |
+| Crow; Emerald City Citizen; Kalidah | Jasmine Guy |
+| Crow; Emerald City Citizen; Kalidah; Soldier Messenger | Marvin Engran |
+| Crow; Emerald City Citizen; Poppy | Paula Anita Brown |
 | Dorothy | Stephanie Mills |
 | Emerald City Citizen | Tanya Gibson |
 | Emerald City Citizen | Carla Earle |
@@ -406,9 +686,24 @@ No pre-Broadway engagement recorded.
 | Emerald City Citizen | Dwight Leon |
 | Emerald City Citizen | Germaine Edwards |
 | Emerald City Citizen | Roslyn Burrough |
+| Emerald City Citizen; Field Mouse; Kalidah; Lord High Underling; Munchkin | Lawrence Hamilton |
+| Emerald City Citizen; Field Mouse; Munchkin; Stranger; Sunflower; Uncle Henry | David Weatherspoon |
+| Emerald City Citizen; Kalidah | Martial Roumain |
+| Emerald City Citizen; Kalidah | Raymond C Harris |
+| Emerald City Citizen; Kalidah; Poppy | Gigi Hunter |
+| Emerald City Citizen; Munchkin; Royal Gatekeeper; Stranger; Sunflower | Sam Harkness |
+| Emerald City Citizen; Munchkin; Stranger; Sunflower | Carol Dennis |
+| Emerald City Citizen; Poppy | Tanya M Gibson |
+| Emerald City Citizen; Poppy | Carla Earle |
+| Emerald City Citizen; Poppy; Tornado | Daryl Richardson |
+| Emerald City Citizen; Winged Monkey; Yellow Brick Road | Germaine Edwards |
+| Emerald City Citizen; Yellow Brick Road | David Robertson |
+| Emerald City Citizen; Yellow Brick Road | Dwight Leon |
+| Emerald City Citizen; Yellow Brick Road | Alfred L Dove |
 | Evillene | Ella Mitchell |
 | Field Mouse | Lawrence Hamilton |
 | Glinda | Ann Duquesnay |
+| Head of the Society of Emerald City; Poppy | Sharon K Brooks |
 | Kalidah | Gigi Hunter |
 | Kalidah | Martial Roumain |
 | Kalidah | Raymond C Harris |
@@ -425,18 +720,40 @@ No pre-Broadway engagement recorded.
 | The Wiz | Carl Hall |
 | Tinman | Howard Porter |
 | Tornado | Daryl Richardson |
+| Toto | Toto |
 | Yellow Brick Road | Alfred L Dove |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Addaperle | Carol Dennis | Understudy/Swing |
+| Aunt Em | Ann Duquesnay | Understudy/Swing |
+| Dorothy | Ada Dyer | Understudy/Swing |
+| Evillene | Juanita Fleming | Understudy/Swing |
+| Glinda; Tornado | Sharon K Brooks | Understudy/Swing |
+| Lion | Sam Harkness | Understudy/Swing |
+| Scarecrow | Germaine Edwards | Understudy/Swing |
+| Swing | Eugene Little | Understudy/Swing |
+| Swing | Sheri Moore | Understudy/Swing |
+| The Wiz | David Weatherspoon | Understudy/Swing |
+| Tinman | Lawrence Hamilton | Understudy/Swing |
+| Winged Monkey | Alfred L Dove | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | John Simmons |
+| Music Orchestrations | Harold Wheeler |
+| Musical Director | Charles H Coleman |
+| Vocal Arrangements | Charles H Coleman |
 | assistant musical director | John Simmons |
 | composer (additional) | Luther Vandross |
 | dance music arranger | Timothy Graphenreed |
@@ -447,6 +764,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography and Musical Numbers Staged | George Faison |
+| Director | Geoffrey Holder |
 | assistant to the choreographer | Roumel Reaux |
 | assistant to the director | Leo Holder |
 | choreographer | George Faison |
@@ -456,6 +775,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Geoffrey Holder |
+| Hair and Wig Design | Ray Iagnocco |
+| Lighting Design | Paul Sullivan |
+| Make-Up Design | Joseph McDevitt |
+| Scenic Design | Peter Wolf |
+| Sound Design | Gary M Stocker |
 | costume designer | Geoffrey Holder |
 | hair and wig designer | Ray Iagnocco |
 | make-up designer | Joseph McDevitt |
@@ -465,6 +790,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Daryl T Dodson |
+| General Manager | American Theatre Productions, Inc. |
+| General Press Representative | Max Eisen |
+| Press Representative | Barbara Glenn, Maria Somma |
+| Producer | James Janek, The Shubert Organization, Tom Mallow |
 | company manager | Daryl T Dodson |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | general press representative | Max Eisen |
@@ -475,6 +805,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Nate Barnett |
+| Production Stage Manager | Jack Welles |
+| Stage Manager | Luis Montero |
 | assistant stage manager | Nate Barnett |
 | production stage manager | Jack Welles |
 | stage manager | Luis Montero |
@@ -487,6 +820,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "Emerald City Ballet (Pssst)" music | Timothy Graphenreed |
+| "Emerald City Ballet (Pssst)" music and lyrics | George Faison |
+| "Everybody Rejoice" music and lyrics | Luther Vandross |
+| Book | William F Brown |
+| Dance Arrangements | Timothy Graphenreed |
+| Dance Captain | Sharon K Brooks |
+| Dogs Trainer and Handler | Dawn Animal Agency, Inc. |
+| Lyrics | Charlie Smalls |
+| Music | Charlie Smalls |
+| Music Contractor | Jack Jeffers |
+| Photographer | Kenn Duncan |
 | bookwriter | William F Brown |
 | dance captain | Sharon Brooks |
 | dog training and handling | Inc. Dawn Animal Agency |
@@ -519,15 +863,13 @@ Seeing a green glow in the distance, they continue their journey to the Emerald 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

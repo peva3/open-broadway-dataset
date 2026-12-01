@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-12-20"
-  closing: null
+  closing: "1936-05-02"
 counts:
   previews: null
   performances: 159
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1935-12-20"
-      end: null
+      end: "1936-05-02"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Robert Le Sueur"
+      person_id: "94400"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +178,23 @@ people:
       role: "director (staging)"
       name: "Otto Ludwig Preminger"
       person_id: "86364"
+    - department: "direction"
+      role: "Staging"
+      name: "Otto Preminger"
+      person_id: "86374"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -215,7 +233,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +262,13 @@ sources:
 | --- | --- |
 | Opened | 1935-12-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-02 |
 | Performances | 159 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -276,6 +294,7 @@ No pre-Broadway engagement recorded.
 | Sir. Wilfred Kelling, K.C. M.P. | Ernest Lawford |
 | The Hon. Sir Arthur Tuttington | Frederick Leister |
 | Thomas Foxley, K.C. | Wilfrid Lawson |
+| Unnamed role | Robert Le Sueur |
 | Usher | Charles Wellesley |
 | Usher | Robert Le Sueur |
 | William Bale | Charles Francis |
@@ -286,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,18 +317,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Otto Preminger |
 | director (staging) | Otto Ludwig Preminger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -320,6 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Wooll |
 | playwright | Edward Wooll |
 
 ## Box Office
@@ -340,7 +367,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

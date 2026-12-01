@@ -101,12 +101,23 @@ people:
       role: "director"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Director"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "H Clay Blaney"
+      person_id: "42546"
+    - role: "Producer"
       name: "H Clay Blaney"
       person_id: "42546"
   crew: []
@@ -174,6 +185,7 @@ sources:
 | --- | --- |
 | Opened | 1944-03-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-01 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -205,6 +217,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -213,18 +229,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clarence Derwent |
 | director | Clarence Derwent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | H Clay Blaney |
 | producer | H Clay Blaney |
 
 ## Stage Crew
@@ -239,6 +258,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Revisions | Caroline Francke |
+| Source Material | Elizabeth Bowen |
+| Suggested Revisions | Arthur Richman |
+| Writer | Edward Allen Feilbert, Eric Mawby Green |
 | playwright | Eric Mawby Green |
 
 ## Box Office

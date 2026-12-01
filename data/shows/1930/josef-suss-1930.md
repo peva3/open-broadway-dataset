@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-01-20"
-  closing: null
+  closing: "1930-02-01"
 counts:
   previews: null
   performances: 40
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1930-01-20"
-      end: null
+      end: "1930-02-01"
       note: null
   pre_broadway:
     flagged: false
@@ -149,12 +149,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Nicholas"
+      performer: "J Colville Dunn"
+      person_id: "49335"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Reginald Denham"
+      person_id: "92035"
+    - department: "direction"
+      role: "Staging"
       name: "Reginald Denham"
       person_id: "92035"
   producers:
@@ -164,6 +175,9 @@ people:
     - role: "producer (in association with)"
       name: "J C Williamson"
       person_id: "49314"
+    - role: "Producer"
+      name: "Charles Dillingham"
+      person_id: "16177"
   crew: []
   orchestra: []
   replacements: []
@@ -200,7 +214,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -230,12 +243,13 @@ sources:
 | --- | --- |
 | Opened | 1930-01-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-02-01 |
 | Performances | 40 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,6 +274,7 @@ No pre-Broadway engagement recorded.
 | Manager of the Casino | Harold Webster |
 | Marie Auguste | Yolande Jackson |
 | Naemi | Janet Morrison |
+| Nicholas | J Colville Dunn |
 | Nicolas | JC Dunn |
 | The Rabbi Gabriel | Stanley Drewitt |
 
@@ -269,6 +284,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,6 +296,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Reginald Denham |
 | director (staging) | Reginald Denham |
 
 ## Design
@@ -287,6 +307,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Dillingham |
 | producer | Charles Dillingham |
 | producer (in association with) | J C Williamson |
 
@@ -302,6 +323,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapted from the novel "Power" | Lion Feuchtwanger |
+| Produced in Association with | JC Williamson |
+| Writer | Ashley Dukes |
 | playwright | Ashley Dukes |
 
 ## Box Office
@@ -322,7 +346,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

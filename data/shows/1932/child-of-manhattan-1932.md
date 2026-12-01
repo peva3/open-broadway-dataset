@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-03-01"
-  closing: null
+  closing: "1932-05-01"
 counts:
   previews: null
   performances: 87
@@ -22,7 +22,7 @@ venues:
     - name: "Fulton Theatre"
       city: "New York"
       start: "1932-03-01"
-      end: null
+      end: "1932-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -226,6 +226,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lucinda, Limited"
+      performer: "France Bendtsen"
+      person_id: "34516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charley; Doctor"
+      performer: "Alexander Campbell"
+      person_id: "2593"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Panama C. Kelly"
+      performer: "Douglass R Dumbrille"
+      person_id: "25772"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -234,8 +255,15 @@ people:
       role: "director (staging)"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
   producers:
     - role: "producer"
+      name: "Peggy Fears"
+      person_id: "88547"
+    - role: "Producer"
       name: "Peggy Fears"
       person_id: "88547"
   crew: []
@@ -273,7 +301,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -312,12 +339,13 @@ Child of Manhattan is a 1932 play by Preston Sturges, his fifth to be produced o
 | --- | --- |
 | Opened | 1932-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-01 |
 | Performances | 87 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -333,6 +361,7 @@ No pre-Broadway engagement recorded.
 | Adelaide Vanderkill | Elizabeth Young |
 | Aunt Minnie | Jessie Ralph |
 | Buddy McGonegal | Jackson Halliday |
+| Charley; Doctor | Alexander Campbell |
 | Clifford | Charles Cromer |
 | Constance | Joan Hamilton |
 | Cootch Dancer | Mercia Marquez |
@@ -343,6 +372,7 @@ No pre-Broadway engagement recorded.
 | Jewel | Geraldine Wall |
 | John Tarantino | John Altieri |
 | Lilly | Peggy Fish |
+| Lucinda, Limited | France Bendtsen |
 | Lucinda, Limited | Franz Bendtsen |
 | Luthy McGonegal | Harriet Russell |
 | Madeleine McGonegal | Dorothy Hall |
@@ -353,6 +383,7 @@ No pre-Broadway engagement recorded.
 | Nurse | Alice John |
 | Otto Paul Vanderkill | Reginald Owen |
 | Panama C. Kelly | Douglass Dumbrille |
+| Panama C. Kelly | Douglass R Dumbrille |
 | Spyrene | Ralph Sanford |
 | Yvette | Louise Sheldon |
 
@@ -362,6 +393,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -370,6 +405,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Howard Lindsay |
 | director (staging) | Howard Lindsay |
 
 ## Design
@@ -380,6 +416,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Peggy Fears |
 | producer | Peggy Fears |
 
 ## Stage Crew
@@ -394,6 +431,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Preston Sturges |
 | playwright | Preston Sturges |
 
 ## Box Office
@@ -414,7 +452,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

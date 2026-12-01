@@ -40,10 +40,20 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
-  producers: []
+  creative:
+    - department: "direction"
+      role: "Original Director"
+      name: "Timothy Near"
+      person_id: "pbp-timothynear"
+  producers:
+    - role: "Original Production Producer"
+      name: "Joseph Papp"
+      person_id: "59906"
   crew:
     - role: "stage manager"
+      name: "Lee Kahrs"
+      person_id: "65638"
+    - role: "Stage Manager"
       name: "Lee Kahrs"
       person_id: "65638"
   orchestra: []
@@ -125,6 +135,7 @@ sources:
 | --- | --- |
 | Opened | 1998-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1998-11-02 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -148,13 +159,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Original Director | Timothy Near |
 
 ## Design
 
@@ -164,12 +181,15 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Original Production Producer | Joseph Papp |
 | advertising | Inc. Serino Coyne |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Lee Kahrs |
 | stage manager | Lee Kahrs |
 
 ## Orchestra
@@ -180,6 +200,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Jack Hofsiss |
+| Lighting Consultant | Eric Cornwell |
+| Sound Consultant | Otts Munderloh |
+| Writer | Kathryn Grody |
 | creative consultant | Jack Hofsiss |
 | playwright | Kathryn Grody |
 | sound consultant | Otts Munderloh |

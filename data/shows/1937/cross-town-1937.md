@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-03-17"
-  closing: null
+  closing: "1937-04-01"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1937-03-17"
-      end: null
+      end: "1937-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Delivery Boy"
+      performer: "Junior Bealin"
+      person_id: "pbp-juniorbealin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack Forde; Second Reporter"
+      performer: "Clarence Chase"
+      person_id: "18601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire Baxter"
+      performer: "Carmen Lewis"
+      person_id: "14628"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bill Collector; Larry Jansen"
+      performer: "Barry Mahool"
+      person_id: "8565"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,12 +199,23 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
     - department: "design"
       role: "scenic designer"
       name: "Karl O Amend"
       person_id: "61923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Karl O Amend"
+      person_id: "61923"
   producers:
     - role: "producer"
+      name: "John Dietz"
+      person_id: "57275"
+    - role: "Producer"
       name: "John Dietz"
       person_id: "57275"
   crew: []
@@ -215,7 +254,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +283,13 @@ sources:
 | --- | --- |
 | Opened | 1937-03-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-04-01 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -263,15 +302,19 @@ No pre-Broadway engagement recorded.
 | Benny Gorden | Edgar Nelson |
 | Beulah Crowly | Lois Landon |
 | Bill Collector | Barry Mahool |
+| Bill Collector; Larry Jansen | Barry Mahool |
 | Bumps Malone | Joseph Downing |
 | Caterer | Roland Bottomley |
+| Claire Baxter | Carmen Lewis |
 | Claire Baxter | Carmin Lewis |
 | Delivery Boy | Bealin |
+| Delivery Boy | Junior Bealin |
 | First Reporter | Leon Stern |
 | Gloria Dufresne | Ruth Holden |
 | Granville Monmott | Austin Fairman |
 | Gwendolyn Stein | Gloria Pierre |
 | Helen Barton | Fraye Gilbert |
+| Jack Forde; Second Reporter | Clarence Chase |
 | Jim Sherman | Charles Ryder |
 | Mary Malone | Mary McCormack |
 | Montgomery Barton | Herbert Warren |
@@ -286,6 +329,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -294,18 +341,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Karl O Amend |
 | scenic designer | Karl O Amend |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | John Dietz |
 | producer | John Dietz |
 
 ## Stage Crew
@@ -320,6 +370,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Joseph O Kesselring |
 | playwright | Joseph O Kesselring |
 
 ## Box Office
@@ -340,7 +391,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Ida Kaminska"
       person_id: "48036"
+    - department: "direction"
+      role: "Director"
+      name: "Ida Kaminska"
+      person_id: "48036"
     - department: "design"
       role: "lighting designer"
       name: "Charles Elson"
@@ -53,6 +57,14 @@ people:
       role: "scenic designer"
       name: "Marian Stanczak"
       person_id: "73245"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marian Stanczak"
+      person_id: "73245"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -60,6 +72,15 @@ people:
     - role: "producer"
       name: "Harold Leventhal"
       person_id: "43349"
+    - role: "Producer"
+      name: "Harold Leventhal"
+      person_id: "43349"
+    - role: "Producer"
+      name: "Marie Desmarais"
+      person_id: "pbp-mariedesmarais"
+    - role: "Original Producer"
+      name: "Jewish State Theater of Poland"
+      person_id: "pbp-jewishstatetheaterofpoland"
   crew: []
   orchestra: []
   replacements: []
@@ -135,6 +156,7 @@ A silent Yiddish film based on the play was produced in Warsaw, in 1912, directe
 | --- | --- |
 | Opened | 1967-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1967-12-17 |
 | Performances | 42 |
 | Intermissions | 0 |
@@ -158,6 +180,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -166,12 +192,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ida Kaminska |
 | director | Ida Kaminska |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Charles Elson |
+| Scenic Design | Marian Stanczak |
 | lighting designer | Charles Elson |
 | scenic designer | Marian Stanczak |
 
@@ -179,6 +208,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | Jewish State Theater of Poland |
+| Producer | Harold Leventhal, Marie Desmarais |
 | producer | Harold Leventhal |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -194,6 +225,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Ida Kaminska |
+| Writer | Jacob Gordin |
 | playwright | Jacob Gordin |
 
 ## Box Office

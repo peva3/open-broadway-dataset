@@ -149,6 +149,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Baron Pettibois"
+      performer: "Clarence Derwent"
+      person_id: "18605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergeant of Gendarmes"
+      performer: "Edmund Dorsay"
+      person_id: "27290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephan"
+      performer: "Joseph Macauley"
+      person_id: "59802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Great Alvarado"
+      performer: "John Tyers"
+      person_id: "90522"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -169,6 +197,22 @@ people:
       role: "director"
       name: "Robert Wright"
       person_id: "95018"
+    - department: "direction"
+      role: "Director"
+      name: "George Forrest"
+      person_id: "38737"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Wright"
+      person_id: "95018"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Aida Broadbent"
+      person_id: "1415"
+    - department: "direction"
+      role: "Vocal Number Staging"
+      name: "Lew Kesler"
+      person_id: "66952"
     - department: "design"
       role: "lighting designer"
       name: "Adrian Awan"
@@ -181,8 +225,23 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Adrian Awan"
+      person_id: "1152"
   producers:
     - role: "producer"
+      name: "Edwin Lester"
+      person_id: "28526"
+    - role: "Producer"
       name: "Edwin Lester"
       person_id: "28526"
   crew: []
@@ -250,6 +309,7 @@ sources:
 | --- | --- |
 | Opened | 1946-09-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-11-23 |
 | Performances | 79 |
 | Intermissions | 1 |
@@ -265,6 +325,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Baron Pettibois | Clarence Derwent |
 | Boris | Melville Cooper |
 | Fresco | Jack Goode |
 | M. Guilbert Armand | Bert Hillner |
@@ -279,6 +340,9 @@ No pre-Broadway engagement recorded.
 | Roszika | Patricia Sims |
 | Rudolfo | William Bauer |
 | Sandor | George Britton |
+| Sergeant of Gendarmes | Edmund Dorsay |
+| Stephan | Joseph Macauley |
+| The Great Alvarado | John Tyers |
 | The Undecided Mademoiselle | Suzette Meredith |
 | Valerie | Doreen Wilson |
 | Yvonne | Kaye Connor |
@@ -288,6 +352,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -300,6 +368,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Aida Broadbent |
+| Director | George Forrest, Robert Wright |
+| Vocal Number Staging | Lew Kesler |
 | choreographer | Aida Broadbent |
 | director | Robert Wright |
 
@@ -307,6 +378,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Adrian Awan |
+| Scenic Design | Boris Aronson |
 | costume designer | Miles White |
 | lighting designer | Adrian Awan |
 | scenic designer | Boris Aronson |
@@ -315,6 +389,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edwin Lester |
 | producer | Edwin Lester |
 
 ## Stage Crew
@@ -329,6 +404,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Henry Myers |
+| Lyrics | George Forrest, Robert Wright |
+| Music | Victor Herbert |
 | bookwriter | Henry Myers |
 
 ## Box Office

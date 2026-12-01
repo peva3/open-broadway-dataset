@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-04-30"
-  closing: null
+  closing: "1935-06-08"
 counts:
   previews: null
   performances: 45
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1935-04-30"
-      end: null
+      end: "1935-06-08"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jimmy Gage"
+      performer: "Joseph Allen"
+      person_id: "pbp-josephallen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sammy"
+      performer: "Sammy"
+      person_id: "pbp-sammy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chang"
+      performer: "Hon. Wu"
+      person_id: "pbp-honwu"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,14 +164,25 @@ people:
       role: "director (staging)"
       name: "George Rosener"
       person_id: "39329"
+    - department: "direction"
+      role: "Staging"
+      name: "George Rosener"
+      person_id: "39329"
     - department: "design"
       role: "scenic designer"
+      name: "Rollo Wayne"
+      person_id: "95554"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Rollo Wayne"
       person_id: "95554"
   producers:
     - role: "producer"
       name: "Pierre De Reeder"
       person_id: "90161"
+    - role: "Producer"
+      name: "Pierre Dereeder"
+      person_id: "90164"
   crew: []
   orchestra: []
   replacements: []
@@ -187,7 +219,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +248,13 @@ sources:
 | --- | --- |
 | Opened | 1935-04-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-06-08 |
 | Performances | 45 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -234,6 +266,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Blackie Bannister | Rollin Grimes Jr. |
 | Chang | Wu |
+| Chang | Hon. Wu |
 | Dapper Dan Carmody | Morgan Conway |
 | Dick Rainsford | Arthur Pierson |
 | Dinty Hackett | Greta Granstedt |
@@ -242,17 +275,23 @@ No pre-Broadway engagement recorded.
 | Gerry Vincent | Hal Conklin |
 | Helen Rainsford | Katherine Locke |
 | Jimmy Gage | "i" Joseph Allen |
+| Jimmy Gage | Joseph Allen |
 | Justin Flowers | Anthony Blair |
 | Noah | Harry Mestayer |
 | Porky Quinn | Frank S Marino |
 | Puss Hyman | Marie Hartman |
 | Rocca Angelo | Louis Tanno |
+| Sammy | Sammy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Rosener |
 | director (staging) | George Rosener |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Rollo Wayne |
 | scenic designer | Rollo Wayne |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Pierre Dereeder |
 | producer | Pierre De Reeder |
 
 ## Stage Crew
@@ -288,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Knoblock, George Rosener |
 | playwright | George Rosener |
 
 ## Box Office
@@ -308,7 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

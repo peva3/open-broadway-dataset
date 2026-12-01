@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1954-04-07"
   opening: "1954-04-07"
   closing: "1955-09-24"
 counts:
-  previews: null
+  previews: 1
   performances: 611
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Handyman"
+      performer: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Director"
       name: "Moss Hart"
       person_id: "81986"
     - department: "design"
@@ -130,10 +141,28 @@ people:
       role: "costume designer"
       name: "\"ii\" Robert Mackintosh"
       person_id: "94480"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Mackintosh"
+      person_id: "pbp-robertmackintosh"
   producers:
     - role: "producer"
       name: "Joseph M Hyman"
       person_id: "59794"
+    - role: "Producer"
+      name: "Joseph M Hyman"
+      person_id: "59794"
+    - role: "Producer"
+      name: "Bernard Hart"
+      person_id: "9612"
   crew:
     - role: "production stage manager"
       name: "Donald Hershey"
@@ -141,6 +170,12 @@ people:
     - role: "stage manager"
       name: "Terry Little"
       person_id: "103568"
+    - role: "Production Stage Manager"
+      name: "Don Hershey"
+      person_id: "23990"
+    - role: "Stage Manager"
+      name: "Terence J. Little"
+      person_id: "pbp-terencejlittle"
   orchestra: []
   replacements: []
 box_office:
@@ -175,7 +210,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -211,7 +245,8 @@ The play was produced by Joseph M. Hyman and Bernard Hart. It was a box office s
 | Field | Value |
 | --- | --- |
 | Opened | 1954-04-07 |
-| Previewed from | — |
+| Previewed from | 1954-04-07 |
+| Previews | 1 |
 | Closed | 1955-09-24 |
 | Performances | 611 |
 | Intermissions | 0 |
@@ -232,6 +267,7 @@ No pre-Broadway engagement recorded.
 | Chris Steelman | Andrew Duggan |
 | Debbie Walters | Mary Lee Dearring |
 | Handyman | Terry Little |
+| Handyman | Terence J. Little |
 | Harry | Don Grusso |
 | Janice Revere | Jean Carson |
 | Millie | Pauline Myers |
@@ -246,6 +282,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,12 +294,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Moss Hart |
 | director | Moss Hart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Mackintosh |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | costume designer | "ii" Robert Mackintosh |
 | lighting designer | Frederick Fox |
 
@@ -267,6 +311,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Al Goldin |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Bernard Hart, Joseph M Hyman |
 | general manager | Al Goldin |
 | press representative | Nat Dorfman |
 | producer | Joseph M Hyman |
@@ -275,6 +322,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don Hershey |
+| Stage Manager | Terence J. Little |
 | production stage manager | Donald Hershey |
 | stage manager | Terry Little |
 
@@ -286,6 +335,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Jerome Chodorov, Joseph A Fields |
 | assistant to frederick fox | Margery Quitzau |
 | assistant to robert mackintosh | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | playwright | Jerome Chodorov |
@@ -312,7 +362,6 @@ As Millie sweeps up shattered remains, Debbie returns home to an ominous welcome
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

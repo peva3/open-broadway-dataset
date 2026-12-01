@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Sam S. Shubert Theatre"
+      city: "New York"
+      start: "1946-11-04"
+      end: "1947-01-04"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1946-11-04"
-        end: "1947-01-04"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -156,6 +156,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charles Crowell"
+      performer: "Robert Chisholm"
+      person_id: "93877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Beverly Meredith"
+      performer: "Joan Mann"
+      person_id: "55969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ogden Bennett"
+      performer: "Arthur Margetson"
+      person_id: "7170"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Myra Fox"
+      performer: "Ruth Matteson"
+      person_id: "97306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Richard Nelson"
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Betty Nelson"
+      performer: "Mary Wickes"
+      person_id: "76337"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,15 +206,42 @@ people:
       role: "musical director"
       name: "Charles Sanford"
       person_id: "16946"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Sanford"
+      person_id: "16946"
     - department: "direction"
       role: "director (staging)"
       name: "George S Kaufman"
       person_id: "39348"
+    - department: "direction"
+      role: "Staging"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tina Leser"
+      person_id: "pbp-tinaleser"
+  producers:
+    - role: "Producer"
+      name: "Max Gordon"
+      person_id: "77337"
   crew: []
   orchestra: []
   replacements: []
@@ -205,12 +274,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
   - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
@@ -218,7 +285,6 @@ gaps:
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -236,7 +302,7 @@ sources:
 
 # Park Avenue
 
-*Original musical · opened 04 November 1946 at the Colonial Theatre, Boston*
+*Original musical · opened 04 November 1946 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -248,20 +314,17 @@ Park Avenue is a musical with a book by George S. Kaufman and Nunnally Johnson, 
 | --- | --- |
 | Opened | 1946-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-04 |
 | Performances | 72 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1946-11-04 | 1947-01-04 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -269,14 +332,19 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | Carlton | Byron Russell |
 | Carole Benswanger | Virginia Gordon |
+| Charles Crowell | Robert Chisholm |
 | Freddie Coleman | Wilson Smith |
 | James Meredith | William Skipper |
 | Madge Bennett | Martha Stewart |
 | Mr. Meachem | David Wayne |
+| Mrs. Betty Nelson | Mary Wickes |
+| Mrs. Beverly Meredith | Joan Mann |
 | Mrs. Elsa Crowell | Martha Errolle |
 | Mrs. Laura Woods | Dorothy Bird |
+| Mrs. Myra Fox | Ruth Matteson |
 | Mrs. Sybil Bennett | Leonora Corbett |
 | Ned Scott | Ray McDonald |
+| Ogden Bennett | Arthur Margetson |
 | Performer | Joan Mann |
 | Performer | Arthur Margetson |
 | Performer | Mary Wickes |
@@ -284,6 +352,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Performer | Robert Chisholm |
 | Performer | Ruth Matteson |
 | Reggie Fox | Charles Purcell |
+| Richard Nelson | Raymond Walburn |
 | Ted Woods | Harold Mattox |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -292,27 +361,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Charles Sanford |
 | musical director | Charles Sanford |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamiris |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tina Leser |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Max Gordon |
 
 ## Stage Crew
 
@@ -326,6 +407,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | George S Kaufman, Nunnally Johnson |
+| Lyrics | Ira Gershwin |
+| Music | Arthur Schwartz |
+| Production Supervisor | Arnold Saint Subber |
 | production supervisor | Arnold Saint Subber |
 
 ## Box Office
@@ -347,7 +432,6 @@ The preparations for the wedding of young lovers Madge Bennett and Ned Scott are
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
@@ -355,9 +439,8 @@ The preparations for the wedding of young lovers Madge Bennett and Ned Scott are
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 

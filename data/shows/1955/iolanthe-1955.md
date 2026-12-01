@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1955-10-24"
       end: "1955-11-26"
@@ -108,6 +108,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Earl Tolloller"
+      performer: "Leonard Osborn"
+      person_id: "66428"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,18 +123,42 @@ people:
       role: "musical director"
       name: "Isadore Godfrey"
       person_id: "49010"
+    - department: "music"
+      role: "Musical Director"
+      name: "Isidore Godfrey"
+      person_id: "pbp-isidoregodfrey"
     - department: "direction"
       role: "director (staging)"
       name: "Robert A Gibson"
       person_id: "93665"
+    - department: "direction"
+      role: "Director"
+      name: "Robert A Gibson"
+      person_id: "93665"
+    - department: "design"
+      role: "Costume Design"
+      name: "Pat Freeborn"
+      person_id: "pbp-patfreeborn"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew:
     - role: "stage manager"
       name: "Jerome Stephens"
       person_id: "54847"
+    - role: "Stage Manager"
+      name: "Jerome Stephens"
+      person_id: "54847"
+    - role: "Stage Manager"
+      name: "Herbert Newby"
+      person_id: "pbp-herbertnewby"
+    - role: "Stage Manager"
+      name: "Harry Haste"
+      person_id: "pbp-harryhaste"
   orchestra: []
   replacements: []
 box_office:
@@ -183,7 +214,7 @@ sources:
 
 # Iolanthe
 
-*Revival opera · opened 24 October 1955 at the Shubert Theatre (Broadway), New York*
+*Revival opera · opened 24 October 1955 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -191,11 +222,12 @@ sources:
 | --- | --- |
 | Opened | 1955-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1955-11-26 |
 | Performances | 7 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -208,6 +240,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Celia | Maureen Melvin |
 | Earl of Mountararat | Donald Adams |
+| Earl Tolloller | Leonard Osborn |
 | Fleta | Margaret Dobson |
 | Iolanthe | Joyce Wright |
 | Leila | Beryl Dixon |
@@ -224,26 +257,38 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Isidore Godfrey |
 | musical director | Isadore Godfrey |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Robert A Gibson |
 | director (staging) | Robert A Gibson |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Pat Freeborn |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Les Appleby |
+| General Manager | Frederic Lloyd |
+| Press Representative | Gerald Goode |
+| Producer | D'Oyly Carte Opera Company |
 | company manager | Les Appleby |
 | general manager | Frederic Lloyd |
 | press representative | Gerald Goode |
@@ -253,6 +298,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Harry Haste, Herbert Newby, Jerome Stephens |
 | stage manager | Jerome Stephens |
 
 ## Orchestra
@@ -263,6 +309,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 

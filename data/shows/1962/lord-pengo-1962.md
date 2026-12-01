@@ -107,12 +107,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Constance Carpenter"
+      person_id: "19535"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Vincent J Donehue"
+      person_id: "107437"
+    - department: "direction"
+      role: "Director"
       name: "Vincent J Donehue"
       person_id: "107437"
     - department: "design"
@@ -127,11 +138,35 @@ people:
       role: "scenic designer"
       name: "Oliver Smith"
       person_id: "85993"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
   producers:
     - role: "producer"
       name: "Amy Lynn"
       person_id: "4399"
     - role: "producer (in association with)"
+      name: "Michael Parver"
+      person_id: "79049"
+    - role: "Producer"
+      name: "Paul Gregory"
+      person_id: "87649"
+    - role: "Producer"
+      name: "Amy Lynn"
+      person_id: "4399"
+    - role: "Associate Producer"
+      name: "Jane Friedlander"
+      person_id: "pbp-janefriedlander"
+    - role: "Associate Producer"
       name: "Michael Parver"
       person_id: "79049"
   crew:
@@ -141,6 +176,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "Paul Bertelsen"
+      person_id: "87459"
   orchestra: []
   replacements: []
 box_office:
@@ -221,6 +262,7 @@ sources:
 | --- | --- |
 | Opened | 1962-11-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1963-04-20 |
 | Performances | 175 |
 | Intermissions | 0 |
@@ -245,6 +287,7 @@ No pre-Broadway engagement recorded.
 | Miss Swanson | Agnes Moorehead |
 | Primrose Drury | Ruth White |
 | Sylvester Schmitt | Cliff Hall |
+| Unnamed role | Constance Carpenter |
 | Walter Cannon Brink, III | Edmon Ryan |
 | Wilfred Oliver | Lee Richardson |
 
@@ -254,6 +297,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,12 +309,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Vincent J Donehue |
 | director | Vincent J Donehue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
 | costume designer | Lucinda Ballard |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -276,6 +327,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Jane Friedlander, Michael Parver |
+| General Manager | Irving Cooper |
+| General Press Representative | Karl N Bernstein |
+| Press Representative | Ben Kornzweig |
+| Producer | Amy Lynn, Paul Gregory |
+| West Coast Press Representative | Frank Liberman |
 | general manager | Irving Cooper |
 | general press representative | Karl Bernstein |
 | press representative | Ben Kornzweig |
@@ -286,6 +343,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | Paul Bertelsen |
 | production stage manager | Randall Brooks |
 | stage manager | Paul Bertelsen |
 
@@ -297,6 +356,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Ballard | Florence Klotz |
+| Assistant to Mr. Smith | Jack Brown |
+| Suggested by his New Yorker Series "The Days of Duveen" | SN Behrman |
+| Writer | SN Behrman |
 | assistant to miss ballard | Florence Klotz |
 | assistant to miss rosenthal | Marian Kinsella |
 | assistant to mr. donehue | Janet O'Morrison |

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-04"
-  closing: null
+  closing: "1929-11-30"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Wallack's Theatre"
       city: "New York"
       start: "1929-11-04"
-      end: null
+      end: "1929-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -199,8 +199,19 @@ people:
       role: "director"
       name: "Sam Rose"
       person_id: "98182"
+    - department: "direction"
+      role: "Director"
+      name: "D Frank Marcus"
+      person_id: "20324"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Rose"
+      person_id: "98182"
   producers:
     - role: "producer"
+      name: "Wallace Davis"
+      person_id: "108815"
+    - role: "Producer"
       name: "Wallace Davis"
       person_id: "108815"
   crew: []
@@ -239,7 +250,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -269,12 +279,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-30 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Wallack's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -314,6 +325,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -322,6 +337,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | D Frank Marcus, Sam Rose |
 | director | Sam Rose |
 
 ## Design
@@ -332,6 +348,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Wallace Davis |
 | producer | Wallace Davis |
 
 ## Stage Crew
@@ -346,6 +363,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | D Frank Marcus |
 | playwright | D Frank Marcus |
 
 ## Box Office
@@ -366,7 +384,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

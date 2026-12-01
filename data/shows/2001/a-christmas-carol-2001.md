@@ -45,6 +45,10 @@ people:
       role: "director (staging)"
       name: "Patrick Stewart"
       person_id: "100354"
+    - department: "direction"
+      role: "Staging"
+      name: "Patrick Stewart"
+      person_id: "100354"
     - department: "design"
       role: "lighting designer"
       name: "Fred Allen"
@@ -57,6 +61,18 @@ people:
       role: "associate lighting designer"
       name: "Steven L Shelley"
       person_id: "101670"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Fred Allen"
+      person_id: "36285"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jon Weston"
+      person_id: "59075"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Steven L Shelley"
+      person_id: "101670"
   producers:
     - role: "executive producer"
       name: "Kate Elliott"
@@ -64,6 +80,9 @@ people:
     - role: "producer"
       name: "Timothy Childs"
       person_id: "105040"
+    - role: "Executive Producer"
+      name: "Kate Elliott"
+      person_id: "62027"
   crew: []
   orchestra: []
   replacements: []
@@ -135,6 +154,7 @@ sources:
 | --- | --- |
 | Opened | 2001-12-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2001-12-30 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -158,6 +178,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -166,12 +190,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Patrick Stewart |
 | director (staging) | Patrick Stewart |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Steven L Shelley |
+| Lighting Design | Fred Allen |
+| Sound Design | Jon Weston |
 | associate lighting designer | Steven L Shelley |
 | lighting designer | Fred Allen |
 | sound designer | Jon Weston |
@@ -180,6 +208,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Executive Producer | Kate Elliott |
+| General Manager | Nina Lannan Associates |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
 | advertising | Inc. Serino Coyne |
 | executive producer | Kate Elliott |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -198,6 +231,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Patrick Stewart |
+| Originally Presented in New York | Terri B. Childs, Timothy Childs |
+| Proceeds Benefit | Coalition for the Homeless, Food for Survival |
+| Proceeds Benefit the September 11th Campaign of | The Entertainment Community Fund |
+| Writer | Charles Dickens |
 | playwright | Charles Dickens |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-02-25"
-  closing: null
+  closing: "1935-03-16"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Martin Beck Theatre"
       city: "New York"
       start: "1935-02-25"
-      end: null
+      end: "1935-03-16"
       note: null
   pre_broadway:
     flagged: false
@@ -149,6 +149,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flush"
+      performer: "Flush"
+      person_id: "pbp-flush"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henry Bevan"
+      performer: "John Hoyt"
+      person_id: "57761"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Octavius Moulton-Barrett"
+      performer: "Burgess Meredith"
+      person_id: "pbp-burgessmeredith"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +178,23 @@ people:
       role: "director (staging)"
       name: "Guthrie McClintic"
       person_id: "42299"
+    - department: "direction"
+      role: "Staging"
+      name: "Guthrie McClintic"
+      person_id: "42299"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Katharine Cornell"
+      person_id: "62156"
+    - role: "Producer"
       name: "Katharine Cornell"
       person_id: "62156"
   crew: []
@@ -200,7 +232,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -239,12 +270,13 @@ The play caused some protests from the descendants of one of the central charact
 | --- | --- |
 | Opened | 1935-02-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-03-16 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Martin Beck Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -263,11 +295,14 @@ No pre-Broadway engagement recorded.
 | Doctor Ford-Waterlow | Reynolds Evans |
 | Edward Moulton-Barrett | Charles Waldron |
 | Elizabeth Barrett Moulton-Barrett | Katharine Cornell |
+| Flush | Flush |
 | George Moulton-Barrett | Irving Morrow |
 | Henrietta Moulton-Barrett | Margalo Gillmore |
 | Henry Bevan | John Hoysradt |
+| Henry Bevan | John Hoyt |
 | Henry Moulton-Barrett | Gilmore Bush |
 | Octavius Moulton-Barrett | Meredith |
+| Octavius Moulton-Barrett | Burgess Meredith |
 | Robert Browning | Brian Aherne |
 | Septimus Moulton-Barrett | David Vivian |
 | Wilson | Brenda Forbes |
@@ -278,6 +313,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -286,18 +325,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Guthrie McClintic |
 | director (staging) | Guthrie McClintic |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Katharine Cornell |
 | producer | Katharine Cornell |
 
 ## Stage Crew
@@ -312,6 +354,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Rudolf Besier |
 | playwright | Rudolf Besier |
 
 ## Box Office
@@ -334,7 +377,6 @@ Some months later, Elizabeth is so much better that she is planning a trip to It
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

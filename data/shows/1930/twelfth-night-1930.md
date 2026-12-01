@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-03-24"
-  closing: null
+  closing: "1930-04-12"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1930-03-24"
-      end: null
+      end: "1930-04-12"
       note: null
   pre_broadway:
     flagged: false
@@ -150,82 +150,34 @@ people:
       role: "director (staging)"
       name: "Fritz Leiber"
       person_id: "37203"
+    - department: "direction"
+      role: "Staging"
+      name: "Fritz Leiber"
+      person_id: "37203"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Chicago Civic Shakespeare Society"
+      person_id: "pbp-chicagocivicshakespearesociety"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1998-06-21"
-  last_week: "1998-08-30"
-  weeks: 11
-  total_gross: 3602900
-  total_attendance: 84557
-  total_performances: 53
-  average_ticket: 42.61
-  average_capacity_pct: 95.1
-  best_week: "1998-08-23"
-  best_week_gross: 411514
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1998-06-21"
-      gross: 101575
-      attendance: 3120
-      capacity_pct: 96.92
-      performances: 0
-    - week: "1998-06-28"
-      gross: 275766
-      attendance: 8380
-      capacity_pct: 97.62
-      performances: 0
-    - week: "1998-07-05"
-      gross: 282832
-      attendance: 8319
-      capacity_pct: 96.91
-      performances: 0
-    - week: "1998-07-12"
-      gross: 305268
-      attendance: 8162
-      capacity_pct: 95.08
-      performances: 0
-    - week: "1998-07-19"
-      gross: 325180
-      attendance: 7698
-      capacity_pct: 89.68
-      performances: 5
-    - week: "1998-07-26"
-      gross: 372434
-      attendance: 8201
-      capacity_pct: 95.54
-      performances: 8
-    - week: "1998-08-02"
-      gross: 374949
-      attendance: 8367
-      capacity_pct: 97.47
-      performances: 8
-    - week: "1998-08-09"
-      gross: 387533
-      attendance: 8371
-      capacity_pct: 97.52
-      performances: 8
-    - week: "1998-08-16"
-      gross: 400097
-      attendance: 8388
-      capacity_pct: 97.72
-      performances: 8
-    - week: "1998-08-23"
-      gross: 411514
-      attendance: 8376
-      capacity_pct: 97.58
-      performances: 8
-    - week: "1998-08-30"
-      gross: 365752
-      attendance: 7175
-      capacity_pct: 83.59
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Twelfth Night"
   url: "https://en.wikipedia.org/wiki/Twelfth_Night"
@@ -242,12 +194,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -264,14 +217,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Twelfth Night
 
-*Revival play · opened 24 March 1930 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 24 March 1930 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -284,12 +234,13 @@ The play expanded on the musical interludes and riotous disorder expected of the
 | --- | --- |
 | Opened | 1930-03-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-12 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -322,6 +273,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,6 +285,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Fritz Leiber |
 | director (staging) | Fritz Leiber |
 
 ## Design
@@ -340,6 +296,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chicago Civic Shakespeare Society |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -354,24 +311,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 1998-06-21 |
-| Last report | 1998-08-30 |
-| Total gross | $3,602,900 |
-| Paid attendance | 84,557 |
-| Reported performances | 53 |
-| Average ticket | $42.61 |
-| Average capacity | 95.1% |
-| Best week | 1998-08-23 · $411,514 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -396,19 +341,18 @@ Sebastian and Viola reunite, and the cases of mistaken identity are resolved. Or
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Twelfth Night](https://en.wikipedia.org/wiki/Twelfth_Night) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Phoenix Theatre"
       city: "New York"
       start: "1956-12-11"
       end: "1957-01-05"
@@ -177,6 +177,286 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Ray Barbata"
+      person_id: "pbp-raybarbata"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jennifer Hill"
+      person_id: "pbp-jenniferhill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Taldo Kenyon"
+      person_id: "pbp-taldokenyon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Stoudt"
+      person_id: "pbp-paulstoudt"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Bert Beyers"
+      person_id: "pbp-bertbeyers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Walter Carlin"
+      person_id: "pbp-waltercarlin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Cullum"
+      person_id: "57195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Inquisitor"
+      performer: "Thayer David"
+      person_id: "103655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David J Stewart"
+      person_id: "21880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchesse de la Trémouille"
+      performer: "Janet Dowd"
+      person_id: "52853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Egan"
+      person_id: "51472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "William Francis"
+      person_id: "110627"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Duke de la Trémouille"
+      performer: "Chris Gampel"
+      person_id: "17705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tom Gilson"
+      person_id: "pbp-tomgilson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sam Gorden"
+      person_id: "pbp-samgorden"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward Hastings"
+      person_id: "27958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joanna Hill"
+      person_id: "pbp-joannahill"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dunois"
+      performer: "Earle Hyman"
+      person_id: "26475"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Richardson"
+      person_id: "65713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain la Hire"
+      performer: "Arch Johnson"
+      person_id: "6438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Clancy"
+      person_id: "105333"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Geoffrey Johnson"
+      person_id: "38203"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peter Cauchon"
+      performer: "Ian Keith"
+      person_id: "47927"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexander Scourby"
+      person_id: "2696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Steward"
+      performer: "PJ Kelly"
+      person_id: "86510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Byron Russell"
+      person_id: "13654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Derk Kinnane"
+      person_id: "pbp-derkkinnane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur Le Ral"
+      person_id: "pbp-arthurleral"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jill Livesey"
+      person_id: "pbp-jilllivesey"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Robert Ludlum"
+      person_id: "94458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canon John D'Estivet"
+      performer: "Earl Montgomery"
+      person_id: "26418"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Ludlum"
+      person_id: "94458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "George O'Halloran"
+      person_id: "pbp-georgeohalloran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Gentleman; Thomas de Courcelles"
+      performer: "Richard Purdy"
+      person_id: "93062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bertrand de Poulengey; Canon John D'Estivet"
+      performer: "Lee Richardson"
+      person_id: "65713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Neylin"
+      person_id: "51971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Betty Rollin"
+      person_id: "pbp-bettyrollin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gilles de Rais; The Executioner"
+      performer: "Paul Sparer"
+      person_id: "88007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lawrence Spector"
+      person_id: "pbp-lawrencespector"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Don Spence"
+      person_id: "pbp-donspence"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -185,8 +465,20 @@ people:
       role: "composer (incidental music)"
       name: "Cauldwell Titcomb"
       person_id: "15535"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ben Miller"
+      person_id: "pbp-benmiller"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Caldwell Titcomb"
+      person_id: "pbp-caldwelltitcomb"
     - department: "direction"
       role: "director"
+      name: "Albert Marre"
+      person_id: "2158"
+    - department: "direction"
+      role: "Director"
       name: "Albert Marre"
       person_id: "2158"
     - department: "design"
@@ -197,6 +489,18 @@ people:
       role: "costume designer"
       name: "Robert Fletcher"
       person_id: "94108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Klaus Holm"
+      person_id: "64071"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -204,11 +508,29 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
+    - role: "Producer"
+      name: "MBM"
+      person_id: "pbp-mbm"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Jerome Friedman"
+      person_id: "pbp-jeromefriedman"
   crew:
     - role: "production stage manager"
       name: "Robert Woods"
       person_id: "95014"
     - role: "stage manager"
+      name: "Stark Hesseltine"
+      person_id: "100993"
+    - role: "Production Stage Manager"
+      name: "Robert Woods"
+      person_id: "95014"
+    - role: "Stage Manager"
       name: "Stark Hesseltine"
       person_id: "100993"
   orchestra: []
@@ -269,7 +591,7 @@ sources:
 
 # Saint Joan
 
-*Revival play · opened 11 December 1956 at the Walter Kerr Theatre, New York*
+*Revival play · opened 11 December 1956 at the Phoenix Theatre, New York*
 
 ## Summary
 
@@ -284,11 +606,12 @@ The play reflects Shaw's belief that the people involved in Joan's trial acted a
 | --- | --- |
 | Opened | 1956-12-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-01-05 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Phoenix Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -299,27 +622,67 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Gentleman; Thomas de Courcelles | Richard Purdy |
 | Bertrand de Poulengey | James Neylin |
+| Bertrand de Poulengey; Canon John D'Estivet | Lee Richardson |
 | Brother Martin Ladvenu | Dick Moore |
+| Canon John D'Estivet | Earl Montgomery |
 | Canon John D'Estivet | Robert Ludlum |
 | Captain la Hire | Tom Clancy |
+| Captain la Hire | Arch Johnson |
 | Chaplain de Stogumber | Earl Montgomery |
 | Court Page | John Glennon |
+| Duchesse de la Trémouille | Janet Dowd |
+| Dunois | Earle Hyman |
 | Dunois | Lee Richardson |
 | Dunois' Page | Ralph Williams |
 | English Soldier | Peter Falk |
+| Ensemble | William Francis |
+| Ensemble | Edward Hastings |
+| Ensemble | Geoffrey Johnson |
+| Ensemble | James Egan |
+| Ensemble | John Cullum |
+| Ensemble | Robert Ludlum |
+| Ensemble | Arthur Le Ral |
+| Ensemble | Bert Beyers |
+| Ensemble | Betty Rollin |
+| Ensemble | Derk Kinnane |
+| Ensemble | Don Spence |
+| Ensemble | George O'Halloran |
+| Ensemble | Jill Livesey |
+| Ensemble | Joanna Hill |
+| Ensemble | Lawrence Spector |
+| Ensemble | Ray Barbata |
+| Ensemble | Sam Gorden |
+| Ensemble | Tom Gilson |
+| Ensemble | Walter Carlin |
+| Gilles de Rais; The Executioner | Paul Sparer |
 | Joan | Siobhán McKenna |
 | Peter Cauchon | Alexander Scourby |
+| Peter Cauchon | Ian Keith |
 | Robert de Baudricourt | Dennis Patrick |
 | Steward | Byron Russell |
+| Steward | PJ Kelly |
 | The Archbishop of Rheims | Frederic Tozere |
 | The Dauphin | Michael Wager |
+| The Duke de la Trémouille | Chris Gampel |
 | The Earl of Warwick | Kent Smith |
 | The Executioner | Paul Sparer |
+| The Inquisitor | Thayer David |
 | The Inquisitor | David J Stewart |
 | Thomas de Courcelles | Richard Purdy |
+| Unnamed role | Tom Clancy |
+| Unnamed role | Byron Russell |
 | Unnamed role | Chris Gampel |
+| Unnamed role | David J Stewart |
+| Unnamed role | Alexander Scourby |
+| Unnamed role | James Neylin |
 | Unnamed role | Janet Dowd |
+| Unnamed role | Lee Richardson |
+| Unnamed role | Robert Ludlum |
+| Unnamed role | Jennifer Hill |
+| Unnamed role | Paul Stoudt |
+| Unnamed role | Taldo Kenyon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -327,22 +690,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Caldwell Titcomb |
+| Musical Director | Ben Miller |
 | composer (incidental music) | Cauldwell Titcomb |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Albert Marre |
 | director | Albert Marre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Lighting Design | Klaus Holm |
+| Scenic Design | Klaus Holm |
 | costume designer | Robert Fletcher |
 | lighting designer | Klaus Holm |
 
@@ -350,6 +723,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harold Kusell |
+| General Manager | Carl Fisher |
+| Press Associate | Robert Ganshaw |
+| Press Representative | Ben Kornzweig |
+| Producer | Jerome Friedman, MBM, Roger L Stevens, The Phoenix Theatre |
 | press associate | Robert Ganshaw |
 | press representative | Ben Kornzweig |
 | producer | Roger L Stevens |
@@ -359,6 +737,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Woods |
+| Stage Manager | Stark Hesseltine |
 | production stage manager | Robert Woods |
 | stage manager | Stark Hesseltine |
 
@@ -370,6 +750,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | George Bernard Shaw |
 | playwright | George Bernard Shaw |
 
 ## Box Office

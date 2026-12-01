@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-01-04"
   opening: "2007-01-25"
   closing: "2007-03-11"
 counts:
-  previews: null
+  previews: 24
   performances: 53
   intermissions: 0
 runtime_minutes: null
@@ -121,7 +121,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jeremy Bobb"
+      person_id: "54713"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Doalty; Lieutenant Yolland; Manus; Owen"
+      performer: "Jeremy Bobb"
+      person_id: "54713"
+      covers: null
+      start: null
+      end: null
+    - character: "Bridget; Maire; Sarah"
+      performer: "Diane Landers"
+      person_id: "23391"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Lancey; Hugh; Jimmy Jack"
+      performer: "Kenneth Tigar"
+      person_id: "63460"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -157,6 +182,50 @@ people:
       role: "mtc director of artistic development"
       name: "Paige Evans"
       person_id: "86564"
+    - department: "direction"
+      role: "Director"
+      name: "Garry Hynes"
+      person_id: "37653"
+    - department: "direction"
+      role: "Drama League Assistant Director"
+      name: "Gaye Taylor Upchurch"
+      person_id: "37841"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Jill Turner Lloyd"
+      person_id: "55412"
+    - department: "direction"
+      role: "Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "Artistic Director for the McCarter Theatre Company"
+      name: "Emily Mann"
+      person_id: "30739"
+    - department: "direction"
+      role: "Managing Director for the McCarter Theatre Company"
+      name: "Jeffrey Woodward"
+      person_id: "pbp-jeffreywoodward"
+    - department: "direction"
+      role: "Producing Director for the McCarter Theatre Company"
+      name: "Mara Isaacs"
+      person_id: "71952"
+    - department: "direction"
+      role: "Director of Production for the McCarter Theatre Company"
+      name: "David York"
+      person_id: "22446"
     - department: "design"
       role: "lighting designer"
       name: "Davy Cunningham"
@@ -177,10 +246,43 @@ people:
       role: "assistant scenic designer"
       name: "Peter R Feuchtwanger"
       person_id: "89389"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Costume Design"
+      name: "Francis O'Connor"
+      person_id: "35061"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Davy Cunningham"
+      person_id: "22472"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Peter R Feuchtwanger"
+      person_id: "89389"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Miriam Crowe"
+      person_id: "80386"
   producers:
     - role: "producer"
       name: "McCarter Theatre Company"
       person_id: "77906"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Producer"
+      name: "McCarter Theatre"
+      person_id: "pbp-mccartertheatre"
   crew:
     - role: "stage manager"
       name: "Kasey Ostopchuck"
@@ -191,6 +293,18 @@ people:
     - role: "production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "Associate Production Manager"
+      name: "Bridget Markov"
+      person_id: "12987"
+    - role: "Production Stage Manager"
+      name: "Richard Costabile"
+      person_id: "92620"
+    - role: "Stage Manager"
+      name: "Kasey Ostopchuck"
+      person_id: "61965"
   orchestra: []
   replacements: []
 box_office:
@@ -286,11 +400,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -328,7 +439,8 @@ Translations is a three-act play by Irish playwright Brian Friel, written in 198
 | Field | Value |
 | --- | --- |
 | Opened | 2007-01-25 |
-| Previewed from | — |
+| Previewed from | 2007-01-04 |
+| Previews | 24 |
 | Closed | 2007-03-11 |
 | Performances | 53 |
 | Intermissions | 0 |
@@ -357,12 +469,21 @@ No pre-Broadway engagement recorded.
 | Manus | David Costabile |
 | Owen | Alan Cox |
 | Sarah | Morgan Hallett |
+| Unnamed role | Jeremy Bobb |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bridget; Maire; Sarah | Diane Landers | Understudy/Swing |
+| Captain Lancey; Hugh; Jimmy Jack | Kenneth Tigar | Understudy/Swing |
+| Doalty; Lieutenant Yolland; Manus; Owen | Jeremy Bobb | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -374,6 +495,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Artistic Director for the McCarter Theatre Company | Emily Mann |
+| Director | Garry Hynes |
+| Director of Artistic Development | Paige Evans |
+| Director of Artistic Operations | Mandy Greenfield |
+| Director of Development | Jill Turner Lloyd |
+| Director of Marketing | Debra Waxman Pilla |
+| Director of Production for the McCarter Theatre Company | David York |
+| Drama League Assistant Director | Gaye Taylor Upchurch |
+| Managing Director for the McCarter Theatre Company | Jeffrey Woodward |
+| Producing Director for the McCarter Theatre Company | Mara Isaacs |
 | director | Garry Hynes |
 | director of production (the mccarter theatre center) | David York |
 | mtc director of artistic development | Paige Evans |
@@ -386,6 +518,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Miriam Crowe |
+| Assistant Scenic Design | Peter R Feuchtwanger |
+| Costume Design | Francis O'Connor |
+| Lighting Design | Davy Cunningham |
+| Scenic Design | Francis O'Connor |
+| Sound Design | John Leonard |
 | assistant lighting designer | Miriam Crowe |
 | assistant scenic designer | Peter R Feuchtwanger |
 | lighting designer | Davy Cunningham |
@@ -396,6 +534,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate General Manager | Lindsey Sag |
+| Casting | David Caparelliotis, Laura Stanczyk, Nancy Piccione |
+| Company Manager | Seth Shepsle |
+| Executive Producer | Barry Grove |
+| General Manager | Florie Seery |
+| General Press Representative | Aaron Meier, Aperture Public Relations, Chris Boneau, Christine Olver, Heath Schwartz, Jim Byk |
+| Producer | Manhattan+Theatre+Club, McCarter Theatre |
 | advertising | Inc. Spotco |
 | casting | Laura Stanczyk |
 | company manager | Seth Shepsle |
@@ -408,6 +554,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Production Manager | Bridget Markov |
+| Production Manager | Ryan McMahon |
+| Production Stage Manager | Richard Costabile |
+| Stage Manager | Kasey Ostopchuck |
 | production manager | Ryan McMahon |
 | production stage manager | Richard Costabile |
 | stage manager | Kasey Ostopchuck |
@@ -420,6 +570,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Consultant | Charlotte Fleck |
+| Original Music | Sam Jackson |
+| Photographer | Joan Marcus |
+| Playwright | Brian Friel |
+| Production Staff | Actors' Equity Association |
 | automated lighting programmer | Marc Polimeni |
 | dialect consultant | Charlotte Fleck |
 | playwright | Brian Friel |
@@ -463,13 +618,9 @@ The play is set in the quiet community of Baile Beag (later anglicised to Ballyb
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

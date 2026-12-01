@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1948-01-12"
-  closing: null
+  closing: "1948-04-03"
 counts:
   previews: null
   performances: 16
@@ -23,7 +23,7 @@ venues:
     - name: "New Century Theatre"
       city: "New York"
       start: "1948-01-12"
-      end: null
+      end: "1948-04-03"
       note: null
   pre_broadway:
     flagged: false
@@ -116,14 +116,25 @@ people:
       role: "director (staging)"
       name: "Anna Bethell"
       person_id: "5504"
+    - department: "direction"
+      role: "Director"
+      name: "Anna Bethell"
+      person_id: "5504"
     - department: "design"
       role: "costume designer"
+      name: "Norman Wilkinson"
+      person_id: "85525"
+    - department: "design"
+      role: "Costume Design"
       name: "Norman Wilkinson"
       person_id: "85525"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "D'Oyly Carte Opera Company"
+      person_id: "pbp-doylycarteoperacompany"
   crew: []
   orchestra: []
   replacements: []
@@ -160,7 +171,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -190,12 +200,13 @@ sources:
 | --- | --- |
 | Opened | 1948-01-12 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1948-04-03 |
 | Performances | 16 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Century Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -223,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,18 +246,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Anna Bethell |
 | director (staging) | Anna Bethell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Norman Wilkinson |
 | costume designer | Norman Wilkinson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | D'Oyly Carte Opera Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -257,6 +275,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | W S Gilbert |
+| Music | Sir Arthur Sullivan |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -278,7 +298,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

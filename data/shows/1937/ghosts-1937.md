@@ -38,10 +38,17 @@ people:
       role: "director"
       name: "Giuseppe Sterni"
       person_id: "40698"
+    - department: "direction"
+      role: "Director"
+      name: "Giuseppe Sterni"
+      person_id: "40698"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Italian Teatro d'Arte"
+      person_id: "pbp-theitalianteatrodarte"
   crew: []
   orchestra: []
   replacements: []
@@ -122,6 +129,7 @@ Ibsen disliked the English translator William Archer's use of the word "Ghosts" 
 | --- | --- |
 | Opened | 1937-03-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -141,6 +149,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -149,6 +161,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Giuseppe Sterni |
 | director | Giuseppe Sterni |
 
 ## Design
@@ -159,6 +172,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Italian Teatro d'Arte |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -173,6 +187,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Henrik Ibsen |
 | playwright | Henrik Ibsen |
 
 ## Box Office

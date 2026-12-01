@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-09-11"
   opening: "1972-09-14"
   closing: "1974-04-21"
 counts:
-  previews: null
+  previews: 3
   performances: 700
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1972-09-14"
       end: "1974-04-21"
@@ -93,7 +93,25 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "George Sikowski"
+      performer: "Ron McClarty"
+      person_id: "95649"
+      covers: null
+      start: null
+      end: null
+    - character: "James Daley; Tom Daley"
+      performer: "Bernie McInerney"
+      person_id: "9789"
+      covers: null
+      start: null
+      end: null
+    - character: "Coach"
+      performer: "Harry Bellaver"
+      person_id: "43755"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -109,6 +127,14 @@ people:
       role: "nysf casting director"
       name: "Vincent Gugleotti Jr."
       person_id: "107431"
+    - department: "direction"
+      role: "Director"
+      name: "AJ Antoon"
+      person_id: "409"
+    - department: "direction"
+      role: "NYSF Technical Director"
+      name: "Mervyn Haines Jr."
+      person_id: "78318"
     - department: "design"
       role: "lighting designer"
       name: "Ian Calderon"
@@ -121,6 +147,26 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Santo Loquasto"
+      person_id: "98591"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ian Calderon"
+      person_id: "47902"
+    - department: "design"
+      role: "Graphic Designer"
+      name: "Susan Frank"
+      person_id: "102088"
+    - department: "design"
+      role: "Graphic Designer"
+      name: "Larry Frank"
+      person_id: "pbp-larryfrank"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -131,6 +177,15 @@ people:
     - role: "assistant to the producer"
       name: "Gail Merrifield"
       person_id: "37529"
+    - role: "Consultant to the Producer"
+      name: "Novella Nelson"
+      person_id: "85563"
+    - role: "Producer"
+      name: "New York Shakespeare Festival"
+      person_id: "pbp-newyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "nysf production manager"
       name: "Andrew Mihok"
@@ -141,8 +196,29 @@ people:
     - role: "production stage manager"
       name: "Ron Abbott"
       person_id: "95595"
+    - role: "NYSF Production Manager"
+      name: "Andrew Mihok"
+      person_id: "4766"
+    - role: "Production Stage Manager"
+      name: "Ron Abbott"
+      person_id: "95595"
+    - role: "Assistant Stage Manager"
+      name: "Joseph Kavanaugh"
+      person_id: "59718"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Pat Hingle"
+      person_id: "86807"
+      character: "Coach"
+    - role: "Replacement Performer"
+      name: "Richard McKenzie"
+      person_id: "92975"
+      character: "George Sikowski"
+    - role: "Replacement Performer"
+      name: "Joseph Mascolo"
+      person_id: "59824"
+      character: "Phil Romano"
 box_office:
   source: null
   first_week: null
@@ -188,7 +264,7 @@ awards:
     result: "won"
     recipient: "A.J. Antoon"
     recipient_type: "person"
-    person_id: "229"
+    person_id: null
     productions:
       - "That Championship Season"
     production_ids:
@@ -247,11 +323,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -277,7 +350,7 @@ sources:
 
 # That Championship Season
 
-*Original play · opened 14 September 1972 at the Booth Theatre (Broadway), New York*
+*Original play · opened 14 September 1972 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -288,12 +361,13 @@ That Championship Season is a 1972 play by Jason Miller. It was the recipient of
 | Field | Value |
 | --- | --- |
 | Opened | 1972-09-14 |
-| Previewed from | — |
+| Previewed from | 1972-09-11 |
+| Previews | 3 |
 | Closed | 1974-04-21 |
 | Performances | 700 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -318,7 +392,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Coach | Harry Bellaver | Understudy/Swing |
+| George Sikowski | Ron McClarty | Understudy/Swing |
+| James Daley; Tom Daley | Bernie McInerney | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Coach | Pat Hingle | Replacement Performer |
+| George Sikowski | Richard McKenzie | Replacement Performer |
+| Phil Romano | Joseph Mascolo | Replacement Performer |
 
 ## Music
 
@@ -328,6 +414,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | AJ Antoon |
+| NYSF Technical Director | Mervyn Haines Jr. |
 | director | A J Antoon |
 | nysf casting director | Vincent Gugleotti Jr. |
 | nysf technical director | Mervyn Haines Jr. |
@@ -336,6 +424,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Graphic Designer | Larry Frank, Susan Frank |
+| Lighting Design | Ian Calderon |
+| Scenic Design | Santo Loquasto |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Ian Calderon |
 | scenic designer | Santo Loquasto |
@@ -344,6 +436,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Assistant Company Manager | Susan Bell |
+| Associate Producer | Bernard Gersten |
+| Casting | Otto &amp; Windsor, Vincent Gugleotti Jr. |
+| Company Manager | Edmonstone F. Thompson, Jr. |
+| Consultant to the Producer | Novella Nelson |
+| General Manager | Emanuel Azenberg, Eugene V Wolsk |
+| NYSF General Manager | David Black |
+| NYSF General Press Representative | Merle Debuskey |
+| NYSF Resident Press Representative | Bob Ullman |
+| Press Representative | Faith Geer |
+| Producer | New York Shakespeare Festival |
 | advertising | Don Josephson |
 | assistant to the producer | Gail Merrifield |
 | associate producer | Bernard Gersten |
@@ -360,6 +464,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Joseph Kavanaugh |
+| NYSF Production Manager | Andrew Mihok |
+| Production Stage Manager | Ron Abbott |
 | assistant stage manager | Joseph Kavanaugh |
 | nysf production manager | Andrew Mihok |
 | production stage manager | Ron Abbott |
@@ -372,6 +479,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Coordinator | Herbert Harris |
+| Photographer | George E Joseph |
+| Writer | Jason Miller |
 | assistant to mr. loquasto | William Mickley |
 | musical coordinator | Herbert Harris |
 | playwright | Jason Miller |
@@ -406,15 +516,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

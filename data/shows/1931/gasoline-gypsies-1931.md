@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1931-06-06"
       end: null
@@ -94,7 +94,14 @@ people:
       role: "director"
       name: "Norman Miller"
       person_id: "85456"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Norman Miller"
+      person_id: "85456"
+  producers:
+    - role: "Producer"
+      name: "Norman Miller"
+      person_id: "85456"
   crew: []
   orchestra: []
   replacements: []
@@ -153,7 +160,7 @@ sources:
 
 # Gasoline Gypsies
 
-*Original play · opened 06 June 1931 at the Lyric Theatre (Broadway), New York*
+*Original play · opened 06 June 1931 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -161,11 +168,12 @@ sources:
 | --- | --- |
 | Opened | 1931-06-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -191,6 +199,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -199,6 +211,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Norman Miller |
 | director | Norman Miller |
 
 ## Design
@@ -207,7 +220,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Norman Miller |
 
 ## Stage Crew
 
@@ -221,6 +236,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles Conger Stewart |
 | playwright | Charles Conger Stewart |
 
 ## Box Office

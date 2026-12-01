@@ -13,7 +13,7 @@ dates:
   opening: "2001-10-04"
   closing: "2002-01-13"
 counts:
-  previews: null
+  previews: 17
   performances: 117
   intermissions: 0
 runtime_minutes: null
@@ -335,6 +335,7 @@ Hedda's married name is Hedda Tesman; Gabler is her maiden name. On the subject 
 | --- | --- |
 | Opened | 2001-10-04 |
 | Previewed from | — |
+| Previews | 17 |
 | Closed | 2002-01-13 |
 | Performances | 117 |
 | Intermissions | 0 |
@@ -367,6 +368,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1988-06-17"
   opening: "1988-06-26"
   closing: "1988-09-04"
 counts:
-  previews: null
+  previews: 11
   performances: 81
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1988-06-26"
       end: "1988-09-04"
@@ -135,7 +135,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frau Fahrenkopf"
+      performer: "Kathleen Marsh"
+      person_id: "pbp-kathleenmarsh"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Hank; Herr Fahrenkopf; Jake Latta; The Reverend T. Lawrence Shannon; Wolfgang"
+      performer: "Robert Emmet"
+      person_id: "pbp-robertemmet"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte Goodall; Frau Fahrenkopf"
+      performer: "Chandra Lee"
+      person_id: "15804"
+      covers: null
+      start: null
+      end: null
+    - character: "Pancho; Pedro"
+      performer: "Jonathan Mann"
+      person_id: "59166"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Jelkes; Hilda; Maxine Faulk; Miss Judith Fellowes"
+      performer: "Kathleen Marsh"
+      person_id: "pbp-kathleenmarsh"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -147,6 +178,18 @@ people:
       role: "director"
       name: "Theodore Mann"
       person_id: "104166"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Producing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "costume designer"
       name: "Jennifer Von+Mayrhauser"
@@ -159,10 +202,25 @@ people:
       role: "scenic designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Nelson"
+      person_id: "93005"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
@@ -170,6 +228,12 @@ people:
     - role: "stage manager"
       name: "Hare"
       person_id: "112063"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Stage Manager"
+      name: "Wm. Hare"
+      person_id: "pbp-wmhare"
   orchestra: []
   replacements: []
 box_office:
@@ -260,11 +324,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -290,7 +351,7 @@ sources:
 
 # The Night of the Iguana
 
-*Revival play · opened 26 June 1988 at the Circle in the Square (Broadway), New York*
+*Revival play · opened 26 June 1988 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -301,12 +362,13 @@ The Night of the Iguana is a stage play written by American author Tennessee Wil
 | Field | Value |
 | --- | --- |
 | Opened | 1988-06-26 |
-| Previewed from | — |
+| Previewed from | 1988-06-17 |
+| Previews | 11 |
 | Closed | 1988-09-04 |
 | Performances | 81 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -319,6 +381,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Charlotte Goodall | Marita Geraghty |
 | Frau Fahrenkopf | "i" Kathleen Marsh |
+| Frau Fahrenkopf | Kathleen Marsh |
 | Hank | Jonathan Mann |
 | Hannah Jelkes | Maria Tucci |
 | Herr Fahrenkopf | Christopher Martin |
@@ -337,7 +400,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlotte Goodall; Frau Fahrenkopf | Chandra Lee | Understudy/Swing |
+| Hank; Herr Fahrenkopf; Jake Latta; The Reverend T. Lawrence Shannon; Wolfgang | Robert Emmet | Understudy/Swing |
+| Hannah Jelkes; Hilda; Maxine Faulk; Miss Judith Fellowes | Kathleen Marsh | Understudy/Swing |
+| Pancho; Pedro | Jonathan Mann | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -347,6 +419,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Theodore Mann |
+| Producing Director | Paul Libin |
 | assistant to the director | Mina Yakim |
 | director | Theodore Mann |
 
@@ -354,6 +429,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Richard Nelson |
+| Scenic Design | Zack Brown |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Richard Nelson |
 | scenic designer | Zack Brown |
@@ -362,6 +440,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Company Manager | Susan Elrod |
+| Press Representative | Leo Stern |
+| Producer | Circle in the Square |
+| Senior Press Agent | Merle Debuskey |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | Leo Stern |
@@ -373,6 +457,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
+| Stage Manager | Wm. Hare |
 | production stage manager | Michael F Ritchie |
 | stage manager | Hare |
 
@@ -384,6 +470,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Vocal Coach | Nora Dunfee |
+| Writer | Tennessee Williams |
 | playwright | Tennessee Williams |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | vocal coach | Nora Dunfee |
@@ -419,15 +507,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

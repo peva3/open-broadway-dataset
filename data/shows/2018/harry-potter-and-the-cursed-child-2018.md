@@ -14,12 +14,12 @@ dates:
   closing: null
 counts:
   previews: null
-  performances: 0
+  performances: 2828
   intermissions: 2
 runtime_minutes: 315
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "2018-04-22"
       end: null
@@ -282,6 +282,503 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harry Potter"
+      performer: "Jamie Parker"
+      person_id: "52357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Skelley"
+      person_id: "pbp-johnskelley"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew James Thomas"
+      person_id: "76717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Haggard"
+      person_id: "pbp-stevehaggard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Snyder"
+      person_id: "52161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hermione Granger"
+      performer: "Noma Dumezweni"
+      person_id: "85140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Ellena Christopher"
+      person_id: "pbp-rachelellenachristopher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cara Ricketts"
+      person_id: "14175"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Leslie"
+      person_id: "pbp-rachelleslie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenny Jules"
+      person_id: "54657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ron Weasley; Ensemble"
+      performer: "Paul Thornley"
+      person_id: "88044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Harrington"
+      person_id: "76586"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Fredrick"
+      person_id: "pbp-danielfredrick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Abeles"
+      person_id: "21472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Mueller"
+      person_id: "pbp-mattmueller"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginny Potter"
+      performer: "Poppy Miller"
+      person_id: "90338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jocelyn Maher"
+      person_id: "pbp-jocelynmaher"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Trish Lindstrom"
+      person_id: "pbp-trishlindstrom"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Killough"
+      person_id: "98750"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angela Reed"
+      person_id: "4985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erica Sweany"
+      person_id: "31311"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diane Davis"
+      person_id: "23361"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Albus Potter"
+      performer: "Sam Clemmett"
+      person_id: "98057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emmet Smith"
+      person_id: "pbp-emmetsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Serino"
+      person_id: "pbp-alexserino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joel Meyers"
+      person_id: "pbp-joelmeyers"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Romney"
+      person_id: "52101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicholas Podany"
+      person_id: "pbp-nicholaspodany"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Scorpius Malfoy"
+      performer: "Anthony Boyle"
+      person_id: "6132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aidan Close"
+      person_id: "pbp-aidanclose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Erik Christopher Peterson"
+      person_id: "pbp-erikchristopherpeterson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brady Dalton Richards"
+      person_id: "pbp-bradydaltonrichards"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bubba Weiler"
+      person_id: "pbp-bubbaweiler"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Draco Malfoy"
+      performer: "Alex Price"
+      person_id: "2534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Felton"
+      person_id: "pbp-tomfelton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ben Horner"
+      person_id: "9217"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aaron Bartz"
+      person_id: "pbp-aaronbartz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonno Roberts"
+      person_id: "59235"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Abeles"
+      person_id: "21472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brian Thomas Abraham"
+      person_id: "pbp-brianthomasabraham"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Shirine Babb"
+      person_id: "99869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jess Barbagallo"
+      person_id: "55067"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stephen Bradbury"
+      person_id: "101210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lauren Nicole Cipoletti"
+      person_id: "65086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joshua De Jesus"
+      person_id: "pbp-joshuadejesus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jessie Fisher"
+      person_id: "55255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Richard Gallagher"
+      person_id: "92748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Susan Heyward"
+      person_id: "102107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Edward James Hyland"
+      person_id: "28019"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Chris Jarman"
+      person_id: "pbp-chrisjarman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Byron Jennings"
+      person_id: "13638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Katie Kreisler"
+      person_id: "62765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joey Labrasca"
+      person_id: "56660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Andrew Long"
+      person_id: "4751"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kathryn Meisle"
+      person_id: "62662"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Angela Reed"
+      person_id: "4985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Dave Register"
+      person_id: "21439"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Adeola Role"
+      person_id: "1087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James Romney"
+      person_id: "52101"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nathan Salstone"
+      person_id: "83945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Malika Samuel"
+      person_id: "71802"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alanna Saunders"
+      person_id: "1976"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David St Louis"
+      person_id: "22306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Stuart Ward"
+      person_id: "101879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Madeline Weinstein"
+      person_id: "71371"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Alex Weisman"
+      person_id: "2557"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Benjamin Wheelwright"
+      person_id: "9457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Will Coombs"
+      person_id: "109939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Landon Maas"
+      person_id: "pbp-landonmaas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Olivia Bond"
+      person_id: "pbp-oliviabond"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Brooklyn Shuck"
+      person_id: "13082"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -290,6 +787,14 @@ people:
       role: "music supervisor and arranger"
       name: "Martin Lowe"
       person_id: "75307"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Martin Lowe"
+      person_id: "75307"
+    - department: "music"
+      role: "Composer & Arranger"
+      name: "Imogen Heap"
+      person_id: "48181"
     - department: "direction"
       role: "us resident director"
       name: "Benjamin Shaw"
@@ -314,6 +819,106 @@ people:
       role: "us associate movement director"
       name: "Yasmine Lee"
       person_id: "112244"
+    - department: "direction"
+      role: "Director"
+      name: "John Tiffany"
+      person_id: "58679"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Steven Hoggett"
+      person_id: "101660"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "UK Casting Director"
+      name: "Julia Horan"
+      person_id: "pbp-juliahoran"
+    - department: "direction"
+      role: "US Associate Director"
+      name: "Whitney Mosery"
+      person_id: "109806"
+    - department: "direction"
+      role: "International Associate Director"
+      name: "Des Kennedy"
+      person_id: "23161"
+    - department: "direction"
+      role: "US Resident Director"
+      name: "Benjamin Shaw"
+      person_id: "9444"
+    - department: "direction"
+      role: "International Associate Movement Director"
+      name: "Neil Bettles"
+      person_id: "84102"
+    - department: "direction"
+      role: "U.K. Resident Movement Director"
+      name: "Nuno Silva"
+      person_id: "pbp-nunosilva"
+    - department: "direction"
+      role: "US Associate Movement Director"
+      name: "Yasmine Lee"
+      person_id: "112244"
+    - department: "direction"
+      role: "International Technical Director"
+      name: "Gary Beestone"
+      person_id: "pbp-garybeestone"
+    - department: "direction"
+      role: "Assistant Technical Director"
+      name: "Jordan Noble-Davies"
+      person_id: "pbp-jordannobledavies"
+    - department: "direction"
+      role: "US Casting Director"
+      name: "Alexandre Bleau"
+      person_id: "pbp-alexandrebleau"
+    - department: "direction"
+      role: "US Associate Director"
+      name: "Jimmy Maize"
+      person_id: "55679"
+    - department: "direction"
+      role: "US Associate Director"
+      name: "Benjamin Shaw"
+      person_id: "9444"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Conner Wilson"
+      person_id: "pbp-connerwilson"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Banji Aborisade"
+      person_id: "pbp-banjiaborisade"
+    - department: "direction"
+      role: "US Associate Movement Director"
+      name: "Nuno Silva"
+      person_id: "pbp-nunosilva"
+    - department: "direction"
+      role: "US Assistant Movement Director"
+      name: "Alessandra Marconi"
+      person_id: "pbp-alessandramarconi"
+    - department: "direction"
+      role: "Assistant Movement Director"
+      name: "Timothy Hughes"
+      person_id: "105065"
+    - department: "direction"
+      role: "US Associate Movement Director"
+      name: "Chelsey Arce"
+      person_id: "pbp-chelseyarce"
+    - department: "direction"
+      role: "Movement Director"
+      name: "John Alix"
+      person_id: "pbp-johnalix"
+    - department: "direction"
+      role: "Associate Movement Director"
+      name: "Benjamin Wheelwright"
+      person_id: "9457"
+    - department: "direction"
+      role: "Resident Movement Director"
+      name: "Benjamin Wheelwright"
+      person_id: "9457"
+    - department: "direction"
+      role: "Marketing Director, Broadway"
+      name: "Jason Zammit"
+      person_id: "pbp-jasonzammit"
     - department: "design"
       role: "video designer"
       name: "Ash J Woodward"
@@ -342,6 +947,106 @@ people:
       role: "costume design supervisor"
       name: "Sabine Lamaitre"
       person_id: "97737"
+    - department: "design"
+      role: "Set Designer"
+      name: "Christine Jones"
+      person_id: "17932"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Katrina Lindsay"
+      person_id: "62786"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Neil Austin"
+      person_id: "84098"
+    - department: "design"
+      role: "Co-Video Designer"
+      name: "Ash J Woodward"
+      person_id: "7456"
+    - department: "design"
+      role: "Co-Video Designer"
+      name: "Finn Ross"
+      person_id: "33771"
+    - department: "design"
+      role: "Sound Designer"
+      name: "Gareth Fry"
+      person_id: "37592"
+    - department: "design"
+      role: "Hair, Wigs & Make-up"
+      name: "Carole Hancock"
+      person_id: "14866"
+    - department: "design"
+      role: "Original Special Effects Designer"
+      name: "Jeremy Chernick"
+      person_id: "54717"
+    - department: "design"
+      role: "US Associate Scenic Designer"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "US Assistant Scenic Designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "US Assistant Scenic Designer"
+      name: "Mary Hamrick"
+      person_id: "75835"
+    - department: "design"
+      role: "US Assistant Scenic Designer"
+      name: "Mia Cook"
+      person_id: "pbp-miacook"
+    - department: "design"
+      role: "International Costume Design Associate"
+      name: "Sabine Lemaître"
+      person_id: "pbp-sabinelemaitre"
+    - department: "design"
+      role: "US Associate Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "US Assistant Costume Designer"
+      name: "Dana Burkart"
+      person_id: "20778"
+    - department: "design"
+      role: "International Associate Lighting Designer"
+      name: "Nick Solyom"
+      person_id: "84715"
+    - department: "design"
+      role: "US Assistant Lighting Designer"
+      name: "Jennifer Reiser"
+      person_id: "pbp-jenniferreiser"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Pete Malkin"
+      person_id: "88978"
+    - department: "design"
+      role: "US Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "US Hair Associate"
+      name: "Liz Printz"
+      person_id: "pbp-lizprintz"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Adrienne Clare Wasserman"
+      person_id: "pbp-adrienneclarewasserman"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Lisa Zinni"
+      person_id: "68067"
+    - department: "design"
+      role: "US Assistant Costume Designer"
+      name: "Rachel Townsend"
+      person_id: "pbp-racheltownsend"
+    - department: "design"
+      role: "US Assistant Lighting Designer"
+      name: "Bailey Costa"
+      person_id: "pbp-baileycosta"
+    - department: "design"
+      role: "US Associate Sound Designer"
+      name: "Will Pickens"
+      person_id: "110030"
   producers:
     - role: "producer"
       name: "Harry Potter Theatrical Productions"
@@ -349,9 +1054,512 @@ people:
     - role: "executive producer"
       name: "Pam Skinner"
       person_id: "86603"
-  crew: []
+    - role: "Producer"
+      name: "Sonia Friedman Productions"
+      person_id: "100523"
+    - role: "Producer"
+      name: "Colin Callender"
+      person_id: "pbp-colincallender"
+    - role: "Producer"
+      name: "Harry Potter Theatrical Productions"
+      person_id: "44315"
+    - role: "Associate Producer for Sonia Friedman Productions"
+      name: "Thomas Swayne"
+      person_id: "pbp-thomasswayne"
+  crew:
+    - role: "Assistant Stage Manager"
+      name: "Derek Michael DiGregorio"
+      person_id: "pbp-derekmichaeldigregorio"
+    - role: "Production Stage Manager"
+      name: "Rolt Smith"
+      person_id: "95559"
+    - role: "Stage Manager"
+      name: "Frank Lombardi"
+      person_id: "35687"
+    - role: "Assistant Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "Assistant Stage Manager"
+      name: "Ryan B. Gibbs"
+      person_id: "pbp-ryanbgibbs"
+    - role: "Assistant Stage Manager"
+      name: "Rachel Sterner"
+      person_id: "pbp-rachelsterner"
+    - role: "Stage Manager"
+      name: "Melissa Chacón"
+      person_id: "pbp-melissachacon"
+    - role: "Assistant Stage Manager"
+      name: "Johnny Milani"
+      person_id: "58959"
+    - role: "Assistant Stage Manager"
+      name: "Nicholas Ibarguen"
+      person_id: "pbp-nicholasibarguen"
+    - role: "Assistant Stage Manager"
+      name: "Andrew Carnero"
+      person_id: "pbp-andrewcarnero"
+    - role: "Stage Manager"
+      name: "Derek Michael DiGregorio"
+      person_id: "pbp-derekmichaeldigregorio"
+    - role: "Stage Manager"
+      name: "Rachel Sterner"
+      person_id: "pbp-rachelsterner"
+    - role: "Production Stage Manager"
+      name: "Rachel Sterner"
+      person_id: "pbp-rachelsterner"
+    - role: "Production Stage Manager"
+      name: "Timothy R Semon"
+      person_id: "105093"
+    - role: "Production Stage Manager"
+      name: "Julie DeVore"
+      person_id: "pbp-juliedevore"
+    - role: "Production Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "Stage Manager"
+      name: "Andrea Saraffian"
+      person_id: "4600"
+    - role: "Stage Manager"
+      name: "Madison DeCoske"
+      person_id: "pbp-madisondecoske"
+    - role: "Assistant Stage Manager"
+      name: "Madison DeCoske"
+      person_id: "pbp-madisondecoske"
+    - role: "Assistant Stage Manager"
+      name: "Christopher Flores"
+      person_id: "pbp-christopherflores"
+    - role: "Assistant Stage Manager"
+      name: "Alexander Allen"
+      person_id: "pbp-alexanderallen"
+    - role: "Assistant Stage Manager"
+      name: "Matthew Kurtis Lutz"
+      person_id: "pbp-matthewkurtislutz"
+    - role: "Assistant Stage Manager"
+      name: "Maia Tivony"
+      person_id: "pbp-maiativony"
+    - role: "Assistant Stage Manager"
+      name: "Ryan W. Gardner"
+      person_id: "pbp-ryanwgardner"
+    - role: "Assistant Stage Manager"
+      name: "Vanessa M. Coakley"
+      person_id: "pbp-vanessamcoakley"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stephen Spinella"
+      person_id: "101406"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ted Deasy"
+      person_id: "103195"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Timothy Hughes"
+      person_id: "105065"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Will Carlyon"
+      person_id: "109933"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Zell Steele Morrow"
+      person_id: "112551"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dan Piering"
+      person_id: "20724"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Erica Sweany"
+      person_id: "31311"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Eva Kaminsky"
+      person_id: "32613"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gabrielle Reid"
+      person_id: "37472"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Geoffrey Wade"
+      person_id: "38228"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jack Koenig"
+      person_id: "50390"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "James Brown III"
+      person_id: "51260"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jamie Jackson"
+      person_id: "52348"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jane Bruce"
+      person_id: "52493"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Khadija Tariyan"
+      person_id: "63739"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kimberly Dodson"
+      person_id: "63844"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kristen Martin"
+      person_id: "64140"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Baylen Thomas"
+      person_id: "8704"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ben Horner"
+      person_id: "9217"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Scott Drummond"
+      person_id: "98957"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Aaron Bartz"
+      person_id: "pbp-aaronbartz"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Abbi Hawk"
+      person_id: "pbp-abbihawk"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alexandra Peter"
+      person_id: "pbp-alexandrapeter"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Alexis Gordon"
+      person_id: "pbp-alexisgordon"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Allie Re"
+      person_id: "pbp-alliere"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Antoinette Robinson"
+      person_id: "pbp-antoinetterobinson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ayanna Nicole Thomas"
+      person_id: "pbp-ayannanicolethomas"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Bradley Patchett"
+      person_id: "pbp-bradleypatchett"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Caleb Hafen"
+      person_id: "pbp-calebhafen"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Casey Butler"
+      person_id: "pbp-caseybutler"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Catherine Ashmore Bradley"
+      person_id: "pbp-catherineashmorebradley"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Chadd Alexander"
+      person_id: "pbp-chaddalexander"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Chance Marshaun Hill"
+      person_id: "pbp-chancemarshaunhill"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Chelsey Arce"
+      person_id: "pbp-chelseyarce"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dani Goldberg"
+      person_id: "pbp-danigoldberg"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Danny Bó"
+      person_id: "pbp-dannybo"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dan Plehal"
+      person_id: "pbp-danplehal"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Darby Breedlove"
+      person_id: "pbp-darbybreedlove"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ebony Blake"
+      person_id: "pbp-ebonyblake"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Eleasha Gamble"
+      person_id: "pbp-eleashagamble"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Emily Schultheis"
+      person_id: "pbp-emilyschultheis"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Eric Cheung"
+      person_id: "pbp-ericcheung"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Erik Evan Olson"
+      person_id: "pbp-erikevanolson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Erin Chupinsky"
+      person_id: "pbp-erinchupinsky"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Fiona Reid"
+      person_id: "pbp-fionareid"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Gary-Kayi Fletcher"
+      person_id: "pbp-garykayifletcher"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Grace DeAmicis"
+      person_id: "pbp-gracedeamicis"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Imani Jade Powers"
+      person_id: "pbp-imanijadepowers"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Irving Dyson Jr."
+      person_id: "pbp-irvingdysonjr"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Isaac Phaman Reynolds"
+      person_id: "pbp-isaacphamanreynolds"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jack Hatcher"
+      person_id: "pbp-jackhatcher"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jack Pravda"
+      person_id: "pbp-jackpravda"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "James Cribbins"
+      person_id: "pbp-jamescribbins"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jamyl Dobson"
+      person_id: "pbp-jamyldobson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Janae Hammond"
+      person_id: "pbp-janaehammond"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jax Jackson"
+      person_id: "pbp-jaxjackson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jay Mack"
+      person_id: "pbp-jaymack"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jennifer Thiessen"
+      person_id: "pbp-jenniferthiessen"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "John Alix"
+      person_id: "pbp-johnalix"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jonathan Gordon"
+      person_id: "pbp-jonathangordon"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Josh Bates"
+      person_id: "pbp-joshbates"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Judith Lightfoot Clarke"
+      person_id: "pbp-judithlightfootclarke"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Julius Williams"
+      person_id: "pbp-juliuswilliams"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kaléa Leverette"
+      person_id: "pbp-kalealeverette"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Karen Janes Woditsch"
+      person_id: "pbp-karenjaneswoditsch"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Katherine Reis"
+      person_id: "pbp-katherinereis"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kevin Matthew Reyes"
+      person_id: "pbp-kevinmatthewreyes"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kevin Rico"
+      person_id: "pbp-kevinrico"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kiaya Scott"
+      person_id: "pbp-kiayascott"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kira Fath"
+      person_id: "pbp-kirafath"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kira Player"
+      person_id: "pbp-kiraplayer"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kyle Hines"
+      person_id: "pbp-kylehines"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lauryn Hayes"
+      person_id: "pbp-laurynhayes"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Logan Becker"
+      person_id: "pbp-loganbecker"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Logan James Hall"
+      person_id: "pbp-loganjameshall"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Makayla Joy Connolly"
+      person_id: "pbp-makaylajoyconnolly"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Maren Searle"
+      person_id: "pbp-marensearle"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Markcus Blair"
+      person_id: "pbp-markcusblair"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Maxim Chlumecky"
+      person_id: "pbp-maximchlumecky"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Megan Byrne"
+      person_id: "pbp-meganbyrne"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Michela Cannon"
+      person_id: "pbp-michelacannon"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nadia Brown"
+      person_id: "pbp-nadiabrown"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nick Hyland"
+      person_id: "pbp-nickhyland"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Oge Agulué"
+      person_id: "pbp-ogeagulue"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Patrick Du Laney"
+      person_id: "pbp-patrickdulaney"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Quinn Blades"
+      person_id: "pbp-quinnblades"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Rachel Leslie"
+      person_id: "pbp-rachelleslie"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Reese Sebastian Diaz"
+      person_id: "pbp-reesesebastiandiaz"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Riley Thad Young"
+      person_id: "pbp-rileythadyoung"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Samaria Nixon-Fleming"
+      person_id: "pbp-samarianixonfleming"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sara Farb"
+      person_id: "pbp-sarafarb"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sarita Amani Nash"
+      person_id: "pbp-saritaamaninash"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sophie Hearn"
+      person_id: "pbp-sophiehearn"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Spencer LaRue"
+      person_id: "pbp-spencerlarue"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Stephanie Gomérez"
+      person_id: "pbp-stephaniegomerez"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Steve Haggard"
+      person_id: "pbp-stevehaggard"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Timmy Thompson"
+      person_id: "pbp-timmythompson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tom Stephens"
+      person_id: "pbp-tomstephens"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "William Bednar"
+      person_id: "pbp-williambednar"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Will Rhem Jr."
+      person_id: "pbp-willrhemjr"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Zachary Lindberg"
+      person_id: "pbp-zacharylindberg"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Zoë Feigelson"
+      person_id: "pbp-zoefeigelson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Brittany Zeinstra"
+      person_id: "13032"
+      character: "Ensemble; Ensemble"
+    - role: "Replacement Performer"
+      name: "Maya Jerome Thomas"
+      person_id: "pbp-mayajeromethomas"
+      character: "Ensemble; Ensemble"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-03-25"
@@ -2359,9 +3567,9 @@ flags:
   - "no-understudies"
 gaps:
   - "No closing date recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2387,7 +3595,7 @@ sources:
 
 # Harry Potter and the Cursed Child
 
-*Original play · opened 22 April 2018 at the Lyric Theatre (Broadway), New York*
+*Original play · opened 22 April 2018 at the Lyric Theatre, New York*
 
 ## Summary
 
@@ -2400,11 +3608,12 @@ Since its premiere, Harry Potter and the Cursed Child has received mostly positi
 | --- | --- |
 | Opened | 2018-04-22 |
 | Previewed from | 2018-03-16 |
+| Previews | unknown |
 | Closed | open-ended |
-| Performances | unknown |
+| Performances | 2,828 |
 | Intermissions | 2 |
 | Runtime | 315 minutes |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -2416,10 +3625,48 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Albus | Sam Clemmett |
+| Albus Potter | Sam Clemmett |
 | Draco | Alex Price |
+| Draco Malfoy | Alex Price |
+| Ensemble | Stephen Bradbury |
+| Ensemble | Stuart Ward |
+| Ensemble | Susan Heyward |
+| Ensemble | Adeola Role |
+| Ensemble | Will Coombs |
+| Ensemble | Brooklyn Shuck |
+| Ensemble | Byron Jennings |
+| Ensemble | Alanna Saunders |
+| Ensemble | Dave Register |
+| Ensemble | David Abeles |
+| Ensemble | David St Louis |
+| Ensemble | Alex Weisman |
+| Ensemble | Edward James Hyland |
+| Ensemble | Andrew Long |
+| Ensemble | Angela Reed |
+| Ensemble | James Romney |
+| Ensemble | Jess Barbagallo |
+| Ensemble | Jessie Fisher |
+| Ensemble | Joey Labrasca |
+| Ensemble | Kathryn Meisle |
+| Ensemble | Katie Kreisler |
+| Ensemble | Lauren Nicole Cipoletti |
+| Ensemble | Madeline Weinstein |
+| Ensemble | Malika Samuel |
+| Ensemble | Nathan Salstone |
+| Ensemble | Richard Gallagher |
+| Ensemble | Benjamin Wheelwright |
+| Ensemble | Shirine Babb |
+| Ensemble | Brian Thomas Abraham |
+| Ensemble | Chris Jarman |
+| Ensemble | Joshua De Jesus |
+| Ensemble | Landon Maas |
+| Ensemble | Olivia Bond |
 | Ginny | Poppy Miller |
+| Ginny Potter | Poppy Miller |
 | Harry | Jamie Parker |
+| Harry Potter | Jamie Parker |
 | Hermione | Noma Dumezweni |
+| Hermione Granger | Noma Dumezweni |
 | Performer | Stephen Bradbury |
 | Performer | Stuart Ward |
 | Performer | Susan Heyward |
@@ -2450,7 +3697,40 @@ No pre-Broadway engagement recorded.
 | Performer | Benjamin Wheelwright |
 | Performer | Shirine Babb |
 | Ron | Paul Thornley |
+| Ron Weasley; Ensemble | Paul Thornley |
 | Scorpius | Anthony Boyle |
+| Scorpius Malfoy | Anthony Boyle |
+| Unnamed role | Cara Ricketts |
+| Unnamed role | David Abeles |
+| Unnamed role | Diane Davis |
+| Unnamed role | Erica Sweany |
+| Unnamed role | Angela Reed |
+| Unnamed role | James Romney |
+| Unnamed role | James Snyder |
+| Unnamed role | Jenny Jules |
+| Unnamed role | Jonno Roberts |
+| Unnamed role | Matt Harrington |
+| Unnamed role | Matthew James Thomas |
+| Unnamed role | Ben Horner |
+| Unnamed role | Sarah Killough |
+| Unnamed role | Aaron Bartz |
+| Unnamed role | Aidan Close |
+| Unnamed role | Alex Serino |
+| Unnamed role | Brady Dalton Richards |
+| Unnamed role | Bubba Weiler |
+| Unnamed role | Daniel Fredrick |
+| Unnamed role | Emmet Smith |
+| Unnamed role | Erik Christopher Peterson |
+| Unnamed role | Jocelyn Maher |
+| Unnamed role | Joel Meyers |
+| Unnamed role | John Skelley |
+| Unnamed role | Matt Mueller |
+| Unnamed role | Nicholas Podany |
+| Unnamed role | Rachel Ellena Christopher |
+| Unnamed role | Rachel Leslie |
+| Unnamed role | Steve Haggard |
+| Unnamed role | Tom Felton |
+| Unnamed role | Trish Lindstrom |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -2458,16 +3738,146 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Stephen Spinella | Replacement Performer |
+| Ensemble | Ted Deasy | Replacement Performer |
+| Ensemble | Timothy Hughes | Replacement Performer |
+| Ensemble | Will Carlyon | Replacement Performer |
+| Ensemble | Zell Steele Morrow | Replacement Performer |
+| Ensemble | Dan Piering | Replacement Performer |
+| Ensemble | Erica Sweany | Replacement Performer |
+| Ensemble | Eva Kaminsky | Replacement Performer |
+| Ensemble | Gabrielle Reid | Replacement Performer |
+| Ensemble | Geoffrey Wade | Replacement Performer |
+| Ensemble | Jack Koenig | Replacement Performer |
+| Ensemble | James Brown III | Replacement Performer |
+| Ensemble | Jamie Jackson | Replacement Performer |
+| Ensemble | Jane Bruce | Replacement Performer |
+| Ensemble | Khadija Tariyan | Replacement Performer |
+| Ensemble | Kimberly Dodson | Replacement Performer |
+| Ensemble | Kristen Martin | Replacement Performer |
+| Ensemble | Baylen Thomas | Replacement Performer |
+| Ensemble | Ben Horner | Replacement Performer |
+| Ensemble | Scott Drummond | Replacement Performer |
+| Ensemble | Aaron Bartz | Replacement Performer |
+| Ensemble | Abbi Hawk | Replacement Performer |
+| Ensemble | Alexandra Peter | Replacement Performer |
+| Ensemble | Alexis Gordon | Replacement Performer |
+| Ensemble | Allie Re | Replacement Performer |
+| Ensemble | Antoinette Robinson | Replacement Performer |
+| Ensemble | Ayanna Nicole Thomas | Replacement Performer |
+| Ensemble | Bradley Patchett | Replacement Performer |
+| Ensemble | Caleb Hafen | Replacement Performer |
+| Ensemble | Casey Butler | Replacement Performer |
+| Ensemble | Catherine Ashmore Bradley | Replacement Performer |
+| Ensemble | Chadd Alexander | Replacement Performer |
+| Ensemble | Chance Marshaun Hill | Replacement Performer |
+| Ensemble | Chelsey Arce | Replacement Performer |
+| Ensemble | Dani Goldberg | Replacement Performer |
+| Ensemble | Danny Bó | Replacement Performer |
+| Ensemble | Dan Plehal | Replacement Performer |
+| Ensemble | Darby Breedlove | Replacement Performer |
+| Ensemble | Ebony Blake | Replacement Performer |
+| Ensemble | Eleasha Gamble | Replacement Performer |
+| Ensemble | Emily Schultheis | Replacement Performer |
+| Ensemble | Eric Cheung | Replacement Performer |
+| Ensemble | Erik Evan Olson | Replacement Performer |
+| Ensemble | Erin Chupinsky | Replacement Performer |
+| Ensemble | Fiona Reid | Replacement Performer |
+| Ensemble | Gary-Kayi Fletcher | Replacement Performer |
+| Ensemble | Grace DeAmicis | Replacement Performer |
+| Ensemble | Imani Jade Powers | Replacement Performer |
+| Ensemble | Irving Dyson Jr. | Replacement Performer |
+| Ensemble | Isaac Phaman Reynolds | Replacement Performer |
+| Ensemble | Jack Hatcher | Replacement Performer |
+| Ensemble | Jack Pravda | Replacement Performer |
+| Ensemble | James Cribbins | Replacement Performer |
+| Ensemble | Jamyl Dobson | Replacement Performer |
+| Ensemble | Janae Hammond | Replacement Performer |
+| Ensemble | Jax Jackson | Replacement Performer |
+| Ensemble | Jay Mack | Replacement Performer |
+| Ensemble | Jennifer Thiessen | Replacement Performer |
+| Ensemble | John Alix | Replacement Performer |
+| Ensemble | Jonathan Gordon | Replacement Performer |
+| Ensemble | Josh Bates | Replacement Performer |
+| Ensemble | Judith Lightfoot Clarke | Replacement Performer |
+| Ensemble | Julius Williams | Replacement Performer |
+| Ensemble | Kaléa Leverette | Replacement Performer |
+| Ensemble | Karen Janes Woditsch | Replacement Performer |
+| Ensemble | Katherine Reis | Replacement Performer |
+| Ensemble | Kevin Matthew Reyes | Replacement Performer |
+| Ensemble | Kevin Rico | Replacement Performer |
+| Ensemble | Kiaya Scott | Replacement Performer |
+| Ensemble | Kira Fath | Replacement Performer |
+| Ensemble | Kira Player | Replacement Performer |
+| Ensemble | Kyle Hines | Replacement Performer |
+| Ensemble | Lauryn Hayes | Replacement Performer |
+| Ensemble | Logan Becker | Replacement Performer |
+| Ensemble | Logan James Hall | Replacement Performer |
+| Ensemble | Makayla Joy Connolly | Replacement Performer |
+| Ensemble | Maren Searle | Replacement Performer |
+| Ensemble | Markcus Blair | Replacement Performer |
+| Ensemble | Maxim Chlumecky | Replacement Performer |
+| Ensemble | Megan Byrne | Replacement Performer |
+| Ensemble | Michela Cannon | Replacement Performer |
+| Ensemble | Nadia Brown | Replacement Performer |
+| Ensemble | Nick Hyland | Replacement Performer |
+| Ensemble | Oge Agulué | Replacement Performer |
+| Ensemble | Patrick Du Laney | Replacement Performer |
+| Ensemble | Quinn Blades | Replacement Performer |
+| Ensemble | Rachel Leslie | Replacement Performer |
+| Ensemble | Reese Sebastian Diaz | Replacement Performer |
+| Ensemble | Riley Thad Young | Replacement Performer |
+| Ensemble | Samaria Nixon-Fleming | Replacement Performer |
+| Ensemble | Sara Farb | Replacement Performer |
+| Ensemble | Sarita Amani Nash | Replacement Performer |
+| Ensemble | Sophie Hearn | Replacement Performer |
+| Ensemble | Spencer LaRue | Replacement Performer |
+| Ensemble | Stephanie Gomérez | Replacement Performer |
+| Ensemble | Steve Haggard | Replacement Performer |
+| Ensemble | Timmy Thompson | Replacement Performer |
+| Ensemble | Tom Stephens | Replacement Performer |
+| Ensemble | William Bednar | Replacement Performer |
+| Ensemble | Will Rhem Jr. | Replacement Performer |
+| Ensemble | Zachary Lindberg | Replacement Performer |
+| Ensemble | Zoë Feigelson | Replacement Performer |
+| Ensemble; Ensemble | Brittany Zeinstra | Replacement Performer |
+| Ensemble; Ensemble | Maya Jerome Thomas | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer & Arranger | Imogen Heap |
+| Music Supervisor | Martin Lowe |
 | music supervisor and arranger | Martin Lowe |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Banji Aborisade |
+| Assistant Movement Director | Timothy Hughes |
+| Assistant Technical Director | Jordan Noble-Davies |
+| Associate Director | Conner Wilson |
+| Associate Movement Director | Benjamin Wheelwright |
+| Director | John Tiffany |
+| International Associate Director | Des Kennedy |
+| International Associate Movement Director | Neil Bettles |
+| International Technical Director | Gary Beestone |
+| Marketing Director, Broadway | Jason Zammit |
+| Movement Director | John Alix, Steven Hoggett |
+| Resident Movement Director | Benjamin Wheelwright |
+| U.K. Resident Movement Director | Nuno Silva |
+| UK Casting Director | Julia Horan |
+| US Assistant Movement Director | Alessandra Marconi |
+| US Associate Director | Benjamin Shaw, Jimmy Maize, Whitney Mosery |
+| US Associate Movement Director | Chelsey Arce, Nuno Silva, Yasmine Lee |
+| US Casting Director | Alexandre Bleau, Jim Carnahan |
+| US Resident Director | Benjamin Shaw |
 | associate director | Des Kennedy |
 | associate movement director | Neil Bettles |
 | director | John Tiffany |
@@ -2479,6 +3889,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Costume Designer | Adrienne Clare Wasserman, Lisa Zinni |
+| Associate Sound Designer | Pete Malkin |
+| Co-Video Designer | Ash J Woodward, Finn Ross |
+| Costume Designer | Katrina Lindsay |
+| Hair, Wigs & Make-up | Carole Hancock |
+| International Associate Lighting Designer | Nick Solyom |
+| International Costume Design Associate | Sabine Lemaître |
+| Lighting Designer | Neil Austin |
+| Original Special Effects Designer | Jeremy Chernick |
+| Set Designer | Christine Jones |
+| Sound Designer | Gareth Fry |
+| US Assistant Costume Designer | Dana Burkart, Rachel Townsend |
+| US Assistant Lighting Designer | Bailey Costa, Jennifer Reiser |
+| US Assistant Scenic Designer | A Ram Kim, Mary Hamrick, Mia Cook |
+| US Associate Costume Designer | Rachel Attridge |
+| US Associate Scenic Designer | Jason Ardizzone-West |
+| US Associate Sound Designer | Alex Hawthorn, Will Pickens |
+| US Hair Associate | Liz Printz |
 | costume design supervisor | Sabine Lamaitre |
 | costume designer | Katrina Lindsay |
 | lighting designer | Neil Austin |
@@ -2491,12 +3919,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising/Marketing/Digital | AKA, Michele Groner |
+| Assistant Company Manager | Grace Murray, Jae Weit, Kaylin Kellin, Michael Rudd |
+| Assistant General Manager | Caroline Knapp, Kiana Alexander, Liam Bierley, Mattea Cogliano-Benedict, Taylor Courtney |
+| Associate Company Manager | Grace Murray, Michael Rudd, Michelle Yard |
+| Associate General Manager | AJ Orth, Kate Egan, Lisa Jaeger, Mattea Cogliano-Benedict, Michael Demniak, Taylor Courtney |
+| Associate Producer for Sonia Friedman Productions | Thomas Swayne |
+| Commercial Press Representative | LaForce |
+| Company Manager | Adam Jackson, Claire Manning, Claire Trempe, Deirdre Murphy, Kate Egan |
+| General Manager | Kate Egan, Mattea Cogliano-Benedict, Michael Demniak |
+| General Press Representative | Aperture Public Relations |
+| Influencer Marketing | Our Time Influence |
+| Marketing Consultant | Michele Groner |
+| Press Representative | Adrian Bryan Brown, Angela Yamarone, Chris Boneau, Heath Schwartz, Jordan Goins, Kelly Guiod, Michelle Farabaugh |
+| Producer | Colin Callender, Harry Potter Theatrical Productions, Sonia Friedman Productions |
+| US Casting Associate | Alexandre Bleau |
 | executive producer | Pam Skinner |
 | producer | Harry Potter Theatrical Productions |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Alexander Allen, Andrea Saraffian, Andrew Carnero, Christopher Flores, Derek Michael DiGregorio, Johnny Milani, Madison DeCoske, Maia Tivony, Matthew Kurtis Lutz, Nicholas Ibarguen, Rachel Sterner, Ryan B. Gibbs, Ryan W. Gardner, Vanessa M. Coakley |
+| Production Stage Manager | Andrea Saraffian, Julie DeVore, Rachel Sterner, Rolt Smith, Timothy R Semon |
+| Stage Manager | Andrea Saraffian, Derek Michael DiGregorio, Frank Lombardi, Madison DeCoske, Melissa Chacón, Rachel Sterner |
 
 ## Orchestra
 
@@ -2506,6 +3953,33 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Martin Lowe |
+| Assistant Movement Captain | Dan Plehal, Logan James Hall, Will Rhem Jr. |
+| Based on an Original New Story by | JK Rowling, Jack Thorne, John Tiffany |
+| Illusions & Magic | Jamie Harrison |
+| Illusions & Magic Associate | Chris Fisher |
+| International Production Supervisor | Sam Hunter |
+| International Scenic Supervisor | Brett J Banakis |
+| Movement Captain | Chelsey Arce, James Brown III, John Alix |
+| Movement/Fight Captain | Adeola Role, Benjamin Wheelwright |
+| Music Editor | Phij Adams |
+| Music Production | Imogen Heap |
+| Playwright | Jack Thorne |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Manuel Harlan, Matthew Murphy |
+| Production Supervisor | Rolt Smith |
+| Social Media & Content | Ai, Industria |
+| U.K. Dialect Coach | Danièle Lydon |
+| U.S. Vocal Coach | Deborah Hecht |
+| U.S. Voice & Dialect Coach | Andrew Wade, Liz Hayes |
+| UK General Management | Sonia Friedman Productions |
+| US Associate Video Coordinator | Caite Hevner |
+| US General Management | Bespoke Theatricals |
+| US Illusions & Magic Assistant | Jesse Freedman |
+| US Illusions & Magic Associate | Skylar Fox |
+| US Video Assistant | Yana Biryükova |
+| US Video Coordinator | Caite Hevner |
+| Vocal Captain | Brian Thomas Abraham |
 | illusions and magic | Jamie Harrison |
 | illusions and magic associate | Chris Fisher |
 | movement | Steven Hoggett |
@@ -2561,9 +4035,9 @@ The play is divided into two parts, consisting of two acts each.
 ## Data Gaps
 
 - No closing date recorded.
+- Preview start is known but the number of previews is not recorded.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 

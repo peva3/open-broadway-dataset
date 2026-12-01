@@ -149,6 +149,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Father McKee"
+      performer: "Charles Rann Kennedy"
+      person_id: "16879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The R. F. D."
+      performer: "Bruno Wick"
+      person_id: "13285"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,16 +171,34 @@ people:
       role: "director"
       name: "Robert Perry"
       person_id: "94657"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Perry"
+      person_id: "94657"
     - department: "design"
       role: "scenic designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
     - role: "producer"
       name: "John Golden"
       person_id: "57569"
+    - role: "Producer"
+      name: "John Golden"
+      person_id: "57569"
   crew:
     - role: "stage manager"
+      name: "Earl McDonald"
+      person_id: "26415"
+    - role: "Stage Manager"
       name: "Earl McDonald"
       person_id: "26415"
   orchestra: []
@@ -240,6 +272,7 @@ They Knew What They Wanted is a 1924 play written by Sidney Howard. The play pre
 | --- | --- |
 | Opened | 1949-02-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-04-09 |
 | Performances | 61 |
 | Intermissions | 0 |
@@ -264,12 +297,14 @@ No pre-Broadway engagement recorded.
 | Farm-Hand | Jo Van Patten |
 | Farm-Hand | Madelon Morka |
 | Father McKee | Charles Kennedy |
+| Father McKee | Charles Rann Kennedy |
 | First Italian Mother | Delores Badaloni |
 | Giorgio | Victor Rendina |
 | Joe | Edward Andrews |
 | Second Italian Mother | Eole Gambarelli |
 | Son of First Italian Mother | Joseph Italiano |
 | The Doctor | Henry Jones |
+| The R. F. D. | Bruno Wick |
 | The R.F.D. | John Craven |
 | Tony | Paul Muni |
 
@@ -279,6 +314,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -287,18 +326,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Perry |
 | director | Robert Perry |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Charles Stewart |
+| Press Assistant | Robert Ganshaw |
+| Press Representative | Bernard Simon, Marjorie Barkentin |
+| Producer | John Golden |
 | general manager | Charles Stewart |
 | press assistant | Robert Ganshaw |
 | press representative | Bernard Simon |
@@ -308,6 +354,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Earl McDonald |
 | stage manager | Earl McDonald |
 
 ## Orchestra
@@ -318,6 +365,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Fox | Kenn Barr |
+| Writer | Sidney Howard |
 | assistant to mr. fox | Kenn Barr |
 | playwright | Sidney Howard |
 

@@ -80,12 +80,28 @@ people:
       role: "director (staging)"
       name: "Bretaigne Windust"
       person_id: "12773"
+    - department: "direction"
+      role: "Staging"
+      name: "Bretaigne Windust"
+      person_id: "12773"
     - department: "design"
       role: "lighting designer"
       name: "George Jenkins"
       person_id: "38939"
     - department: "design"
       role: "costume designer"
+      name: "Virginia Volland"
+      person_id: "108058"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
       name: "Virginia Volland"
       person_id: "108058"
   producers:
@@ -95,10 +111,19 @@ people:
     - role: "producer (by arrangement with)"
       name: "Wauna Paul"
       person_id: "109578"
+    - role: "Producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Producer"
+      name: "George Ross"
+      person_id: "39330"
   crew:
     - role: "stage manager"
       name: "Daniel S Broun"
       person_id: "21054"
+    - role: "Stage Manager"
+      name: "Daniel Broun"
+      person_id: "20871"
   orchestra: []
   replacements: []
 box_office:
@@ -162,6 +187,7 @@ sources:
 | --- | --- |
 | Opened | 1953-10-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-11-28 |
 | Performances | 37 |
 | Intermissions | 0 |
@@ -190,6 +216,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -198,12 +228,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Virginia Volland |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Virginia Volland |
 | lighting designer | George Jenkins |
 
@@ -211,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Choate, George Ross |
 | producer | George Ross |
 | producer (by arrangement with) | Wauna Paul |
 
@@ -218,6 +253,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Daniel Broun |
 | stage manager | Daniel S Broun |
 
 ## Orchestra
@@ -228,6 +264,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Wauna Paul |
+| Writer | Janet Green |
 | playwright | Janet Green |
 
 ## Box Office

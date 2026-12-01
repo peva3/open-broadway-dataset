@@ -72,6 +72,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "State Trooper Brendle"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -80,14 +87,33 @@ people:
       role: "director"
       name: "Agnes Morgan"
       person_id: "1355"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Carrington"
+      person_id: "pbp-frankcarrington"
+    - department: "direction"
+      role: "Director"
+      name: "Agnes Morgan"
+      person_id: "1355"
     - department: "design"
       role: "costume designer"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Emeline C Roche"
+      person_id: "30543"
+    - department: "design"
+      role: "Costume Design"
       name: "Emeline C Roche"
       person_id: "30543"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -153,6 +179,7 @@ sources:
 | --- | --- |
 | Opened | 1942-01-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-02-28 |
 | Performances | 63 |
 | Intermissions | 0 |
@@ -174,12 +201,17 @@ No pre-Broadway engagement recorded.
 | Mrs. Yoder | Dorothy Sands |
 | Papa | Carl Benton Reid |
 | State Trooper Brendle | Beal |
+| State Trooper Brendle | Royal Beal |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -189,18 +221,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Agnes Morgan, Frank Carrington |
 | director | Agnes Morgan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emeline C Roche |
+| Scenic Design | Emeline C Roche |
 | costume designer | Emeline C Roche |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Theatre Guild |
 | producer | Guild |
 
 ## Stage Crew
@@ -215,6 +251,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Patterson Greene |
 | playwright | Patterson Greene |
 
 ## Box Office

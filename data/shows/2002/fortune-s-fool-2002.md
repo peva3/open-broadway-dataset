@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-03-08"
   opening: "2002-04-02"
   closing: "2002-07-21"
 counts:
-  previews: null
+  previews: 28
   performances: 127
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,55 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Flegont Alexandrovitch Tropatchov; Vassily Semyonitch Kuzovkin"
+      performer: "Edwin C Owens"
+      person_id: "28450"
+      covers: null
+      start: null
+      end: null
+    - character: "Olga Petrovna"
+      performer: "Beth Bartley"
+      person_id: "10278"
+      covers: null
+      start: null
+      end: null
+    - character: "Flegont Alexandrovitch Tropatchov"
+      performer: "Timothy Doyle"
+      person_id: "105048"
+      covers: null
+      start: null
+      end: null
+    - character: "Praskovya Ivanova"
+      performer: "Ann Ducati"
+      person_id: "5252"
+      covers: null
+      start: null
+      end: null
+    - character: "Karpatchov (\"Little Fish\"); Pavel Nikolaitch Yeletsky (\"Paul\"); Pyotr"
+      performer: "Patrick Hallahan"
+      person_id: "87187"
+      covers: null
+      start: null
+      end: null
+    - character: "Pavel Nikolaitch Yeletsky (\"Paul\")"
+      performer: "Jeremy Hollingworth"
+      person_id: "54731"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivan Kuzmitch Ivanov; Nartzis Konstantinitch Trembinsky"
+      performer: "John Newton"
+      person_id: "58236"
+      covers: null
+      start: null
+      end: null
+    - character: "Servant; Vassily Semyonitch Kuzovkin"
+      performer: "Jeff Talbott"
+      person_id: "54233"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -136,8 +184,16 @@ people:
       role: "composer (incidental music)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Kramer"
+      person_id: "82349"
     - department: "direction"
       role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -176,6 +232,46 @@ people:
       role: "assistant sound designer"
       name: "T J McEvoy"
       person_id: "102803"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Arnone"
+      person_id: "56788"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Brian Nason"
+      person_id: "12919"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Junghyun Georgia Lee"
+      person_id: "61530"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jesse Poleshuck"
+      person_id: "55127"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Pamela Kupper"
+      person_id: "86657"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "T J McEvoy"
+      person_id: "102803"
   producers:
     - role: "associate producer"
       name: "Rita Gam"
@@ -183,11 +279,47 @@ people:
     - role: "producer"
       name: "Ted Tulchin"
       person_id: "103299"
+    - role: "Producer"
+      name: "Julian Schlossberg"
+      person_id: "61107"
+    - role: "Producer"
+      name: "Roy Furman"
+      person_id: "96532"
+    - role: "Producer"
+      name: "Ben Sprecher"
+      person_id: "9303"
+    - role: "Producer"
+      name: "Ted Tulchin"
+      person_id: "103299"
+    - role: "Producer"
+      name: "Aaron Levy"
+      person_id: "pbp-aaronlevy"
+    - role: "Producer"
+      name: "Peter May"
+      person_id: "pbp-petermay"
+    - role: "Producer"
+      name: "Bob Boyett"
+      person_id: "11941"
+    - role: "Producer"
+      name: "James Fantaci"
+      person_id: "pbp-jamesfantaci"
+    - role: "Associate Producer"
+      name: "Rita Gam"
+      person_id: "93474"
+    - role: "Associate Producer"
+      name: "Jill Furman"
+      person_id: "pbp-jillfurman"
   crew:
     - role: "production stage manager"
       name: "Jane Grey"
       person_id: "52593"
     - role: "stage manager"
+      name: "Robert Kellogg"
+      person_id: "94342"
+    - role: "Production Stage Manager"
+      name: "Jane Grey-Jones"
+      person_id: "pbp-janegreyjones"
+    - role: "Stage Manager"
       name: "Robert Kellogg"
       person_id: "94342"
   orchestra: []
@@ -365,11 +497,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -413,7 +542,8 @@ Fortune's Fool (1897 play), a play by Alfred Dampier
 | Field | Value |
 | --- | --- |
 | Opened | 2002-04-02 |
-| Previewed from | — |
+| Previewed from | 2002-03-08 |
+| Previews | 28 |
 | Closed | 2002-07-21 |
 | Performances | 127 |
 | Intermissions | 0 |
@@ -448,24 +578,48 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Flegont Alexandrovitch Tropatchov | Timothy Doyle | Understudy/Swing |
+| Flegont Alexandrovitch Tropatchov; Vassily Semyonitch Kuzovkin | Edwin C Owens | Understudy/Swing |
+| Ivan Kuzmitch Ivanov; Nartzis Konstantinitch Trembinsky | John Newton | Understudy/Swing |
+| Karpatchov ("Little Fish"); Pavel Nikolaitch Yeletsky ("Paul"); Pyotr | Patrick Hallahan | Understudy/Swing |
+| Olga Petrovna | Beth Bartley | Understudy/Swing |
+| Pavel Nikolaitch Yeletsky ("Paul") | Jeremy Hollingworth | Understudy/Swing |
+| Praskovya Ivanova | Ann Ducati | Understudy/Swing |
+| Servant; Vassily Semyonitch Kuzovkin | Jeff Talbott | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Kramer |
 | composer (incidental music) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | director | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Designer | Pamela Kupper |
+| Assistant Scenic Designer | Jesse Poleshuck |
+| Assistant Sound Designer | T J McEvoy |
+| Associate Costume Designer | Junghyun Georgia Lee, MaryAnn D Smith |
+| Costume Design | Jane Greenwood |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Brian Nason |
+| Scenic Design | John Arnone |
+| Sound Design | Brian Ronan |
 | assistant lighting designer | Pamela Kupper |
 | assistant scenic designer | Jesse Poleshuck |
 | assistant sound designer | T J McEvoy |
@@ -480,6 +634,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Rave Advertising |
+| Associate Producer | Jill Furman, Rita Gam |
+| Casting | Amy Schecter, Howard Meltzer, Stuart Howard |
+| Company Manager | Chris Morey |
+| General Manager | Peter Bogyo |
+| General Press Representative | The Publicity Office |
+| Press Representative | Bob Fennell, Candi Adams, Marc Thibodeau, Michael S Borowski |
+| Producer | Aaron Levy, Ben Sprecher, Bob Boyett, James Fantaci, Julian Schlossberg, Peter May, Roy Furman, Ted Tulchin |
 | associate producer | Rita Gam |
 | casting | Amy Schecter |
 | company manager | Chris Morey |
@@ -491,6 +653,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jane Grey-Jones |
+| Stage Manager | Robert Kellogg |
 | production stage manager | Jane Grey |
 | stage manager | Robert Kellogg |
 
@@ -502,6 +666,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Mike Poulton |
+| Originally Presented at Rich Forum in Association with | Stamford Center for the Arts |
+| Photographer | Carol Rosegg |
+| Promotions | The Big Frog Inc |
+| Technical Supervisor | Unitech II, Corp |
+| Writer | Ivan Sergeyevitch Turgenev |
 | production photographer | Carol Rosegg |
 | promotions | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | technical supervisor | Unitech |
@@ -546,14 +716,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

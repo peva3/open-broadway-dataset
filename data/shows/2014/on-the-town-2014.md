@@ -13,13 +13,13 @@ dates:
   opening: "2014-10-16"
   closing: "2015-09-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 28
+  performances: 368
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "2014-10-16"
       end: "2015-09-06"
@@ -247,7 +247,291 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Misty Copeland"
+      person_id: "81160"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Georgina Pazcoguin"
+      person_id: "39825"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Claire De Loone"
+      performer: "Elizabeth Stanley"
+      person_id: "29758"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pitkin"
+      performer: "Michael Rupert"
+      person_id: "79135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Schmeeler; Nun; Singer"
+      performer: "Allison Guinn"
+      person_id: "3866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Workman; Miss Turnstiles’ Announcer; Dream Coney Island Master of Ceremonies; Bimmy"
+      performer: "Phillip Boykin"
+      person_id: "89899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phillip Boykin"
+      person_id: "89899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Justin Lee Miller"
+      person_id: "61578"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicholas Ward"
+      person_id: "84626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "3rd Workman; Bill Poster; Figment; Actor; Nedick's Attendant; Diamond Eddie’s Master of Ceremonies; Conga Cabana Master of Ceremonies; Conductor"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maude P. Dilly; Little Old Lady; Diana Dream; Dolores Dolores"
+      performer: "Jackie Hoffman"
+      person_id: "50805"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Julie Halston"
+      person_id: "61182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High School Girl; Ensemble"
+      performer: "Tanya Birl"
+      person_id: "103057"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High School Girl; First Dancing Girl; Ensemble"
+      performer: "Angela Brydon"
+      person_id: "4942"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flossie; Ensemble"
+      performer: "Holly Ann Butler"
+      person_id: "47137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Policeman; Ensemble"
+      performer: "Julius Carter"
+      person_id: "61334"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lonely Town Girl; Ensemble"
+      performer: "Kristine Covillo"
+      person_id: "64180"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flossie's Friend; Ensemble"
+      performer: "Lori+Ann Ferreri"
+      person_id: "68634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lonely Town Sailor; Ensemble"
+      performer: "Stephen Hanna"
+      person_id: "101290"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "High School Girl; Doll Girl; Shawl Girl; Ensemble"
+      performer: "Eloise Kropp"
+      person_id: "30199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom; Policeman; Ensemble"
+      performer: "Brandon Leffler"
+      person_id: "12661"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "4th Workman; S. Uperman; Ensemble"
+      performer: "Jess LeProtto"
+      person_id: "55081"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician; Ensemble"
+      performer: "Cory Lingner"
+      person_id: "19856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Workman; Ensemble"
+      performer: "Michael Rosen"
+      person_id: "79124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Girl in Green; Ensemble"
+      performer: "Samantha Sturm"
+      person_id: "98257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Andy; Musician; Waiter; Ensemble"
+      performer: "Cody Williams"
+      person_id: "19255"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Chip Abbott"
+      person_id: "17629"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Peter Chursin"
+      person_id: "89067"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Paloma Garcia Lee"
+      person_id: "86586"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabey"
+      performer: "Brandon Leffler"
+      person_id: "12661"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabey"
+      performer: "Michael Rosen"
+      person_id: "79124"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip; Ozzie"
+      performer: "Cory Lingner"
+      person_id: "19856"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip; Ozzie"
+      performer: "Cody Williams"
+      person_id: "19255"
+      covers: null
+      start: null
+      end: null
+    - character: "Chip"
+      performer: "Mikey Winslow"
+      person_id: "79660"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivy Smith"
+      performer: "Skye Mattox"
+      person_id: "100401"
+      covers: null
+      start: null
+      end: null
+    - character: "Ivy Smith; Lucy Schmeeler"
+      performer: "Samantha Sturm"
+      person_id: "98257"
+      covers: null
+      start: null
+      end: null
+    - character: "Hildy; Lucy Schmeeler"
+      performer: "Tanya Birl"
+      person_id: "103057"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire De Loone"
+      performer: "Holly Ann Butler"
+      person_id: "47137"
+      covers: null
+      start: null
+      end: null
+    - character: "Claire De Loone"
+      performer: "Eloise Kropp"
+      person_id: "30199"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Dilly"
+      performer: "Lori+Ann Ferreri"
+      person_id: "68634"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Dilly"
+      performer: "Allison Guinn"
+      person_id: "3866"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Pitkin"
+      performer: "Phillip Boykin"
+      person_id: "89899"
+      covers: null
+      start: null
+      end: null
+    - character: "Judge Pitkin"
+      performer: "Stephen DeRosa"
+      person_id: "101242"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -255,6 +539,22 @@ people:
       role: "musical director"
       name: "James Moore"
       person_id: "51931"
+    - department: "music"
+      role: "Music Director"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Conductor"
+      name: "James Moore"
+      person_id: "51931"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Brett Rowe"
+      person_id: "pbp-brettrowe"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "John Bell"
+      person_id: "pbp-johnbell"
     - department: "direction"
       role: "director"
       name: "John Rando"
@@ -263,6 +563,30 @@ people:
       role: "choreographer"
       name: "Joshua Bergasse"
       person_id: "60338"
+    - department: "direction"
+      role: "Director"
+      name: "John Rando"
+      person_id: "58401"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joshua Bergasse"
+      person_id: "60338"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Greg Graham"
+      person_id: "41883"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sash Bischoff"
+      person_id: "pbp-sashbischoff"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Chip Abbott"
+      person_id: "17629"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Carol Chiavetta"
+      person_id: "14690"
     - department: "design"
       role: "scenic design"
       name: "Beowulf Boritt"
@@ -283,6 +607,70 @@ people:
       role: "hair designer"
       name: "Leah Loukas"
       person_id: "65503"
+    - department: "design"
+      role: "Scenic & Projection Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jason Lyons"
+      person_id: "53155"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kai Harada"
+      person_id: "61692"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Leah J Loukas"
+      person_id: "65498"
+    - department: "design"
+      role: "Make-up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jason Lajka"
+      person_id: "pbp-jasonlajka"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Rory Powers"
+      person_id: "95897"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Grant Wilcoxen"
+      person_id: "pbp-grantwilcoxen"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Caite Hevner"
+      person_id: "13967"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rachel Attridge"
+      person_id: "90824"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Bevilacqua"
+      person_id: "87147"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Greg Goff"
+      person_id: "pbp-greggoff"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Ken Goodwin"
+      person_id: "pbp-kengoodwin"
+    - department: "design"
+      role: "Assistant Projection/Video Designer"
+      name: "Christopher Ash"
+      person_id: "18004"
   producers:
     - role: "producer"
       name: "Bryan Weingarten"
@@ -290,9 +678,302 @@ people:
     - role: "associate producer"
       name: "Daniel Rakowski"
       person_id: "21048"
-  crew: []
-  orchestra: []
-  replacements: []
+    - role: "Producer"
+      name: "Matt Ross"
+      person_id: "76622"
+    - role: "Producer"
+      name: "Howard &amp; Janet Kagan"
+      person_id: "pbp-howardampjanetkagan"
+    - role: "Producer"
+      name: "Severn Partners Entertainment"
+      person_id: "pbp-severnpartnersentertainment"
+    - role: "Producer"
+      name: "Bruce Robert Harris and Jack W. Batman"
+      person_id: "pbp-brucerobertharrisandjackwbatman"
+    - role: "Producer"
+      name: "Paula Marie Black"
+      person_id: "pbp-paulamarieblack"
+    - role: "Producer"
+      name: "Nigel Lythgoe"
+      person_id: "pbp-nigellythgoe"
+    - role: "Producer"
+      name: "Michael J. Moritz, Jr."
+      person_id: "pbp-michaeljmoritzjr"
+    - role: "Producer"
+      name: "Ken Mahoney/Michael A. Alden/Dale Badway"
+      person_id: "pbp-kenmahoneymichaelaaldendalebadway"
+    - role: "Producer"
+      name: "ATG Entertainment"
+      person_id: "pbp-atgentertainment"
+    - role: "Producer"
+      name: "Margie and Bryan Weingarten"
+      person_id: "pbp-margieandbryanweingarten"
+    - role: "Producer"
+      name: "Kim Schall"
+      person_id: "pbp-kimschall"
+    - role: "Producer"
+      name: "Michael Rubenstein"
+      person_id: "pbp-michaelrubenstein"
+    - role: "Producer"
+      name: "Terry/Louise/Chris Lingner"
+      person_id: "pbp-terrylouisechrislingner"
+    - role: "Producer"
+      name: "Corey Brunish and Brisa Trinchero"
+      person_id: "pbp-coreybrunishandbrisatrinchero"
+    - role: "Producer"
+      name: "Stephanie Rosenberg"
+      person_id: "101165"
+    - role: "Producer"
+      name: "Dominick LaRuffa Jr. &amp; Rob Hinderliter"
+      person_id: "pbp-dominicklaruffajramprobhinderliter"
+    - role: "Producer"
+      name: "Neal Rubinstein/Jeremy Handelman"
+      person_id: "pbp-nealrubinsteinjeremyhandelman"
+    - role: "Producer"
+      name: "Allan S. Gordon/Adam S. Gordon"
+      person_id: "pbp-allansgordonadamsgordon"
+    - role: "Producer"
+      name: "Lizbeth Bintz"
+      person_id: "pbp-lizbethbintz"
+    - role: "Producer"
+      name: "Riki Kane Larimer"
+      person_id: "pbp-rikikanelarimer"
+    - role: "Producer"
+      name: "Dennis Grimaldi/Robert Sher/Mary Maggio/Hello Entertainment"
+      person_id: "pbp-dennisgrimaldirobertshermarymaggiohelloentertainment"
+    - role: "Producer"
+      name: "Ben Feldman"
+      person_id: "pbp-benfeldman"
+    - role: "Producer"
+      name: "Pamela Cooper"
+      person_id: "86623"
+    - role: "Producer"
+      name: "Barrington Stage Company"
+      person_id: "pbp-barringtonstagecompany"
+    - role: "Associate Producer"
+      name: "Daniel Rakowski"
+      person_id: "21048"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "Scott Rowen"
+      person_id: "99050"
+    - role: "Assistant Stage Manager"
+      name: "Julie DeVore"
+      person_id: "pbp-juliedevore"
+    - role: "Production Stage Manager"
+      name: "Matthew Aaron Stern"
+      person_id: "76652"
+    - role: "Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+    - role: "Assistant Stage Manager"
+      name: "Charlene Speyerer"
+      person_id: "15846"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Brett Rowe"
+      person_id: "pbp-brettrowe"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "John Bell"
+      person_id: "pbp-johnbell"
+      chair: null
+    - instrument: "Bass"
+      performer: "Bill Ellison"
+      person_id: "11117"
+      chair: null
+    - instrument: "Cello"
+      performer: "Caryl Paisner"
+      person_id: "15221"
+      chair: null
+    - instrument: "Cello"
+      performer: "Sarah Hewitt Roth"
+      person_id: "98734"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Rich Rosenzweig"
+      person_id: "92445"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Charles Descarfino"
+      person_id: "16169"
+      chair: null
+    - instrument: "French Horn"
+      performer: "William De Vos"
+      person_id: "110484"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Rheagan Osteen"
+      person_id: "pbp-rheaganosteen"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Tim Albright"
+      person_id: "104920"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Timothy Sessions"
+      person_id: "105100"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Chris Olness"
+      person_id: "17752"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "John Sheppard"
+      person_id: "pbp-johnsheppard"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Dylan Schwab"
+      person_id: "26006"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jason Covey"
+      person_id: "pbp-jasoncovey"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Viola"
+      performer: "Carla Fabiani"
+      person_id: "pbp-carlafabiani"
+      chair: null
+    - instrument: "Violin"
+      performer: "Kiku Enomoto"
+      person_id: "pbp-kikuenomoto"
+      chair: null
+    - instrument: "Violin"
+      performer: "Robert Shaw"
+      person_id: "94803"
+      chair: null
+    - instrument: "Violin"
+      performer: "Maxim Moston"
+      person_id: "77453"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Susan French"
+      person_id: "pbp-susanfrench"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Katherine Fink"
+      person_id: "62253"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Kathy Halvorson"
+      person_id: "pbp-kathyhalvorson"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Benjamin Baron"
+      person_id: "pbp-benjaminbaron"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jonathan Levine"
+      person_id: "59160"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Daniel Spitzer"
+      person_id: "pbp-danielspitzer"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "Cello"
+      performer: "Katherine Cherbas"
+      person_id: "pbp-katherinecherbas"
+      chair: null
+    - instrument: "Viola"
+      performer: "Jessica Troy"
+      person_id: "55207"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Bud Burridge"
+      person_id: "13367"
+      chair: null
+    - instrument: "Keyboard Programmer"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Taylor Williams"
+      person_id: "103146"
+      chair: null
+    - instrument: "Associate Keyboard Programmer"
+      performer: "Tim Crook"
+      person_id: "pbp-timcrook"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Manny Stark"
+      person_id: "pbp-mannystark"
+      character: "4th Workman; Ensemble; S. Uperman; Figment"
+    - role: "Replacement Performer"
+      name: "Eloise Kropp"
+      person_id: "30199"
+      character: "Doll Girl; Ensemble; High School Girl; Shawl Girl"
+    - role: "Replacement Performer"
+      name: "Erica Mansfield"
+      person_id: "31305"
+      character: "Doll Girl; Ensemble; High School Girl; Shawl Girl; Claire De Loone"
+    - role: "Replacement Performer"
+      name: "Ricky Ubeda"
+      person_id: "93388"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ashley Blair Fitzgerald"
+      person_id: "7468"
+      character: "Ensemble; Girl in Green; Ivy Smith"
+    - role: "Replacement Performer"
+      name: "Max Clayton"
+      person_id: "77310"
+      character: "Ensemble; Policeman; Gabey"
+    - role: "Replacement Performer"
+      name: "Michael Williams"
+      person_id: "79294"
+      character: "Ensemble; Policeman; Tom"
+    - role: "Replacement Performer"
+      name: "Peter Chursin"
+      person_id: "89067"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Chip Abbott"
+      person_id: "17629"
+      character: "Figment"
+    - role: "Replacement Performer"
+      name: "Katie Terza"
+      person_id: "pbp-katieterza"
+      character: "First Dancing Girl; Doll Girl; Ensemble; High School Girl; Shawl Girl; Swing"
+    - role: "Replacement Performer"
+      name: "Tyler Hanes"
+      person_id: "106344"
+      character: "Gabey"
+    - role: "Replacement Performer"
+      name: "Allison Guinn"
+      person_id: "3866"
+      character: "Hildy"
+    - role: "Replacement Performer"
+      name: "Angela Brydon"
+      person_id: "4942"
+      character: "Hildy"
+    - role: "Replacement Performer"
+      name: "Holly Ann Butler"
+      person_id: "47137"
+      character: "Lucy Schmeeler"
+    - role: "Replacement Performer"
+      name: "David Alvarez"
+      person_id: "21491"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Kevin Worley"
+      person_id: "63730"
+      character: "Swing; Chip; Figment; Judge Pitkin"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2014-09-21"
@@ -636,12 +1317,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -667,7 +1344,7 @@ sources:
 
 # On The Town
 
-*Revival musical · opened 16 October 2014 at the Lyric Theatre (Broadway), New York*
+*Revival musical · opened 16 October 2014 at the Lyric Theatre, New York*
 
 ## Summary
 
@@ -680,11 +1357,12 @@ On the Town was first produced on Broadway in 1944 and was made into a film in 1
 | --- | --- |
 | Opened | 2014-10-16 |
 | Previewed from | 2014-09-20 |
+| Previews | 28 |
 | Closed | 2015-09-06 |
-| Performances | unknown |
+| Performances | 368 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -695,8 +1373,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 2nd Workman; Ensemble | Michael Rosen |
+| 3rd Workman; Bill Poster; Figment; Actor; Nedick's Attendant; Diamond Eddie’s Master of Ceremonies; Conga Cabana Master of Ceremonies; Conductor | Stephen DeRosa |
+| 4th Workman; S. Uperman; Ensemble | Jess LeProtto |
+| Andy; Musician; Waiter; Ensemble | Cody Williams |
 | Chip | Jay Armstrong Johnson |
 | Claire | Elizabeth Stanley |
+| Claire De Loone | Elizabeth Stanley |
 | Ensemble | Skye Mattox |
 | Ensemble | Stephen DeRosa |
 | Ensemble | Stephen Hanna |
@@ -718,31 +1401,101 @@ No pre-Broadway engagement recorded.
 | Ensemble | Paloma Garcia Lee |
 | Ensemble | Phillip Boykin |
 | Ensemble | Samantha Sturm |
+| Flossie's Friend; Ensemble | Lori+Ann Ferreri |
+| Flossie; Ensemble | Holly Ann Butler |
 | Gabey | Tony Yazbeck |
+| Girl in Green; Ensemble | Samantha Sturm |
+| High School Girl; Doll Girl; Shawl Girl; Ensemble | Eloise Kropp |
+| High School Girl; Ensemble | Tanya Birl |
+| High School Girl; First Dancing Girl; Ensemble | Angela Brydon |
 | Hildy | Alysha Umphress |
 | Ivy Smith | Megan Fairchild |
 | Ivy Smith | Misty Copeland |
 | Judge Pitkin | Michael Rupert |
+| Lonely Town Girl; Ensemble | Kristine Covillo |
+| Lonely Town Sailor; Ensemble | Stephen Hanna |
 | Lucy Schmeeler | Allison Guinn |
+| Lucy Schmeeler; Nun; Singer | Allison Guinn |
 | Madame Dilly | Jackie Hoffman |
+| Maude P. Dilly; Little Old Lady; Diana Dream; Dolores Dolores | Jackie Hoffman |
+| Musician; Ensemble | Cory Lingner |
 | Ozzie | Clyde Alves |
+| Pitkin | Michael Rupert |
+| Policeman; Ensemble | Julius Carter |
+| Tom; Policeman; Ensemble | Brandon Leffler |
+| Unnamed role | Georgina Pazcoguin |
+| Unnamed role | Julie Halston |
+| Unnamed role | Justin Lee Miller |
+| Unnamed role | Misty Copeland |
+| Unnamed role | Nicholas Ward |
+| Unnamed role | Phillip Boykin |
+| Workman; Miss Turnstiles’ Announcer; Dream Coney Island Master of Ceremonies; Bimmy | Phillip Boykin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chip | Mikey Winslow | Understudy/Swing |
+| Chip; Ozzie | Cody Williams | Understudy/Swing |
+| Chip; Ozzie | Cory Lingner | Understudy/Swing |
+| Claire De Loone | Eloise Kropp | Understudy/Swing |
+| Claire De Loone | Holly Ann Butler | Understudy/Swing |
+| Gabey | Brandon Leffler | Understudy/Swing |
+| Gabey | Michael Rosen | Understudy/Swing |
+| Hildy; Lucy Schmeeler | Tanya Birl | Understudy/Swing |
+| Ivy Smith | Skye Mattox | Understudy/Swing |
+| Ivy Smith; Lucy Schmeeler | Samantha Sturm | Understudy/Swing |
+| Judge Pitkin | Stephen DeRosa | Understudy/Swing |
+| Judge Pitkin | Phillip Boykin | Understudy/Swing |
+| Madame Dilly | Allison Guinn | Understudy/Swing |
+| Madame Dilly | Lori+Ann Ferreri | Understudy/Swing |
+| Swing | Chip Abbott | Understudy/Swing |
+| Swing | Paloma Garcia Lee | Understudy/Swing |
+| Swing | Peter Chursin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 4th Workman; Ensemble; S. Uperman; Figment | Manny Stark | Replacement Performer |
+| Doll Girl; Ensemble; High School Girl; Shawl Girl | Eloise Kropp | Replacement Performer |
+| Doll Girl; Ensemble; High School Girl; Shawl Girl; Claire De Loone | Erica Mansfield | Replacement Performer |
+| Ensemble | Ricky Ubeda | Replacement Performer |
+| Ensemble; Girl in Green; Ivy Smith | Ashley Blair Fitzgerald | Replacement Performer |
+| Ensemble; Policeman; Gabey | Max Clayton | Replacement Performer |
+| Ensemble; Policeman; Tom | Michael Williams | Replacement Performer |
+| Ensemble; Swing | Peter Chursin | Replacement Performer |
+| Figment | Chip Abbott | Replacement Performer |
+| First Dancing Girl; Doll Girl; Ensemble; High School Girl; Shawl Girl; Swing | Katie Terza | Replacement Performer |
+| Gabey | Tyler Hanes | Replacement Performer |
+| Hildy | Allison Guinn | Replacement Performer |
+| Hildy | Angela Brydon | Replacement Performer |
+| Lucy Schmeeler | Holly Ann Butler | Replacement Performer |
+| Swing | David Alvarez | Replacement Performer |
+| Swing; Chip; Figment; Judge Pitkin | Kevin Worley | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | John Bell |
+| Associate Conductor | Brett Rowe |
+| Conductor | James Moore |
+| Music Director | James Moore |
 | musical director | James Moore |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Chip Abbott |
+| Assistant Director | Sash Bischoff |
+| Associate Choreographer | Greg Graham |
+| Choreographer | Joshua Bergasse |
+| Director | John Rando |
+| Marketing Director | Carol Chiavetta |
 | choreographer | Joshua Bergasse |
 | director | John Rando |
 
@@ -750,6 +1503,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Patrick Bevilacqua, Rachel Attridge |
+| Assistant Lighting Designer | Greg Goff |
+| Assistant Projection/Video Designer | Christopher Ash |
+| Assistant Sound Designer | Ken Goodwin |
+| Associate Costume Designer | Rory Powers |
+| Associate Lighting Designer | Grant Wilcoxen |
+| Associate Projection Designer | Caite Hevner |
+| Associate Scenic Designer | Alexis Distler, Jason Lajka |
+| Costume Design | Jess Goldstein |
+| Hair and Wig Design | Leah J Loukas |
+| Lighting Design | Jason Lyons |
+| Make-up Design | Joe Dulude II |
+| Scenic & Projection Design | Beowulf Boritt |
+| Sound Design | Kai Harada |
 | costume design | Jess Goldstein |
 | hair designer | Leah Loukas |
 | lighting design | Jason Lyons |
@@ -760,22 +1527,59 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising, Marketing & Interactive | SpotCo |
+| Assistant Company Manager | Allison Bressi, Justin Gleiberman, Kaitlin Boland, Reeve Pierson |
+| Associate Producer | Daniel Rakowski |
+| Casting | Benton Whitley, Duncan Stewart, Pat McCorkle, StewartWhitley |
+| Company Manager | Carol M. Oune |
+| General Press Representative | Print Shop PR |
+| Press Representative | Claire Wojciechowski, Matt Ross, Nancy Alligood, Nicole Capatasto, Stacey Abeles |
+| Producer | ATG Entertainment, Allan S. Gordon/Adam S. Gordon, Barrington Stage Company, Ben Feldman, Bruce Robert Harris and Jack W. Batman, Corey Brunish and Brisa Trinchero, Dennis Grimaldi/Robert Sher/Mary Maggio/Hello Entertainment, Dominick LaRuffa Jr. &amp; Rob Hinderliter, Howard &amp; Janet Kagan, Ken Mahoney/Michael A. Alden/Dale Badway, Kim Schall, Lizbeth Bintz, Margie and Bryan Weingarten, Matt Ross, Michael J. Moritz, Jr., Michael Rubenstein, Neal Rubinstein/Jeremy Handelman, Nigel Lythgoe, Pamela Cooper, Paula Marie Black, Riki Kane Larimer, Severn Partners Entertainment, Stephanie Rosenberg, Terry/Louise/Chris Lingner |
 | associate producer | Daniel Rakowski |
 | general manager | Foresight Theatrical |
 | producer | Bryan Weingarten |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Charlene Speyerer, Julie DeVore |
+| Production Stage Manager | Bonnie L Becker, Matthew Aaron Stern |
+| Stage Manager | Charlene Speyerer, Scott Rowen |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Associate Keyboard Programmer | Taylor Williams, Tim Crook |
+| Bass | Bill Ellison |
+| Cello | Caryl Paisner, Katherine Cherbas, Sarah Hewitt Roth |
+| Drums/Percussion | Charles Descarfino, Rich Rosenzweig |
+| French Horn | Rheagan Osteen, William De Vos |
+| Keyboard Programmer | Randy Cohen |
+| Keyboards | Brett Rowe, John Bell |
+| Trombone | Chris Olness, Dick Clark, Tim Albright, Timothy Sessions |
+| Trumpet | Bud Burridge, Dylan Schwab, Jason Covey, John Sheppard |
+| Viola | Carla Fabiani, Jessica Troy, Richard Brice |
+| Violin | Ashley Horne, Kiku Enomoto, Maxim Moston, Robert Shaw, Susan French |
+| Woodwinds | Benjamin Baron, Daniel Spitzer, Jonathan Levine, Katherine Fink, Kathy Halvorson |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Additional Material | Jonathan Tolins, Robert Cary |
+| Assistant Dance Captain | Mikey Winslow, Paloma Garcia Lee |
+| Based on an Idea by | Jerome Robbins |
+| Book and Lyrics | Adolph Green, Betty Comden |
+| Concert Master | Una Tone |
+| Dance Captain | Chip Abbott, Paloma Garcia Lee |
+| General Management | Foresight Theatrical |
+| Music | Leonard Bernstein |
+| Music Coordinator | John Miller |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Joan Marcus |
+| Puppet Design | Matt Acheson |
 | book and lyrics | Adolph Green |
 | music | Leonard Bernstein |
 | source material (based on idea) | Jerome Robbins |
@@ -827,13 +1631,8 @@ Ozzie accompanies Claire back to her apartment, where he meets Claire's fiancé,
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1943-10-07"
       end: "1945-02-10"
@@ -367,6 +367,230 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Ben Cutler"
+      person_id: "9161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anatolian; Store Manager"
+      performer: "Sam Bonnell"
+      person_id: "98037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sam"
+      performer: "Zachary A Charles"
+      person_id: "112466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Phillip Gordon"
+      person_id: "89912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley"
+      performer: "Harry Clark"
+      person_id: "pbp-harryclark"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edward Ubell"
+      person_id: "pbp-edwardubell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Moats"
+      performer: "Florence Dunlap"
+      person_id: "34015"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anatolian; Singing Ensemble"
+      performer: "Matthew Farrar"
+      person_id: "76687"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arthur Davies"
+      person_id: "6945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Mann"
+      person_id: "50460"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Premiere Danseuse"
+      performer: "Sono Osato"
+      person_id: "100576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Rook"
+      performer: "Johnny Stearns"
+      person_id: "58974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zuvelti"
+      performer: "Harold Stone"
+      person_id: "43444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bus Starter; Dancing Ensemble"
+      performer: "Lou Wills Jr."
+      person_id: "68952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Lynn Alden"
+      person_id: "70401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Arthur Davies"
+      person_id: "6945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Carle Erbele"
+      person_id: "14444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Nelle Fisher"
+      person_id: "84245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "William Garrett"
+      person_id: "pbp-williamgarrett"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ruth Harte"
+      person_id: "97209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jinx Heffelfinger"
+      person_id: "55731"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jean Houloose"
+      person_id: "53596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ann Hutchinson"
+      person_id: "5306"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Julie Jefferson"
+      person_id: "61197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Lavina Nielsen"
+      person_id: "65225"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Ginee Richardson"
+      person_id: "40610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Willa Rollins"
+      person_id: "110072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Kevin Smith"
+      person_id: "63719"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Betty Spain"
+      person_id: "10817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Jeffrey Warren"
+      person_id: "54365"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "William Weber"
+      person_id: "111691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Parker Wilson"
+      person_id: "86745"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -375,6 +599,10 @@ people:
       role: "music arranger"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
     - department: "direction"
       role: "choreographer (musical staging)"
       name: "Agnes De Mille"
@@ -387,10 +615,36 @@ people:
       role: "director (staging)"
       name: "Elia Kazan"
       person_id: "29305"
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Du+Pont"
+      person_id: "87569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kermit Love"
+      person_id: "63555"
   producers:
     - role: "associate producer"
       name: "John Wildberg"
       person_id: "58832"
+    - role: "Producer"
+      name: "Cheryl Crawford"
+      person_id: "17495"
+    - role: "Associated Producer"
+      name: "John J Wildberg"
+      person_id: "57825"
   crew:
     - role: "stage manager"
       name: "Frank Coletti"
@@ -398,8 +652,58 @@ people:
     - role: "assistant stage manager"
       name: "Paul Morrison"
       person_id: "87854"
+    - role: "Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Assistant Stage Manager"
+      name: "Paul Morrison"
+      person_id: "87854"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Diana Adams"
+      person_id: "23240"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Dody Goodman"
+      person_id: "23706"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Frank Westbrook"
+      person_id: "36082"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Ray Harrison"
+      person_id: "91530"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Regis Powers"
+      person_id: "92078"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Mack Shanks"
+      person_id: "pbp-mackshanks"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Welland Lathrop"
+      person_id: "pbp-wellandlathrop"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Anita Alvarez"
+      person_id: "5076"
+      character: "Premiere Danseuse"
+    - role: "Replacement Performer"
+      name: "Diana Gray"
+      person_id: "23277"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Marion Kohler"
+      person_id: "74110"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Lester Wolf"
+      person_id: "pbp-lesterwolf"
+      character: "Singing Ensemble"
 box_office:
   source: null
   first_week: null
@@ -456,7 +760,7 @@ sources:
 
 # One Touch of Venus
 
-*Original musical · opened 07 October 1943 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 07 October 1943 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -468,11 +772,12 @@ One Touch of Venus is a 1943 musical with music written by Kurt Weill, lyrics by
 | --- | --- |
 | Opened | 1943-10-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-02-10 |
 | Performances | 567 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -483,15 +788,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Anatolian; Singing Ensemble | Matthew Farrar |
+| Anatolian; Store Manager | Sam Bonnell |
+| Bus Starter; Dancing Ensemble | Lou Wills Jr. |
 | Dancing Ensemble | "ii" William Garrett |
+| Dancing Ensemble | William Weber |
+| Dancing Ensemble | Carle Erbele |
 | Dancing Ensemble | Duncan Noble |
 | Dancing Ensemble | Allyn Ann McLerie |
+| Dancing Ensemble | Ginee Richardson |
+| Dancing Ensemble | Ann Hutchinson |
+| Dancing Ensemble | Jean Houloose |
+| Dancing Ensemble | Jinx Heffelfinger |
+| Dancing Ensemble | Kevin Smith |
 | Dancing Ensemble | Kevin Smith |
 | Dancing Ensemble | Kirsten Valbor |
+| Dancing Ensemble | Lavina Nielsen |
 | Dancing Ensemble | Lou Wills Jr. |
+| Dancing Ensemble | Nelle Fisher |
+| Dancing Ensemble | Parker Wilson |
 | Dancing Ensemble | Patricia Schaeffer |
 | Dancing Ensemble | Pearl Lang |
 | Dancing Ensemble | Ralph Linn |
+| Dancing Ensemble | Ruth Harte |
+| Dancing Ensemble | William Garrett |
+| Dr. Rook | Johnny Stearns |
 | Ensemble/Other Roles | Sono Osato |
 | Ensemble/Other Roles | Betty Spain |
 | Ensemble/Other Roles | Willa Rollins |
@@ -519,18 +840,34 @@ No pre-Broadway engagement recorded.
 | Gloria Kramer | Ruth Bond |
 | Molly Grant | Paula Laurence |
 | Mrs. Kramer | Helen Raymond |
+| Mrs. Moats | Florence Dunlap |
 | Police Lieutenant | Bert Freed |
+| Premiere Danseuse | Sono Osato |
 | Rodney Hatch | Kenny Baker |
 | Rodney Hatch | "i" Kenny Baker |
 | Rose | Jane Hoffman |
+| Sam | Zachary A Charles |
+| Singing Ensemble | Betty Spain |
+| Singing Ensemble | Willa Rollins |
 | Singing Ensemble | Jane Davies |
+| Singing Ensemble | Jeffrey Warren |
+| Singing Ensemble | Julie Jefferson |
+| Singing Ensemble | Arthur Davies |
+| Singing Ensemble | Lynn Alden |
 | Singing Ensemble | Matthew Farrar |
 | Singing Ensemble | Beatrice Hudson |
 | Singing Ensemble | Rose Marie Elliot |
+| Stanley | Harry Clark |
 | Store Manager | Sam Bonnell |
 | Taxi Black | Teddy Hart |
+| Unnamed role | Jack Mann |
+| Unnamed role | Arthur Davies |
+| Unnamed role | Phillip Gordon |
+| Unnamed role | Ben Cutler |
+| Unnamed role | Edward Ubell |
 | Venus | Mary Martin |
 | Whitelaw Savory | John Boles |
+| Zuvelti | Harold Stone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -538,28 +875,53 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dancing Ensemble | Diana Adams | Replacement Performer |
+| Dancing Ensemble | Dody Goodman | Replacement Performer |
+| Dancing Ensemble | Frank Westbrook | Replacement Performer |
+| Dancing Ensemble | Ray Harrison | Replacement Performer |
+| Dancing Ensemble | Regis Powers | Replacement Performer |
+| Dancing Ensemble | Mack Shanks | Replacement Performer |
+| Dancing Ensemble | Welland Lathrop | Replacement Performer |
+| Premiere Danseuse | Anita Alvarez | Replacement Performer |
+| Singing Ensemble | Diana Gray | Replacement Performer |
+| Singing Ensemble | Marion Kohler | Replacement Performer |
+| Singing Ensemble | Lester Wolf | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Maurice Abravanel |
 | music arranger | Kurt Weill |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Agnes de+Mille |
+| Staging | Elia Kazan |
 | choreographer | Agnes de+Mille |
 | choreographer (musical staging) | Agnes De Mille |
 | director (staging) | Elia Kazan |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Kermit Love, Paul Du+Pont |
+| Scenic Design | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | John J Wildberg |
+| Press Representative | Anthony Buttitta, Jean Dalrymple |
+| Producer | Cheryl Crawford |
 | associate producer | John Wildberg |
 | press representative | Jean Dalrymple |
 
@@ -567,6 +929,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Morrison |
+| Stage Manager | Frank Coletti |
 | assistant stage manager | Paul Morrison |
 | stage manager | Frank Coletti |
 
@@ -578,6 +942,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Ogden Nash, SJ Perelman |
+| Lyrics | Ogden Nash |
+| Miss Martin's Gowns | Mainbocher |
+| Music | Kurt Weill |
+| Musical Arrangement | Kurt Weill |
+| Sound Consultant | Saki Oura |
+| Suggested by "The Tinted Venus" | F Anstey |
 | adaptation | Leonard Foglia |
 | sound (consultant) | Saki Oura |
 | source material (based on novel) | FJ Anstey |

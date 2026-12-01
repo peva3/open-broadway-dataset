@@ -13,8 +13,8 @@ dates:
   opening: "2020-01-15"
   closing: "2020-02-29"
 counts:
-  previews: null
-  performances: 0
+  previews: 10
+  performances: 47
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -45,6 +45,46 @@ people:
       role: "director"
       name: "Richard Eyre"
       person_id: "92701"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "Director of Artistic Development, Manhattan Theatre Club"
+      name: "Elizabeth Rothman"
+      person_id: "pbp-elizabethrothman"
+    - department: "direction"
+      role: "Director of Artistic Operations & Communication, Manhattan Theatre Club"
+      name: "Amy Gilkes Loe"
+      person_id: "pbp-amygilkesloe"
+    - department: "direction"
+      role: "Director of Artistic Producing, Manhattan Theatre Club"
+      name: "Stephen M Kaus"
+      person_id: "101330"
+    - department: "direction"
+      role: "Director of Development, Manhattan Theatre Club"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "Director of Marketing, Manhattan Theatre Club"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Production, Manhattan Theatre Club"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - department: "direction"
+      role: "Artistic Director, Manhattan Theatre Club"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "LTC Director of Productions"
+      name: "Katrina Gilroy"
+      person_id: "pbp-katrinagilroy"
     - department: "design"
       role: "scenic designer"
       name: "Bob Crowley"
@@ -61,8 +101,75 @@ people:
       role: "lighting designer"
       name: "Peter Mumford"
       person_id: "89348"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Mumford"
+      person_id: "89348"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Leonard"
+      person_id: "57972"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Dale Knoth"
+      person_id: "20528"
+    - department: "design"
+      role: "Associate Video Designer"
+      name: "Lianne Arnold"
+      person_id: "pbp-liannearnold"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Andy Leviss"
+      person_id: "pbp-andyleviss"
+  producers:
+    - role: "Artistic Producer, Manhattan Theatre Club"
+      name: "Nicki Hunter"
+      person_id: "pbp-nickihunter"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Executive Producer, Manhattan Theatre Club"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Co-Producer"
+      name: "The London Theatre Company"
+      person_id: "pbp-thelondontheatrecompany"
+    - role: "Co-Producer"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - role: "Co-Producer"
+      name: "Nick Starr"
+      person_id: "84719"
+    - role: "Co-Producer"
+      name: "Tim Levy"
+      person_id: "104963"
+    - role: "Co-Producer"
+      name: "Penguin Random House Audio"
+      person_id: "pbp-penguinrandomhouseaudio"
+  crew:
+    - role: "Production Manager"
+      name: "Celeste Lagrotteria"
+      person_id: "pbp-celestelagrotteria"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "Production Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
+    - role: "Stage Manager"
+      name: "Kelly Levy"
+      person_id: "pbp-kellylevy"
   orchestra: []
   replacements: []
 box_office:
@@ -159,7 +266,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -189,8 +295,9 @@ sources:
 | --- | --- |
 | Opened | 2020-01-15 |
 | Previewed from | 2020-01-04 |
+| Previews | 10 |
 | Closed | 2020-02-29 |
-| Performances | unknown |
+| Performances | 47 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -212,6 +319,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -220,12 +331,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Manhattan Theatre Club | Lynne Meadow |
+| Director | Richard Eyre |
+| Director of Artistic Development, Manhattan Theatre Club | Elizabeth Rothman |
+| Director of Artistic Operations & Communication, Manhattan Theatre Club | Amy Gilkes Loe |
+| Director of Artistic Producing, Manhattan Theatre Club | Stephen M Kaus |
+| Director of Casting | Nancy Piccione |
+| Director of Development, Manhattan Theatre Club | Lynne Randall |
+| Director of Marketing, Manhattan Theatre Club | Debra Waxman Pilla |
+| Director of Production, Manhattan Theatre Club | Joshua Helman |
+| LTC Director of Productions | Katrina Gilroy |
 | director | Richard Eyre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Dale Knoth |
+| Associate Sound Designer | Andy Leviss |
+| Associate Video Designer | Lianne Arnold |
+| Costume Design | Bob Crowley |
+| Lighting Design | Peter Mumford |
+| Scenic Design | Bob Crowley |
+| Sound Design | John Leonard |
 | lighting designer | Peter Mumford |
 | scenic designer | Bob Crowley |
 | sound designer | John Leonard |
@@ -233,11 +361,25 @@ No music credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | Serino Coyne |
+| Artistic Producer, Manhattan Theatre Club | Nicki Hunter |
+| Co-Producer | Nicholas Hytner, Nick Starr, Penguin Random House Audio, The London Theatre Company, Tim Levy |
+| Company Manager | Robert Carroll |
+| Executive Producer, Manhattan Theatre Club | Barry Grove |
+| General Manager | Florie Seery |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Amy Kass, Chris Boneau, Melissa Cohen, Michelle Farabaugh |
+| Producer | Manhattan+Theatre+Club |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Manager | Celeste Lagrotteria |
+| Production Stage Manager | Denise Yaney, Roy Harris |
+| Stage Manager | Denise Yaney, Kelly Levy |
 
 ## Orchestra
 
@@ -247,6 +389,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapter | Rona Munro |
+| Production Photographer | Matthew Murphy |
+| Video Design | Luke Halls |
+| Writer | Elizabeth Strout |
 | playwrite | Elizabeth Stroute |
 
 ## Box Office
@@ -288,7 +434,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

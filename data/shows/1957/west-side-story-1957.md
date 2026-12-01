@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1957-09-26"
       end: "1959-06-27"
@@ -360,7 +360,294 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tucker Smith"
+      person_id: "pbp-tuckersmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Hasson"
+      person_id: "pbp-tomhasson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leila Martin"
+      person_id: "65848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Marcy"
+      person_id: "39089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carmine Terra"
+      person_id: "14654"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Muriel Bentley"
+      person_id: "82896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Devra Korwin"
+      person_id: "pbp-devrakorwin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Albert M Ottenheimer"
+      person_id: "2151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Anybody's"
+      performer: "Lee Theodore"
+      person_id: "65748"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vince Baggetta"
+      person_id: "107375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tracy Everitt"
+      person_id: "106070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Al De Sio"
+      person_id: "1559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Johnson"
+      person_id: "1852"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lenny Dale"
+      person_id: "pbp-lennydale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eddie Roll"
+      person_id: "26810"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gus Tritchonis"
+      person_id: "pbp-gustritchonis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eliot Feld"
+      person_id: "29374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Scharff"
+      person_id: "pbp-garyscharff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gee-Tar"
+      performer: "Tom Abbott"
+      person_id: "105270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nibbles"
+      performer: "Ronald S Lee"
+      person_id: "95807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francisca"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Maria"
+      performer: "Stephanie Augustine"
+      person_id: "101117"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Muriel Bentley"
+      person_id: "82896"
+      covers: null
+      start: null
+      end: null
+    - character: "Maria"
+      performer: "Marlys Watters"
+      person_id: "74902"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Larry Roquemore"
+      person_id: "64787"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Marc Scott"
+      person_id: "72056"
+      covers: null
+      start: null
+      end: null
+    - character: "Riff"
+      performer: "Hank Brunjes"
+      person_id: "43044"
+      covers: null
+      start: null
+      end: null
+    - character: "Snowboy"
+      performer: "Martin Charnin"
+      person_id: "75230"
+      covers: null
+      start: null
+      end: null
+    - character: "Consuela"
+      performer: "Marilyn Cooper"
+      person_id: "73822"
+      covers: null
+      start: null
+      end: null
+    - character: "Big Deal"
+      performer: "Grover Dale"
+      person_id: "42124"
+      covers: null
+      start: null
+      end: null
+    - character: "Anybodys"
+      performer: "Carole D'Andrea"
+      person_id: "14863"
+      covers: null
+      start: null
+      end: null
+    - character: "A-Rab; Baby John"
+      performer: "Al De Sio"
+      person_id: "1559"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Frank Green"
+      person_id: "35504"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosalia"
+      performer: "Reri Grist"
+      person_id: "92277"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc; Schrank"
+      performer: "John Harkins"
+      person_id: "57659"
+      covers: null
+      start: null
+      end: null
+    - character: "Shark"
+      performer: "Alan Johnson"
+      person_id: "1852"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernardo"
+      performer: "George Marcy"
+      person_id: "39089"
+      covers: null
+      start: null
+      end: null
+    - character: "Krupke"
+      performer: "Jack Murray"
+      person_id: "50522"
+      covers: null
+      start: null
+      end: null
+    - character: "Anita"
+      performer: "Liane Plane"
+      person_id: "67129"
+      covers: null
+      start: null
+      end: null
+    - character: "Consuela"
+      performer: "Lynn Ross"
+      person_id: "70470"
+      covers: null
+      start: null
+      end: null
+    - character: "Action"
+      performer: "Noel Schwartz"
+      person_id: "85106"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Robert Kole"
+      person_id: "94356"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -388,12 +675,44 @@ people:
       role: "lyricist"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Goberman"
+      person_id: "77335"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Charles Jaffe"
+      person_id: "16530"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Leonard Bernstein"
+      person_id: "66345"
+    - department: "music"
+      role: "Co-Orchestrator"
+      name: "Sid Ramin"
+      person_id: "100038"
+    - department: "music"
+      role: "Co-Orchestrator"
+      name: "Irwin Kostal"
+      person_id: "48834"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
       person_id: "54836"
     - department: "direction"
       role: "choreographer (co-choreographer)"
+      name: "Peter Gennaro"
+      person_id: "89167"
+    - department: "direction"
+      role: "Director"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Co-Choreographer"
       name: "Peter Gennaro"
       person_id: "89167"
     - department: "design"
@@ -412,6 +731,22 @@ people:
       role: "sound designer"
       name: "Inc. Sound Associates"
       person_id: "100647"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Design"
+      name: "Sound Associates, Inc."
+      person_id: "pbp-soundassociatesinc"
   producers:
     - role: "producer"
       name: "Harold S Prince"
@@ -419,6 +754,12 @@ people:
     - role: "producer (by arrangement with)"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
+    - role: "Producer"
+      name: "Robert E Griffith"
+      person_id: "94023"
   crew:
     - role: "assistant stage manager"
       name: "George Lake"
@@ -429,8 +770,247 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "Harry Howell"
+      person_id: "44065"
+    - role: "Production Stage Manager"
+      name: "George Eckert"
+      person_id: "38664"
+    - role: "Stage Manager"
+      name: "Lo Hardin"
+      person_id: "68270"
+    - role: "Stage Manager"
+      name: "Joe Hill"
+      person_id: "56346"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Danii Prior"
+      person_id: "21133"
+      character: "Anxious"
+    - role: "Replacement Performer"
+      name: "Gus Tritchonis"
+      person_id: "pbp-gustritchonis"
+      character: "Anxious"
+    - role: "Replacement Performer"
+      name: "Noel Schwartz"
+      person_id: "85106"
+      character: "Bernardo"
+    - role: "Replacement Performer"
+      name: "Vince Baggetta"
+      person_id: "107375"
+      character: "Big Deal"
+    - role: "Replacement Performer"
+      name: "Erne Castaldo"
+      person_id: "31431"
+      character: "Chino"
+    - role: "Replacement Performer"
+      name: "Lee Lewis"
+      person_id: "65653"
+      character: "Clarice"
+    - role: "Replacement Performer"
+      name: "Beatrice Salten"
+      person_id: "8881"
+      character: "Clarice"
+    - role: "Replacement Performer"
+      name: "Camille Valle"
+      person_id: "pbp-camillevalle"
+      character: "Clarice"
+    - role: "Replacement Performer"
+      name: "Ann Marisse"
+      person_id: "5351"
+      character: "Consuela"
+    - role: "Replacement Performer"
+      name: "Eddie Miller"
+      person_id: "26786"
+      character: "Diesel"
+    - role: "Replacement Performer"
+      name: "Tucker Smith"
+      person_id: "pbp-tuckersmith"
+      character: "Diesel; Big Deal; Riff; Snowboy"
+    - role: "Replacement Performer"
+      name: "Stan Papich"
+      person_id: "100801"
+      character: "Diesel; Swing"
+    - role: "Replacement Performer"
+      name: "William Guske"
+      person_id: "110720"
+      character: "Diesel; Swing"
+    - role: "Replacement Performer"
+      name: "Genii Prior"
+      person_id: "38151"
+      character: "Estella; Rosalia; Anita"
+    - role: "Replacement Performer"
+      name: "Anna Marie Moylan"
+      person_id: "5632"
+      character: "Francisca"
+    - role: "Replacement Performer"
+      name: "Myrna White"
+      person_id: "83153"
+      character: "Francisca"
+    - role: "Replacement Performer"
+      name: "Harvey Evans"
+      person_id: "44563"
+      character: "Gee-Tar"
+    - role: "Replacement Performer"
+      name: "Larry Roquemore"
+      person_id: "64787"
+      character: "Gee-Tar"
+    - role: "Replacement Performer"
+      name: "Jerry Norman"
+      person_id: "pbp-jerrynorman"
+      character: "Gee-Tar"
+    - role: "Replacement Performer"
+      name: "Larry Pool"
+      person_id: "64773"
+      character: "Gladhand"
+    - role: "Replacement Performer"
+      name: "Jerome Dempsey"
+      person_id: "54795"
+      character: "Gladhand; Doc; Schrank"
+    - role: "Replacement Performer"
+      name: "Ross Hertz"
+      person_id: "96397"
+      character: "Gladhand; Doc; Schrank"
+    - role: "Replacement Performer"
+      name: "Ethelyne Dunfee"
+      person_id: "32256"
+      character: "Graziella"
+    - role: "Replacement Performer"
+      name: "Lynn Bowin"
+      person_id: "70411"
+      character: "Graziella"
+    - role: "Replacement Performer"
+      name: "Ed Kresley"
+      person_id: "26588"
+      character: "Indio; Action"
+    - role: "Replacement Performer"
+      name: "Julius C Fields"
+      person_id: "61332"
+      character: "Juano"
+    - role: "Replacement Performer"
+      name: "Jose De Vega"
+      person_id: "pbp-josedevega"
+      character: "Juano; Chino"
+    - role: "Replacement Performer"
+      name: "Lowell Harris"
+      person_id: "69694"
+      character: "Krupke"
+    - role: "Replacement Performer"
+      name: "Roger Franklin"
+      person_id: "95380"
+      character: "Krupke"
+    - role: "Replacement Performer"
+      name: "Ed Kressley"
+      person_id: "pbp-edkressley"
+      character: "Luis; A-Rab"
+    - role: "Replacement Performer"
+      name: "Ben Vargas"
+      person_id: "9325"
+      character: "Luis; Bernardo"
+    - role: "Replacement Performer"
+      name: "Barbara Richman"
+      person_id: "8364"
+      character: "Marguerita"
+    - role: "Replacement Performer"
+      name: "Sandy Leeds"
+      person_id: "98549"
+      character: "Marguerita; Velma; Anybodys"
+    - role: "Replacement Performer"
+      name: "Jan Canada"
+      person_id: "52381"
+      character: "Maria"
+    - role: "Replacement Performer"
+      name: "Carmen Austin"
+      person_id: "pbp-carmenaustin"
+      character: "Maria"
+    - role: "Replacement Performer"
+      name: "Sonya Wilde"
+      person_id: "pbp-sonyawilde"
+      character: "Maria"
+    - role: "Replacement Performer"
+      name: "Audrey Hays"
+      person_id: "7619"
+      character: "Minnie"
+    - role: "Replacement Performer"
+      name: "Gina Trikonos"
+      person_id: "pbp-ginatrikonos"
+      character: "Minnie"
+    - role: "Replacement Performer"
+      name: "Sue Ostrowsky"
+      person_id: "pbp-sueostrowsky"
+      character: "Minnie; Anybodys"
+    - role: "Replacement Performer"
+      name: "Carmine Terra"
+      person_id: "14654"
+      character: "Moose; Bernardo"
+    - role: "Replacement Performer"
+      name: "Don Zema"
+      person_id: "pbp-donzema"
+      character: "Moose; Pepe"
+    - role: "Replacement Performer"
+      name: "Robert Kole"
+      person_id: "94356"
+      character: "Mouth Piece"
+    - role: "Replacement Performer"
+      name: "Alan Johnson"
+      person_id: "1852"
+      character: "Nibbles; Pepe; Pepe"
+    - role: "Replacement Performer"
+      name: "Barbara Doherty"
+      person_id: "8200"
+      character: "Pauline"
+    - role: "Replacement Performer"
+      name: "Barry Burns"
+      person_id: "8514"
+      character: "Pepe; A-Rab"
+    - role: "Replacement Performer"
+      name: "Jay Norman"
+      person_id: "53328"
+      character: "Pepe; Bernardo"
+    - role: "Replacement Performer"
+      name: "Tom Hasson"
+      person_id: "pbp-tomhasson"
+      character: "Riff"
+    - role: "Replacement Performer"
+      name: "Gloria Lambert"
+      person_id: "41091"
+      character: "Rosalia"
+    - role: "Replacement Performer"
+      name: "Susan Silo"
+      person_id: "pbp-susansilo"
+      character: "Rosalia"
+    - role: "Replacement Performer"
+      name: "Tom Abbott"
+      person_id: "105270"
+      character: "Swing; A-Rab; Action"
+    - role: "Replacement Performer"
+      name: "Ella Thompson"
+      person_id: "29881"
+      character: "Teresita"
+    - role: "Replacement Performer"
+      name: "Carmen Morales"
+      person_id: "14636"
+      character: "Teresita; Anita"
+    - role: "Replacement Performer"
+      name: "Richard Corrigan"
+      person_id: "pbp-richardcorrigan"
+      character: "Tiger"
+    - role: "Replacement Performer"
+      name: "Al De Sio"
+      person_id: "1559"
+      character: "Tony"
+    - role: "Replacement Performer"
+      name: "Kent Thomas"
+      person_id: "63527"
+      character: "Toro"
+    - role: "Replacement Performer"
+      name: "Audrey Hayes"
+      person_id: "7618"
+      character: "Velma"
 box_office:
   source: null
   first_week: null
@@ -551,7 +1131,7 @@ awards:
     result: "nominated"
     recipient: "Oliver Smith"
     recipient_type: "person"
-    person_id: null
+    person_id: "85993"
     productions:
       - "Brigadoon"
       - "Carousel"
@@ -575,11 +1155,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -604,7 +1182,7 @@ sources:
 
 # West Side Story
 
-*Original musical · opened 26 September 1957 at the Winter Garden Theatre (Broadway), New York*
+*Original musical · opened 26 September 1957 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -618,11 +1196,12 @@ The original 1957 Broadway production, directed and choreographed by Robbins, ma
 | --- | --- |
 | Opened | 1957-09-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-06-27 |
 | Performances | 732 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -638,6 +1217,7 @@ No pre-Broadway engagement recorded.
 | Anita | Chita Rivera |
 | Anita | Muriel Bentley |
 | Anxious | Gene Gavin |
+| Anybody's | Lee Theodore |
 | Anybodys | Lee Theodore |
 | Baby John | David Winters |
 | Bernardo | Ken Le Roy |
@@ -649,7 +1229,9 @@ No pre-Broadway engagement recorded.
 | Diesel | Hank Brunjes |
 | Doc | Art Smith |
 | Estella | Lynn Ross |
+| Francisca | Elizabeth Taylor |
 | Francisca | "ii" Elizabeth Taylor |
+| Gee-Tar | Tom Abbott |
 | Gee-Tar | Tommy Abbott |
 | Gladhand | John Harkins |
 | Graziella | Wilma Curley |
@@ -664,6 +1246,7 @@ No pre-Broadway engagement recorded.
 | Minnie | Nanette Rosen |
 | Moose | Jack Murray |
 | Mouth Piece | Frank Green |
+| Nibbles | Ronald S Lee |
 | Nibbles | Ronnie Lee |
 | Pauline | Julie Oser |
 | Pepe | George Marcy |
@@ -679,18 +1262,124 @@ No pre-Broadway engagement recorded.
 | Tiger | Lowell Harris |
 | Tony | Larry Kert |
 | Toro | Erne Castaldo |
+| Unnamed role | Tracy Everitt |
+| Unnamed role | Vince Baggetta |
+| Unnamed role | Carmen Alvarez |
+| Unnamed role | Carmine Terra |
+| Unnamed role | Al De Sio |
+| Unnamed role | Alan Johnson |
+| Unnamed role | Albert M Ottenheimer |
+| Unnamed role | Eddie Roll |
+| Unnamed role | Eliot Feld |
+| Unnamed role | George Marcy |
+| Unnamed role | Hank Brunjes |
+| Unnamed role | Leila Martin |
+| Unnamed role | Muriel Bentley |
+| Unnamed role | Devra Korwin |
+| Unnamed role | Gary Scharff |
+| Unnamed role | Gus Tritchonis |
+| Unnamed role | Lenny Dale |
+| Unnamed role | Tom Hasson |
+| Unnamed role | Tucker Smith |
 | Velma | Carole D'Andrea |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A-Rab; Baby John | Al De Sio | Understudy/Swing |
+| Action | Noel Schwartz | Understudy/Swing |
+| Anita | Liane Plane | Understudy/Swing |
+| Anita | Muriel Bentley | Understudy/Swing |
+| Anybodys | Carole D'Andrea | Understudy/Swing |
+| Bernardo | George Marcy | Understudy/Swing |
+| Big Deal | Grover Dale | Understudy/Swing |
+| Consuela | Lynn Ross | Understudy/Swing |
+| Consuela | Marilyn Cooper | Understudy/Swing |
+| Doc; Schrank | John Harkins | Understudy/Swing |
+| Krupke | Jack Murray | Understudy/Swing |
+| Maria | Stephanie Augustine | Understudy/Swing |
+| Maria | Marlys Watters | Understudy/Swing |
+| Riff | Hank Brunjes | Understudy/Swing |
+| Rosalia | Reri Grist | Understudy/Swing |
+| Shark | Alan Johnson | Understudy/Swing |
+| Snowboy | Martin Charnin | Understudy/Swing |
+| Swing | Larry Roquemore | Understudy/Swing |
+| Swing | Marc Scott | Understudy/Swing |
+| Tony | Frank Green | Understudy/Swing |
+| Tony | Robert Kole | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anxious | Danii Prior | Replacement Performer |
+| Anxious | Gus Tritchonis | Replacement Performer |
+| Bernardo | Noel Schwartz | Replacement Performer |
+| Big Deal | Vince Baggetta | Replacement Performer |
+| Chino | Erne Castaldo | Replacement Performer |
+| Clarice | Lee Lewis | Replacement Performer |
+| Clarice | Beatrice Salten | Replacement Performer |
+| Clarice | Camille Valle | Replacement Performer |
+| Consuela | Ann Marisse | Replacement Performer |
+| Diesel | Eddie Miller | Replacement Performer |
+| Diesel; Big Deal; Riff; Snowboy | Tucker Smith | Replacement Performer |
+| Diesel; Swing | Stan Papich | Replacement Performer |
+| Diesel; Swing | William Guske | Replacement Performer |
+| Estella; Rosalia; Anita | Genii Prior | Replacement Performer |
+| Francisca | Anna Marie Moylan | Replacement Performer |
+| Francisca | Myrna White | Replacement Performer |
+| Gee-Tar | Harvey Evans | Replacement Performer |
+| Gee-Tar | Larry Roquemore | Replacement Performer |
+| Gee-Tar | Jerry Norman | Replacement Performer |
+| Gladhand | Larry Pool | Replacement Performer |
+| Gladhand; Doc; Schrank | Jerome Dempsey | Replacement Performer |
+| Gladhand; Doc; Schrank | Ross Hertz | Replacement Performer |
+| Graziella | Ethelyne Dunfee | Replacement Performer |
+| Graziella | Lynn Bowin | Replacement Performer |
+| Indio; Action | Ed Kresley | Replacement Performer |
+| Juano | Julius C Fields | Replacement Performer |
+| Juano; Chino | Jose De Vega | Replacement Performer |
+| Krupke | Lowell Harris | Replacement Performer |
+| Krupke | Roger Franklin | Replacement Performer |
+| Luis; A-Rab | Ed Kressley | Replacement Performer |
+| Luis; Bernardo | Ben Vargas | Replacement Performer |
+| Marguerita | Barbara Richman | Replacement Performer |
+| Marguerita; Velma; Anybodys | Sandy Leeds | Replacement Performer |
+| Maria | Jan Canada | Replacement Performer |
+| Maria | Carmen Austin | Replacement Performer |
+| Maria | Sonya Wilde | Replacement Performer |
+| Minnie | Audrey Hays | Replacement Performer |
+| Minnie | Gina Trikonos | Replacement Performer |
+| Minnie; Anybodys | Sue Ostrowsky | Replacement Performer |
+| Moose; Bernardo | Carmine Terra | Replacement Performer |
+| Moose; Pepe | Don Zema | Replacement Performer |
+| Mouth Piece | Robert Kole | Replacement Performer |
+| Nibbles; Pepe; Pepe | Alan Johnson | Replacement Performer |
+| Pauline | Barbara Doherty | Replacement Performer |
+| Pepe; A-Rab | Barry Burns | Replacement Performer |
+| Pepe; Bernardo | Jay Norman | Replacement Performer |
+| Riff | Tom Hasson | Replacement Performer |
+| Rosalia | Gloria Lambert | Replacement Performer |
+| Rosalia | Susan Silo | Replacement Performer |
+| Swing; A-Rab; Action | Tom Abbott | Replacement Performer |
+| Teresita | Ella Thompson | Replacement Performer |
+| Teresita; Anita | Carmen Morales | Replacement Performer |
+| Tiger | Richard Corrigan | Replacement Performer |
+| Tony | Al De Sio | Replacement Performer |
+| Toro | Kent Thomas | Replacement Performer |
+| Velma | Audrey Hayes | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Charles Jaffe |
+| Co-Orchestrator | Irwin Kostal, Sid Ramin |
+| Musical Director | Max Goberman |
+| Orchestrations | Leonard Bernstein |
 | assistant conductor | Frederick Vogelgesang |
 | composer | Leonard Bernstein |
 | lyricist | Stephen Sondheim |
@@ -702,6 +1391,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jerome Robbins |
+| Co-Choreographer | Peter Gennaro |
+| Director | Jerome Robbins |
 | choreographer | Jerome Robbins |
 | choreographer (co-choreographer) | Peter Gennaro |
 
@@ -709,6 +1401,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Jean Rosenthal |
+| Scenic Design | Oliver Smith |
+| Sound Design | Sound Associates, Inc. |
 | costume designer | Irene Sharaff |
 | lighting designer | Jean Rosenthal |
 | scenic designer | Oliver Smith |
@@ -718,6 +1414,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Betty Wharton, Judith Abbott |
+| Company Manager | Clarence Jacobson |
+| General Manager | Carl Fisher |
+| Press Representative | Helen Richards, Howard Newman, Reuben Rabinovitch |
+| Producer | Harold Prince, Robert E Griffith |
 | advertising | Ingram Ash |
 | casting | Betty Wharton |
 | company manager | Clarence Jacobson |
@@ -730,6 +1432,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Eckert, Ruth Mitchell |
+| Stage Manager | Harry Howell, Joe Hill, Lo Hardin |
 | assistant stage manager | George Lake |
 | production stage manager | Ruth Mitchell |
 | stage manager | Harry Howell |
@@ -742,6 +1446,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Arthur Laurents |
+| Conception | Jerome Robbins |
+| Copyist Supervisor | Arnold Arnstein |
+| Lyrics | Stephen Sondheim |
+| Music | Leonard Bernstein |
+| Produced by Arrangement With | Roger L Stevens |
 | assistant to miss rosenthal | Mickey Kinsella |
 | assistant to oliver smith | Robert O'Hearn |
 | bookwriter | Arthur Laurents |
@@ -787,13 +1497,12 @@ The next day, Maria is in a very happy mood at the bridal shop, as she anticipat
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

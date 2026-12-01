@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1950-02-22"
       end: "1950-03-11"
@@ -129,8 +129,16 @@ people:
       role: "composer (incidental music)"
       name: "Alec Wilder"
       person_id: "2402"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Alec Wilder"
+      person_id: "2402"
     - department: "direction"
       role: "director (staging)"
+      name: "Harold Clurman"
+      person_id: "43235"
+    - department: "direction"
+      role: "Staging"
       name: "Harold Clurman"
       person_id: "43235"
     - department: "design"
@@ -141,8 +149,26 @@ people:
       role: "lighting designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ben Edwards"
+      person_id: "9169"
   producers:
     - role: "producer"
+      name: "Lars Nordenson"
+      person_id: "64833"
+    - role: "Producer"
+      name: "Walter Fried"
+      person_id: "109066"
+    - role: "Producer"
       name: "Lars Nordenson"
       person_id: "64833"
   crew:
@@ -207,7 +233,7 @@ sources:
 
 # The Bird Cage
 
-*Original play · opened 22 February 1950 at the Walter Kerr Theatre, New York*
+*Original play · opened 22 February 1950 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -220,11 +246,12 @@ The Birdcage was released by MGM/UA Distribution Co. in the United States and by
 | --- | --- |
 | Opened | 1950-02-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-03-11 |
 | Performances | 21 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -255,22 +282,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Alec Wilder |
 | composer (incidental music) | Alec Wilder |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Harold Clurman |
 | director (staging) | Harold Clurman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ben Edwards |
+| Lighting Design | Boris Aronson |
+| Scenic Design | Boris Aronson |
 | costume designer | Ben Edwards |
 | lighting designer | Boris Aronson |
 
@@ -278,6 +314,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Merle Debuskey |
+| Producer | Lars Nordenson, Walter Fried |
 | producer | Lars Nordenson |
 
 ## Stage Crew
@@ -294,6 +332,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Arthur Laurents |
 | playwright | Arthur Laurents |
 
 ## Box Office

@@ -38,6 +38,12 @@ people:
     - role: "producer"
       name: "Eunice Healey"
       person_id: "32544"
+    - role: "Producer"
+      name: "Eunice Healey"
+      person_id: "32544"
+    - role: "Producer"
+      name: "Ernest D. Glucksman"
+      person_id: "pbp-ernestdglucksman"
   crew: []
   orchestra: []
   replacements: []
@@ -105,6 +111,7 @@ sources:
 | --- | --- |
 | Opened | 1948-04-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-04-24 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -124,6 +131,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +151,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Ernest D. Glucksman, Eunice Healey |
 | producer | Eunice Healey |
 
 ## Stage Crew

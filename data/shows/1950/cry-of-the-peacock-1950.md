@@ -115,16 +115,37 @@ people:
       role: "director (staging)"
       name: "Martin Ritt"
       person_id: "75343"
+    - department: "direction"
+      role: "Staging"
+      name: "Martin Ritt"
+      person_id: "89529"
     - department: "design"
       role: "costume designer"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cecil Beaton"
+      person_id: "15567"
+    - department: "design"
+      role: "Costume Design"
       name: "Cecil Beaton"
       person_id: "15567"
   producers:
     - role: "producer"
       name: "Donald Medford"
       person_id: "24333"
+    - role: "Producer"
+      name: "James Colligan"
+      person_id: "51346"
+    - role: "Producer"
+      name: "Donald Medford"
+      person_id: "24333"
   crew:
     - role: "stage manager"
+      name: "Murray Queen"
+      person_id: "83056"
+    - role: "Stage Manager"
       name: "Murray Queen"
       person_id: "83056"
   orchestra: []
@@ -202,6 +223,7 @@ Cry of the Peacocks, a 1967 book of poetry by Naomi Lazard
 | --- | --- |
 | Opened | 1950-04-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-04-12 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -235,6 +257,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -243,24 +269,29 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Martin Ritt |
 | director (staging) | Martin Ritt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Cecil Beaton |
+| Scenic Design | Cecil Beaton |
 | costume designer | Cecil Beaton |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Donald Medford, James Colligan |
 | producer | Donald Medford |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Murray Queen |
 | stage manager | Murray Queen |
 
 ## Orchestra
@@ -271,6 +302,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Cecil Robson |
+| Writer | Jean Anouilh |
 | playwright | Jean Anouilh |
 
 ## Box Office

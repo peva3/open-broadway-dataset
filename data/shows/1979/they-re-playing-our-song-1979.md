@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-02-02"
   opening: "1979-02-11"
   closing: "1981-09-06"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1979-02-11"
       end: "1981-09-06"
@@ -108,7 +108,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Diana Canova"
+      person_id: "23255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Stockard Channing"
+      person_id: "101777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rhonda Farer"
+      person_id: "pbp-rhondafarer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anita Gillette"
+      person_id: "5116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marsha Waterbury"
+      person_id: "74962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Victor Garber"
+      person_id: "107161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ted Wass"
+      person_id: "pbp-tedwass"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dorothy Kiara"
+      person_id: "25197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donna Murphy"
+      person_id: "24471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hal Shane"
+      person_id: "42936"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Hillner"
+      person_id: "57727"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Vernon Gersch"
+      performer: "Andy Roth"
+      person_id: "pbp-andyroth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice of Sonia Walsk"
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrea Green"
+      person_id: "4580"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Vernon Gersch"
+      performer: "John Getz"
+      person_id: "57546"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonia Walsk"
+      performer: "Debbie Gravitte"
+      person_id: "22632"
+      covers: null
+      start: null
+      end: null
+    - character: "Vernon Gersch"
+      performer: "Ray Gill"
+      person_id: "91518"
+      covers: null
+      start: null
+      end: null
+    - character: "Sonia Walsk"
+      performer: "Pat Gorman"
+      person_id: "86799"
+      covers: null
+      start: null
+      end: null
+    - character: "Vernon Gersch"
+      performer: "John Hammil"
+      person_id: "57647"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Max Stone"
+      person_id: "77422"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Lani Sundsten"
+      person_id: "64597"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -128,12 +275,52 @@ people:
       role: "musical director"
       name: "Richard Parrinello"
       person_id: "93034"
+    - department: "music"
+      role: "Musical Director"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Fran Liebergall"
+      person_id: "34496"
+    - department: "music"
+      role: "Musical Director"
+      name: "Richard Parrinello"
+      person_id: "93034"
+    - department: "music"
+      role: "Lyricist"
+      name: "Carole Bayer Sager"
+      person_id: "14857"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Richard Hazard"
+      person_id: "pbp-richardhazard"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Gene Page"
+      person_id: "38008"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Fran Liebergall"
+      person_id: "34496"
     - department: "direction"
       role: "assistant to the director"
       name: "George Rondo"
       person_id: "39327"
     - department: "direction"
       role: "choreographer"
+      name: "Patricia Birch"
+      person_id: "86926"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Moore"
+      person_id: "94564"
+    - department: "direction"
+      role: "Choreographer"
       name: "Patricia Birch"
       person_id: "86926"
     - department: "design"
@@ -164,6 +351,50 @@ people:
       role: "sound designer"
       name: "Tom Morse"
       person_id: "105525"
+    - department: "design"
+      role: "Scenery and Projections"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Kathryn Blondell"
+      person_id: "pbp-kathrynblondell"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Cinema Hair Designs"
+      person_id: "18272"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rick Belzer"
+      person_id: "93311"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Woods Mackintosh"
+      person_id: "112108"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Nancy Winters"
+      person_id: "83625"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Darrell Keister"
+      person_id: "21316"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mary Malin"
+      person_id: "76047"
   producers:
     - role: "producer"
       name: "Emanuel Azenberg"
@@ -171,6 +402,12 @@ people:
     - role: "assistant to the producer"
       name: "Leslie Butler"
       person_id: "66662"
+    - role: "Multi-Image Producer"
+      name: "Wendall K Harrington"
+      person_id: "109666"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
   crew:
     - role: "production stage manager"
       name: "Craig Jacobs"
@@ -178,8 +415,65 @@ people:
     - role: "stage manager"
       name: "Pat Trott"
       person_id: "86876"
+    - role: "Production Stage Manager"
+      name: "Robert D Currie"
+      person_id: "93951"
+    - role: "Stage Manager"
+      name: "Philip Cusack"
+      person_id: "89695"
+    - role: "Stage Manager"
+      name: "Bernard Pollack"
+      person_id: "9666"
+    - role: "Production Stage Manager"
+      name: "Martin Herzer"
+      person_id: "75273"
+    - role: "Production Stage Manager"
+      name: "Craig Jacobs"
+      person_id: "19971"
+    - role: "Stage Manager"
+      name: "Michael William Schaefer"
+      person_id: "pbp-michaelwilliamschaefer"
+    - role: "Stage Manager"
+      name: "Pat Trott"
+      person_id: "86876"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Donna Murphy"
+      person_id: "24471"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Andrea Green"
+      person_id: "4580"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Pat Gorman"
+      person_id: "86799"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Rhonda Farer"
+      person_id: "pbp-rhondafarer"
+      character: "Swing; Sonia Walsk"
+    - role: "Replacement Performer"
+      name: "Hal Shane"
+      person_id: "42936"
+      character: "Swing; Vernon Gersch"
+    - role: "Replacement Performer"
+      name: "John Hillner"
+      person_id: "57727"
+      character: "Vernon Gersch"
+    - role: "Replacement Performer"
+      name: "Wayne Mattson"
+      person_id: "109610"
+      character: "Voice of Phil the Engineer"
+    - role: "Replacement Performer"
+      name: "Greg Zadikov"
+      person_id: "41923"
+      character: "Voice of Phil the Engineer"
+    - role: "Replacement Performer"
+      name: "Michael William Schaefer"
+      person_id: "pbp-michaelwilliamschaefer"
+      character: "Voice of Phil the Engineer"
 box_office:
   source: null
   first_week: null
@@ -240,7 +534,7 @@ awards:
     result: "nominated"
     recipient: "Robert Moore"
     recipient_type: "person"
-    person_id: null
+    person_id: "94564"
     productions:
       - "They're Playing Our Song"
     production_ids:
@@ -269,11 +563,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -298,7 +590,7 @@ sources:
 
 # They're Playing Our Song
 
-*Original musical · opened 11 February 1979 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 11 February 1979 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -311,12 +603,13 @@ They're Playing Our Song is essentially a two-character show. Vernon and Sonia a
 | Field | Value |
 | --- | --- |
 | Opened | 1979-02-11 |
-| Previewed from | — |
+| Previewed from | 1979-02-02 |
+| Previews | unknown |
 | Closed | 1981-09-06 |
 | Performances | 1,082 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -330,25 +623,67 @@ No pre-Broadway engagement recorded.
 | Performer | Lani Sundsten |
 | Performer | Max Stone |
 | Sonia Walsk | Lucie Arnaz |
+| Unnamed role | Stockard Channing |
+| Unnamed role | Tony Roberts |
+| Unnamed role | Victor Garber |
+| Unnamed role | Diana Canova |
+| Unnamed role | Donna Murphy |
+| Unnamed role | Dorothy Kiara |
+| Unnamed role | Hal Shane |
+| Unnamed role | Andrea Green |
+| Unnamed role | Anita Gillette |
+| Unnamed role | John Hillner |
+| Unnamed role | Marsha Waterbury |
+| Unnamed role | Rhonda Farer |
+| Unnamed role | Ted Wass |
 | Vernon Gersch | John Getz |
 | Vernon Gersch | Robert Klein |
 | Voice of Phil the Engineer | Philip Cusack |
 | Voice of Sonia Walsk | Celia Celnik Matthau |
+| Voice of Sonia Walsk | Debbie Gravitte |
 | Voice of Sonia Walsk | Debbie Shapiro |
 | Voice of Sonia Walsk | Helen Castillo |
 | Voice of Vernon Gersch | Wayne Mattson |
 | Voice of Vernon Gersch | Greg Zadikov |
+| Voice of Vernon Gersch | Andy Roth |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Sonia Walsk | Debbie Gravitte | Understudy/Swing |
+| Sonia Walsk | Pat Gorman | Understudy/Swing |
+| Swing | Lani Sundsten | Understudy/Swing |
+| Swing | Max Stone | Understudy/Swing |
+| Vernon Gersch | John Getz | Understudy/Swing |
+| Vernon Gersch | John Hammil | Understudy/Swing |
+| Vernon Gersch | Ray Gill | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Donna Murphy | Replacement Performer |
+| Swing | Andrea Green | Replacement Performer |
+| Swing | Pat Gorman | Replacement Performer |
+| Swing; Sonia Walsk | Rhonda Farer | Replacement Performer |
+| Swing; Vernon Gersch | Hal Shane | Replacement Performer |
+| Vernon Gersch | John Hillner | Replacement Performer |
+| Voice of Phil the Engineer | Wayne Mattson | Replacement Performer |
+| Voice of Phil the Engineer | Greg Zadikov | Replacement Performer |
+| Voice of Phil the Engineer | Michael William Schaefer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Fran Liebergall |
+| Lyricist | Carole Bayer Sager |
+| Music Orchestrations | Gene Page, Ralph Burns, Richard Hazard |
+| Musical Director | Larry Blank, Richard Parrinello |
+| Musical Supervisor | Fran Liebergall |
 | assistant to mr. hamlisch & associate conductor | Fran Liebergall |
 | composer | Marvin Hamlisch |
 | musical director | Richard Parrinello |
@@ -358,6 +693,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Patricia Birch |
+| Director | Robert Moore |
 | assistant to the director | George Rondo |
 | choreographer | Patricia Birch |
 
@@ -365,6 +702,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mary Malin |
+| Assistant Lighting Design | Rick Belzer |
+| Assistant Scenic Design | Nancy Winters, Woods Mackintosh |
+| Assistant Scenic Designer | Darrell Keister |
+| Costume Design | Ann Roth |
+| Hair and Wig Design | Cinema Hair Designs, Kathryn Blondell |
+| Lighting Design | Tharon Musser |
+| Scenery and Projections | Douglas W Schmidt |
+| Sound Design | Thomas Morse |
 | assistant costume designer | Mary Malin |
 | assistant lighting designer | Rick Belzer |
 | assistant scenic designer | Nancy Winters |
@@ -377,6 +723,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Dick Pell, Eugene Secunda, Regis Albrecht, The Entertainment Group of J. W. Thompson |
+| Assistant Company Manager | Linda Cohen |
+| Casting | Barry Moss, Julie Hughes, TNI Casting |
+| Company Manager | Maurice Schaded, Susan Bell |
+| General Manager | Jose Véga |
+| Multi-Image Producer | Wendall K Harrington |
+| Press Assistant | Claudia McAllister |
+| Press Representative | Bill Evans, Howard Atlee |
+| Producer | Emanuel Azenberg |
 | advertising | Eugene Secunda |
 | assistant company manager | Linda Cohen |
 | assistant to the producer | Leslie Butler |
@@ -391,6 +746,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Craig Jacobs, Martin Herzer, Robert D Currie |
+| Stage Manager | Bernard Pollack, Michael William Schaefer, Pat Trott, Philip Cusack |
 | production stage manager | Craig Jacobs |
 | stage manager | Pat Trott |
 
@@ -402,6 +759,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "I Still Believe In Love" (Reprise) sung | Johnny Mathis |
+| Book | Neil Simon |
+| Dance Captain | Lani Sundsten |
+| Music | Marvin Hamlisch |
+| Musical Coordinator | Earl Shendell |
+| Photographer | Jay Thompson |
+| Production Supervisor | Philip Cusack |
+| World Premiere | Center Theatre Group |
 | bookwriter | Neil Simon |
 | dance captain | Lani Sundsten |
 | musical coordinator | Earl Shendell |
@@ -440,14 +805,13 @@ A few months later, while Vernon is in a Los Angeles hospital, Sonia arrives une
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -9,24 +9,24 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-03-07"
   opening: "2003-03-30"
   closing: "2003-06-15"
 counts:
-  previews: null
+  previews: 27
   performances: 89
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lyceum Theatre"
+      city: "New York"
+      start: "2003-03-30"
+      end: "2003-06-15"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Lyceum Theatre"
-        city: "London"
-        start: "2003-03-30"
-        end: "2003-06-15"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -65,7 +65,118 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Roger Moore"
+      person_id: "95432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Goldblum"
+      person_id: "54177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Glenn Close"
+      person_id: "40958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Rudd"
+      person_id: "87956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric McCormack"
+      person_id: "31207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosie Perez"
+      person_id: "96336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Biggs"
+      person_id: "53108"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John McEnroe"
+      person_id: "pbp-johnmcenroe"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Liam Neeson"
+      person_id: "67111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Holly Hunter"
+      person_id: "47150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Al Roker"
+      person_id: "pbd-alroker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Alda"
+      person_id: "1743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nathan Lane"
+      person_id: "83930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zoe Caldwell"
+      person_id: "112614"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Lithgow"
+      person_id: "57989"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arthur"
+      performer: "Jay Russell"
+      person_id: "53347"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -85,6 +196,22 @@ people:
       role: "director"
       name: "Kenneth Branagh"
       person_id: "63293"
+    - department: "direction"
+      role: "Director"
+      name: "Kenneth Branagh"
+      person_id: "63293"
+    - department: "direction"
+      role: "Original Choreography"
+      name: "Irving Davies"
+      person_id: "48737"
+    - department: "direction"
+      role: "Choreography"
+      name: "Heather Cornell"
+      person_id: "pbp-heathercornell"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Gene O'Donovan"
+      person_id: "38003"
     - department: "design"
       role: "scenic designer"
       name: "Alice Powers"
@@ -109,6 +236,34 @@ people:
       role: "assistant lighting designer"
       name: "Vivien Leone"
       person_id: "108228"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alice Power"
+      person_id: "pbp-alicepower"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tim Mitchell"
+      person_id: "104974"
+    - department: "design"
+      role: "Sound Design"
+      name: "Simon Baker"
+      person_id: "100271"
+    - department: "design"
+      role: "Sound Design"
+      name: "Autograph"
+      person_id: "pbp-autograph"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jeffrey Yoshi Lee"
+      person_id: "54371"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -117,6 +272,27 @@ people:
       name: "Charles Whitehead"
       person_id: "17153"
     - role: "executive producer"
+      name: "Dafydd Rogers"
+      person_id: "20414"
+    - role: "Producer"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - role: "Producer"
+      name: "David Pugh"
+      person_id: "22163"
+    - role: "Producer"
+      name: "Joan Cullman"
+      person_id: "pbp-joancullman"
+    - role: "Producer"
+      name: "Hamilton South"
+      person_id: "pbp-hamiltonsouth"
+    - role: "Producer"
+      name: "Stuart Thompson"
+      person_id: "101874"
+    - role: "Producer"
+      name: "Charles Whitehead"
+      person_id: "17153"
+    - role: "Executive Producer"
       name: "Dafydd Rogers"
       person_id: "20414"
   crew:
@@ -129,6 +305,15 @@ people:
     - role: "stage manager"
       name: "Stephen Gruse"
       person_id: "101282"
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "Stage Manager"
+      name: "Julie Baldauff"
+      person_id: "61136"
+    - role: "Stage Manager"
+      name: "Stephen R Gruse"
+      person_id: "101378"
   orchestra: []
   replacements: []
 box_office:
@@ -234,18 +419,12 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -266,7 +445,7 @@ sources:
 
 # The Play What I Wrote
 
-*Original play · opened 30 March 2003 at the Lyceum Theatre, London*
+*Original play · opened 30 March 2003 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -277,21 +456,18 @@ The Play What I Wrote is a comedy play written by Hamish McColl, Sean Foley and 
 | Field | Value |
 | --- | --- |
 | Opened | 2003-03-30 |
-| Previewed from | — |
+| Previewed from | 2003-03-07 |
+| Previews | 27 |
 | Closed | 2003-06-15 |
 | Performances | 89 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Lyceum Theatre | London | 2003-03-30 | 2003-06-15 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -302,12 +478,33 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Hamish | Hamish McColl |
 | Mystery Guest Star | Kevin Kline |
 | Sean | Sean Foley |
+| Unnamed role | Zoe Caldwell |
+| Unnamed role | Alan Alda |
+| Unnamed role | Eric McCormack |
+| Unnamed role | Glenn Close |
+| Unnamed role | Holly Hunter |
+| Unnamed role | Jason Biggs |
+| Unnamed role | Jeff Goldblum |
+| Unnamed role | John Lithgow |
+| Unnamed role | Liam Neeson |
+| Unnamed role | Nathan Lane |
+| Unnamed role | Paul Rudd |
+| Unnamed role | Roger Moore |
+| Unnamed role | Rosie Perez |
+| Unnamed role | Al Roker |
+| Unnamed role | John McEnroe |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arthur | Jay Russell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -320,6 +517,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Heather Cornell |
+| Director | Kenneth Branagh |
+| Original Choreography | Irving Davies |
+| Technical Director | Gene O'Donovan |
 | choreographer | Irving Davies |
 | director | Kenneth Branagh |
 
@@ -327,6 +528,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Vivien Leone |
+| Associate Set Designer | Nancy Thun |
+| Associate Sound Designer | Jeffrey Yoshi Lee |
+| Costume Design | Alice Power |
+| Lighting Design | Tim Mitchell |
+| Sound Design | Autograph, Simon Baker |
 | assistant lighting designer | Vivien Leone |
 | associate scenic designer | Nancy Thun |
 | associate sound designer | Jeffrey Yoshi Lee |
@@ -338,6 +545,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Ellen Lewis, Juliet Taylor, Patricia Kerrigan |
+| Company Manager | Kimberly Kelley |
+| Executive Producer | Dafydd Rogers |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Adriana Douzos, Jackie Green |
+| Producer | Charles Whitehead, David Pugh, Hamilton South, Joan Cullman, Mike Nichols, Stuart Thompson |
 | advertising | Inc. Serino Coyne |
 | casting | Juliet Taylor |
 | company manager | Kimberly Kelley |
@@ -351,6 +566,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Nancy Harrington |
+| Stage Manager | Julie Baldauff, Stephen R Gruse |
 | production manager | Aurora Productions |
 | production stage manager | Nancy Harrington |
 | stage manager | Stephen Gruse |
@@ -363,6 +580,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Creative Consultant | Gary Morecambe |
+| Musical Arrangements | Steve Parry |
+| Original Songs | Gary Yershon |
+| Originally Produced at | The Liverpool Playhouse |
+| Photographer | Joan Marcus |
+| Production Management | Aurora Productions, Gene O'Donovan |
+| Production Staff | Actors' Equity Association |
+| Set Design | Alice Power |
+| Writer | Eddie Braben, Hamish McColl, Sean Foley |
 | assistant to stuart thompson | Caroline Prugh |
 | consultant | Gary Morecambe |
 | playwright | Hamish McColl |
@@ -401,16 +627,10 @@ Its title is drawn from one of Morecambe and Wise's catchphrases, as is "A Tight
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

@@ -170,12 +170,104 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Suzanne Pleshette"
+      person_id: "102370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Candace Culkin"
+      person_id: "pbp-candaceculkin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karen Lee"
+      person_id: "pbp-karenlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dale Ellen Bethea"
+      person_id: "20514"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Bell"
+      person_id: "75590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Hollander"
+      person_id: "50337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clifford Cothren"
+      person_id: "19065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Clarice Blackburn"
+      person_id: "18677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "R G Armstrong"
+      person_id: "90665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Geoffrey Lumb"
+      person_id: "38209"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Martha; Percy"
+      performer: "Dale Ellen Bethea"
+      person_id: "20514"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary; Viney"
+      performer: "Juanita Bethea"
+      person_id: "60611"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Keller"
+      performer: "Clarice Blackburn"
+      person_id: "18677"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Director"
       name: "Arthur Penn"
       person_id: "7233"
     - department: "design"
@@ -186,6 +278,18 @@ people:
       role: "costume designer"
       name: "Ruth Morley"
       person_id: "97332"
+    - department: "design"
+      role: "Scenic Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Lighting Design"
+      name: "George Jenkins"
+      person_id: "38939"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ruth Morley"
+      person_id: "97332"
   producers:
     - role: "producer"
       name: "Fred Coe"
@@ -193,6 +297,15 @@ people:
     - role: "producer (co-producer)"
       name: "Ltd. Tamarack Productions"
       person_id: "103003"
+    - role: "Producer"
+      name: "Fred Coe"
+      person_id: "36352"
+    - role: "Co-Producer"
+      name: "Tamarack Productions Ltd."
+      person_id: "pbp-tamarackproductionsltd"
+    - role: "Co-Producer"
+      name: "Hiller Productions Ltd."
+      person_id: "pbp-hillerproductionsltd"
   crew:
     - role: "stage manager"
       name: "Dick Via"
@@ -206,8 +319,45 @@ people:
     - role: "production stage manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Production Stage Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Assistant Stage Manager"
+      name: "George Thorr"
+      person_id: "pbp-georgethorr"
+    - role: "Assistant Stage Manager"
+      name: "Maury McGee"
+      person_id: "pbp-maurymcgee"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Clifford Cothren"
+      person_id: "19065"
+      character: "Anagnos"
+    - role: "Replacement Performer"
+      name: "Jack Hollander"
+      person_id: "50337"
+      character: "Anagnos; Captain Keller"
+    - role: "Replacement Performer"
+      name: "Tresa Hughes"
+      person_id: "106122"
+      character: "Annie Sullivan"
+    - role: "Replacement Performer"
+      name: "Bronia Stefan"
+      person_id: "13055"
+      character: "Annie Sullivan"
+    - role: "Replacement Performer"
+      name: "Ruth Hope"
+      person_id: "97228"
+      character: "Aunt Ev"
+    - role: "Replacement Performer"
+      name: "Candace Culkin"
+      person_id: "pbp-candaceculkin"
+      character: "Helen Keller"
+    - role: "Replacement Performer"
+      name: "Karen Lee"
+      person_id: "pbp-karenlee"
+      character: "Helen Keller"
 box_office:
   source: null
   first_week: null
@@ -327,11 +477,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -369,6 +517,7 @@ The play's title was inspired by a Mark Twain quote: "Helen is a miracle, and Mi
 | --- | --- |
 | Opened | 1959-10-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-07-01 |
 | Performances | 719 |
 | Intermissions | 0 |
@@ -403,13 +552,39 @@ No pre-Broadway engagement recorded.
 | Martha | Miriam Butler |
 | Mary | Juanita Bethea |
 | Percy | Caswell Fairweather |
+| Unnamed role | Suzanne Pleshette |
+| Unnamed role | Clarice Blackburn |
+| Unnamed role | Clifford Cothren |
+| Unnamed role | Dale Ellen Bethea |
+| Unnamed role | Geoffrey Lumb |
+| Unnamed role | Jack Hollander |
+| Unnamed role | Mary Bell |
+| Unnamed role | R G Armstrong |
+| Unnamed role | Candace Culkin |
+| Unnamed role | Karen Lee |
 | Viney | Beah Richards |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Kate Keller | Clarice Blackburn | Understudy/Swing |
+| Martha; Percy | Dale Ellen Bethea | Understudy/Swing |
+| Mary; Viney | Juanita Bethea | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anagnos | Clifford Cothren | Replacement Performer |
+| Anagnos; Captain Keller | Jack Hollander | Replacement Performer |
+| Annie Sullivan | Tresa Hughes | Replacement Performer |
+| Annie Sullivan | Bronia Stefan | Replacement Performer |
+| Aunt Ev | Ruth Hope | Replacement Performer |
+| Helen Keller | Candace Culkin | Replacement Performer |
+| Helen Keller | Karen Lee | Replacement Performer |
 
 ## Music
 
@@ -419,12 +594,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | director | Arthur Penn |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ruth Morley |
+| Lighting Design | George Jenkins |
+| Scenic Design | George Jenkins |
 | costume designer | Ruth Morley |
 | lighting designer | George Jenkins |
 
@@ -432,6 +611,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Gertrude Kirschner |
+| Co-Producer | Hiller Productions Ltd., Tamarack Productions Ltd. |
+| Company Manager | Leon Spachner |
+| General Manager | Joseph Harris |
+| Press Representative | Arthur Cantor |
+| Producer | Fred Coe |
 | associate press representative | Gertrude Kirschner |
 | company manager | Leon Spachner |
 | general manager | Joseph Harris |
@@ -443,6 +628,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Thorr, Maury McGee |
+| Production Stage Manager | Porter Van Zandt |
 | assistant stage manager | John Marriott |
 | master carpenter | John Walters |
 | production stage manager | Porter Van Zandt |
@@ -456,6 +643,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Sound Consultant | Tony Schwartz |
+| Writer | William Gibson |
 | playwright | William Gibson |
 | sound consultant | Tony Schwartz |
 | theatre owner / operator | The Shubert Organization |
@@ -490,13 +679,12 @@ In Tuscumbia, Alabama, an illness renders infant Helen Keller blind, deaf, and c
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -13,7 +13,7 @@ dates:
   opening: "1964-04-05"
   closing: "1964-05-02"
 counts:
-  previews: null
+  previews: 4
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madame Arkadina"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,6 +136,10 @@ people:
       role: "director"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Director"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "costume designer"
       name: "Alvin Colt"
@@ -141,10 +152,31 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "producer"
       name: "Frances Ann Dougherty"
       person_id: "34531"
+    - role: "Producer"
+      name: "Michael Dewell"
+      person_id: "pbp-michaeldewell"
+    - role: "Producer"
+      name: "Frances Ann Dougherty"
+      person_id: "34531"
+    - role: "Producer"
+      name: "The American National Theatre and Academy"
+      person_id: "pbp-theamericannationaltheatreandacademy"
   crew: []
   orchestra: []
   replacements: []
@@ -219,6 +251,7 @@ The opening night of the first production was a famous failure. Vera Komissarzhe
 | --- | --- |
 | Opened | 1964-04-05 |
 | Previewed from | — |
+| Previews | 4 |
 | Closed | 1964-05-02 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -238,6 +271,7 @@ No pre-Broadway engagement recorded.
 | Dr. Dorn | G Wood |
 | Konstantin Treplev | Farley Granger |
 | Madame Arkadina | Eva Le Gallienne |
+| Madame Arkadina | Eva LeGallienne |
 | Masha | Barbara Stanton |
 | Medvedenko | Ben Yaffee |
 | Nina | Anne Meacham |
@@ -254,6 +288,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -262,12 +300,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Eva LeGallienne |
 | director | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Lighting Design | Tharon Musser |
+| Scenic Design | Peter Larkin |
 | costume designer | Alvin Colt |
 | lighting designer | Tharon Musser |
 | scenic designer | Peter Larkin |
@@ -276,6 +318,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Frances Ann Dougherty, Michael Dewell, The American National Theatre and Academy |
 | producer | Frances Ann Dougherty |
 
 ## Stage Crew
@@ -288,7 +331,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Translator | Eva LeGallienne |
+| Writer | Anton Chekhov |
 
 ## Box Office
 

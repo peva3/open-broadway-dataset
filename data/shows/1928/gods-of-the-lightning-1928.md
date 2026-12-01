@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-10-24"
-  closing: null
+  closing: "1928-11-17"
 counts:
   previews: null
   performances: 29
@@ -22,7 +22,7 @@ venues:
     - name: "Little Theatre"
       city: "New York"
       start: "1928-10-24"
-      end: null
+      end: "1928-11-17"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bauer"
+      performer: "Jules A Ferrar"
+      person_id: "60840"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,7 +234,17 @@ people:
       role: "director (staging)"
       name: "Hamilton MacFadden"
       person_id: "43015"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Hamilton MacFadden"
+      person_id: "43015"
+  producers:
+    - role: "Producer"
+      name: "Hamilton MacFadden"
+      person_id: "43015"
+    - role: "Producer"
+      name: "Kellogg Gary"
+      person_id: "pbp-kellogggary"
   crew: []
   orchestra: []
   replacements: []
@@ -263,7 +280,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -304,12 +320,13 @@ Anderson later wrote an updated Sacco-Vanzetti play titled Winterset.
 | --- | --- |
 | Opened | 1928-10-24 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-11-17 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Little Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -322,6 +339,7 @@ No pre-Broadway engagement recorded.
 | Andy | Thomas Kelly |
 | Assistant to the District Attorney | Del Cleveland |
 | Bartlett | Harry Bliven |
+| Bauer | Jules A Ferrar |
 | Bauer | Jules Ferrar |
 | Capraro | Horace Braham |
 | Clerk of the Court | Edward Cutler |
@@ -353,6 +371,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -361,6 +383,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hamilton MacFadden |
 | director (staging) | Hamilton MacFadden |
 
 ## Design
@@ -369,7 +392,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Hamilton MacFadden, Kellogg Gary |
 
 ## Stage Crew
 
@@ -383,6 +408,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harold Hickerson, Maxwell Anderson |
 | playwright | Harold Hickerson |
 
 ## Box Office
@@ -403,7 +429,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

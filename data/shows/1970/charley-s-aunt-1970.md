@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1970-06-30"
   opening: "1970-07-04"
   closing: "1970-07-11"
 counts:
-  previews: null
+  previews: 6
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -115,6 +115,10 @@ people:
       role: "director"
       name: "Harold Stone"
       person_id: "43444"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Stone"
+      person_id: "43444"
     - department: "design"
       role: "lighting designer"
       name: "F Mitchell Dana"
@@ -131,6 +135,22 @@ people:
       role: "wig designer"
       name: "Wig City Salons"
       person_id: "109813"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert T Williams"
+      person_id: "94871"
+    - department: "design"
+      role: "Costume Design"
+      name: "Richard Anderson"
+      person_id: "92472"
+    - department: "design"
+      role: "Lighting Design"
+      name: "F Mitchell Dana"
+      person_id: "33240"
+    - department: "design"
+      role: "Wig Design"
+      name: "Wig City Salons"
+      person_id: "109813"
   producers:
     - role: "producer"
       name: "Jerry Schlossberg"
@@ -138,10 +158,22 @@ people:
     - role: "producer (in association with)"
       name: "John Murray"
       person_id: "58215"
+    - role: "Producer"
+      name: "Jay H Fuchs"
+      person_id: "53283"
+    - role: "Producer"
+      name: "Jerry Schlossberg"
+      person_id: "55018"
   crew:
     - role: "stage manager"
       name: "Elissa Lane"
       person_id: "29457"
+    - role: "Stage Manager"
+      name: "Elissa Lane"
+      person_id: "29457"
+    - role: "Stage Manager"
+      name: "Bruce Blaine"
+      person_id: "13128"
   orchestra: []
   replacements: []
 box_office:
@@ -176,7 +208,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -213,7 +244,8 @@ The play was also a success on Broadway in 1893, and in Paris, where it had furt
 | Field | Value |
 | --- | --- |
 | Opened | 1970-07-04 |
-| Previewed from | — |
+| Previewed from | 1970-06-30 |
+| Previews | 6 |
 | Closed | 1970-07-11 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -247,6 +279,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -255,12 +291,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Harold Stone |
 | director | Harold Stone |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Richard Anderson |
+| Lighting Design | F Mitchell Dana |
+| Scenic Design | Robert T Williams |
+| Wig Design | Wig City Salons |
 | costume designer | Richard Anderson |
 | lighting designer | F Mitchell Dana |
 | scenic designer | Robert T Williams |
@@ -270,6 +311,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate General Manager | Gary Fifield |
+| General Manager | George Thorn, Leonard A Mulhern |
+| Press Representative | Marvin Kohn, Ruth D Smuckler |
+| Producer | Jay H Fuchs, Jerry Schlossberg |
 | associate general manager | Gary Fifield |
 | general manager | George Thorn |
 | press representative | Ruth D Smuckler |
@@ -280,6 +325,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Bruce Blaine, Elissa Lane |
 | stage manager | Elissa Lane |
 
 ## Orchestra
@@ -290,6 +336,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | John Murray |
+| Writer | Brandon Thomas |
 | playwright | Brandon Thomas |
 
 ## Box Office
@@ -317,7 +365,6 @@ Meanwhile, the real Donna Lucia, who turns out to be an attractive woman of midd
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

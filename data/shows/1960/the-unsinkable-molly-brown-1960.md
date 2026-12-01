@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1960-11-03"
+      end: "1962-02-10"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1960-11-03"
-        end: "1962-02-10"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -366,7 +366,259 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "James Hurst"
+      person_id: "51675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pat Finch"
+      person_id: "86792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Arthur Tookoyan"
+      person_id: "7351"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vernon Kidd"
+      person_id: "pbp-vernonkidd"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; The Grand Duchess Marie Nicholaiovna"
+      performer: "Patricia Kelly"
+      person_id: "87022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lois La Bonte"
+      person_id: "pbp-loislabonte"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dick O'Neill"
+      person_id: "23508"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Duke of Burlingame"
+      performer: "Ted Adkins"
+      person_id: "103161"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Michael Tobin"
+      performer: "Sterling Clark"
+      person_id: "101448"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Patrick Tobin; The Baron of Auld"
+      performer: "Bob Daley"
+      person_id: "11970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Count Feranti; Singer; Young Waiter"
+      performer: "Michael Davis"
+      person_id: "78590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Denver Policeman"
+      performer: "Don Emmons"
+      person_id: "23955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Boy"
+      performer: "Paul Floyd"
+      person_id: "87605"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Father Flynn; Mr. Wadlington; Singer"
+      performer: "Norman Fredericks"
+      person_id: "85404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jenab-ashros; Male Passenger; Singer"
+      performer: "Marvin Goodis"
+      person_id: "75465"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Singer"
+      performer: "Woody Hurst"
+      person_id: "112115"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Malcolm Broderick; Singer"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Burt; Singer"
+      performer: "Tom Larson"
+      person_id: "105478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Germaine; Saloon Girl"
+      performer: "Lynn Gay Lorino"
+      person_id: "70436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maitre D'; Professor Gardella; Singer"
+      performer: "Dale Malone"
+      person_id: "20532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Saloon Girl"
+      performer: "Rae McLean"
+      person_id: "90923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Saloon Girl"
+      performer: "Anna Marie Moylan"
+      person_id: "5632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Duchess of Burlingame"
+      performer: "Barbara Newman"
+      person_id: "8341"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Wadlington; Singer"
+      performer: "Lynne Osborne"
+      person_id: "70510"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brawling Miner; Dancer; Gitter"
+      performer: "Joe Pronto"
+      person_id: "56471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother; Singer"
+      performer: "Nada Rowand"
+      person_id: "83288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Countess Ethanotous; Singer"
+      performer: "Wanda Saxon"
+      person_id: "109409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aloysius Tobin; Dancer; Wounded Sailor"
+      performer: "Bill Starr"
+      person_id: "11289"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brawling Miner; Dancer"
+      performer: "Alex Stevens"
+      person_id: "2551"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Denver Policeman; Sheriff"
+      performer: "Terry Violino"
+      person_id: "103590"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Molly Tobin"
+      performer: "Iva Withers"
+      person_id: "49087"
+      covers: null
+      start: null
+      end: null
+    - character: "Christmas Morgan"
+      performer: "Don Emmons"
+      person_id: "23955"
+      covers: null
+      start: null
+      end: null
+    - character: "Princess DeLong"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      covers: null
+      start: null
+      end: null
+    - character: "Monsignor Ryan"
+      performer: "Christopher Hewett"
+      person_id: "18091"
+      covers: null
+      start: null
+      end: null
+    - character: "Roberts"
+      performer: "Barney Johnston"
+      person_id: "8466"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. McGlone"
+      performer: "Patricia Kelly"
+      person_id: "87022"
+      covers: null
+      start: null
+      end: null
+    - character: "Johnny \"Leadville\" Brown"
+      performer: "Beau Tilden"
+      person_id: "8943"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -386,6 +638,22 @@ people:
       role: "dance music arranger"
       name: "Sol Berkowitz"
       person_id: "100455"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Greene"
+      person_id: "46612"
+    - department: "music"
+      role: "Musical Director"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Greene"
+      person_id: "46612"
     - department: "direction"
       role: "director"
       name: "Dore Schary"
@@ -398,6 +666,14 @@ people:
       role: "assistant to the choreographer"
       name: "Wally Seibert"
       person_id: "108882"
+    - department: "direction"
+      role: "Director"
+      name: "Dore Schary"
+      person_id: "24571"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Peter Gennaro"
+      person_id: "89167"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -410,8 +686,37 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Tammy Grimes' Hair Styles"
+      name: "Robert Verdi"
+      person_id: "pbp-robertverdi"
   producers:
     - role: "associate producer"
+      name: "Walter Reilly"
+      person_id: "109275"
+    - role: "Producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associate Producer"
       name: "Walter Reilly"
       person_id: "109275"
   crew:
@@ -424,8 +729,188 @@ people:
     - role: "production manager"
       name: "Jean Barrere"
       person_id: "53430"
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Assistant Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
+    - role: "Assistant Stage Manager"
+      name: "Tom Larson"
+      person_id: "105478"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ralph Farnworth"
+      person_id: "91056"
+      character: "Count Feranti; Maitre D'; Singer"
+    - role: "Replacement Performer"
+      name: "Dell Brownlee"
+      person_id: "22843"
+      character: "Countess Ethanotous; Singer"
+    - role: "Replacement Performer"
+      name: "Dorothy Hanning"
+      person_id: "pbp-dorothyhanning"
+      character: "Countess Ethanotous; Singer"
+    - role: "Replacement Performer"
+      name: "Vernon Wendorf"
+      person_id: "107025"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Carol Carlin"
+      person_id: "14683"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Eileen Casey"
+      person_id: "28730"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Kent Thomas"
+      person_id: "63527"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Mary Ann Bruning"
+      person_id: "75530"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Ronn Forella"
+      person_id: "95841"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Betsy Anne Dickerson"
+      person_id: "pbp-betsyannedickerson"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Betty Hader"
+      person_id: "pbp-bettyhader"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Esther Quarnstrom"
+      person_id: "pbp-estherquarnstrom"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "John Widmer"
+      person_id: "pbp-johnwidmer"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Lilly Felcher"
+      person_id: "pbp-lillyfelcher"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Nina Armagh"
+      person_id: "pbp-ninaarmagh"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Richard Corrigan"
+      person_id: "pbp-richardcorrigan"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Rodd Havman"
+      person_id: "pbp-roddhavman"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Wakefield Poole"
+      person_id: "108766"
+      character: "Dancer; Denver Policeman"
+    - role: "Replacement Performer"
+      name: "Renata Vaselle"
+      person_id: "92135"
+      character: "Dancer; Duchess of Burlingame"
+    - role: "Replacement Performer"
+      name: "Daniel Joel"
+      person_id: "20960"
+      character: "Dancer; Duke of Burlingame"
+    - role: "Replacement Performer"
+      name: "Mary Burr"
+      person_id: "75637"
+      character: "Dancer; Saloon Girl"
+    - role: "Replacement Performer"
+      name: "Ron Snook"
+      person_id: "pbp-ronsnook"
+      character: "Dancer; The Baron of Auld"
+    - role: "Replacement Performer"
+      name: "Gene Foote"
+      person_id: "37935"
+      character: "Dancer; Wounded Sailor"
+    - role: "Replacement Performer"
+      name: "Rod Harmon"
+      person_id: "pbp-rodharmon"
+      character: "Duke of Burlingame"
+    - role: "Replacement Performer"
+      name: "Kenneth Hamilton"
+      person_id: "63351"
+      character: "Jenab-ashros; Male Passenger; Singer"
+    - role: "Replacement Performer"
+      name: "Ken Richards"
+      person_id: "63222"
+      character: "Maitre D'; Singer"
+    - role: "Replacement Performer"
+      name: "Robert W. Edwards"
+      person_id: "pbp-robertwedwards"
+      character: "Malcolm Broderick; Singer"
+    - role: "Replacement Performer"
+      name: "Don Emmons"
+      person_id: "23955"
+      character: "Michael Tobin"
+    - role: "Replacement Performer"
+      name: "Vernon Kidd"
+      person_id: "pbp-vernonkidd"
+      character: "Monsignor Ryan"
+    - role: "Replacement Performer"
+      name: "Lois La Bonte"
+      person_id: "pbp-loislabonte"
+      character: "Mother"
+    - role: "Replacement Performer"
+      name: "Ginger McFadden"
+      person_id: "pbp-gingermcfadden"
+      character: "Mrs. Wadlington; Singer"
+    - role: "Replacement Performer"
+      name: "Anthony Saverino"
+      person_id: "6260"
+      character: "Professor Gardella; Singer"
+    - role: "Replacement Performer"
+      name: "Caroline Parks"
+      person_id: "14949"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Eleanor Shaw"
+      person_id: "29164"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Ann Marisse"
+      person_id: "5351"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Mimi Vondra"
+      person_id: "80198"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Barbara Allentuck"
+      person_id: "pbp-barbaraallentuck"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "J.B. Davis"
+      person_id: "pbp-jbdavis"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Marie O'Kelly"
+      person_id: "pbp-marieokelly"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Sig Jasinski"
+      person_id: "pbp-sigjasinski"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Van Stevens"
+      person_id: "106689"
+      character: "Singer; Young Waiter"
+    - role: "Replacement Performer"
+      name: "Robert Durand"
+      person_id: "pbp-robertdurand"
+      character: "Singer; Young Waiter"
 box_office:
   source: null
   first_week: null
@@ -470,18 +955,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -502,7 +982,7 @@ sources:
 
 # The Unsinkable Molly Brown
 
-*Original musical · opened 03 November 1960 at the Winter Garden Theatre, London*
+*Original musical · opened 03 November 1960 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -514,29 +994,34 @@ The Unsinkable Molly Brown is a 1960 musical with music and lyrics by Meredith W
 | --- | --- |
 | Opened | 1960-11-03 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-02-10 |
 | Performances | 532 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1960-11-03 | 1962-02-10 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
+| A Boy | Paul Floyd |
+| Aloysius Tobin; Dancer; Wounded Sailor | Bill Starr |
 | Banjo | Billy Faier |
 | Boy | Paul Floyd |
+| Brawling Miner; Dancer | Alex Stevens |
+| Brawling Miner; Dancer; Gitter | Joe Pronto |
+| Burt; Singer | Tom Larson |
+| Charlie; Singer | Woody Hurst |
 | Christmas Morgan | Joe Sirola |
 | Count Feranti | Michael Davis |
+| Count Feranti; Singer; Young Waiter | Michael Davis |
+| Countess Ethanotous; Singer | Wanda Saxon |
 | Dancer | Sterling Clark |
 | Dancer | Susan May |
 | Dancer | Ted Adkins |
@@ -548,18 +1033,33 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Mark Ross |
 | Dancer | Barbara Gine |
 | Dancer | Nanette Rosen |
+| Dancer; Denver Policeman | Don Emmons |
+| Dancer; Denver Policeman; Sheriff | Terry Violino |
+| Dancer; Duchess of Burlingame | Barbara Newman |
+| Dancer; Duke of Burlingame | Ted Adkins |
+| Dancer; Germaine; Saloon Girl | Lynn Gay Lorino |
+| Dancer; Michael Tobin | Sterling Clark |
+| Dancer; Patrick Tobin; The Baron of Auld | Bob Daley |
+| Dancer; Saloon Girl | Anna Marie Moylan |
+| Dancer; Saloon Girl | Rae McLean |
 | Duchess of Burlingame | Barbara Newman |
+| Father Flynn; Mr. Wadlington; Singer | Norman Fredericks |
 | Germaine | Lynn Gay Lorino |
+| Jenab-ashros; Male Passenger; Singer | Marvin Goodis |
 | Johnny "Leadville" Brown | Harve Presnell |
 | Johnny "Leadville" Brown | Beau Tilden |
+| Maitre D'; Professor Gardella; Singer | Dale Malone |
+| Malcolm Broderick; Singer | Barney Johnston |
 | Male Passenger | Marvin Goodis |
 | Molly Tobin | Tammy Grimes |
 | Molly Tobin | Iva Withers |
 | Monsignor Ryan | Jack Harrold |
 | Mother | Nada Rowand |
+| Mother; Singer | Nada Rowand |
 | Mr. Wadlington | Norman Fredericks |
 | Mrs. McGlone | Edith Meiser |
 | Mrs. Wadlington | Lynne Osborne |
+| Mrs. Wadlington; Singer | Lynne Osborne |
 | Page | Bobby Brownell |
 | Patrick Tobin | Bob Daley |
 | Prince DeLong | Mitchell Gregg |
@@ -579,19 +1079,84 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer | Marian Haraldson |
 | Singer | Barney Johnston |
 | Singer | Pat Finch |
+| Singer; The Grand Duchess Marie Nicholaiovna | Patricia Kelly |
 | The Grand Duchess Marie Nicholaiovna | Patricia Kelly |
+| Unnamed role | Dick O'Neill |
+| Unnamed role | James Hurst |
+| Unnamed role | Arthur Tookoyan |
+| Unnamed role | Pat Finch |
+| Unnamed role | Lois La Bonte |
+| Unnamed role | Vernon Kidd |
 | Wounded Sailor | Bill Starr |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christmas Morgan | Don Emmons | Understudy/Swing |
+| Johnny "Leadville" Brown | Beau Tilden | Understudy/Swing |
+| Molly Tobin | Iva Withers | Understudy/Swing |
+| Monsignor Ryan | Christopher Hewett | Understudy/Swing |
+| Mrs. McGlone | Patricia Kelly | Understudy/Swing |
+| Princess DeLong | Marian Haraldson | Understudy/Swing |
+| Roberts | Barney Johnston | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Count Feranti; Maitre D'; Singer | Ralph Farnworth | Replacement Performer |
+| Countess Ethanotous; Singer | Dell Brownlee | Replacement Performer |
+| Countess Ethanotous; Singer | Dorothy Hanning | Replacement Performer |
+| Dancer | Vernon Wendorf | Replacement Performer |
+| Dancer | Carol Carlin | Replacement Performer |
+| Dancer | Eileen Casey | Replacement Performer |
+| Dancer | Kent Thomas | Replacement Performer |
+| Dancer | Mary Ann Bruning | Replacement Performer |
+| Dancer | Ronn Forella | Replacement Performer |
+| Dancer | Betsy Anne Dickerson | Replacement Performer |
+| Dancer | Betty Hader | Replacement Performer |
+| Dancer | Esther Quarnstrom | Replacement Performer |
+| Dancer | John Widmer | Replacement Performer |
+| Dancer | Lilly Felcher | Replacement Performer |
+| Dancer | Nina Armagh | Replacement Performer |
+| Dancer | Richard Corrigan | Replacement Performer |
+| Dancer | Rodd Havman | Replacement Performer |
+| Dancer; Denver Policeman | Wakefield Poole | Replacement Performer |
+| Dancer; Duchess of Burlingame | Renata Vaselle | Replacement Performer |
+| Dancer; Duke of Burlingame | Daniel Joel | Replacement Performer |
+| Dancer; Saloon Girl | Mary Burr | Replacement Performer |
+| Dancer; The Baron of Auld | Ron Snook | Replacement Performer |
+| Dancer; Wounded Sailor | Gene Foote | Replacement Performer |
+| Duke of Burlingame | Rod Harmon | Replacement Performer |
+| Jenab-ashros; Male Passenger; Singer | Kenneth Hamilton | Replacement Performer |
+| Maitre D'; Singer | Ken Richards | Replacement Performer |
+| Malcolm Broderick; Singer | Robert W. Edwards | Replacement Performer |
+| Michael Tobin | Don Emmons | Replacement Performer |
+| Monsignor Ryan | Vernon Kidd | Replacement Performer |
+| Mother | Lois La Bonte | Replacement Performer |
+| Mrs. Wadlington; Singer | Ginger McFadden | Replacement Performer |
+| Professor Gardella; Singer | Anthony Saverino | Replacement Performer |
+| Singer | Caroline Parks | Replacement Performer |
+| Singer | Eleanor Shaw | Replacement Performer |
+| Singer | Ann Marisse | Replacement Performer |
+| Singer | Mimi Vondra | Replacement Performer |
+| Singer | Barbara Allentuck | Replacement Performer |
+| Singer | J.B. Davis | Replacement Performer |
+| Singer | Marie O'Kelly | Replacement Performer |
+| Singer | Sig Jasinski | Replacement Performer |
+| Singer; Young Waiter | Van Stevens | Replacement Performer |
+| Singer; Young Waiter | Robert Durand | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Herbert Greene, Max Meth |
+| Vocal Arrangements | Herbert Greene |
 | composer | Meredith Willson |
 | dance music arranger | Sol Berkowitz |
 | musical director | Max Meth |
@@ -601,6 +1166,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Peter Gennaro |
+| Director | Dore Schary |
 | assistant to the choreographer | Wally Seibert |
 | choreographer | Peter Gennaro |
 | director | Dore Schary |
@@ -609,6 +1176,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Hair Design | Ernest Adler |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
+| Tammy Grimes' Hair Styles | Robert Verdi |
 | costume designer | Miles White |
 | hair designer | Ernest Adler |
 | lighting designer | Peggy Clark |
@@ -617,6 +1189,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Walter Reilly |
+| Company Manager | John Larson |
+| General Manager | Peter Davis |
+| General Press Representative | Nat N Dorfman |
+| Press Representative | Irvin Dorfman |
+| Producer | Dore Schary, The Theatre Guild |
 | associate producer | Walter Reilly |
 | company manager | John Larson |
 | general manager | Peter Davis |
@@ -627,6 +1205,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beau Tilden, Tom Larson |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Elliot Martin |
 | assistant stage manager | Beau Tilden |
 | production manager | Jean Barrere |
 | stage manager | Elliot Martin |
@@ -639,6 +1220,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Sol Berkowitz |
+| Book | Richard Morris |
+| Lyrics | Meredith Willson |
+| Music | Meredith Willson |
 | bookwriter | Richard Morris |
 | theatre owner / operator | The Shubert Organization |
 
@@ -678,15 +1263,12 @@ A year later, everyone dotes on Molly and J.J.'s baby boy Larry ("He's My Friend
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

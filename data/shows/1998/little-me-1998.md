@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-10-08"
   opening: "1998-11-12"
   closing: "1999-02-07"
 counts:
-  previews: null
+  previews: 43
   performances: 99
   intermissions: 1
 runtime_minutes: null
@@ -184,7 +184,160 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Amos Pinchley; Benny Buchsbaum; Fred Poitrine; Noble Eggleston; Otto Schnitzler; Prince Cherney; The Drunk; Val du Val"
+      performer: "Martin Short"
+      person_id: "75363"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colette; Roxane"
+      performer: "Roxane Barlow"
+      person_id: "96457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle's Boy; Chain Gang; Newsboy"
+      performer: "Michael Arnold"
+      person_id: "78423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director; Doctor; Pinchley Junior; Steward"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Attorney; Captain; General; Kleeg; Maitre D'; Preacher; Victor"
+      performer: "Peter Benson"
+      person_id: "89024"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Sailor; Belle's Boy; Chain Gang; Justice; Newsboy"
+      performer: "Jeffrey Hankinson"
+      person_id: "54298"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Sailor; Belle's Boy; Chain Gang"
+      performer: "Ned Hannah"
+      person_id: "84043"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Belle's Boy; Chain Gang; Justice; Soldier"
+      performer: "Denis Jones"
+      person_id: "22941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boom Boom Girl; Nurse"
+      performer: "Kimberly Lyon"
+      person_id: "63856"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greensleeves; Movie \"King\"; Sergeant"
+      performer: "Michael McEachran"
+      person_id: "78962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernie Buchsbaum; Bert; Bruce; German Soldier; Yulnick"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boom Boom Girl; Suzie"
+      performer: "Joanne McHugh"
+      person_id: "56137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boom Boom Girl; Cerine; Kitty"
+      performer: "Cynthia Onrubia"
+      person_id: "20226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Army Nurse; Casino Woman; Christine; Maid; Ms. Kepplewhite; Secretary"
+      performer: "Christine Pedi"
+      person_id: "17963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Momma; Mrs. Eggleston"
+      performer: "Ruth Williamson"
+      person_id: "97487"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Belle"
+      performer: "Jennifer Allen"
+      person_id: "54496"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joey Pizzi"
+      person_id: "56667"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Assistant Director; Bernie Buchsbaum; Bert; Bruce; Doctor; German Soldier; Pinchley Junior; Steward; Yulnick"
+      performer: "Josh Prince"
+      person_id: "60320"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Army Nurse; Casino Woman; Christine; Maid; Ms. Kepplewhite; Secretary"
+      performer: "Courtney Young"
+      person_id: "19917"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucky"
+      performer: "Denis Jones"
+      person_id: "22941"
+      covers: null
+      start: null
+      end: null
+    - character: "Attorney; Captain; General; Kleeg; Maitre D'; Preacher; Victor"
+      performer: "Michael McEachran"
+      person_id: "78962"
+      covers: null
+      start: null
+      end: null
+    - character: "Amos Pinchley; Benny Buchsbaum; Fred Poitrine; Noble Eggleston; Otto Schnitzler; Prince Cherney; The Drunk; Val du Val"
+      performer: "Michael McGrath"
+      person_id: "78970"
+      covers: null
+      start: null
+      end: null
+    - character: "Momma; Mrs. Eggleston"
+      performer: "Christine Pedi"
+      person_id: "17963"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,6 +357,22 @@ people:
       role: "dance music arranger"
       name: "David Krane"
       person_id: "21932"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Conductor"
+      name: "David Chase"
+      person_id: "21615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Robert Berman"
+      person_id: "pbp-robertberman"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Harold Wheeler"
+      person_id: "43476"
     - department: "direction"
       role: "associate choreographer"
       name: "Cynthia Onrubia"
@@ -232,6 +401,58 @@ people:
       role: "roundabout administrative director"
       name: "Sydney Davolos"
       person_id: "102532"
+    - department: "direction"
+      role: "Director"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Rob Marshall"
+      person_id: "93609"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Cynthia Onrubia"
+      person_id: "20226"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "JV Mercanti"
+      person_id: "50004"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Administrative Director"
+      name: "Sydney Beers"
+      person_id: "102516"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Ellen Richard"
+      person_id: "29995"
+    - department: "direction"
+      role: "Roundabout Executive Director of External Affairs"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "costume designer"
       name: "Ann Hould Ward"
@@ -256,8 +477,55 @@ people:
       role: "lighting designer"
       name: "Kenneth Posner"
       person_id: "63422"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Gallo"
+      person_id: "21753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Hould Ward"
+      person_id: "5304"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jan Hartley"
+      person_id: "pbp-janhartley"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Robert Bissinger"
+      person_id: "93774"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Jeanne Koenig"
+      person_id: "53990"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Susan Ruddie"
+      person_id: "pbp-susanruddie"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Michael O'Connor"
+      person_id: "79019"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Simon Mathews"
+      person_id: "pbp-simonmathews"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -270,6 +538,15 @@ people:
     - role: "production stage manager"
       name: "Perry Cline"
       person_id: "88933"
+    - role: "Production Manager"
+      name: "Michael Curry"
+      person_id: "78569"
+    - role: "Production Stage Manager"
+      name: "Perry Cline"
+      person_id: "88933"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
   orchestra:
     - instrument: "woodwind"
       performer: "Dan Willis"
@@ -294,6 +571,46 @@ people:
     - instrument: "drums"
       performer: "Raymond Grappone"
       person_id: "91709"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "David Chase"
+      person_id: "21615"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Robert Berman"
+      person_id: "pbp-robertberman"
+      chair: null
+    - instrument: "Bass"
+      performer: "Leon Maleson"
+      person_id: "66242"
+      chair: null
+    - instrument: "Drums"
+      performer: "Raymond Grappone"
+      person_id: "91709"
+      chair: null
+    - instrument: "Percussion"
+      performer: "David Yee"
+      person_id: "22441"
+      chair: null
+    - instrument: "Trombone / Tuba"
+      performer: "Jack Schatz"
+      person_id: "50633"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Danny Cahn"
+      person_id: "21152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Glenn Drewes"
+      person_id: "40962"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "Woodwind"
+      performer: "Dan Willis"
+      person_id: "20772"
       chair: null
   replacements: []
 box_office:
@@ -446,7 +763,7 @@ awards:
     result: "nominated"
     recipient: "Harold Wheeler"
     recipient_type: "person"
-    person_id: null
+    person_id: "43476"
     productions:
       - "Little Me"
     production_ids:
@@ -474,11 +791,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -515,7 +829,8 @@ Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyric
 | Field | Value |
 | --- | --- |
 | Opened | 1998-11-12 |
-| Previewed from | — |
+| Previewed from | 1998-10-08 |
+| Previews | 43 |
 | Closed | 1999-02-07 |
 | Performances | 99 |
 | Intermissions | 1 |
@@ -531,19 +846,34 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 1st Sailor; Belle's Boy; Chain Gang | Ned Hannah |
+| 2nd Sailor; Belle's Boy; Chain Gang; Justice; Newsboy | Jeffrey Hankinson |
+| Amos Pinchley; Benny Buchsbaum; Fred Poitrine; Noble Eggleston; Otto Schnitzler; Prince Cherney; The Drunk; Val du Val | Martin Short |
+| Army Nurse; Casino Woman; Christine; Maid; Ms. Kepplewhite; Secretary | Christine Pedi |
 | Assistant Director | Brooks Ashmanskas |
+| Assistant Director; Doctor; Pinchley Junior; Steward | Brooks Ashmanskas |
+| Attorney; Captain; General; Kleeg; Maitre D'; Preacher; Victor | Peter Benson |
 | Belle | Faith Prince |
 | Belle | Jennifer Allen |
+| Belle's Boy; Chain Gang; Justice; Soldier | Denis Jones |
+| Belle's Boy; Chain Gang; Newsboy | Michael Arnold |
 | Belle's Boys/Chain Gang | Michael Arnold |
 | Belle's Boys/Chain Gang | Ned Hannah |
+| Bernie Buchsbaum; Bert; Bruce; German Soldier; Yulnick | Michael McGrath |
+| Boom Boom Girl; Cerine; Kitty | Cynthia Onrubia |
+| Boom Boom Girl; Nurse | Kimberly Lyon |
+| Boom Boom Girl; Suzie | Joanne McHugh |
 | Cerine/Kitty | Cynthia Onrubia |
 | Chain Gang | Denis Jones |
 | Colette/Roxane | Roxane Barlow |
+| Colette; Roxane | Roxane Barlow |
 | German Soldier | Michael McGrath |
 | Greensleeves | Michael McEachran |
+| Greensleeves; Movie "King"; Sergeant | Michael McEachran |
 | Kleeg | Peter Benson |
 | Lucky | Michael Park |
 | Momma | Ruth Williamson |
+| Momma; Mrs. Eggleston | Ruth Williamson |
 | Newsboy | Jeffrey Hankinson |
 | Nurse | Kimberly Lyon |
 | Performer | Courtney Young |
@@ -558,12 +888,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Pinchley; Benny Buchsbaum; Fred Poitrine; Noble Eggleston; Otto Schnitzler; Prince Cherney; The Drunk; Val du Val | Michael McGrath | Understudy/Swing |
+| Attorney; Captain; General; Kleeg; Maitre D'; Preacher; Victor | Michael McEachran | Understudy/Swing |
+| Belle | Jennifer Allen | Understudy/Swing |
+| Lucky | Denis Jones | Understudy/Swing |
+| Momma; Mrs. Eggleston | Christine Pedi | Understudy/Swing |
+| Swing | Joey Pizzi | Understudy/Swing |
+| Swing; Army Nurse; Casino Woman; Christine; Maid; Ms. Kepplewhite; Secretary | Courtney Young | Understudy/Swing |
+| Swing; Assistant Director; Bernie Buchsbaum; Bert; Bruce; Doctor; German Soldier; Pinchley Junior; Steward; Yulnick | Josh Prince | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Robert Berman |
+| Conductor | David Chase |
+| Music Orchestrator | Harold Wheeler |
+| Musical Director | David Chase |
 | composer | Cy Coleman |
 | conductor | David Chase |
 | dance music arranger | David Krane |
@@ -573,6 +920,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | JV Mercanti |
+| Associate Choreographer | Cynthia Onrubia |
+| Associate Director | Cynthia Onrubia |
+| Choreographer | Rob Marshall |
+| Director | Rob Marshall |
+| Roundabout Administrative Director | Sydney Beers |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Executive Director of External Affairs | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Ellen Richard |
 | assistant director | JV Mercanti |
 | associate choreographer | Cynthia Onrubia |
 | director/choreographer | Rob Marshall |
@@ -585,6 +945,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Susan Ruddie |
+| Assistant Lighting Design | Michael O'Connor |
+| Assistant Sound Design | Simon Mathews |
+| Associate Lighting Design | Jeanne Koenig |
+| Associate Scenic Design | Robert Bissinger |
+| Costume Design | Ann Hould Ward |
+| Hair Design | David Brian Brown |
+| Lighting Design | Kenneth Posner |
+| Projection Design | Jan Hartley |
+| Scenic Design | David Gallo |
+| Sound Design | Brian Ronan |
 | costume designer | Ann Hould Ward |
 | hair designer | David Brian Brown |
 | lighting designer | Kenneth Posner |
@@ -596,6 +967,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran / Murphy, Ltd. |
+| Company Manager | Peilin Chou |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Erin Dunn, Lisa Arkin |
+| Producer | Roundabout Theatre Company |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Peilin Chou |
 | press representative | Boneau  Bryan Brown |
@@ -605,6 +981,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Michael Curry |
+| Production Stage Manager | Perry Cline |
+| Stage Manager | David Sugarman |
 | production manager | Michael Curry |
 | production stage manager | Perry Cline |
 | stage manager | David Sugarman |
@@ -613,6 +992,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Leon Maleson |
+| Drums | Raymond Grappone |
+| Keyboard | David Chase, Robert Berman |
+| Percussion | David Yee |
+| Trombone / Tuba | Jack Schatz |
+| Trumpet | Danny Cahn, Glenn Drewes |
+| Woodwind | Dan Willis, Frank Santagata |
 | bass | Leon Maleson |
 | drums | Raymond Grappone |
 | percussion | David Yee |
@@ -624,6 +1010,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Assistant | Peilin Chou |
+| Associate Moving Lights Design | Josh Weitzman |
+| Based on the novel | Patrick Dennis |
+| Book | Neil Simon |
+| Costume Assistant | Mitchell Bloom |
+| Dance Arrangements | David Krane |
+| Dance Captain | Joey Pizzi |
+| Lyrics | Carolyn Leigh |
+| Music | Cy Coleman |
+| Music Copying | Emily Grishman Music Preparation |
+| Musical Coordinator | John Miller |
+| Rehearsal Drummer | Raymond Grappone |
+| Rehearsal Pianist | David Krane, Robert Berman |
+| Roundabout Artistic Associate | Jim Carnahan |
+| Synthesizer Programmer | Bruce Samuels |
 | bookwriter | Neil Simon |
 | dance captain | Joey Pizzi |
 | music copyist | Emily Grishman Music Preparation |
@@ -680,12 +1081,8 @@ Five …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -13,8 +13,8 @@ dates:
   opening: "2017-11-15"
   closing: "2018-02-25"
 counts:
-  previews: null
-  performances: 0
+  previews: 20
+  performances: 104
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -31,6 +31,13 @@ venues:
 people:
   cast:
     - character: "Himself"
+      performer: "John Leguizamo"
+      person_id: "57967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
       performer: "John Leguizamo"
       person_id: "57967"
       billing: null
@@ -61,6 +68,18 @@ people:
       role: "producer (artistic director, berkeley repertory theatre)"
       name: "Tony Taccone"
       person_id: "105977"
+    - department: "direction"
+      role: "Director"
+      name: "Tony Taccone"
+      person_id: "105977"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Victoria Collado"
+      person_id: "pbp-victoriacollado"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Emmanuel Hernandez"
+      person_id: "pbp-emmanuelhernandez"
     - department: "design"
       role: "lighting designer"
       name: "Alexander V Nichols"
@@ -73,6 +92,34 @@ people:
       role: "scenic designer"
       name: "Rachel Hauck"
       person_id: "90844"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rachel Hauck"
+      person_id: "90844"
+    - department: "design"
+      role: "Costume Design"
+      name: "Luke McDonough"
+      person_id: "pbp-lukemcdonough"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Alexander V Nichols"
+      person_id: "2717"
+    - department: "design"
+      role: "Original Music and Sound Design"
+      name: "Bray Poor"
+      person_id: "12692"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Ryan Howell"
+      person_id: "pbp-ryanhowell"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Adam H. Greene"
+      person_id: "pbp-adamhgreene"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Matthew Bell"
+      person_id: "pbp-matthewbell"
   producers:
     - role: "producer (in association with)"
       name: "Morwin Schmookler"
@@ -80,7 +127,43 @@ people:
     - role: "producer"
       name: "The Public Theater"
       person_id: "103884"
-  crew: []
+    - role: "Producer"
+      name: "Nelle Nugent"
+      person_id: "84247"
+    - role: "Producer"
+      name: "Kenneth Teaton"
+      person_id: "63456"
+    - role: "Producer"
+      name: "Denoff Salmira Amigos — Jeremy Handelman / Ben DeJesus"
+      person_id: "pbp-denoffsalmiraamigosjeremyhandelmanbendejesus"
+    - role: "Producer"
+      name: "Audible"
+      person_id: "pbp-audible"
+    - role: "Producer"
+      name: "Peter Fine"
+      person_id: "pbp-peterfine"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Jamie deRoy"
+      person_id: "52368"
+    - role: "Producer"
+      name: "Avex International Inc."
+      person_id: "pbp-avexinternationalinc"
+    - role: "Originating Producer"
+      name: "Berkeley Repertory Theatre"
+      person_id: "pbp-berkeleyrepertorytheatre"
+    - role: "Originating Producer"
+      name: "The Public Theater"
+      person_id: "103884"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Lisa Iacucci"
+      person_id: "67999"
+    - role: "Assistant Stage Manager"
+      name: "Aaron Gonzalez"
+      person_id: "475"
   orchestra: []
   replacements: []
 box_office:
@@ -222,7 +305,6 @@ flags:
 gaps:
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -252,8 +334,9 @@ sources:
 | --- | --- |
 | Opened | 2017-11-15 |
 | Previewed from | 2017-10-19 |
+| Previews | 20 |
 | Closed | 2018-02-25 |
-| Performances | unknown |
+| Performances | 104 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Studio 54, New York |
@@ -268,12 +351,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Himself | John Leguizamo |
+| Performer | John Leguizamo |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -283,6 +371,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Victoria Collado |
+| Director | Tony Taccone |
+| Movement Director | Emmanuel Hernandez |
 | producer (artistic director, berkeley repertory theatre) | Tony Taccone |
 | producer (artistic director, the public theater) | Oskar Eustis |
 | producer (director of public theater productions, the public theater) | Mandy Hackett |
@@ -293,6 +384,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Designer | Adam H. Greene |
+| Associate Scenic Designer | Ryan Howell |
+| Associate Sound Designer | Matthew Bell |
+| Costume Design | Luke McDonough |
+| Lighting Design | Alexander V Nichols |
+| Original Music and Sound Design | Bray Poor |
+| Scenic Design | Rachel Hauck |
 | lighting designer | Alexander V Nichols |
 | scenic designer | Rachel Hauck |
 | sound designer | Bray Poor |
@@ -301,13 +399,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Associate General Manager | Jeff Klein |
+| Company Manager | Lizbeth Cone |
+| Digital Marketing | Situation Interactive |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Polk &amp; Co. |
+| Originating Producer | Berkeley Repertory Theatre, The Public Theater |
+| Press Representative | Carly Berkenblit, Kelly Stotmeister, Matt Polk, Tom D'Ambrosio |
+| Producer | Audible, Avex International Inc., Denoff Salmira Amigos — Jeremy Handelman / Ben DeJesus, Jamie deRoy, Jon B Platt, Kenneth Teaton, Nelle Nugent, Peter Fine |
+| Publicity | Blanca Lasalle, Creative Link |
 | general manager | Ltd. 101 Productions |
 | producer | The Public Theater |
 | producer (in association with) | Morwin Schmookler |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Aaron Gonzalez |
+| Production Stage Manager | Lisa Iacucci |
 
 ## Orchestra
 
@@ -317,6 +428,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | John Leguizamo |
+| Produced in association with | Jose Mendez / Katie Graziano, Melissa and Dan Berger, Morwin Schmookler, Stefany Bergson, Willette Murphy Klausner |
+| Production Photographer | Matthew Murphy |
+| Technical Supervisor | Hudson Theatrical Associates |
 | writer | John Leguizamo |
 
 ## Box Office
@@ -358,7 +473,6 @@ No plot summary recorded.
 
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.

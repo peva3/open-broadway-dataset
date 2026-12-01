@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1966-10-05"
   opening: "1966-10-18"
   closing: "1967-11-25"
 counts:
@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1966-10-18"
       end: "1967-11-25"
@@ -150,7 +150,152 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Adam (Part 1); Captain Sanjar (Part 2); Flip, the Prince, Charming (Part 3)"
+      performer: "Alan Alda"
+      person_id: "1743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Balladeer (Part 2); Narrator (Part 3); Snake (Part 1)"
+      performer: "Larry Blyden"
+      person_id: "64651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ella and Passionella (Part 3); Eve (Part 1); Princess Barbára (Part 2)"
+      performer: "Barbara Harris"
+      person_id: "8245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); Nadjira (Part 2)"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); King Arik's Court (Part 2)"
+      performer: "Jackie Cronin"
+      person_id: "50793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); King Arik's Court (Part 2)"
+      performer: "Michael Davis"
+      person_id: "78590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); King Arik's Court (Part 2)"
+      performer: "Neil Jones"
+      person_id: "84135"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); King Arik (Part 2); Producer (Part 3)"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); Guard (Part 2); Mr. Fallible (Part 3)"
+      performer: "Robert Klein"
+      person_id: "94354"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); King Arik's Court (Part 2)"
+      performer: "Barbara Lang"
+      person_id: "8283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); King Arik's Court (Part 2)"
+      performer: "Mary Louise"
+      person_id: "76012"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); Prisoner (Part 2)"
+      performer: "Jay Norman"
+      person_id: "53328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble (Part 3); Prisoner's Bride (Part 2)"
+      performer: "Jaclynn Villamil"
+      person_id: "50860"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Adam; Balladeer; Captain Sanjar; Flip, the Prince, Charming; Narrator; Snake"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Ken Kercheval"
+      person_id: "63176"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Hal Holbrook"
+      person_id: "42902"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ceil Delli"
+      person_id: "15694"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "William Reilly"
+      person_id: "111376"
+      covers: null
+      start: null
+      end: null
+    - character: "Ella and Passionella; Eve; Princess Barbára"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Sue Ane Langdon"
+      person_id: "pbp-sueanelangdon"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      covers: null
+      start: null
+      end: null
+    - character: "Understudy/Swing"
+      performer: "Phyllis Newman"
+      person_id: "90088"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -174,6 +319,22 @@ people:
       role: "lyricist"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Leon Hyman"
+      person_id: "66221"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Elliot Lawrence"
+      person_id: "30056"
     - department: "direction"
       role: "assistant choreographer"
       name: "Jay Norman"
@@ -186,6 +347,22 @@ people:
       role: "director"
       name: "Mike Nichols"
       person_id: "79625"
+    - department: "direction"
+      role: "Director"
+      name: "Mike Nichols"
+      person_id: "79625"
+    - department: "direction"
+      role: "Additional musical staging"
+      name: "Herbert Ross"
+      person_id: "46704"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lee Theodore"
+      person_id: "65748"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jay Norman"
+      person_id: "53328"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -206,8 +383,31 @@ people:
       role: "production designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jean Rosenthal"
+      person_id: "53730"
+    - department: "design"
+      role: "Sound Design"
+      name: "Robert Liftin"
+      person_id: "94422"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Cranzano"
+      person_id: "56281"
   producers:
     - role: "producer"
+      name: "Stuart Ostrow"
+      person_id: "101861"
+    - role: "Producer"
       name: "Stuart Ostrow"
       person_id: "101861"
   crew:
@@ -217,8 +417,35 @@ people:
     - role: "production stage manager"
       name: "Jerry Adler"
       person_id: "54877"
+    - role: "Production Stage Manager"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - role: "Stage Manager"
+      name: "George Thorn"
+      person_id: "39476"
+    - role: "Stage Manager"
+      name: "Tom Porter"
+      person_id: "105566"
+    - role: "Stage Manager"
+      name: "Joseph Dooley"
+      person_id: "59549"
+    - role: "Production Stage Manager"
+      name: "George Thorn"
+      person_id: "39476"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Melissa Hart"
+      person_id: "78102"
+      character: "Ella and Passionella; Eve; Princess Barbára"
+    - role: "Replacement Performer"
+      name: "Phyllis Newman"
+      person_id: "90088"
+      character: "Ella and Passionella; Eve; Princess Barbára"
+    - role: "Replacement Performer"
+      name: "Scott Pearson"
+      person_id: "99037"
+      character: "Swing"
 box_office:
   source: null
   first_week: null
@@ -353,11 +580,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -383,7 +608,7 @@ sources:
 
 # The Apple Tree
 
-*Original musical · opened 18 October 1966 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 18 October 1966 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -394,12 +619,13 @@ The Apple Tree is a series of three musical playlets with music by Jerry Bock, l
 | Field | Value |
 | --- | --- |
 | Opened | 1966-10-18 |
-| Previewed from | — |
+| Previewed from | 1966-10-05 |
+| Previews | unknown |
 | Closed | 1967-11-25 |
 | Performances | 463 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -410,12 +636,25 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Adam (Part 1); Captain Sanjar (Part 2); Flip, the Prince, Charming (Part 3) | Alan Alda |
 | Adam/Captain Sanjar/Flip, The Prince Charming | Alan Alda |
 | Balladeer | Larry Blyden |
+| Balladeer (Part 2); Narrator (Part 3); Snake (Part 1) | Larry Blyden |
+| Ella and Passionella (Part 3); Eve (Part 1); Princess Barbára (Part 2) | Barbara Harris |
 | Ensemble | Jackie Cronin |
 | Ensemble | Jaclynn Villamil |
 | Ensemble | Neil F Jones |
 | Ensemble | Robert Klein |
+| Ensemble (Part 3); Guard (Part 2); Mr. Fallible (Part 3) | Robert Klein |
+| Ensemble (Part 3); King Arik (Part 2); Producer (Part 3) | Marc Jordan |
+| Ensemble (Part 3); King Arik's Court (Part 2) | Jackie Cronin |
+| Ensemble (Part 3); King Arik's Court (Part 2) | Mary Louise |
+| Ensemble (Part 3); King Arik's Court (Part 2) | Michael Davis |
+| Ensemble (Part 3); King Arik's Court (Part 2) | Barbara Lang |
+| Ensemble (Part 3); King Arik's Court (Part 2) | Neil Jones |
+| Ensemble (Part 3); Nadjira (Part 2) | Carmen Alvarez |
+| Ensemble (Part 3); Prisoner (Part 2) | Jay Norman |
+| Ensemble (Part 3); Prisoner's Bride (Part 2) | Jaclynn Villamil |
 | Ensemble/Other Roles | Carmen Alvarez |
 | Ensemble/Other Roles | Mary Louise |
 | Ensemble/Other Roles | Barbara Lang |
@@ -432,12 +671,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Adam; Balladeer; Captain Sanjar; Flip, the Prince, Charming; Narrator; Snake | Ken Kercheval | Understudy/Swing |
+| Ella and Passionella; Eve; Princess Barbára | Carmen Alvarez | Understudy/Swing |
+| Swing | William Reilly | Understudy/Swing |
+| Swing | Ceil Delli | Understudy/Swing |
+| Understudy/Swing | Carmen Alvarez | Understudy/Swing |
+| Understudy/Swing | Hal Holbrook | Understudy/Swing |
+| Understudy/Swing | Ken Kercheval | Understudy/Swing |
+| Understudy/Swing | Phyllis Newman | Understudy/Swing |
+| Understudy/Swing | Sue Ane Langdon | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ella and Passionella; Eve; Princess Barbára | Melissa Hart | Replacement Performer |
+| Ella and Passionella; Eve; Princess Barbára | Phyllis Newman | Replacement Performer |
+| Swing | Scott Pearson | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Leon Hyman |
+| Music Orchestrations | Eddie Sauter |
+| Musical Director | Elliot Lawrence |
+| Vocal Arrangements | Elliot Lawrence |
 | associate conductor | Leon Hyman |
 | composer | Jerry Bock |
 | lyricist | Sheldon Harnick |
@@ -448,6 +709,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional musical staging | Herbert Ross |
+| Assistant Choreographer | Jay Norman |
+| Choreographer | Lee Theodore |
+| Director | Mike Nichols |
 | assistant choreographer | Jay Norman |
 | choreographer | Lee Theodore |
 | director | Mike Nichols |
@@ -456,6 +721,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jean Rosenthal |
+| Make-Up Design | Joe Cranzano |
+| Sound Design | Robert Liftin |
 | hair designer | Ernest Adler |
 | lighting designer | Jean Rosenthal |
 | make-up designer | Joe Cranzano |
@@ -466,6 +736,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Michael Shurtleff |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | Harry Nigro, Jay Russell |
+| Producer | Stuart Ostrow |
 | advertising | Ingram Ash |
 | casting | Michael Shurtleff |
 | general manager | Joseph Harris |
@@ -477,6 +753,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | George Thorn, Jerry Adler |
+| Stage Manager | George Thorn, Joseph Dooley, Tom Porter |
 | production stage manager | Jerry Adler |
 | stage manager | George Thorn |
 
@@ -488,6 +766,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional book material | Jerome Coopersmith |
+| Additional scoring | Elliot Lawrence |
+| Animation film sequence of Miss Harris | Richard Williams |
+| Based on "Passionella" | Jules Feiffer |
+| Based on "The Diary of Adam and Eve" | Mark Twain |
+| Based on "The Lady or the Tiger?" | Frank R. Stockton |
+| Book | Jerry Bock, Sheldon Harnick |
+| Films of Miss Harris photographed | Jerry Schatzberg |
+| Lyrics | Sheldon Harnick |
+| Music | Jerry Bock |
 | additional material (additional book material) | Jerome Coopersmith |
 | production assistant to miss rosenthal | Maxine Glorsky |
 | source material (based on story) | Mark Twain |
@@ -523,15 +811,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

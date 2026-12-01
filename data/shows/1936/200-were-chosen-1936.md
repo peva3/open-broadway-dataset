@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-11-20"
-  closing: null
+  closing: "1936-12-12"
 counts:
   previews: null
   performances: 35
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1936-11-20"
-      end: null
+      end: "1936-12-12"
       note: null
   pre_broadway:
     flagged: false
@@ -254,6 +254,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Tom Johnson"
+      performer: "Anthony Ross"
+      person_id: "89513"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -262,14 +269,32 @@ people:
       role: "director (staging)"
       name: "J Edward Shugrue"
       person_id: "49391"
+    - department: "direction"
+      role: "Staging"
+      name: "J Edward Shugrue"
+      person_id: "49391"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
       name: "Donald Oenslager"
       person_id: "24343"
   producers:
     - role: "producer"
       name: "Sidney Harmon"
       person_id: "100106"
+    - role: "Producer"
+      name: "Sidney Harmon"
+      person_id: "100106"
+    - role: "Producer"
+      name: "The Actors Repertory Company"
+      person_id: "pbp-theactorsrepertorycompany"
   crew: []
   orchestra: []
   replacements: []
@@ -306,7 +331,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -336,12 +360,13 @@ sources:
 | --- | --- |
 | Opened | 1936-11-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-12-12 |
 | Performances | 35 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -382,6 +407,7 @@ No pre-Broadway engagement recorded.
 | Riley | William H Chambers |
 | Shaw | John O'Shaughnessy |
 | Tom Johnson | Anthony Ross |
+| Tom Johnson | Anthony Ross |
 | Tommy | Ramon Blackburn |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -389,6 +415,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -398,18 +428,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | J Edward Shugrue, Worthington Miner |
 | director (staging) | J Edward Shugrue |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Donald Oenslager |
 | scenic designer | Donald Oenslager |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Sidney Harmon, The Actors Repertory Company |
 | producer | Sidney Harmon |
 
 ## Stage Crew
@@ -424,6 +457,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ellsworth Prouty Conkle |
 | playwright | Ellsworth Prouty Conkle |
 
 ## Box Office
@@ -444,7 +478,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

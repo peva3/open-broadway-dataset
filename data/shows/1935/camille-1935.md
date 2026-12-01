@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-12-04"
-  closing: null
+  closing: "1935-12-14"
 counts:
   previews: null
   performances: 7
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1935-12-04"
-      end: null
+      end: "1935-12-14"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Count De Giray; The Doctor"
+      performer: "Walter Beck"
+      person_id: "108930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nanine"
+      performer: "Marion Evensen"
+      person_id: "74039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marguerite Gautier"
+      performer: "Eva LeGallienne"
+      person_id: "32624"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Arthur; Servant"
+      performer: "William Phillips"
+      person_id: "111312"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant"
+      performer: "Pedro A Galvan"
+      person_id: "88426"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,11 +178,22 @@ people:
       role: "director (staging)"
       name: "Eva Le Gallienne"
       person_id: "32623"
+    - department: "direction"
+      role: "Staging"
+      name: "Eva LeGallienne"
+      person_id: "32624"
     - department: "design"
       role: "scenic designer"
       name: "Aline Bernstein"
       person_id: "3554"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
+  producers:
+    - role: "Producer"
+      name: "Eva LeGallienne"
+      person_id: "32624"
   crew: []
   orchestra: []
   replacements: []
@@ -184,7 +230,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -206,7 +251,7 @@ sources:
 
 # Camille
 
-*Revival play · opened 04 December 1935 at the Shubert Theatre (Broadway), New York*
+*Revival play · opened 04 December 1935 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -214,12 +259,13 @@ sources:
 | --- | --- |
 | Opened | 1935-12-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-12-14 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -232,16 +278,21 @@ No pre-Broadway engagement recorded.
 | Anais | Genevieve Frizzell |
 | Armand Duval | Richard Waring |
 | Arthur | William Phillips |
+| Arthur; Servant | William Phillips |
 | Baron De Varville | Averell Harris |
+| Count De Giray; The Doctor | Walter Beck |
 | Gaston Rieux | Donald Cameron |
 | Gustave | Kendall Clark |
 | M. Duval | Hugh Buckler |
 | Marguerite Gautier | Eva Le Gallienne |
+| Marguerite Gautier | Eva LeGallienne |
+| Nanine | Marion Evensen |
 | Nanine | Marion Evenson |
 | Nichette | Florida Friebus |
 | Olympe | Eva Leonard Boyne |
 | Prudence | Leona Roberts |
 | Saint Gaudens | Sayre Crawley |
+| Servant | Pedro A Galvan |
 | Servant | Pedro Galvan |
 | The Doctor | Walter Beck |
 
@@ -251,6 +302,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -259,17 +314,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Eva LeGallienne |
 | director (staging) | Eva Le Gallienne |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Aline Bernstein |
 | scenic designer | Aline Bernstein |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Eva LeGallienne |
 
 ## Stage Crew
 
@@ -283,6 +342,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translation | Henriette Metcalf |
+| Writer | Alexandre Dumas |
 | playwright | Fils Alexandre Dumas |
 
 ## Box Office
@@ -303,7 +364,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

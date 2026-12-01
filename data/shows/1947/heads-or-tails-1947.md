@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1947-05-02"
       end: "1947-05-31"
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "McNulty"
+      performer: "Paul Lipson"
+      person_id: "87787"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,6 +157,10 @@ people:
       role: "director"
       name: "Edward F Cline"
       person_id: "27855"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Cline"
+      person_id: "pbp-edwardcline"
     - department: "design"
       role: "costume designer"
       name: "Alice Gibson"
@@ -162,10 +173,28 @@ people:
       role: "scenic designer"
       name: "Watson Barratt"
       person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alice Gibson"
+      person_id: "3279"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo Kerz"
+      person_id: "66098"
   producers:
     - role: "producer"
       name: "H J Lengsfelder"
       person_id: "42628"
+    - role: "Producer"
+      name: "H J Lengsfelder"
+      person_id: "42628"
+    - role: "Producer"
+      name: "Your Theatre Inc."
+      person_id: "pbp-yourtheatreinc"
   crew: []
   orchestra: []
   replacements: []
@@ -223,7 +252,7 @@ sources:
 
 # Heads or Tails
 
-*Unknown · opened 02 May 1947 at the Cort Theatre (Broadway), New York*
+*Unknown · opened 02 May 1947 at the Cort Theatre, New York*
 
 ## Run
 
@@ -231,11 +260,12 @@ sources:
 | --- | --- |
 | Opened | 1947-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-05-31 |
 | Performances | 35 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -258,6 +288,7 @@ No pre-Broadway engagement recorded.
 | Humperdinck | Richard Barron |
 | Marion Gilmore | Lucie Lancaster |
 | McNulty | Paul Lipson |
+| McNulty | Paul Lipson |
 | Mr. Green | Anthony Gray |
 | Mrs. Warren | Lelah Tyler |
 | Philip McGill | Jed Prouty |
@@ -269,6 +300,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,12 +312,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Cline |
 | director | Edward F Cline |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alice Gibson |
+| Lighting Design | Leo Kerz |
+| Scenic Design | Watson Barratt |
 | costume designer | Alice Gibson |
 | lighting designer | Leo Kerz |
 | scenic designer | Watson Barratt |
@@ -291,6 +330,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | H J Lengsfelder, Your Theatre Inc. |
 | producer | H J Lengsfelder |
 
 ## Stage Crew
@@ -305,6 +345,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ervin Drake, H J Lengsfelder |
 | playwright | H J Lengsfelder |
 
 ## Box Office

@@ -171,12 +171,48 @@ people:
       role: "musical director"
       name: "Lou Cooper"
       person_id: "68874"
+    - department: "music"
+      role: "Musical Director"
+      name: "Lou Cooper"
+      person_id: "68874"
+    - department: "music"
+      role: "Composer"
+      name: "Beau Bergersen"
+      person_id: "pbp-beaubergersen"
+    - department: "music"
+      role: "Composer"
+      name: "Lou Cooper"
+      person_id: "68874"
+    - department: "music"
+      role: "Composer"
+      name: "George Kleinsinger"
+      person_id: "pbp-georgekleinsinger"
+    - department: "music"
+      role: "Composer"
+      name: "Ned Lehac"
+      person_id: "pbp-nedlehac"
+    - department: "music"
+      role: "Composer"
+      name: "Alex North"
+      person_id: "2530"
+    - department: "music"
+      role: "Composer"
+      name: "Toby Sacher"
+      person_id: "pbp-tobysacher"
     - department: "direction"
       role: "director (staging)"
       name: "Perry Bruskin"
       person_id: "88929"
     - department: "direction"
       role: "choreographer"
+      name: "Susanne Remos"
+      person_id: "102252"
+    - department: "direction"
+      role: "Staging"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - department: "direction"
+      role: "Choreography"
       name: "Susanne Remos"
       person_id: "102252"
   producers:
@@ -186,6 +222,12 @@ people:
     - role: "producer"
       name: "American Youth Theatre"
       person_id: "4305"
+    - role: "Producer"
+      name: "American Youth Theatre"
+      person_id: "4305"
+    - role: "Associated Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
   crew: []
   orchestra: []
   replacements: []
@@ -258,6 +300,7 @@ Of V We Sing is a Broadway musical revue with lyrics by Alfred Hayes and a book 
 | --- | --- |
 | Opened | 1942-02-11 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-04-25 |
 | Performances | 76 |
 | Intermissions | 0 |
@@ -299,16 +342,24 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Alex North, Beau Bergersen, George Kleinsinger, Lou Cooper, Ned Lehac, Toby Sacher |
+| Musical Director | Lou Cooper |
 | musical director | Lou Cooper |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreography | Susanne Remos |
+| Staging | Perry Bruskin |
 | choreographer | Susanne Remos |
 | director (staging) | Perry Bruskin |
 
@@ -320,6 +371,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Alexander H Cohen |
+| Producer | American Youth Theatre |
 | producer | American Youth Theatre |
 | producer (in association with) | Alexander H Cohen |
 
@@ -335,6 +388,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Al Geto, Mel Tolkin, Sam Locke |
+| Lyrics | Alfred Hayes, Arthur Zipser, Bea Goldsmith, Joe Barian, Mike Stratton, Roslyn Harvey |
 | bookwriter | Mel Tolkin |
 
 ## Box Office

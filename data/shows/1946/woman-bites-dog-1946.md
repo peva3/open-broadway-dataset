@@ -177,12 +177,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Major Southworth"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sims"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Coby Ruskin"
+      person_id: "19244"
+    - department: "direction"
+      role: "Staging"
       name: "Coby Ruskin"
       person_id: "19244"
     - department: "design"
@@ -193,8 +211,19 @@ people:
       role: "costume designer"
       name: "Mary Grant"
       person_id: "75818"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mary Grant"
+      person_id: "75818"
   producers:
     - role: "producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
+    - role: "Producer"
       name: "Kermit Bloomgarden"
       person_id: "63551"
   crew: []
@@ -262,6 +291,7 @@ sources:
 | --- | --- |
 | Opened | 1946-04-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-04-20 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -289,9 +319,11 @@ No pre-Broadway engagement recorded.
 | Lee | John Shellie |
 | Lizzie Southworth | Ann Shoemaker |
 | Major Southworth | Beal |
+| Major Southworth | Royal Beal |
 | Major Stevens | Edward Nannary |
 | Maurice Crash | Maury Tuckerman |
 | Sims | E G Marshall |
+| Sims | EG Marshall |
 | Slim | Dudley Sadler |
 | Sokonovksi | Boris Kogan |
 | Tony Flynn | Frank Lovejoy |
@@ -305,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -313,12 +349,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Coby Ruskin |
 | director (staging) | Coby Ruskin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mary Grant |
+| Scenic Design | Howard Bay |
 | costume designer | Mary Grant |
 | scenic designer | Howard Bay |
 
@@ -326,6 +365,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Kermit Bloomgarden |
 | producer | Kermit Bloomgarden |
 
 ## Stage Crew
@@ -340,6 +380,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Bella Spewack, Sam Spewack |
 | playwright | Bella Spewack |
 
 ## Box Office

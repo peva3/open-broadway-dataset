@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-09-10"
-  closing: null
+  closing: "1929-11-16"
 counts:
   previews: null
   performances: 79
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1929-09-10"
-      end: null
+      end: "1929-11-16"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jack"
+      performer: "David Abrams"
+      person_id: "21476"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,10 +213,20 @@ people:
       role: "director"
       name: "Clyde North"
       person_id: "19220"
+    - department: "direction"
+      role: "Director"
+      name: "Clyde North"
+      person_id: "19220"
   producers:
     - role: "producer"
       name: "A L Jones"
       person_id: "254"
+    - role: "Producer"
+      name: "Al Jones"
+      person_id: "1610"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
   crew: []
   orchestra: []
   replacements: []
@@ -246,7 +263,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -276,12 +292,13 @@ sources:
 | --- | --- |
 | Opened | 1929-09-10 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-11-16 |
 | Performances | 79 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -302,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Ed | William Honohan |
 | Helen Wright | Patricia Barclay |
 | Jack | Dave Abrams |
+| Jack | David Abrams |
 | Joe | Michael Markham |
 | June Carter | Claire Nolte |
 | Lorraine Winthrop | Mimi Lehman |
@@ -322,6 +340,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,6 +352,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Clyde North |
 | director | Clyde North |
 
 ## Design
@@ -340,6 +363,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Al Jones, Morris Green |
 | producer | A L Jones |
 
 ## Stage Crew
@@ -354,6 +378,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert C. Fuller, Clyde North, Jack T. Nelson |
 | playwright | Clyde North |
 
 ## Box Office
@@ -374,7 +399,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

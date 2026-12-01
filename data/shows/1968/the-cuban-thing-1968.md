@@ -13,7 +13,7 @@ dates:
   opening: "1968-09-24"
   closing: "1968-09-24"
 counts:
-  previews: null
+  previews: 12
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -93,12 +93,121 @@ people:
       start: null
       end: null
       note: null
+    - character: "Appleby"
+      performer: "Conrad Bain"
+      person_id: "19492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mamma"
+      performer: "Jenny Egan"
+      person_id: "54648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Paco"
+      performer: "Robert Fields"
+      person_id: "pbp-robertfields"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daisi"
+      performer: "Rose Gregorio"
+      person_id: "96120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chan"
+      performer: "Raul Julia"
+      person_id: "91450"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuqui"
+      performer: "Jeanne Kaplan"
+      person_id: "pbp-jeannekaplan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "O'Hara"
+      performer: "Harry Packwood"
+      person_id: "44286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Billi"
+      performer: "Carla Pinza"
+      person_id: "pbp-carlapinza"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Guard Angel"
+      performer: "Henry Proach"
+      person_id: "46331"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan"
+      performer: "Harold Scott"
+      person_id: "43423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ray"
+      performer: "Richard Steele-Reed"
+      person_id: "pbp-richardsteelereed"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Roberto"
+      performer: "Rip Torn"
+      person_id: "93428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alicia"
+      performer: "Maria Tucci"
+      person_id: "73163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carlos"
+      performer: "Michael Wager"
+      person_id: "79270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara"
+      performer: "Jane White"
+      person_id: "52803"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Jack Gelber"
+      person_id: "50266"
+    - department: "direction"
+      role: "Director"
       name: "Jack Gelber"
       person_id: "50266"
     - department: "design"
@@ -113,14 +222,42 @@ people:
       role: "scenic designer"
       name: "Robin Wagner"
       person_id: "95189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Quinn Stuart"
+      person_id: "87092"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Sound Design"
+      name: "Val Peters"
+      person_id: "pbp-valpeters"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Ivor David Balding &amp; Associates, Ltd."
+      person_id: "pbp-ivordavidbaldingampassociatesltd"
+    - role: "Associate Producer"
+      name: "Samuel Bronstein"
+      person_id: "98308"
   crew:
     - role: "production stage manager"
       name: "Roger Johnson Jr."
       person_id: "95402"
+    - role: "Production Stage Manager"
+      name: "Roger Johnson Jr."
+      person_id: "95402"
+    - role: "Stage Manager"
+      name: "Joel Walker"
+      person_id: "pbp-joelwalker"
   orchestra: []
   replacements: []
 box_office:
@@ -184,6 +321,7 @@ sources:
 | --- | --- |
 | Opened | 1968-09-24 |
 | Previewed from | — |
+| Previews | 12 |
 | Closed | 1968-09-24 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -199,6 +337,18 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alicia | Maria Tucci |
+| Appleby | Conrad Bain |
+| Barbara | Jane White |
+| Billi | Carla Pinza |
+| Carlos | Michael Wager |
+| Chan | Raul Julia |
+| Cuqui | Jeanne Kaplan |
+| Daisi | Rose Gregorio |
+| Juan | Harold Scott |
+| Mamma | Jenny Egan |
+| O'Hara | Harry Packwood |
+| Paco | Robert Fields |
 | Performer | Conrad Bain |
 | Performer | Harold Scott |
 | Performer | Jane White |
@@ -208,12 +358,19 @@ No pre-Broadway engagement recorded.
 | Performer | Raul Julia |
 | Performer | Rip Torn |
 | Performer | Rose Gregorio |
+| Ray | Richard Steele-Reed |
+| Roberto | Rip Torn |
+| The Guard Angel | Henry Proach |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -223,12 +380,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Gelber |
 | director | Jack Gelber |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Quinn Stuart |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Robin Wagner |
+| Sound Design | Val Peters |
 | costume designer | Patricia Quinn Stuart |
 | lighting designer | Jules Fisher |
 | scenic designer | Robin Wagner |
@@ -237,6 +399,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Samuel Bronstein |
+| Press Representative | Michael Alpert |
+| Producer | Ivor David Balding &amp; Associates, Ltd. |
 | press representative | Michael Alpert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -244,6 +409,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roger Johnson Jr. |
+| Stage Manager | Joel Walker |
 | production stage manager | Roger Johnson Jr. |
 
 ## Orchestra
@@ -254,6 +421,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Documentary film | Lee Lockwood |
+| Film Sequences | P.G.L. Productions |
+| Production Supervisor | Richard Scanga |
+| Writer | Jack Gelber |
 | playwright | Jack Gelber |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1994-08-17"
   opening: "1994-09-08"
   closing: "1994-10-22"
 counts:
-  previews: null
+  previews: 25
   performances: 52
   intermissions: 0
 runtime_minutes: null
@@ -163,7 +163,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Gareth O'Donnell in Public"
+      performer: "Jim True Frost"
+      person_id: "55575"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Gareth O'Donnell in Public; Joe; Tom"
+      performer: "Sean Dougherty"
+      person_id: "99125"
+      covers: null
+      start: null
+      end: null
+    - character: "Lizzy Sweeney; Madge"
+      performer: "Robin Howard"
+      person_id: "95140"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben Burton; Con Sweeney; Master Boyle; Senator Doogan"
+      performer: "Philip LeStrange"
+      person_id: "89768"
+      covers: null
+      start: null
+      end: null
+    - character: "Gareth O'Donnell in Private; Ned"
+      performer: "Jay Snyder"
+      person_id: "53352"
+      covers: null
+      start: null
+      end: null
+    - character: "Canon Mick O'Byrne; S. B. O'Donnell"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      covers: null
+      start: null
+      end: null
+    - character: "Kate Doogan"
+      performer: "Cinnait Walker"
+      person_id: "18273"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -179,6 +222,26 @@ people:
       role: "roundabout director of planning and development"
       name: "Julia C Levy"
       person_id: "60922"
+    - department: "direction"
+      role: "Director"
+      name: "Joe Dowling"
+      person_id: "56302"
+    - department: "direction"
+      role: "Roundabout Director of Marketing"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Planning and Development"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -195,12 +258,34 @@ people:
       role: "sound designer"
       name: "Philip Campanella"
       person_id: "89678"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Christopher Akerlind"
+      person_id: "18002"
+    - department: "design"
+      role: "Sound Design"
+      name: "Philip Campanella"
+      person_id: "89678"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production stage manager"
+      name: "Lori M Doyle"
+      person_id: "68648"
+    - role: "Production Stage Manager"
       name: "Lori M Doyle"
       person_id: "68648"
   orchestra: []
@@ -283,11 +368,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -324,7 +406,8 @@ In 1966, in the United States, it ran for 326 performances, and received several
 | Field | Value |
 | --- | --- |
 | Opened | 1994-09-08 |
-| Previewed from | — |
+| Previewed from | 1994-08-17 |
+| Previews | 25 |
 | Closed | 1994-10-22 |
 | Performances | 52 |
 | Intermissions | 0 |
@@ -346,6 +429,7 @@ No pre-Broadway engagement recorded.
 | Gareth O'Donnell in Private | Jay Snyder |
 | Gareth O'Donnell in Private | Robert Sean Leonard |
 | Gareth O'Donnell in Public | Jim True |
+| Gareth O'Donnell in Public | Jim True Frost |
 | Gareth O'Donnell in Public | Sean Dougherty |
 | Joe | Gregory Grene |
 | Kate Doogan | Cinnait Walker |
@@ -364,7 +448,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben Burton; Con Sweeney; Master Boyle; Senator Doogan | Philip LeStrange | Understudy/Swing |
+| Canon Mick O'Byrne; S. B. O'Donnell | Robert Stattel | Understudy/Swing |
+| Gareth O'Donnell in Private; Ned | Jay Snyder | Understudy/Swing |
+| Gareth O'Donnell in Public; Joe; Tom | Sean Dougherty | Understudy/Swing |
+| Kate Doogan | Cinnait Walker | Understudy/Swing |
+| Lizzy Sweeney; Madge | Robin Howard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -374,6 +469,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joe Dowling |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Director of Marketing | David B Steffen |
+| Roundabout Director of Planning and Development | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
 | director | Joe Dowling |
 | roundabout director of marketing | David B Steffen |
 | roundabout director of planning and development | Julia C Levy |
@@ -382,6 +482,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Christopher Akerlind |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Philip Campanella |
 | costume designer | Catherine Zuber |
 | lighting designer | Christopher Akerlind |
 | scenic designer | John Lee Beatty |
@@ -391,6 +495,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Nappi / Eliran Advertising, Ltd. |
+| Casting | McCorkleCole Casting |
+| Company Manager | Denys Baker |
+| Press Representative | Aperture Public Relations |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Ellen Richard |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | McCorkleCole Casting |
 | company manager | Denys Baker |
@@ -402,6 +512,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lori M Doyle |
 | production stage manager | Lori M Doyle |
 
 ## Orchestra
@@ -412,6 +523,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Jay Adler |
+| Technical Supervisor | Larry Morley |
+| Writer | Brian Friel |
 | playwright | Brian Friel |
 | production supervisor | Jay Adler |
 | technical supervisor | Larry Morley |
@@ -453,14 +567,10 @@ I've stuck around this hole far too long. I'm telling you, it's a bloody quagmir
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

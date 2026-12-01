@@ -541,6 +541,160 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Dr. A. Douglas Nelles"
+      person_id: "pbp-dradouglasnelles"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Skippy Baxter"
+      person_id: "100393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Raymond Berg"
+      person_id: "91671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Inge Brandt"
+      person_id: "48280"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Helga Brandt"
+      person_id: "45851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Corrynne Church"
+      person_id: "19848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Irene Church"
+      person_id: "48414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Noel Coffey"
+      person_id: "85084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas DePauw"
+      person_id: "104423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marta Dietl"
+      person_id: "75022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Temme Ellis"
+      person_id: "103386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Iris Gordon"
+      person_id: "48609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jimmy Hawley"
+      person_id: "55664"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alex Hurd"
+      person_id: "2499"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Joliffe"
+      person_id: "57845"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lucille O'Day"
+      person_id: "69931"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Muriel Pack"
+      person_id: "82975"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daphne Poole"
+      person_id: "21242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jimmy Sisk"
+      person_id: "55704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Van Doren"
+      person_id: "58722"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Gene Berg"
+      person_id: "pbp-geneberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Reszka Law"
+      person_id: "92278"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -557,18 +711,59 @@ people:
       role: "composer"
       name: "Peter De Rose"
       person_id: "89102"
+    - department: "music"
+      role: "Conductor"
+      name: "David Mendoza"
+      person_id: "22056"
+    - department: "music"
+      role: "Conductor"
+      name: "Jack Pfeiffer"
+      person_id: "50558"
     - department: "direction"
       role: "director (staging)"
+      name: "Gene Snyder"
+      person_id: "38039"
+    - department: "direction"
+      role: "Choreography"
+      name: "Catherine Littlefield"
+      person_id: "15412"
+    - department: "direction"
+      role: "Staging"
+      name: "Leon Leonidoff"
+      person_id: "66236"
+    - department: "direction"
+      role: "Staging"
+      name: "Gene Snyder"
+      person_id: "38039"
+    - department: "direction"
+      role: "Choreography"
       name: "Gene Snyder"
       person_id: "38039"
     - department: "design"
       role: "scenic designer"
       name: "Norman Bel Geddes"
       person_id: "85359"
+    - department: "design"
+      role: "Costume Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Norman Bel Geddes"
+      person_id: "85359"
   producers:
     - role: "producer"
       name: "Arthur M Wirtz"
       person_id: "7161"
+    - role: "Producer"
+      name: "Sonja Henie"
+      person_id: "pbp-sonjahenie"
+    - role: "Producer"
+      name: "Arthur M Wirtz"
+      person_id: "7161"
+    - role: "Producer"
+      name: "William H Burke"
+      person_id: "110730"
   crew: []
   orchestra: []
   replacements: []
@@ -634,6 +829,7 @@ sources:
 | --- | --- |
 | Opened | 1941-07-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-04-26 |
 | Performances | 386 |
 | Intermissions | 0 |
@@ -715,6 +911,7 @@ No pre-Broadway engagement recorded.
 | Performer | Paul Castle |
 | Performer | Pearl Joseph |
 | Performer | Raymond Berg |
+| Performer | Reszka Law |
 | Performer | Robert Coffman |
 | Performer | Rona Thael |
 | Performer | Rona Thaell |
@@ -722,6 +919,27 @@ No pre-Broadway engagement recorded.
 | Performer | Ruth Noland |
 | Performer | Bernice Loughborough |
 | Performer | Scott Edwards |
+| Performer | Dr. A. Douglas Nelles |
+| Performer | Gene Berg |
+| Unnamed role | Skippy Baxter |
+| Unnamed role | Temme Ellis |
+| Unnamed role | Thomas DePauw |
+| Unnamed role | Corrynne Church |
+| Unnamed role | Daphne Poole |
+| Unnamed role | Alex Hurd |
+| Unnamed role | Helga Brandt |
+| Unnamed role | Inge Brandt |
+| Unnamed role | Irene Church |
+| Unnamed role | Iris Gordon |
+| Unnamed role | Jimmy Hawley |
+| Unnamed role | Jimmy Sisk |
+| Unnamed role | John Joliffe |
+| Unnamed role | John Van Doren |
+| Unnamed role | Lucille O'Day |
+| Unnamed role | Marta Dietl |
+| Unnamed role | Muriel Pack |
+| Unnamed role | Noel Coffey |
+| Unnamed role | Raymond Berg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -729,10 +947,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | David Mendoza, Jack Pfeiffer |
 | composer | Peter De Rose |
 | conductor | Jack Pfeiffer |
 | lyricist | Albert Stillman |
@@ -741,18 +964,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Catherine Littlefield, Gene Snyder |
+| Staging | Gene Snyder, Leon Leonidoff |
 | director (staging) | Gene Snyder |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Norman Bel Geddes |
+| Lighting Design | Norman Bel Geddes |
 | scenic designer | Norman Bel Geddes |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur M Wirtz, Sonja Henie, William H Burke |
 | producer | Arthur M Wirtz |
 
 ## Stage Crew
@@ -765,7 +993,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Additional Costumes | Willa Kim |
+| Lyrics | Albert Stillman |
+| Music | Fred E. Ahlert, Peter De Rose, Vernon Duke |
+| Scene Design | Norman Bel Geddes |
+| Skating Direction | May Judels |
 
 ## Box Office
 

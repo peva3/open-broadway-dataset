@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-20"
-  closing: null
+  closing: "1931-03-01"
 counts:
   previews: null
   performances: 152
@@ -22,7 +22,7 @@ venues:
     - name: "48th Street Theatre"
       city: "New York"
       start: "1930-10-20"
-      end: null
+      end: "1931-03-01"
       note: null
   pre_broadway:
     flagged: false
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Malcolm Todd"
+      performer: "Thomas B Findlay"
+      person_id: "104344"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,8 +108,16 @@ people:
       role: "composer (incidental music)"
       name: "Hall Johnson"
       person_id: "42977"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Hall Johnson"
+      person_id: "42977"
     - department: "direction"
       role: "director (staging)"
+      name: "John D Williams"
+      person_id: "57219"
+    - department: "direction"
+      role: "Staging"
       name: "John D Williams"
       person_id: "57219"
     - department: "design"
@@ -113,6 +128,14 @@ people:
       role: "scenic designer"
       name: "Henry Dreyfuss"
       person_id: "46095"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Henry Dreyfuss"
+      person_id: "46095"
+    - department: "design"
+      role: "Costume Design"
+      name: "Emmett Joyce"
+      person_id: "30960"
   producers:
     - role: "producer (in association with)"
       name: "Inc. Erlanger Productions"
@@ -120,8 +143,20 @@ people:
     - role: "producer"
       name: "Morris Green"
       person_id: "81858"
+    - role: "Producer"
+      name: "Lewis E Gensler"
+      person_id: "67013"
+    - role: "Producer"
+      name: "Morris Green"
+      person_id: "81858"
+    - role: "Associated Producer"
+      name: "Erlanger Productions, Inc."
+      person_id: "pbp-erlangerproductionsinc"
   crew:
     - role: "stage manager"
+      name: "Russell Morrison"
+      person_id: "96982"
+    - role: "Stage Manager"
       name: "Russell Morrison"
       person_id: "96982"
   orchestra: []
@@ -159,7 +194,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -188,12 +222,13 @@ sources:
 | --- | --- |
 | Opened | 1930-10-20 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-03-01 |
 | Performances | 152 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 48th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -209,6 +244,7 @@ No pre-Broadway engagement recorded.
 | Ernest Todd | Franchot Tone |
 | Gwen Willis | Elise Bartlett |
 | Jerry Willis | Richard Terry |
+| Malcolm Todd | Thomas B Findlay |
 | Malcolm Todd | Thomas Findlay |
 | Nellie | Jane Ferrell |
 | Tola | Ralph Morris |
@@ -219,22 +255,30 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Hall Johnson |
 | composer (incidental music) | Hall Johnson |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | John D Williams |
 | director (staging) | John D Williams |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Emmett Joyce |
+| Scenic Design | Henry Dreyfuss |
 | costume designer | Emmett Joyce |
 | scenic designer | Henry Dreyfuss |
 
@@ -242,6 +286,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Erlanger Productions, Inc. |
+| General Manager | Leonard L Gallagher |
+| Press Representative | Phyllis Perlman |
+| Producer | Lewis E Gensler, Morris Green |
 | general manager | Leonard L Gallagher |
 | press representative | Phyllis Perlman |
 | producer | Morris Green |
@@ -251,6 +299,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Russell Morrison |
 | stage manager | Russell Morrison |
 
 ## Orchestra
@@ -261,6 +310,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Du Bois |
 | playwright | William Du Bois |
 
 ## Box Office
@@ -281,7 +331,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

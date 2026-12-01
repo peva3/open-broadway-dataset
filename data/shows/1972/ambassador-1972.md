@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-11-02"
   opening: "1972-11-19"
   closing: "1972-11-25"
 counts:
@@ -297,7 +297,198 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Hotel Manager; Guide; Person of Paris"
+      performer: "Jack Trussel"
+      person_id: "50712"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Janis Ansley"
+      person_id: "53026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flower Girl; Germaine; Person of Paris"
+      performer: "Patricia Arnell"
+      person_id: "86916"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris; Waiter"
+      performer: "Dwight Arno"
+      person_id: "25967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellboy; Person of Paris"
+      performer: "Nicholas Dante"
+      person_id: "84553"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Vito Durante"
+      person_id: "108100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Phillip Filiato"
+      person_id: "89907"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Lynn Fitzpatrick"
+      person_id: "70431"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Artist; Dancing Teacher; Person of Paris"
+      performer: "Larry Giroux"
+      person_id: "64705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Charles Goeddertz"
+      person_id: "16357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Gerald Haston"
+      person_id: "39891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Headwaiter; Person of Paris; Waiter"
+      performer: "Robert L Hultman"
+      person_id: "94367"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Genette Lane"
+      person_id: "38065"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Betsy Ann Leadbetter"
+      person_id: "10375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Nancy Lynch"
+      person_id: "83533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Linda Lee MacArthur"
+      person_id: "67781"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris; Porter"
+      performer: "Adam Petroski"
+      person_id: "815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Dean Russell"
+      person_id: "22591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Ellie Smith"
+      person_id: "30041"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Suzanne Sponsler"
+      person_id: "102388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady in Park; Person of Paris"
+      performer: "Dixie Stewart"
+      person_id: "23668"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Innkeeper's Wife; Person of Paris"
+      performer: "Marsha Tamaroff"
+      person_id: "74959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Person of Paris"
+      performer: "Chester Walker"
+      person_id: "17566"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lewis Lambert Strether"
+      performer: "Steve Arlen"
+      person_id: "101469"
+      covers: null
+      start: null
+      end: null
+    - character: "Marie de Vionnet"
+      performer: "Margaret Moser"
+      person_id: "72585"
+      covers: null
+      start: null
+      end: null
+    - character: "Jeanne de Vionnet"
+      performer: "Patricia Arnell"
+      person_id: "86916"
+      covers: null
+      start: null
+      end: null
+    - character: "Flower Girl; Germaine"
+      performer: "Lynn Fitzpatrick"
+      person_id: "70431"
+      covers: null
+      start: null
+      end: null
+    - character: "Chad"
+      performer: "Michael Goodwin"
+      person_id: "78711"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -321,6 +512,22 @@ people:
       role: "dance music arranger"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Herbert Grossman"
+      person_id: "46616"
+    - department: "music"
+      role: "Composer"
+      name: "Don Gohman"
+      person_id: "23974"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Herbert Grossman"
+      person_id: "46616"
     - department: "direction"
       role: "choreographer"
       name: "Joyce Trisler"
@@ -329,8 +536,28 @@ people:
       role: "director"
       name: "Stone Widney"
       person_id: "101784"
+    - department: "direction"
+      role: "Director"
+      name: "Stone Widney"
+      person_id: "101784"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Joyce Trisler"
+      person_id: "60564"
     - department: "design"
       role: "lighting designer"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Rice"
+      person_id: "89399"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Rice"
+      person_id: "89399"
+    - department: "design"
+      role: "Lighting Design"
       name: "Martin Aronstein"
       person_id: "75210"
   producers:
@@ -340,11 +567,29 @@ people:
     - role: "producer"
       name: "Nancy Levering"
       person_id: "83529"
+    - role: "Associate Producer"
+      name: "Dan Rodden"
+      person_id: "20736"
+    - role: "Producer"
+      name: "Gene Dingenary"
+      person_id: "pbp-genedingenary"
+    - role: "Producer"
+      name: "Miranda D'Ancona"
+      person_id: "pbp-mirandadancona"
+    - role: "Producer"
+      name: "Nancy Levering"
+      person_id: "83529"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
       person_id: "1834"
     - role: "stage manager"
+      name: "Mary Porter Hall"
+      person_id: "76188"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Mary Porter Hall"
       person_id: "76188"
   orchestra: []
@@ -378,11 +623,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -416,7 +659,8 @@ Ambassador is a musical with a book by Don Ettlinger and Anna Marie Barlow, lyri
 | Field | Value |
 | --- | --- |
 | Opened | 1972-11-19 |
-| Previewed from | — |
+| Previewed from | 1972-11-02 |
+| Previews | unknown |
 | Closed | 1972-11-25 |
 | Performances | 19 |
 | Intermissions | 1 |
@@ -434,7 +678,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Amelia Newsome | M'el Dowd |
 | Artist | Larry Giroux |
+| Artist; Dancing Teacher; Person of Paris | Larry Giroux |
 | Bell Boy | Nikolas Dante |
+| Bellboy; Person of Paris | Nicholas Dante |
 | Bilham | Michael Goodwin |
 | Chad | Michael Shannon |
 | Ensemble | Suzanne Sponsler |
@@ -453,20 +699,41 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nancy Lynch |
 | Ensemble | Patricia Arnell |
 | Ensemble | Phillip Filiato |
+| Flower Girl; Germaine; Person of Paris | Patricia Arnell |
 | Gloriani | Carmen Mathews |
 | Guide | Jack Trussel |
+| Headwaiter; Person of Paris; Waiter | Robert L Hultman |
+| Hotel Manager; Guide; Person of Paris | Jack Trussel |
 | Innkeeper's Wife | Marsha Tamaroff |
+| Innkeeper's Wife; Person of Paris | Marsha Tamaroff |
 | Jeanne de Vionnet | Andrea Marcovicci |
+| Lady in Park; Person of Paris | Dixie Stewart |
 | Lewis Lambert Strether | Steve Arlen |
 | Lewis Lambert Strether | Howard Keel |
 | Marie de Vionnet | Danielle Darrieux |
 | Marie de Vionnet | Margaret Moser |
+| Person of Paris | Suzanne Sponsler |
+| Person of Paris | Betsy Ann Leadbetter |
+| Person of Paris | Vito Durante |
+| Person of Paris | Charles Goeddertz |
 | Person of Paris | Charlie Goeddertz |
+| Person of Paris | Chester Walker |
+| Person of Paris | Dean Russell |
 | Person of Paris | Douglas E Hunnikin |
 | Person of Paris | Alexis Hoff |
+| Person of Paris | Ellie Smith |
+| Person of Paris | Genette Lane |
+| Person of Paris | Gerald Haston |
+| Person of Paris | Janis Ansley |
+| Person of Paris | Linda Lee MacArthur |
+| Person of Paris | Lynn Fitzpatrick |
 | Person of Paris | Marcia Brooks |
+| Person of Paris | Nancy Lynch |
+| Person of Paris | Phillip Filiato |
 | Person of Paris | Richard Dodd |
 | Person of Paris | Salicia Saree |
+| Person of Paris; Porter | Adam Petroski |
+| Person of Paris; Waiter | Dwight Arno |
 | Porter | Adam Petroski |
 | Waiter | Robert L Hultman |
 | Waymarsh | David Sabin |
@@ -475,12 +742,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Chad | Michael Goodwin | Understudy/Swing |
+| Flower Girl; Germaine | Lynn Fitzpatrick | Understudy/Swing |
+| Jeanne de Vionnet | Patricia Arnell | Understudy/Swing |
+| Lewis Lambert Strether | Steve Arlen | Understudy/Swing |
+| Marie de Vionnet | Margaret Moser | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Don Gohman |
+| Music Orchestrations | Philip J Lang |
+| Musical Director | Herbert Grossman |
+| Vocal Arrangements | Herbert Grossman |
 | composer | Don Gohman |
 | dance music arranger | Trude Rittman |
 | lyricist | Hal Hackady |
@@ -491,6 +772,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joyce Trisler |
+| Director | Stone Widney |
 | choreographer | Joyce Trisler |
 | director | Stone Widney |
 
@@ -498,12 +781,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter Rice |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Peter Rice |
 | lighting designer | Martin Aronstein |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Dan Rodden |
+| Company Manager | Malcolm Allen |
+| Press Representative | Reginald Denenholz, Timothy A. Burke |
+| Producer | Gene Dingenary, Miranda D'Ancona, Nancy Levering |
 | associate producer | Dan Rodden |
 | press representative | Reginald Denenholz |
 | producer | Nancy Levering |
@@ -512,6 +802,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Mary Porter Hall |
 | production stage manager | Alan Hall |
 | stage manager | Mary Porter Hall |
 
@@ -523,6 +815,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| American Production supervised | Robert Guerra |
+| Based on the novel | Henry James |
+| Costumes Supervisor | Sara Brook |
+| Dance Arrangements | Trude Rittman |
+| Lyrics | Hal Hackady |
+| Writer | Anna Marie Barlow, Don Ettlinger |
 | bookwriter | Robert Harold Upton |
 | costumes supervisor | Sara Brook |
 | settings/costumes | Peter Rice |
@@ -546,15 +844,14 @@ Lewis Lambert Strether experiences a clash of cultures when he journeys to 1906 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

@@ -37,6 +37,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Craig Shoemaker"
+      person_id: "pbp-craigshoemaker"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -45,12 +52,49 @@ people:
       role: "lighting designer"
       name: "Michael Ledesma"
       person_id: "78886"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Michael Ledesma"
+      person_id: "78886"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Michael Ledesma"
+      person_id: "78886"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
       person_id: "7274"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
   crew: []
-  orchestra: []
+  orchestra:
+    - instrument: "Bass"
+      performer: "Cornelius Mims"
+      person_id: "pbp-corneliusmims"
+      chair: null
+    - instrument: "Drums"
+      performer: "Guy Thomas"
+      person_id: "pbp-guythomas"
+      chair: null
+    - instrument: "Lead Guitar"
+      performer: "Guy Thomas"
+      person_id: "pbp-guythomas"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Steve Wood"
+      person_id: "pbp-stevewood"
+      chair: null
+    - instrument: "Saxophone"
+      performer: "Marc Russo"
+      person_id: "72051"
+      chair: null
   replacements: []
 box_office:
   source: null
@@ -87,7 +131,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -114,6 +157,7 @@ sources:
 | --- | --- |
 | Opened | 1988-11-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1988-11-06 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -130,12 +174,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Performer | Kenny Loggins |
+| Performer | Craig Shoemaker |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -149,12 +198,16 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Michael Ledesma |
+| Scenic Design | Michael Ledesma |
 | lighting designer | Michael Ledesma |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | David Gersten, Jim Baldassare, Peter Cromarty |
+| Producer | Arthur Rubin, James L Nederlander, James M Nederlander |
 | producer | Arthur Rubin |
 
 ## Stage Crew
@@ -163,7 +216,13 @@ No stage crew credits recorded.
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Cornelius Mims |
+| Drums | Guy Thomas |
+| Keyboards | Steve Wood |
+| Lead Guitar | Guy Thomas |
+| Saxophone | Marc Russo |
 
 ## Other Credits
 
@@ -189,7 +248,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

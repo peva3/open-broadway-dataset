@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1998-11-27"
   opening: "1998-12-13"
   closing: "1999-02-25"
 counts:
-  previews: null
+  previews: 15
   performances: 81
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1998-12-13"
       end: "1999-02-25"
@@ -44,6 +44,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The actress; The au pair; The girl; The married woman; The model"
+      performer: "Nicole Kidman"
+      person_id: "84783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The aristocrat; The cab driver; The playwright; The politician; The student"
+      performer: "Iain Glen"
+      person_id: "47889"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -56,6 +70,22 @@ people:
       role: "director"
       name: "Sam Mendes"
       person_id: "98157"
+    - department: "direction"
+      role: "Director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "direction"
+      role: "The Donmar Warehouse Artistic Director"
+      name: "Sam Mendes"
+      person_id: "98157"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Jennifer Uphoff Gray"
+      person_id: "54615"
+    - department: "direction"
+      role: "Associate Director"
+      name: "John Crowley"
+      person_id: "57191"
     - department: "design"
       role: "lighting designer"
       name: "Hugh Vanstone"
@@ -68,11 +98,61 @@ people:
       role: "sound designer"
       name: "Scott Myers"
       person_id: "99030"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hugh Vanstone"
+      person_id: "47745"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Myers"
+      person_id: "99030"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "John Owens"
+      person_id: "58275"
+    - department: "design"
+      role: "US Assistant Set Designer"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "UK Assistant Lighting Designer"
+      name: "David Holmes"
+      person_id: "21855"
+    - department: "design"
+      role: "US Assistant Lighting Designer"
+      name: "Vivien Leone"
+      person_id: "108228"
   producers:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
     - role: "producer (original producer)"
+      name: "The Donmar Warehouse"
+      person_id: "103741"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "ABC, Inc."
+      person_id: "pbp-abcinc"
+    - role: "Original Producer"
       name: "The Donmar Warehouse"
       person_id: "103741"
   crew:
@@ -82,6 +162,12 @@ people:
     - role: "stage manager"
       name: "Sally J Jacobs"
       person_id: "97938"
+    - role: "Production Stage Manager"
+      name: "David Hyslop"
+      person_id: "21874"
+    - role: "Stage Manager"
+      name: "Sally Jacobs"
+      person_id: "97939"
   orchestra: []
   replacements: []
 box_office:
@@ -186,7 +272,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -208,19 +293,20 @@ sources:
 
 # The Blue Room
 
-*Original production · opened 13 December 1998 at the Cort Theatre (Broadway), New York*
+*Original production · opened 13 December 1998 at the Cort Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1998-12-13 |
-| Previewed from | — |
+| Previewed from | 1998-11-27 |
+| Previews | 15 |
 | Closed | 1999-02-25 |
 | Performances | 81 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -231,6 +317,8 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| The actress; The au pair; The girl; The married woman; The model | Nicole Kidman |
+| The aristocrat; The cab driver; The playwright; The politician; The student | Iain Glen |
 | The au pair | Nicole Kidman |
 | The student | Iain Glen |
 
@@ -239,6 +327,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -250,12 +342,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Jennifer Uphoff Gray, John Crowley |
+| Director | Sam Mendes |
+| The Donmar Warehouse Artistic Director | Sam Mendes |
 | director | Sam Mendes |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Sound Designer | John Owens |
+| Costume Design | Mark Thompson |
+| Lighting Design | Hugh Vanstone |
+| Scenic Design | Mark Thompson |
+| Sound Design | Scott Myers |
+| UK Assistant Lighting Designer | David Holmes |
+| US Assistant Lighting Designer | Vivien Leone |
+| US Assistant Set Designer | Nancy Thun |
 | lighting designer | Hugh Vanstone |
 | scenic designer | Mark Thompson |
 | sound designer | Scott Myers |
@@ -264,6 +367,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | James Triner |
+| General Manager | Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Original Producer | The Donmar Warehouse |
+| Press Representative | Adrian Bryan Brown, Jim Sapp, John Barlow |
+| Producer | ABC, Inc., Robert Fox, Roger Berlind, Scott Rudin, The Shubert Organization |
 | company manager | James Triner |
 | general manager | Stuart Thompson |
 | press representative | Boneau  Bryan Brown |
@@ -274,6 +384,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Hyslop |
+| Stage Manager | Sally Jacobs |
 | production stage manager | David Hyslop |
 | stage manager | Sally J Jacobs |
 
@@ -285,6 +397,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Penny Dyer |
+| Freely adapted from "La Ronde" by | Arthur Schnitzler |
+| Original Music | Paddy Cunneen |
+| Technical Supervisor | Aurora Productions, Gene O'Donovan |
+| Vocal Coach | Patsy Rodenburg |
+| Writer | David Hare |
 | dialect coach | Penny Dyer |
 | playwright | David Hare |
 | technical supervisor | Gene O'Donovan |
@@ -321,7 +439,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

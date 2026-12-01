@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-05-26"
-  closing: null
+  closing: "1932-05-27"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "Park Lane Theatre"
       city: "New York"
       start: "1932-05-26"
-      end: null
+      end: "1932-05-27"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,139 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sally Green; \"At the Barbecue\" Performer; \"I've Got What It Takes\" Performer; \"Shady Dan\" Peformer; Nurse"
+      performer: "Eloise Bennett"
+      person_id: "30190"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Hightower; Doctor; Racketeer; Sheriff; The Boss"
+      performer: "Walter Brogsdale"
+      person_id: "108952"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Newcomer; \"Sightseeing in China\" Performer"
+      performer: "Harry Fiddler"
+      person_id: "43958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "On the Spot; \"Baby, I Could Do It for You\" Performer"
+      performer: "Russell Graves"
+      person_id: "96951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Million Dollar Baby; \"Crazy Idea of Love\" Performer; \"Shake Your Bamboo\" Performer"
+      performer: "Adele Hargraves"
+      person_id: "995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mammy; Sister Broadcast; \"Prologue\" Performer; \"Qualifications\" Performer; \"The Spell of Those Harlem Nights\" Performer; A Piece of Harlem Driftwood (Harlemite)"
+      performer: "Rose Henderson"
+      person_id: "96126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Beenyer; First Woman; Third Girl Friend"
+      performer: "Millie Holmes"
+      person_id: "80011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Soblack (II); \"Come to Harlem\" Lead Performer; \"Prologue\" Performer; \"Qualifications\" Performer; \"Sightseeing in China\" Performer; \"That's Religion\" Performer; Autoist; Beer Parader; Boy Friend; Captain"
+      performer: "Billy Mills"
+      person_id: "11582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Soblack; Lowdown; \"The Spell of Those Harlem Nights\" Performer; Beer Parader; Patient; Porter; The Boy"
+      performer: "Mantan Moreland"
+      person_id: "71897"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bessie White; \"Give Me Your Love\" Perfomer; \"I'm Always Happy in Your Arms\" Performer"
+      performer: "Hilda Perleno"
+      person_id: "47016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hot Mamma (Harlemite); Sister Newcomer"
+      performer: "Pansey Peryment"
+      person_id: "86708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brother Lowdown; Harlem Kid (Harlemite)"
+      performer: "Shorty Snowden"
+      person_id: "99996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Razor Jim; Racketeer; Ticket Agent"
+      performer: "Leigh Whipper"
+      person_id: "65813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minnie Redd; \"Act I Finale: 'It's Modernistic'\" Performer; \"Baby, I Could Do It for You\" Performer; \"Dancing Fool\" Performer"
+      performer: "Lily Yuen"
+      person_id: "67677"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Specialty\" Performer"
+      performer: "\"Roy\""
+      person_id: "pbp-roy"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Specialty\" Performer"
+      performer: "\"Rastus\""
+      person_id: "pbp-rastus"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Girl Friend; Second Woman"
+      performer: "Annie Davis"
+      person_id: "6028"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Thief"
+      performer: "Ladislaus Fodor"
+      person_id: "pbp-ladislausfodor"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "\"Finale\" Lead Performer; \"Give Me Your Love\" Perfomer; \"I'm Always Happy in Your Arms\" Performer; \"Specialty\" Performer; \"The Spell of Those Harlem Nights\" Performer"
+      performer: "Eddie Rector"
+      person_id: "26805"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -228,8 +361,32 @@ people:
       role: "orchestrator"
       name: "Charles L Cooke"
       person_id: "16590"
+    - department: "music"
+      role: "Musical Director"
+      name: "Billy Butler"
+      person_id: "11475"
+    - department: "music"
+      role: "Orchestration"
+      name: "Billy Butler"
+      person_id: "11475"
+    - department: "music"
+      role: "Orchestration"
+      name: "Lorenzo Calduel"
+      person_id: "68561"
+    - department: "music"
+      role: "Orchestration"
+      name: "Charles L Cooke"
+      person_id: "16590"
     - department: "direction"
       role: "choreographer"
+      name: "Marcus Slayter"
+      person_id: "72235"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Campbell"
+      person_id: "108969"
+    - department: "direction"
+      role: "Choreography"
       name: "Marcus Slayter"
       person_id: "72235"
     - department: "design"
@@ -240,8 +397,22 @@ people:
       role: "scenic designer"
       name: "Fredericks Studios"
       person_id: "37108"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Fredericks Studios"
+      person_id: "37108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Brooks"
+      person_id: "82660"
   producers:
     - role: "producer"
+      name: "Jesse Wank"
+      person_id: "55133"
+    - role: "Producer"
+      name: "Walter Campbell"
+      person_id: "108969"
+    - role: "Producer"
       name: "Jesse Wank"
       person_id: "55133"
   crew: []
@@ -280,7 +451,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -310,12 +480,13 @@ sources:
 | --- | --- |
 | Opened | 1932-05-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-27 |
 | Performances | 2 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Park Lane Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -327,29 +498,48 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | "Baby, I Could Do It for You" Performer | Lily Yuen |
 | "Crazy Idea of Love" Performer | Adele Hargraves |
+| "Finale" Lead Performer; "Give Me Your Love" Perfomer; "I'm Always Happy in Your Arms" Performer; "Specialty" Performer; "The Spell of Those Harlem Nights" Performer | Eddie Rector |
 | "Give Me Your Love" Perfomer | Hilda Perleno |
 | "Gotta Get De Boat Loaded" Performers | "Yeah Man" Stevedores |
 | "I'm Always Happy in Your Arms" Performer | Marcus Slayter |
 | "Native Dance" Dancer | Larri Lorear |
 | "Qualifications" Performer | Rose Henderson |
 | "Sightseeing in China" Performer | Harry Fiddler |
+| "Specialty" Performer | "Rastus" |
+| "Specialty" Performer | "Roy" |
 | "The Spell of Those Harlem Nights" Performer | Eddie Rector |
 | A Friend | Jack Hutchins |
+| Bessie White; "Give Me Your Love" Perfomer; "I'm Always Happy in Your Arms" Performer | Hilda Perleno |
+| Brother Hightower; Doctor; Racketeer; Sheriff; The Boss | Walter Brogsdale |
 | Brother Lowdown | Shorty Snowden |
+| Brother Lowdown; Harlem Kid (Harlemite) | Shorty Snowden |
+| Brother Newcomer; "Sightseeing in China" Performer | Harry Fiddler |
+| Brother Soblack (II); "Come to Harlem" Lead Performer; "Prologue" Performer; "Qualifications" Performer; "Sightseeing in China" Performer; "That's Religion" Performer; Autoist; Beer Parader; Boy Friend; Captain | Billy Mills |
+| Brother Soblack; Lowdown; "The Spell of Those Harlem Nights" Performer; Beer Parader; Patient; Porter; The Boy | Mantan Moreland |
 | Captain | Billy Mills |
 | Doctor | Walter Brogsdale |
 | First Girl Friend | Helen Heartwell |
 | Hot Mamma (Harlemite) | Pansey Peryment |
+| Hot Mamma (Harlemite); Sister Newcomer | Pansey Peryment |
 | Magnolia | Bernice Gray |
+| Mammy; Sister Broadcast; "Prologue" Performer; "Qualifications" Performer; "The Spell of Those Harlem Nights" Performer; A Piece of Harlem Driftwood (Harlemite) | Rose Henderson |
+| Million Dollar Baby; "Crazy Idea of Love" Performer; "Shake Your Bamboo" Performer | Adele Hargraves |
+| Minnie Redd; "Act I Finale: 'It's Modernistic'" Performer; "Baby, I Could Do It for You" Performer; "Dancing Fool" Performer | Lily Yuen |
 | On the Spot | Russell Graves |
+| On the Spot; "Baby, I Could Do It for You" Performer | Russell Graves |
 | Patient | Mantan Moreland |
 | Performer | Melodee Four |
 | Performer | Peggy Phillips |
 | Razor Jim | Leigh Whipper |
+| Razor Jim; Racketeer; Ticket Agent | Leigh Whipper |
 | Sally Green | Eloise Bennett |
+| Sally Green; "At the Barbecue" Performer; "I've Got What It Takes" Performer; "Shady Dan" Peformer; Nurse | Eloise Bennett |
+| Second Girl Friend; Second Woman | Annie Davis |
 | Second Woman | Annie Davis |
+| Sister Beenyer; First Woman; Third Girl Friend | Millie Holmes |
 | Tarin Caller | Harry Priolieu |
 | Thief | Jarahal |
+| Thief | Ladislaus Fodor |
 | Third Girl Friend | Millie Holmes |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -358,10 +548,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Billy Butler |
+| Orchestration | Billy Butler, Charles L Cooke, Lorenzo Calduel |
 | composer | Al Wilson |
 | musical director | Billy Butler |
 | orchestrator | Charles L Cooke |
@@ -370,12 +566,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Marcus Slayter |
+| Director | Walter Campbell |
 | choreographer | Marcus Slayter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Brooks |
+| Scenic Design | Fredericks Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Fredericks Studios |
 
@@ -383,6 +583,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jesse Wank, Walter Campbell |
 | producer | Jesse Wank |
 
 ## Stage Crew
@@ -397,6 +598,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Billy Mills, Leigh Whipper |
+| Lyrics | Al Wilson, Charles Weinberg, Ken Macomber, Porter Grainger |
+| Music | Al Wilson, Charles Weinberg, Ken Macomber, Porter Grainger |
 | bookwriter | Leigh Whipper |
 
 ## Box Office
@@ -417,7 +621,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

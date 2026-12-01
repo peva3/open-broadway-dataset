@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1972-10-05"
       end: "1972-10-21"
@@ -99,7 +99,7 @@ sources:
 
 # Neil Diamond: One Man Show
 
-*Original production · opened 05 October 1972 at the Winter Garden Theatre (Broadway), New York*
+*Original production · opened 05 October 1972 at the Winter Garden Theatre, New York*
 
 ## Run
 
@@ -107,11 +107,12 @@ sources:
 | --- | --- |
 | Opened | 1972-10-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1972-10-21 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -129,6 +130,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

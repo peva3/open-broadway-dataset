@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-10-28"
   opening: "2005-11-21"
   closing: "2006-01-08"
 counts:
-  previews: null
+  previews: 27
   performances: 55
   intermissions: 1
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2005-11-21"
       end: "2006-01-08"
@@ -86,7 +86,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Charlie"
+      performer: "Jack Davidson"
+      person_id: "50181"
+      covers: null
+      start: null
+      end: null
+    - character: "Nancy"
+      performer: "Jennifer Harmon"
+      person_id: "54538"
+      covers: null
+      start: null
+      end: null
+    - character: "Leslie"
+      performer: "Steve Kazee"
+      person_id: "101533"
+      covers: null
+      start: null
+      end: null
+    - character: "Sarah"
+      performer: "Jennifer Ikeda"
+      person_id: "54547"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -114,6 +138,30 @@ people:
       role: "director"
       name: "Mark Lamos"
       person_id: "74697"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Lamos"
+      person_id: "74697"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Evan Cabnet"
+      person_id: "32698"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Linda Mason Ross"
+      person_id: "67793"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "sound designer"
       name: "Aural Fixation"
@@ -146,10 +194,56 @@ people:
       role: "lighting designer"
       name: "Peter Kaczorowski"
       person_id: "89260"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Mikiko Suzuki MacAdams"
+      person_id: "79669"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "David Newell"
+      person_id: "22100"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Michael Zecker"
+      person_id: "79311"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Hilary Manners"
+      person_id: "46961"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Julie Pittman"
+      person_id: "61231"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "assistant stage manager"
       name: "Elizabeth Miller"
@@ -160,6 +254,15 @@ people:
     - role: "stage manager"
       name: "Michael McGoff"
       person_id: "78968"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Michael McGoff"
+      person_id: "78968"
+    - role: "Assistant Stage Manager"
+      name: "Elizabeth Miller"
+      person_id: "29680"
   orchestra: []
   replacements: []
 box_office:
@@ -245,11 +348,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -275,7 +375,7 @@ sources:
 
 # Seascape
 
-*Revival play · opened 21 November 2005 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 21 November 2005 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -286,12 +386,13 @@ Seascape is a two-act play by American playwright Edward Albee.  He completed it
 | Field | Value |
 | --- | --- |
 | Opened | 2005-11-21 |
-| Previewed from | — |
+| Previewed from | 2005-10-28 |
+| Previews | 27 |
 | Closed | 2006-01-08 |
 | Performances | 55 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -315,7 +416,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie | Jack Davidson | Understudy/Swing |
+| Leslie | Steve Kazee | Understudy/Swing |
+| Nancy | Jennifer Harmon | Understudy/Swing |
+| Sarah | Jennifer Ikeda | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -325,6 +435,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Evan Cabnet |
+| Director | Mark Lamos |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Linda Mason Ross |
 | assistant director | Evan Cabnet |
 | assistant to the director | Brendan Clifford |
 | director | Mark Lamos |
@@ -336,6 +452,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | David Newell, Michael Zecker |
+| Assistant Lighting Designer | Hilary Manners |
+| Assistant Set Designer | Mikiko Suzuki MacAdams |
+| Assistant Sound Designer | Julie Pittman |
+| Associate Sound Designer | Tony Smolenski IV |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | Aural Fixation |
 | assistant costume designer | Michael Zecker |
 | assistant lighting designer | Hilary Manners |
 | assistant scenic designer | Mikiko Suzuki |
@@ -349,6 +474,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Company Manager | Brig Berney |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Press Associate | Barbara Carroll |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | company manager | Brig Berney |
 | general press representative | Philip Rinaldi |
@@ -359,6 +491,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Elizabeth Miller |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Michael McGoff |
 | assistant stage manager | Elizabeth Miller |
 | lct production manager | Jeff Hamlin |
 | stage manager | Michael McGoff |
@@ -371,6 +506,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Michael McGoff |
+| Movement Coordinator | Rick Sordelet |
+| Photographer | Joan Marcus |
+| Playwright | Edward Albee |
+| Poster Art | James McMullan |
+| Set Design | Michael Yeargan |
+| Technical Supervision | Patrick Merryman, Walter Murphy |
 | assistant (to mr. albee) | Jakob Holder |
 | movement coordinator | Rick Sordelet |
 | playwright | Edward Albee |
@@ -409,15 +551,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

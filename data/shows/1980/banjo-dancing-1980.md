@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-10-10"
   opening: "1980-10-21"
   closing: "1980-11-30"
 counts:
-  previews: null
+  previews: 10
   performances: 38
   intermissions: 0
 runtime_minutes: null
@@ -45,12 +45,24 @@ people:
       role: "director"
       name: "Milton Kramer"
       person_id: "80093"
+    - department: "direction"
+      role: "Director"
+      name: "Milton Kramer"
+      person_id: "80093"
     - department: "design"
       role: "scenic designer"
       name: "David Emmons"
       person_id: "21706"
     - department: "design"
       role: "lighting designer"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Emmons"
+      person_id: "21706"
+    - department: "design"
+      role: "Lighting Design"
       name: "Dennis Parichy"
       person_id: "23065"
   producers:
@@ -60,8 +72,20 @@ people:
     - role: "producer"
       name: "Stuart Oken"
       person_id: "101859"
+    - role: "Producer"
+      name: "Stuart Oken"
+      person_id: "101859"
+    - role: "Producer"
+      name: "Jason Brett"
+      person_id: "pbp-jasonbrett"
+    - role: "Producer"
+      name: "The Klezmer Corp."
+      person_id: "pbp-theklezmercorp"
   crew:
     - role: "production stage manager"
+      name: "Annette Jops"
+      person_id: "5979"
+    - role: "Production Stage Manager"
       name: "Annette Jops"
       person_id: "5979"
   orchestra: []
@@ -99,7 +123,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -126,7 +149,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-10-21 |
-| Previewed from | — |
+| Previewed from | 1980-10-10 |
+| Previews | 10 |
 | Closed | 1980-11-30 |
 | Performances | 38 |
 | Intermissions | 0 |
@@ -150,6 +174,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -158,12 +186,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Milton Kramer |
 | director | Milton Kramer |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | David Emmons |
 | lighting designer | Dennis Parichy |
 | scenic designer | David Emmons |
 
@@ -171,6 +202,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| General Manager | Frank Scardino |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Jason Brett, Stuart Oken, The Klezmer Corp. |
 | advertising | Ash  LeDonne |
 | general manager | Frank Scardino |
 | general press representative | Jeffrey Richards Associates |
@@ -181,6 +216,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Annette Jops |
 | production stage manager | Annette Jops |
 
 ## Orchestra
@@ -191,6 +227,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Logo | Maxine Field |
+| Photographer | Jennifer Girard |
+| Produced in Association with | Jeffrey Wachtel |
+| Writer | Stephen Wade |
+| Written in collaboration with | Milton Kramer |
 | playwright | Stephen Wade |
 | production photographer | Jennifer Girard |
 
@@ -212,7 +253,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

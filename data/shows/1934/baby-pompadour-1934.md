@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-12-27"
-  closing: null
+  closing: "1934-12-31"
 counts:
   previews: null
   performances: 4
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1934-12-27"
-      end: null
+      end: "1934-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "General Sancho Guiterrez"
+      performer: "Joseph Monneret De Villard"
+      person_id: "pbp-josephmonneretdevillard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Virginia Dean"
+      person_id: "107851"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elmer Tweed; Jeffries"
+      performer: "Maurice Manson"
+      person_id: "77191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Señor Miguel Arboleda"
+      performer: "Daniel Ocko"
+      person_id: "21025"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,12 +171,26 @@ people:
       role: "director (staging)"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "scenic designer"
       name: "Nicholas Yellenti"
       person_id: "84631"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Nicholas Yellenti"
+      person_id: "84631"
   producers:
     - role: "producer"
+      name: "Willard G Gernhardt"
+      person_id: "110096"
+    - role: "Producer"
+      name: "Arthur Dreyfuss"
+      person_id: "pbp-arthurdreyfuss"
+    - role: "Producer"
       name: "Willard G Gernhardt"
       person_id: "110096"
   crew: []
@@ -187,7 +229,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -217,12 +258,13 @@ sources:
 | --- | --- |
 | Opened | 1934-12-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-31 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -238,14 +280,18 @@ No pre-Broadway engagement recorded.
 | Dorothy Hamilton | Gladys Shelley |
 | Dr. Calloway | A M Putnam |
 | E. Silas Buchanan | Herbert Rawlinson |
+| Elmer Tweed; Jeffries | Maurice Manson |
 | Ferdinand Dike | Robert Lowe |
 | General Sancho Guiterrez | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| General Sancho Guiterrez | Joseph Monneret De Villard |
 | Genevieve | Lillian Brown |
 | George Armstrong | Scott Kolk |
 | Herbert Woolsey | Ralph Locke |
 | Jeffries | Maurice F Manson |
 | Margie | Virginia Deane |
+| Performer | Virginia Dean |
 | Rear Admiral Wilfred Butler | Charles Wellesley |
+| Señor Miguel Arboleda | Daniel Ocko |
 | Unnamed role | Daniel Ocko |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -253,6 +299,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -262,18 +312,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Nicholas Yellenti |
 | scenic designer | Nicholas Yellenti |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Dreyfuss, Willard G Gernhardt |
 | producer | Willard G Gernhardt |
 
 ## Stage Crew
@@ -288,6 +341,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Benjamin Graham |
 | playwright | Benjamin Graham |
 
 ## Box Office
@@ -308,7 +362,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

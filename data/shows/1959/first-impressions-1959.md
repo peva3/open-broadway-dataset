@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Alvin Theatre"
+      city: "New York"
+      start: "1959-03-19"
+      end: "1959-05-30"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Forrest Theatre"
-        city: "Philadelphia"
-        start: "1959-03-19"
-        end: "1959-05-30"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -331,7 +331,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ellen Hanley"
+      person_id: "29940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Singing Ensemble"
+      performer: "Norman Fredericks"
+      person_id: "85404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Lieutenant Rockingham"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Coachman; Dancing Ensemble"
+      performer: "Garrett Lewis"
+      person_id: "37632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Lady Anne"
+      performer: "Martha Mathes"
+      person_id: "75127"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mr. Stubbs; Singing Ensemble"
+      performer: "Casper Roos"
+      person_id: "15258"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler at Rosings; Coachman; Dancing Ensemble"
+      performer: "John Starkweather"
+      person_id: "58599"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Williams"
+      performer: "Jay Stern"
+      person_id: "53353"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maid; Singing Ensemble"
+      performer: "Beverly Jane Welch"
+      person_id: "10938"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jane Bennett"
+      performer: "Adrienne Angel"
+      person_id: "1204"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Catherine de Bourgh"
+      performer: "Suzie Baker"
+      person_id: "102409"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Bennett"
+      performer: "Richard Bengal"
+      person_id: "92515"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Bennett"
+      performer: "Sibyl Bowan"
+      person_id: "100017"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Bingley"
+      performer: "Stuart Damon"
+      person_id: "101819"
+      covers: null
+      start: null
+      end: null
+    - character: "Lydia Bennett"
+      performer: "Janise Gardner"
+      person_id: "53034"
+      covers: null
+      start: null
+      end: null
+    - character: "Elizabeth Bennett"
+      performer: "Ellen Hanley"
+      person_id: "29940"
+      covers: null
+      start: null
+      end: null
+    - character: "Lady Lucas"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Wickham"
+      performer: "Stuart Hodes"
+      person_id: "101836"
+      covers: null
+      start: null
+      end: null
+    - character: "Collins"
+      performer: "Laurie Main"
+      person_id: "65194"
+      covers: null
+      start: null
+      end: null
+    - character: "Caroline Bingley"
+      performer: "Jeannine Masterson"
+      person_id: "54113"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Bennett"
+      performer: "Martha Mathes"
+      person_id: "75127"
+      covers: null
+      start: null
+      end: null
+    - character: "Kitty Bennett"
+      performer: "Dorothy Jeanne Mattis"
+      person_id: "25170"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlotte Lucas"
+      performer: "Louise Pearl"
+      person_id: "69575"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -347,8 +494,32 @@ people:
       role: "composer"
       name: "George Weiss"
       person_id: "39593"
+    - department: "music"
+      role: "Musical Director"
+      name: "Frederick Dvonch"
+      person_id: "36905"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Assistant Orchestrator"
+      name: "Robert Ginzler"
+      person_id: "94155"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "choreographer"
+      name: "Jonathan Lucas"
+      person_id: "59162"
+    - department: "direction"
+      role: "Director"
+      name: "Abe Burrows"
+      person_id: "554"
+    - department: "direction"
+      role: "Choreographer"
       name: "Jonathan Lucas"
       person_id: "59162"
     - department: "design"
@@ -363,6 +534,18 @@ people:
       role: "production designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Alvin Colt"
+      person_id: "4089"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Hair Styles"
+      name: "Ernest Adler"
+      person_id: "31438"
   producers:
     - role: "producer"
       name: "George Gilbert"
@@ -370,6 +553,9 @@ people:
     - role: "producer (in association with)"
       name: "The+Jule+Styne+Organization"
       person_id: "103807"
+    - role: "Producer"
+      name: "George Gilbert"
+      person_id: "38784"
   crew:
     - role: "stage manager"
       name: "Fred Smith"
@@ -380,6 +566,12 @@ people:
     - role: "production stage manager"
       name: "Phil Friedman"
       person_id: "89573"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Fred Smith"
+      person_id: "36639"
   orchestra: []
   replacements: []
 box_office:
@@ -411,19 +603,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -441,7 +628,7 @@ sources:
 
 # First Impressions
 
-*Original musical · opened 19 March 1959 at the Forrest Theatre, Philadelphia*
+*Original musical · opened 19 March 1959 at the Alvin Theatre, New York*
 
 ## Summary
 
@@ -453,30 +640,30 @@ First Impressions is a Broadway musical with music and lyrics by George Weiss, B
 | --- | --- |
 | Opened | 1959-03-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1959-05-30 |
 | Performances | 92 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Alvin Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Forrest Theatre | Philadelphia | 1959-03-19 | 1959-05-30 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Butler at Rosings | John Starkweather |
+| Butler at Rosings; Coachman; Dancing Ensemble | John Starkweather |
+| Butler; Singing Ensemble | Norman Fredericks |
 | Captain Wickham | James Mitchell |
 | Caroline Bingley | Marti Stevens |
 | Charles Bingley | Donald Madden |
 | Charlotte Lucas | Ellen Hanley |
+| Coachman; Dancing Ensemble | Garrett Lewis |
 | Collins | Christopher Hewett |
 | Dancing Ensemble | Stuart Fleming |
 | Dancing Ensemble | Stuart Hodes |
@@ -491,6 +678,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancing Ensemble | Martha Mathes |
 | Dancing Ensemble | Richard Gain |
 | Dancing Ensemble | Sally Gura |
+| Dancing Ensemble; Lady Anne | Martha Mathes |
+| Dancing Ensemble; Lieutenant Rockingham | Stuart Hodes |
 | Elizabeth Bennett | Polly Bergen |
 | Fitzwilliam Darcy | Farley Granger |
 | Jane Bennett | Phyllis Newman |
@@ -500,8 +689,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Lieutenant Denny | Bill Carter |
 | Lydia Bennett | Lynn Ross |
 | Maid | Beverly Jane Welch |
+| Maid; Singing Ensemble | Beverly Jane Welch |
 | Mary Bennett | Lois Bewley |
 | Mr. Bennett | Laurie Main |
+| Mr. Stubbs; Singing Ensemble | Casper Roos |
 | Mrs. Bennett | Hermione Gingold |
 | Singing Ensemble | Stuart Damon |
 | Singing Ensemble | Suzie Baker |
@@ -514,18 +705,43 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singing Ensemble | Louise Pearl |
 | Singing Ensemble | Marian Haraldson |
 | Singing Ensemble | Norman Fredericks |
+| Singing Ensemble; Williams | Jay Stern |
 | Sir William Lucas | Richard Bengal |
+| Unnamed role | Ellen Hanley |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Wickham | Stuart Hodes | Understudy/Swing |
+| Caroline Bingley | Jeannine Masterson | Understudy/Swing |
+| Charles Bingley | Stuart Damon | Understudy/Swing |
+| Charlotte Lucas | Louise Pearl | Understudy/Swing |
+| Collins | Laurie Main | Understudy/Swing |
+| Elizabeth Bennett | Ellen Hanley | Understudy/Swing |
+| Jane Bennett | Adrienne Angel | Understudy/Swing |
+| Kitty Bennett | Dorothy Jeanne Mattis | Understudy/Swing |
+| Lady Catherine de Bourgh | Suzie Baker | Understudy/Swing |
+| Lady Lucas | Marian Haraldson | Understudy/Swing |
+| Lydia Bennett | Janise Gardner | Understudy/Swing |
+| Mary Bennett | Martha Mathes | Understudy/Swing |
+| Mr. Bennett | Richard Bengal | Understudy/Swing |
+| Mrs. Bennett | Sibyl Bowan | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Orchestrator | Robert Ginzler |
+| Music Orchestrations | Don Walker |
+| Musical Director | Frederick Dvonch |
+| Vocal Arrangements | Buster Davis |
 | composer | George Weiss |
 | musical director | Frederick Dvonch |
 | orchestrator | Don Walker |
@@ -534,12 +750,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Jonathan Lucas |
+| Director | Abe Burrows |
 | choreographer | Jonathan Lucas |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Alvin Colt |
+| Hair Styles | Ernest Adler |
+| Lighting Design | Charles Elson |
 | costume designer | Alvin Colt |
 | lighting designer | Charles Elson |
 | production designer | Peter Larkin |
@@ -548,6 +769,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Michael Goldreyer |
+| General Manager | Sylvia Herscher |
+| Press Representative | John L Toohey |
+| Producer | George Gilbert |
 | business manager | Michael Goldreyer |
 | general manager | Sylvia Herscher |
 | press representative | John L Toohey |
@@ -558,6 +783,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Fred Smith |
 | assistant stage manager | Jim Cavanaugh |
 | production stage manager | Phil Friedman |
 | stage manager | Fred Smith |
@@ -570,6 +797,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play | Helen Jerome |
+| Book | Abe Burrows |
+| Creative Consultant | Ruth Dubonnet |
+| Dance Arrangements | John Morris |
+| Lyrics | George Weiss, Glenn Paxton, Robert Goldman |
+| Music | George Weiss, Glenn Paxton, Robert Goldman |
+| Produced in Association with | Edward Specter Productions, Inc., The+Jule+Styne+Organization |
+| Production Design | Peter Larkin |
+| Vocal Direction | Buster Davis |
 | costume consultant | Ruth Dubonnet |
 | music contractor | Phil Palmer |
 | source material (based on novel) | Jane Austen |
@@ -594,16 +830,13 @@ Like the novel, the musical is concerned primarily with the rocky courtship betw
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

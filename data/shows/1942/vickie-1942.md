@@ -163,12 +163,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Irina Alexander"
+      person_id: "pbp-irinaalexander"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Frank Mandel"
+      person_id: "35716"
+    - department: "direction"
+      role: "Director"
+      name: "José Ferrer"
+      person_id: "60417"
+    - department: "direction"
+      role: "Director"
       name: "Frank Mandel"
       person_id: "35716"
     - department: "design"
@@ -179,7 +194,18 @@ people:
       role: "costume designer"
       name: "Ernest Schraps"
       person_id: "31578"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ernest Glover"
+      person_id: "31497"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ernest Schraps"
+      person_id: "31578"
+  producers:
+    - role: "Producer"
+      name: "Frank Mandel"
+      person_id: "35716"
   crew:
     - role: "stage manager"
       name: "Del Hughes"
@@ -187,6 +213,15 @@ people:
     - role: "assistant stage manager"
       name: "Sara Seegar"
       person_id: "98663"
+    - role: "Stage Manager"
+      name: "Del Hughes"
+      person_id: "22821"
+    - role: "Assistant Stage Manager"
+      name: "Sara Seegar"
+      person_id: "98663"
+    - role: "Assistant Stage Manager"
+      name: "Edmund Glover"
+      person_id: "27304"
   orchestra: []
   replacements: []
 box_office:
@@ -250,6 +285,7 @@ sources:
 | --- | --- |
 | Opened | 1942-09-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-10-31 |
 | Performances | 48 |
 | Intermissions | 0 |
@@ -283,6 +319,7 @@ No pre-Broadway engagement recorded.
 | Private Cootes | Edmund Glover |
 | Sandra | Lynne Carter |
 | Taxi Driver | George Spelvin |
+| Unnamed role | Irina Alexander |
 | Vickie Roberts | Uta Hagen |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -290,6 +327,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -299,12 +340,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Mandel, José Ferrer |
 | director | Frank Mandel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ernest Schraps |
+| Scenic Design | Ernest Glover |
 | costume designer | Ernest Schraps |
 | scenic designer | Ernest Glover |
 
@@ -312,6 +356,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Tuerk |
+| General Manager | Ernest MacAuley |
+| Press Representative | Richard Maney, Ted Goldsmith |
+| Producer | Frank Mandel |
 | company manager | John Tuerk |
 | general manager | Ernest MacAuley |
 | press representative | Richard Maney |
@@ -320,6 +368,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Edmund Glover, Sara Seegar |
+| Stage Manager | Del Hughes |
 | assistant stage manager | Sara Seegar |
 | stage manager | Del Hughes |
 
@@ -331,6 +381,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Uniforms | Brooks Costume Company |
+| Writer | S M Herzig |
 | playwright | S M Herzig |
 
 ## Box Office

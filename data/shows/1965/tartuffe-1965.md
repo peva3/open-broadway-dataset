@@ -184,6 +184,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clerk; Sergeant"
+      performer: "Graham Jarvis"
+      person_id: "41777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Valère"
+      performer: "Paul Shenar"
+      person_id: "87980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cléante"
+      performer: "Claude Woolman"
+      person_id: "18811"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -196,8 +217,20 @@ people:
       role: "composer (incidental music)"
       name: "Lee Hoiby"
       person_id: "65629"
+    - department: "music"
+      role: "Musical Director"
+      name: "David Amram"
+      person_id: "21492"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lee Hoiby"
+      person_id: "65629"
     - department: "direction"
       role: "director"
+      name: "William Ball"
+      person_id: "110220"
+    - department: "direction"
+      role: "Director"
       name: "William Ball"
       person_id: "110220"
     - department: "design"
@@ -212,14 +245,47 @@ people:
       role: "lighting designer"
       name: "John Gleason"
       person_id: "57561"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
       person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Production Stage Manager"
+      name: "Robert Downing"
+      person_id: "93998"
+    - role: "Production Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Production Stage Manager"
+      name: "Jake Hamilton"
+      person_id: "51093"
+    - role: "Production Stage Manager"
+      name: "Jay Harnick"
+      person_id: "53285"
+    - role: "Production Stage Manager"
+      name: "Don McGovern"
+      person_id: "pbp-donmcgovern"
   orchestra: []
   replacements: []
 box_office:
@@ -338,6 +404,7 @@ The play was first performed in 1664 in three acts, but the text of it has been 
 | --- | --- |
 | Opened | 1965-01-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1965-05-22 |
 | Performances | 74 |
 | Intermissions | 0 |
@@ -356,6 +423,8 @@ No pre-Broadway engagement recorded.
 | Child | Brad Leigh |
 | Child | Deidre Moore |
 | Clerk | Graham Jarvis |
+| Clerk; Sergeant | Graham Jarvis |
+| Cléante | Claude Woolman |
 | Damis | Laurence Luckinbill |
 | Dorine | Sada Thompson |
 | Elmire | Salome Jens |
@@ -375,6 +444,7 @@ No pre-Broadway engagement recorded.
 | Tartuffe | Michael O'Sullivan |
 | Unnamed role | Claude Woolman |
 | Unnamed role | Paul Shenar |
+| Valère | Paul Shenar |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -382,10 +452,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lee Hoiby |
+| Musical Director | David Amram |
 | composer (incidental music) | Lee Hoiby |
 | musical director | David Amram |
 
@@ -393,12 +469,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | William Ball |
 | director | William Ball |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | John Gleason |
+| Scenic Design | David Hays |
 | costume designer | Jane Greenwood |
 | lighting designer | John Gleason |
 | scenic designer | David Hays |
@@ -407,6 +487,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Press Representative | Barry Hyams |
+| Producer | Lincoln Center Theater |
 | advertising | Lawrence Weiner And Associates |
 | press representative | Barry Hyams |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -415,6 +498,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Don McGovern, Frederic de Wilde, Howard Fischer, Jake Hamilton, Jay Harnick, Robert Downing |
 | production stage manager | Frederic de Wilde |
 
 ## Orchestra
@@ -425,6 +509,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Manager | James Walsh |
+| Executive Consultant | Harold Clurman |
+| Translated into English verse | Richard Wilbur |
+| Writer | Molière |
 | playwright | Molière |
 | theatre operated (for anta) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 

@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "St. James Theatre"
+      city: "New York"
+      start: "1943-03-31"
+      end: "1948-05-29"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1943-03-31"
-        end: "1948-05-29"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -465,7 +465,546 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Ruth Weston"
+      person_id: "97481"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edith Gresham"
+      person_id: "27078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bob Kennedy"
+      person_id: "12051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Kilty"
+      person_id: "50382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Harry Stockwell"
+      person_id: "44428"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howard Keel"
+      person_id: "47452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Max Willenz"
+      person_id: "77440"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guy Rennie"
+      person_id: "pbp-guyrennie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Windheim"
+      person_id: "pbp-markwindheim"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Herbert Berghof"
+      person_id: "46528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evelyn Wyckoff"
+      person_id: "33045"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Jane Watson"
+      person_id: "10660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Hatcher"
+      person_id: "75847"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carolyn Tanner"
+      person_id: "pbp-carolyntanner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Iva Withers"
+      person_id: "49087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "James Parnell"
+      person_id: "pbp-jamesparnell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Paul Crabtree"
+      person_id: "87529"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tom Avera"
+      person_id: "105283"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Rober"
+      person_id: "93091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Meyer"
+      person_id: "99436"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Murvyn Vye"
+      person_id: "83085"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Edna Skinner"
+      person_id: "pbp-ednaskinner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bonita Primrose"
+      person_id: "pbp-bonitaprimrose"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shelley Winters"
+      person_id: "99724"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vivian Allen"
+      person_id: "108116"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Florenz Ames"
+      person_id: "34329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jess; Dream Jud"
+      performer: "George Church"
+      person_id: "38515"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Vladimir Kostenko"
+      person_id: "108267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ellen; Dream Laurey"
+      performer: "Katharine Sergava"
+      person_id: "62177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dania Krupska"
+      person_id: "20848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gemze de Lappe"
+      person_id: "37882"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alicia Krug"
+      person_id: "3531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chalmers; Dream Curly"
+      performer: "Marc Platt"
+      person_id: "72040"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Boris Runanin"
+      person_id: "12502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scott Merrill"
+      person_id: "99025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Tihmar"
+      person_id: "pbp-davidtihmar"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Laurey's Friend"
+      performer: "Diana Adams"
+      person_id: "23240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Elsie Arnold"
+      person_id: "30291"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Other Post Card"
+      performer: "Bobby Barrentine"
+      person_id: "12242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "John Baum"
+      person_id: "56865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Harvey Brown"
+      person_id: "44556"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Cowboy"
+      performer: "Kenneth Buffett"
+      person_id: "63299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer; Fred"
+      performer: "Edwin Clay"
+      person_id: "28457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Jud's Post Card"
+      performer: "Margit DeKova"
+      person_id: "72844"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Cowboy"
+      performer: "Jack Dunphy"
+      person_id: "50210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Laurey's Friend"
+      performer: "Nona Feid"
+      person_id: "85147"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Cowboy"
+      performer: "Gary Fleming"
+      person_id: "37696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Armina; Ensemble Dancer; Jud's Post Card"
+      performer: "Kate Friedlich"
+      person_id: "62036"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer; Sam"
+      performer: "Hayes Gordon"
+      person_id: "90507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Cowboy"
+      performer: "Ray Harrison"
+      person_id: "91530"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Laurey's Friend"
+      performer: "Maria Harriton"
+      person_id: "73094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Laurey's Friend"
+      performer: "Rhoda Hoffman"
+      person_id: "92380"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Cowboy"
+      performer: "Edmund Howland"
+      person_id: "27315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer; Joe"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Cowboy"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cowboy"
+      performer: "Ken Leroy"
+      person_id: "63185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aggie; Ensemble Dancer; Dream Child"
+      performer: "Bambi Linn"
+      person_id: "8095"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Suzanne Lloyd"
+      person_id: "102357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer; Kate"
+      performer: "Ellen Love"
+      person_id: "29961"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Jud's Post Card; Sylvie"
+      performer: "Joan McCracken"
+      person_id: "55980"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Dorothea McFarland"
+      person_id: "24814"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Carl Nelson"
+      person_id: "14347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Virginia Oswald"
+      person_id: "107986"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Robert Penn"
+      person_id: "94656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer; Slim"
+      performer: "Herbert Rissman"
+      person_id: "46701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer; Mike"
+      performer: "Paul Shiers"
+      person_id: "87982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Vivienne Simon"
+      person_id: "108252"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Singer"
+      performer: "Faye Smith"
+      person_id: "33562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Other Post Card"
+      performer: "Vivian Smith"
+      person_id: "108208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble Dancer; Laurey's Friend"
+      performer: "Billie Zay"
+      person_id: "11444"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Kenneth Buffett"
+      person_id: "63299"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Jack Dunphy"
+      person_id: "50210"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Gary Fleming"
+      person_id: "37696"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Ray Harrison"
+      person_id: "91530"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Edmund Howland"
+      person_id: "27315"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Eric Kristen"
+      person_id: "31184"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Pat Meany"
+      person_id: "86835"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -489,6 +1028,22 @@ people:
       role: "orchestrator"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Conductor"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "music"
+      role: "Conductor"
+      name: "Richard Baravelle"
+      person_id: "92493"
+    - department: "music"
+      role: "Conductor"
+      name: "Arthur Norris"
+      person_id: "7206"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -497,6 +1052,18 @@ people:
       role: "director"
       name: "Rouben Mamoulian"
       person_id: "96432"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Jay Blackton"
+      person_id: "53245"
+    - department: "direction"
+      role: "Director"
+      name: "Rouben Mamoulian"
+      person_id: "96432"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
@@ -505,10 +1072,21 @@ people:
       role: "costume designer"
       name: "Miles White"
       person_id: "79944"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Herbert Rissman"
@@ -519,8 +1097,345 @@ people:
     - role: "stage manager"
       name: "Ted Hammerstein"
       person_id: "103214"
+    - role: "Production Manager"
+      name: "John Haggott"
+      person_id: "57634"
+    - role: "General Stage Manager"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
+    - role: "Stage Manager"
+      name: "Ted Hammerstein"
+      person_id: "103214"
+    - role: "Assistant Stage Manager"
+      name: "Elaine Anderson"
+      person_id: "28842"
+    - role: "2nd Assistant Stage Manager"
+      name: "Peggy Opdycke"
+      person_id: "88649"
+    - role: "Assistant Stage Manager"
+      name: "Herbert Rissman"
+      person_id: "46701"
+    - role: "Stage Manager"
+      name: "Jerome Whyte"
+      person_id: "90515"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Tiny Shimp"
+      person_id: "pbp-tinyshimp"
+      character: "Aggie"
+    - role: "Replacement Performer"
+      name: "Ruth Harte"
+      person_id: "97209"
+      character: "Aggie; Dream Child; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Elena Salamatova"
+      person_id: "29257"
+      character: "Armina"
+    - role: "Replacement Performer"
+      name: "Jacqueline Dodge"
+      person_id: "50945"
+      character: "Armina"
+    - role: "Replacement Performer"
+      name: "Joan Hansen"
+      person_id: "55920"
+      character: "Armina"
+    - role: "Replacement Performer"
+      name: "Nancy Hachenberg"
+      person_id: "83490"
+      character: "Armina"
+    - role: "Replacement Performer"
+      name: "Phyllis Gehrig"
+      person_id: "90043"
+      character: "Armina"
+    - role: "Replacement Performer"
+      name: "Ginger Vetrand"
+      person_id: "pbp-gingervetrand"
+      character: "Armina"
+    - role: "Replacement Performer"
+      name: "Irene Larson"
+      person_id: "48490"
+      character: "Armina; Ensemble Dancer; Other Post Card"
+    - role: "Replacement Performer"
+      name: "Muriel Gray"
+      person_id: "82934"
+      character: "Armina; Ensemble Dancer; Other Post Card"
+    - role: "Replacement Performer"
+      name: "David Neuman"
+      person_id: "22097"
+      character: "Cowboy"
+    - role: "Replacement Performer"
+      name: "Jack Harwood"
+      person_id: "50314"
+      character: "Cowboy"
+    - role: "Replacement Performer"
+      name: "Jack Ward"
+      person_id: "pbp-jackward"
+      character: "Cowboy"
+    - role: "Replacement Performer"
+      name: "Bill Sumner"
+      person_id: "11299"
+      character: "Cowboy; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "George Stecher"
+      person_id: "39437"
+      character: "Cowboy; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Pat Meany"
+      person_id: "86835"
+      character: "Cowboy; Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Buster Burnell"
+      person_id: "13597"
+      character: "Cowboy; Ensemble Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Jack Miller"
+      person_id: "50505"
+      character: "Cowboy; Ensemble Dancer; Swing"
+    - role: "Replacement Performer"
+      name: "Milton Watson"
+      person_id: "80158"
+      character: "Curly; Will Parker"
+    - role: "Replacement Performer"
+      name: "Jay Dowd"
+      person_id: "pbp-jaydowd"
+      character: "Dream Curly"
+    - role: "Replacement Performer"
+      name: "Jack Baker"
+      person_id: "50059"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Pat Likely"
+      person_id: "86819"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Payne Converse"
+      person_id: "88340"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Robert Pagent"
+      person_id: "94634"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "J. T. Ward"
+      person_id: "pbp-jtward"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Leif Argo"
+      person_id: "pbp-leifargo"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Marie Korjinska"
+      person_id: "pbp-mariekorjinska"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Maxwell Coker"
+      person_id: "pbp-maxwellcoker"
+      character: "Ensemble Dancer"
+    - role: "Replacement Performer"
+      name: "Remington Olmstead"
+      person_id: "92104"
+      character: "Ensemble Dancer; Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Frances Rainer"
+      person_id: "34787"
+      character: "Ensemble Dancer; Jud's Post Card"
+    - role: "Replacement Performer"
+      name: "Valentina Oumansky"
+      person_id: "pbp-valentinaoumansky"
+      character: "Ensemble Dancer; Jud's Post Card"
+    - role: "Replacement Performer"
+      name: "Beatrice Lynn"
+      person_id: "8834"
+      character: "Ensemble Dancer; Jud's Post Card; Laurey's Friend"
+    - role: "Replacement Performer"
+      name: "Louise Fornaca"
+      person_id: "pbp-louisefornaca"
+      character: "Ensemble Dancer; Jud's Post Card; Sylvie"
+    - role: "Replacement Performer"
+      name: "Ann Newland"
+      person_id: "5375"
+      character: "Ensemble Dancer; Laurey's Friend"
+    - role: "Replacement Performer"
+      name: "Marian Horosko"
+      person_id: "73211"
+      character: "Ensemble Dancer; Laurey's Friend"
+    - role: "Replacement Performer"
+      name: "Miriam Pandor"
+      person_id: "80434"
+      character: "Ensemble Dancer; Laurey's Friend"
+    - role: "Replacement Performer"
+      name: "Paul Lyday"
+      person_id: "87794"
+      character: "Ensemble Dancer; Laurey's Friend"
+    - role: "Replacement Performer"
+      name: "Rosemary Schaefer"
+      person_id: "96307"
+      character: "Ensemble Dancer; Laurey's Friend"
+    - role: "Replacement Performer"
+      name: "June Graham"
+      person_id: "61429"
+      character: "Ensemble Dancer; Laurey's Friend; Other Post Card"
+    - role: "Replacement Performer"
+      name: "Remi Martell"
+      person_id: "92103"
+      character: "Ensemble Dancer; Sam Jenkins"
+    - role: "Replacement Performer"
+      name: "Susan Pearce"
+      person_id: "102157"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Thomas Bowman"
+      person_id: "104366"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Ann Crowley"
+      person_id: "5230"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "John Gould"
+      person_id: "57578"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Remo Arlotta"
+      person_id: "92105"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Birgin Haldorson"
+      person_id: "pbp-birginhaldorson"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Frank Vespia"
+      person_id: "pbp-frankvespia"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Jean Snider"
+      person_id: "pbp-jeansnider"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "Miriam Day"
+      person_id: "pbp-miriamday"
+      character: "Ensemble Singer"
+    - role: "Replacement Performer"
+      name: "May Muth"
+      person_id: "77741"
+      character: "Ensemble Singer; Gertie Cummings; Kate"
+    - role: "Replacement Performer"
+      name: "Harold Gordon"
+      person_id: "43289"
+      character: "Ensemble Singer; Joe"
+    - role: "Replacement Performer"
+      name: "Joseph Cunneff"
+      person_id: "59516"
+      character: "Ensemble Singer; Joe"
+    - role: "Replacement Performer"
+      name: "Helen Wagner"
+      person_id: "45673"
+      character: "Ensemble Singer; Kate"
+    - role: "Replacement Performer"
+      name: "Arthur Ulisse"
+      person_id: "7353"
+      character: "Ensemble Singer; Sam"
+    - role: "Replacement Performer"
+      name: "Lloyd Cole"
+      person_id: "pbp-lloydcole"
+      character: "Ensemble Singer; Sam"
+    - role: "Replacement Performer"
+      name: "Allen Sharp"
+      person_id: "3814"
+      character: "Fred"
+    - role: "Replacement Performer"
+      name: "Paul Shiers"
+      person_id: "87982"
+      character: "Fred"
+    - role: "Replacement Performer"
+      name: "Vivian Allen"
+      person_id: "108116"
+      character: "Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Dorothea MacFarland"
+      person_id: "24812"
+      character: "Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Margaret Moser"
+      person_id: "72585"
+      character: "Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Pamela Britton"
+      person_id: "86615"
+      character: "Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Patricia Allen"
+      person_id: "86914"
+      character: "Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Bonita Primrose"
+      person_id: "pbp-bonitaprimrose"
+      character: "Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Patricia England"
+      person_id: "pbp-patriciaengland"
+      character: "Gertie Cummings"
+    - role: "Replacement Performer"
+      name: "Joseph Meyer"
+      person_id: "99436"
+      character: "Ike Skidmore"
+    - role: "Replacement Performer"
+      name: "John Alda"
+      person_id: "pbp-johnalda"
+      character: "Ike Skidmore"
+    - role: "Replacement Performer"
+      name: "Tom Spencer"
+      person_id: "pbp-tomspencer"
+      character: "Ike Skidmore"
+    - role: "Replacement Performer"
+      name: "Stokey Gray"
+      person_id: "101782"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Joe Landis"
+      person_id: "56374"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Kenneth Buffett"
+      person_id: "63299"
+      character: "Joe"
+    - role: "Replacement Performer"
+      name: "Vivian Smith"
+      person_id: "108208"
+      character: "Jud's Post Card"
+    - role: "Replacement Performer"
+      name: "Donna Phillips"
+      person_id: "pbp-donnaphillips"
+      character: "Kate"
+    - role: "Replacement Performer"
+      name: "Marianna Peterson"
+      person_id: "pbp-mariannapeterson"
+      character: "Kate"
+    - role: "Replacement Performer"
+      name: "Nona Feid"
+      person_id: "85147"
+      character: "Other Post Card"
+    - role: "Replacement Performer"
+      name: "William Sutherland"
+      person_id: "111560"
+      character: "Slim"
+    - role: "Replacement Performer"
+      name: "Guy Smith Jr."
+      person_id: "42376"
+      character: "Slim"
+    - role: "Replacement Performer"
+      name: "Ken Leroy"
+      person_id: "63185"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Betty Lynn"
+      person_id: "10713"
+      character: "Sylvie"
+    - role: "Replacement Performer"
+      name: "Jane Fischer"
+      person_id: "52568"
+      character: "Sylvie"
 box_office:
   source: null
   first_week: null
@@ -550,19 +1465,14 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -580,7 +1490,7 @@ sources:
 
 # Oklahoma!
 
-*Original musical · opened 31 March 1943 at the Colonial Theatre, Boston*
+*Original musical · opened 31 March 1943 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -594,20 +1504,17 @@ This musical, building on the innovations of the earlier Show Boat, epitomized t
 | --- | --- |
 | Opened | 1943-03-31 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-05-29 |
 | Performances | 2,212 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1943-03-31 | 1948-05-29 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -615,11 +1522,15 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | --- | --- |
 | A Cowboy | Jack Harwood |
 | Ado Annie Carnes | Celeste Holm |
+| Aggie; Ensemble Dancer; Dream Child | Bambi Linn |
 | Ali Hakim | Joseph Buloff |
 | Andrew Carnes | Ralph Riggs |
+| Armina; Ensemble Dancer; Jud's Post Card | Kate Friedlich |
 | Aunt Eller | Betty Garde |
 | Chalmers | "ii" Marc Platt |
+| Chalmers; Dream Curly | Marc Platt |
 | Cord Elam | Owen Martin |
+| Cowboy | Ken Leroy |
 | Curly | Alfred Drake |
 | Dancer | Billie Zay |
 | Dancer | Diana Adams |
@@ -643,8 +1554,41 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dream Child | Bambi Linn |
 | Dream Jud | George Church |
 | Ellen | Katharine Sergava |
+| Ellen; Dream Laurey | Katharine Sergava |
+| Ensemble Dancer; Cowboy | Edmund Howland |
+| Ensemble Dancer; Cowboy | Eric Kristen |
+| Ensemble Dancer; Cowboy | Gary Fleming |
+| Ensemble Dancer; Cowboy | Jack Dunphy |
+| Ensemble Dancer; Cowboy | Kenneth Buffett |
+| Ensemble Dancer; Cowboy | Ray Harrison |
+| Ensemble Dancer; Jud's Post Card | Margit DeKova |
+| Ensemble Dancer; Jud's Post Card; Sylvie | Joan McCracken |
+| Ensemble Dancer; Laurey's Friend | Billie Zay |
+| Ensemble Dancer; Laurey's Friend | Diana Adams |
+| Ensemble Dancer; Laurey's Friend | Maria Harriton |
+| Ensemble Dancer; Laurey's Friend | Nona Feid |
+| Ensemble Dancer; Laurey's Friend | Rhoda Hoffman |
+| Ensemble Dancer; Other Post Card | Vivian Smith |
+| Ensemble Dancer; Other Post Card | Bobby Barrentine |
+| Ensemble Singer | Suzanne Lloyd |
+| Ensemble Singer | Virginia Oswald |
+| Ensemble Singer | Vivienne Simon |
+| Ensemble Singer | Carl Nelson |
+| Ensemble Singer | Dorothea McFarland |
+| Ensemble Singer | Elsie Arnold |
+| Ensemble Singer | Faye Smith |
+| Ensemble Singer | Harvey Brown |
+| Ensemble Singer | John Baum |
+| Ensemble Singer | Robert Penn |
+| Ensemble Singer; Fred | Edwin Clay |
+| Ensemble Singer; Joe | George S Irving |
+| Ensemble Singer; Kate | Ellen Love |
+| Ensemble Singer; Mike | Paul Shiers |
+| Ensemble Singer; Sam | Hayes Gordon |
+| Ensemble Singer; Slim | Herbert Rissman |
 | Gertie Cummings | Jane Lawrence |
 | Ike Skidmore | Barry Kelley |
+| Jess; Dream Jud | George Church |
 | Joe | George Irving |
 | Joe | George S Irving |
 | Jud Fry | Howard Da Silva |
@@ -674,18 +1618,146 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singing Ensemble | Joseph Cunneff |
 | Singing Ensemble | May Muth |
 | Singing Ensemble | Remo Arlotta |
+| Unnamed role | Tom Avera |
+| Unnamed role | Betty Jane Watson |
+| Unnamed role | Vivian Allen |
+| Unnamed role | Vladimir Kostenko |
+| Unnamed role | Bob Kennedy |
+| Unnamed role | Boris Runanin |
+| Unnamed role | Dania Krupska |
+| Unnamed role | Edith Gresham |
+| Unnamed role | Eric Kristen |
+| Unnamed role | Evelyn Wyckoff |
+| Unnamed role | Florenz Ames |
+| Unnamed role | Alicia Krug |
+| Unnamed role | Gemze de Lappe |
+| Unnamed role | Harry Stockwell |
+| Unnamed role | Herbert Berghof |
+| Unnamed role | Howard Keel |
+| Unnamed role | Iva Withers |
+| Unnamed role | Jack Kilty |
+| Unnamed role | Mary Hatcher |
+| Unnamed role | Max Willenz |
+| Unnamed role | Murvyn Vye |
+| Unnamed role | Paul Crabtree |
+| Unnamed role | Richard Rober |
+| Unnamed role | Ruth Weston |
+| Unnamed role | Scott Merrill |
+| Unnamed role | Joseph Meyer |
+| Unnamed role | Shelley Winters |
+| Unnamed role | Bonita Primrose |
+| Unnamed role | Carolyn Tanner |
+| Unnamed role | David Tihmar |
+| Unnamed role | Edna Skinner |
+| Unnamed role | Guy Rennie |
+| Unnamed role | James Parnell |
+| Unnamed role | Mark Windheim |
 | Will Parker | Lee Dixon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Swing | Edmund Howland | Understudy/Swing |
+| Swing | Eric Kristen | Understudy/Swing |
+| Swing | Gary Fleming | Understudy/Swing |
+| Swing | Jack Dunphy | Understudy/Swing |
+| Swing | Kenneth Buffett | Understudy/Swing |
+| Swing | Pat Meany | Understudy/Swing |
+| Swing | Ray Harrison | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aggie | Tiny Shimp | Replacement Performer |
+| Aggie; Dream Child; Ensemble Dancer | Ruth Harte | Replacement Performer |
+| Armina | Elena Salamatova | Replacement Performer |
+| Armina | Jacqueline Dodge | Replacement Performer |
+| Armina | Joan Hansen | Replacement Performer |
+| Armina | Nancy Hachenberg | Replacement Performer |
+| Armina | Phyllis Gehrig | Replacement Performer |
+| Armina | Ginger Vetrand | Replacement Performer |
+| Armina; Ensemble Dancer; Other Post Card | Irene Larson | Replacement Performer |
+| Armina; Ensemble Dancer; Other Post Card | Muriel Gray | Replacement Performer |
+| Cowboy | David Neuman | Replacement Performer |
+| Cowboy | Jack Harwood | Replacement Performer |
+| Cowboy | Jack Ward | Replacement Performer |
+| Cowboy; Ensemble Dancer | Bill Sumner | Replacement Performer |
+| Cowboy; Ensemble Dancer | George Stecher | Replacement Performer |
+| Cowboy; Ensemble Dancer | Pat Meany | Replacement Performer |
+| Cowboy; Ensemble Dancer; Swing | Buster Burnell | Replacement Performer |
+| Cowboy; Ensemble Dancer; Swing | Jack Miller | Replacement Performer |
+| Curly; Will Parker | Milton Watson | Replacement Performer |
+| Dream Curly | Jay Dowd | Replacement Performer |
+| Ensemble Dancer | Jack Baker | Replacement Performer |
+| Ensemble Dancer | Pat Likely | Replacement Performer |
+| Ensemble Dancer | Payne Converse | Replacement Performer |
+| Ensemble Dancer | Robert Pagent | Replacement Performer |
+| Ensemble Dancer | J. T. Ward | Replacement Performer |
+| Ensemble Dancer | Leif Argo | Replacement Performer |
+| Ensemble Dancer | Marie Korjinska | Replacement Performer |
+| Ensemble Dancer | Maxwell Coker | Replacement Performer |
+| Ensemble Dancer; Ensemble Singer | Remington Olmstead | Replacement Performer |
+| Ensemble Dancer; Jud's Post Card | Frances Rainer | Replacement Performer |
+| Ensemble Dancer; Jud's Post Card | Valentina Oumansky | Replacement Performer |
+| Ensemble Dancer; Jud's Post Card; Laurey's Friend | Beatrice Lynn | Replacement Performer |
+| Ensemble Dancer; Jud's Post Card; Sylvie | Louise Fornaca | Replacement Performer |
+| Ensemble Dancer; Laurey's Friend | Ann Newland | Replacement Performer |
+| Ensemble Dancer; Laurey's Friend | Marian Horosko | Replacement Performer |
+| Ensemble Dancer; Laurey's Friend | Miriam Pandor | Replacement Performer |
+| Ensemble Dancer; Laurey's Friend | Paul Lyday | Replacement Performer |
+| Ensemble Dancer; Laurey's Friend | Rosemary Schaefer | Replacement Performer |
+| Ensemble Dancer; Laurey's Friend; Other Post Card | June Graham | Replacement Performer |
+| Ensemble Dancer; Sam Jenkins | Remi Martell | Replacement Performer |
+| Ensemble Singer | Susan Pearce | Replacement Performer |
+| Ensemble Singer | Thomas Bowman | Replacement Performer |
+| Ensemble Singer | Ann Crowley | Replacement Performer |
+| Ensemble Singer | John Gould | Replacement Performer |
+| Ensemble Singer | Remo Arlotta | Replacement Performer |
+| Ensemble Singer | Birgin Haldorson | Replacement Performer |
+| Ensemble Singer | Frank Vespia | Replacement Performer |
+| Ensemble Singer | Jean Snider | Replacement Performer |
+| Ensemble Singer | Miriam Day | Replacement Performer |
+| Ensemble Singer; Gertie Cummings; Kate | May Muth | Replacement Performer |
+| Ensemble Singer; Joe | Harold Gordon | Replacement Performer |
+| Ensemble Singer; Joe | Joseph Cunneff | Replacement Performer |
+| Ensemble Singer; Kate | Helen Wagner | Replacement Performer |
+| Ensemble Singer; Sam | Arthur Ulisse | Replacement Performer |
+| Ensemble Singer; Sam | Lloyd Cole | Replacement Performer |
+| Fred | Allen Sharp | Replacement Performer |
+| Fred | Paul Shiers | Replacement Performer |
+| Gertie Cummings | Vivian Allen | Replacement Performer |
+| Gertie Cummings | Dorothea MacFarland | Replacement Performer |
+| Gertie Cummings | Margaret Moser | Replacement Performer |
+| Gertie Cummings | Pamela Britton | Replacement Performer |
+| Gertie Cummings | Patricia Allen | Replacement Performer |
+| Gertie Cummings | Bonita Primrose | Replacement Performer |
+| Gertie Cummings | Patricia England | Replacement Performer |
+| Ike Skidmore | Joseph Meyer | Replacement Performer |
+| Ike Skidmore | John Alda | Replacement Performer |
+| Ike Skidmore | Tom Spencer | Replacement Performer |
+| Joe | Stokey Gray | Replacement Performer |
+| Joe | Joe Landis | Replacement Performer |
+| Joe | Kenneth Buffett | Replacement Performer |
+| Jud's Post Card | Vivian Smith | Replacement Performer |
+| Kate | Donna Phillips | Replacement Performer |
+| Kate | Marianna Peterson | Replacement Performer |
+| Other Post Card | Nona Feid | Replacement Performer |
+| Slim | William Sutherland | Replacement Performer |
+| Slim | Guy Smith Jr. | Replacement Performer |
+| Swing | Ken Leroy | Replacement Performer |
+| Sylvie | Betty Lynn | Replacement Performer |
+| Sylvie | Jane Fischer | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Arthur Norris, Jay Blackton, Richard Baravelle |
+| Orchestrations | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | conductor | Arthur Norris |
 | lyricist | Oscar Hammerstein II |
@@ -696,6 +1768,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | Rouben Mamoulian |
+| Orchestra Director | Jay Blackton |
 | choreographer | Agnes De Mille |
 | director | Rouben Mamoulian |
 
@@ -703,6 +1778,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Miles White |
 | scenic designer | Lemuel Ayers |
 
@@ -710,6 +1787,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | June Greenwall |
+| Casting Assistant | Bettina Cerf |
+| Company Manager | Max A Meyer |
+| Press Representative | Alfred H Tamarin, Dick Weaver, Joseph Heidt |
+| Producer | The Theatre Guild |
 | associate press representative | June Greenwall |
 | casting assistant | Bettina Cerf |
 | company manager | Max A Meyer |
@@ -720,6 +1802,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Assistant Stage Manager | Peggy Opdycke |
+| Assistant Stage Manager | Elaine Anderson, Herbert Rissman |
+| General Stage Manager | Reginald Hammerstein |
+| Production Manager | John Haggott |
+| Stage Manager | Jerome Whyte, Ted Hammerstein |
 | assistant stage manager | Herbert Rissman |
 | general stage manager | Reginald Hammerstein |
 | stage manager | Ted Hammerstein |
@@ -732,6 +1819,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the play "Green Grow The Lilacs" by | Lynn Riggs |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Orchestra Contractor | Sol Gusikoff |
+| Production Supervisor | Lawrence Langner, Theresa Helburn |
+| Supervisor of Ballet | Vladimir Kostenko |
 | orchestra contractor | Sol Gusikoff |
 | source material (based on play) | Lynn Riggs |
 | supervisor of ballet | Vladimir Kostenko |
@@ -761,16 +1855,13 @@ At the social, during a square dance ("The Farmer and the Cowman"), the rivalry 
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

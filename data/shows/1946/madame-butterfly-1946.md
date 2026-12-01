@@ -101,6 +101,10 @@ people:
       role: "composer"
       name: "Giacomo Puccini"
       person_id: "40407"
+    - department: "music"
+      role: "Composer"
+      name: "Giacomo Puccini"
+      person_id: "40407"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -108,6 +112,12 @@ people:
     - role: "producer"
       name: "Fortune Gallo"
       person_id: "34460"
+    - role: "Producer"
+      name: "Fortune Gallo"
+      person_id: "34460"
+    - role: "Original Producer"
+      name: "San Carlo Opera Co."
+      person_id: "pbp-sancarlooperaco"
   crew: []
   orchestra: []
   replacements: []
@@ -173,6 +183,7 @@ sources:
 | --- | --- |
 | Opened | 1946-05-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-05-11 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -204,10 +215,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Giacomo Puccini |
 | composer | Giacomo Puccini |
 
 ## Direction and Choreography
@@ -222,6 +238,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original Producer | San Carlo Opera Co. |
+| Producer | Fortune Gallo |
 | producer | Fortune Gallo |
 | producer (original producer) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -237,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Libretto | Giuseppe Giacosa, Luigi Illica |
 | librettist | Luigi Illica |
 
 ## Box Office

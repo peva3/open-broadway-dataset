@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Royale Theatre"
+    - name: "Ethel Barrymore Theatre"
       city: "New York"
       start: "1933-03-06"
       end: "1933-05-06"
@@ -211,7 +211,7 @@ sources:
 
 # Both Your Houses
 
-*Original play · opened 06 March 1933 at the Royale Theatre, New York*
+*Original play · opened 06 March 1933 at the Ethel Barrymore Theatre, New York*
 
 ## Summary
 
@@ -224,11 +224,12 @@ The title is an allusion to Mercutio's line "a plague on both your houses" in Ro
 | --- | --- |
 | Opened | 1933-03-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1933-05-06 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Royale Theatre, New York |
+| Broadway theatre | Ethel Barrymore Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -260,6 +261,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

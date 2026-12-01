@@ -7,13 +7,13 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1987-10-07"
   opening: "1987-10-11"
-  closing: null
+  closing: "1987-11-01"
 counts:
-  previews: null
+  previews: 5
   performances: 26
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Neil Simon Theatre"
       city: "New York"
       start: "1987-10-11"
-      end: null
+      end: "1987-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -45,6 +45,10 @@ people:
       role: "lighting designer"
       name: "Roger Morgan"
       person_id: "95434"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Roger Morgan"
+      person_id: "95434"
   producers:
     - role: "producer"
       name: "Arthur Rubin"
@@ -52,10 +56,22 @@ people:
     - role: "executive producer"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Producer"
+      name: "James L Nederlander"
+      person_id: "51770"
+    - role: "Producer"
+      name: "Arthur Rubin"
+      person_id: "7274"
+    - role: "Executive Producer"
+      name: "Marvin A Krauss"
+      person_id: "75455"
   crew:
     - role: "stage manager"
       name: "Jane Neufeld"
       person_id: "52705"
+    - role: "Stage Manager"
+      name: "Jane E Neufeld"
+      person_id: "52548"
   orchestra: []
   replacements: []
 box_office:
@@ -110,8 +126,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -140,13 +154,14 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1987-10-11 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 1987-10-07 |
+| Previews | 5 |
+| Closed | 1987-11-01 |
 | Performances | 26 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Neil Simon Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -164,6 +179,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -176,12 +195,18 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Roger Morgan |
 | lighting designer | Roger Morgan |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Fisher / LeDonne / Wilner |
+| Executive Producer | Marvin A Krauss |
+| General Manager | Peter H Russell |
+| General Press Representative | Jeffrey Richards Associates |
+| Producer | Arthur Rubin, James L Nederlander |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | executive producer | Marvin A Krauss |
 | general manager | Peter H Russell |
@@ -192,6 +217,7 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Jane E Neufeld |
 | stage manager | Jane Neufeld |
 
 ## Orchestra
@@ -235,8 +261,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

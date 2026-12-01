@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1990-03-13"
   opening: "1990-03-25"
   closing: "1990-12-23"
 counts:
-  previews: null
+  previews: 14
   performances: 286
   intermissions: 0
 runtime_minutes: null
@@ -128,12 +128,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Surly Man; Visitor to Fustian House"
+      performer: "Dane Knell"
+      person_id: "20837"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lettice Douffet"
+      performer: "Margaret Hall"
+      person_id: "72445"
+      covers: null
+      start: null
+      end: null
+    - character: "Lotte Schoen"
+      performer: "Barbara Lester"
+      person_id: "8291"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Bardolph; Surly Man"
+      performer: "Herb Foster"
+      person_id: "46490"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Framer"
+      performer: "Prudence Wright Holmes"
+      person_id: "90467"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Director"
       name: "Michael Blakemore"
       person_id: "78471"
     - department: "design"
@@ -160,10 +195,43 @@ people:
       role: "assistant costume designer"
       name: "Mitchell Bloom"
       person_id: "81186"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frank Krenz"
+      person_id: "35646"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ken Billington"
+      person_id: "63139"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Charles Colville"
+      person_id: "16104"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Brian Monahan"
+      person_id: "12916"
   producers:
     - role: "producer"
       name: "Robert Fox Ltd"
       person_id: "94120"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Producer"
+      name: "Robert Fox Ltd"
+      person_id: "94120"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
   crew:
     - role: "stage manager"
       name: "John Handy"
@@ -172,6 +240,15 @@ people:
       name: "Mitchell Erickson"
       person_id: "81190"
     - role: "assistant stage manager"
+      name: "Tyrone Wilson"
+      person_id: "106375"
+    - role: "Production Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "John Handy"
+      person_id: "57653"
+    - role: "Assistant Stage Manager"
       name: "Tyrone Wilson"
       person_id: "106375"
   orchestra: []
@@ -469,11 +546,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -513,7 +587,8 @@ The play was revised by Shaffer in 1988. The first American production opened on
 | Field | Value |
 | --- | --- |
 | Opened | 1990-03-25 |
-| Previewed from | — |
+| Previewed from | 1990-03-13 |
+| Previews | 14 |
 | Closed | 1990-12-23 |
 | Performances | 286 |
 | Intermissions | 0 |
@@ -535,6 +610,7 @@ No pre-Broadway engagement recorded.
 | Miss Framer | Bette Henritze |
 | Mr. Bardolph | Paxton Whitehead |
 | Surly Man | Dane Knell |
+| Surly Man; Visitor to Fustian House | Dane Knell |
 | Visitor to Fustian House | Sybil Lines |
 | Visitor to Fustian House | Tyrone Wilson |
 | Visitor to Fustian House | Herb Foster |
@@ -548,7 +624,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Lettice Douffet | Margaret Hall | Understudy/Swing |
+| Lotte Schoen | Barbara Lester | Understudy/Swing |
+| Miss Framer | Prudence Wright Holmes | Understudy/Swing |
+| Mr. Bardolph; Surly Man | Herb Foster | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -558,12 +643,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Blakemore |
 | director | Michael Blakemore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Mitchell Bloom |
+| Assistant Lighting Design | Brian Monahan |
+| Assistant Scenic Design | Charles Colville |
+| Costume Design | Frank Krenz |
+| Lighting Design | Ken Billington |
+| Scenic Design | Alan Tagg |
 | assistant costume designer | Mitchell Bloom |
 | assistant lighting designer | Brian Monahan |
 | assistant scenic designer | Charles Colville |
@@ -575,6 +667,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Casting | Johnson Liff Associates |
+| Company Manager | Mitzi C Harder |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Robert Fox Ltd, Roger Berlind, The Shubert Organization |
 | advertising | Inc. Serino Coyne |
 | casting | Johnson Liff  Zerman |
 | company manager | Mitzi Harder |
@@ -586,6 +684,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Tyrone Wilson |
+| Production Stage Manager | Mitchell Erickson |
+| Stage Manager | John Handy |
 | assistant stage manager | Tyrone Wilson |
 | production stage manager | Mitchell Erickson |
 | stage manager | John Handy |
@@ -598,6 +699,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Cat Handler | Alice Merton |
+| Miss Smith's Costumes | Anthony Powell |
+| Originally Produced in London | The Globe Theatre |
+| Photographer | Zoë Dominic |
+| Technical Supervisor | Arthur P Siccardi |
+| Writer | Peter Shaffer |
 | playwright | Peter Shaffer |
 | production photographer | Zoë Dominic |
 | technical supervisor | Arthur Siccardi |
@@ -643,13 +750,9 @@ Lettice and Lovage is set in England.  The action takes place in three primary l
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -574,6 +574,7 @@ In 1950, theatrical attorney Fanny Holtzmann was looking for a part for her clie
 | --- | --- |
 | Opened | 1964-07-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1964-08-08 |
 | Performances | 40 |
 | Intermissions | 1 |
@@ -657,6 +658,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

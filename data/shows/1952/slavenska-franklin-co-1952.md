@@ -156,6 +156,104 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Neighbor; Danse Arabe; Mask; Pupil"
+      performer: "Naomi Boneck"
+      person_id: "83660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figure of Desire; Mask; The Man From Upstairs; Trepak"
+      performer: "Ronald Colton"
+      person_id: "95737"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danse de la Fee Dragee; Finale; Grand Pas de Deux; Portrait of a Ballerina; Sugar Plum Fairy"
+      performer: "Alexandra Danilova"
+      person_id: "2743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stella; Waltz of the Flowers; Young Dancer (Epilogue)"
+      performer: "Lois Ellyn"
+      person_id: "68317"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Maestro; Stanley"
+      performer: "Frederic Franklin"
+      person_id: "36800"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danse Chinoise; Figure of Desire"
+      performer: "Gene Gavin"
+      person_id: "37946"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Danse Chinoise; Mask; Mitch; The Mother; Waltz of the Flowers"
+      performer: "Marvin Krauter"
+      person_id: "75472"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Young Collector; Blanche's Young Husband; Maestro (Epilogue); Mask; Waltz of the Flowers"
+      performer: "Robert Morrow"
+      person_id: "94568"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mask; Miriltons; Pupil; The Woman From Upstairs; Waltz of the Flowers"
+      performer: "Sally Seven"
+      person_id: "97983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanche; Portrait of a Ballerina (Epilogue); Young Dancer"
+      performer: "Mia Slavenska"
+      person_id: "78386"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figure of Desire; Waltz of the Flowers"
+      performer: "Sally Streets"
+      person_id: "97991"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Doctor; Finale; Grand Pas de Deux; Prince; Young Husband's Friend"
+      performer: "Roland Vazquez"
+      person_id: "95523"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figure of Death; Figure of Desire; Mask; Miriltons; Pupil"
+      performer: "Shirley Weaver"
+      person_id: "99968"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Figure of Death; Figure of Desire; The Mother (Epilogue)"
+      performer: "Karel Williams"
+      person_id: "61748"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -168,10 +266,66 @@ people:
       role: "orchestrator"
       name: "Otto Frolich"
       person_id: "86347"
+    - department: "music"
+      role: "Ballet Orchestra Conductor"
+      name: "Otto Frolich"
+      person_id: "86347"
+    - department: "music"
+      role: "Composer \"Variations on a Nursery Rhyme\""
+      name: "Ernst von Dohnanyi"
+      person_id: "31674"
+    - department: "music"
+      role: "Composer \"A Streetcar Named Desire\""
+      name: "Alex North"
+      person_id: "2530"
+    - department: "music"
+      role: "Composer \"The Nutcracker Suite\""
+      name: "Peter Ilyich Tchaikovsky"
+      person_id: "89236"
+    - department: "music"
+      role: "\"A Streetcar Named Desire\" Music Adaptation and Orchestrations"
+      name: "Raymond Wright"
+      person_id: "pbp-raymondwright"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Otto Frolich"
+      person_id: "86347"
     - department: "direction"
       role: "artistic director"
       name: "Mia Slavenska"
       person_id: "78386"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Mia Slavenska"
+      person_id: "78386"
+    - department: "direction"
+      role: "\"Portrait of a Ballerina\" Choreographer"
+      name: "Mia Slavenska"
+      person_id: "78386"
+    - department: "direction"
+      role: "\"The Nutcracker Suite\" Re-Staging"
+      name: "Mia Slavenska"
+      person_id: "78386"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Frederic Franklin"
+      person_id: "36800"
+    - department: "direction"
+      role: "\"The Nutcracker Suite\" Re-Staging"
+      name: "Frederic Franklin"
+      person_id: "36800"
+    - department: "direction"
+      role: "\"A Streetcar Named Desire\" Choreographer"
+      name: "Valerie Bettis"
+      person_id: "106579"
+    - department: "direction"
+      role: "\"The Nutcracker Suite\" Choreographer"
+      name: "Lev Ivanov"
+      person_id: "pbp-levivanov"
+    - department: "direction"
+      role: "\"Danse Arbe\" and \"The Nutcracker Suite\" Choreographer"
+      name: "Mme. La Meri"
+      person_id: "pbp-mmelameri"
     - department: "design"
       role: "wig designer"
       name: "Ira Senz"
@@ -180,8 +334,15 @@ people:
       role: "production designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Wig Design"
+      name: "Ira Senz"
+      person_id: "48371"
   producers:
     - role: "producer"
+      name: "Charles Green"
+      person_id: "16371"
+    - role: "Producer"
       name: "Charles Green"
       person_id: "16371"
   crew: []
@@ -249,6 +410,7 @@ sources:
 | --- | --- |
 | Opened | 1952-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-01-03 |
 | Performances | unknown |
 | Intermissions | 0 |
@@ -264,17 +426,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Doctor; Finale; Grand Pas de Deux; Prince; Young Husband's Friend | Roland Vazquez |
+| A Neighbor; Danse Arabe; Mask; Pupil | Naomi Boneck |
 | A Young Collector | Robert Morrow |
+| A Young Collector; Blanche's Young Husband; Maestro (Epilogue); Mask; Waltz of the Flowers | Robert Morrow |
+| Blanche; Portrait of a Ballerina (Epilogue); Young Dancer | Mia Slavenska |
+| Danse Chinoise; Figure of Desire | Gene Gavin |
+| Danse Chinoise; Mask; Mitch; The Mother; Waltz of the Flowers | Marvin Krauter |
 | Danse de la Fee Dragee | Alexandra Danilova |
+| Danse de la Fee Dragee; Finale; Grand Pas de Deux; Portrait of a Ballerina; Sugar Plum Fairy | Alexandra Danilova |
 | Figure of Death | Shirley Weaver |
+| Figure of Death; Figure of Desire; Mask; Miriltons; Pupil | Shirley Weaver |
+| Figure of Death; Figure of Desire; The Mother (Epilogue) | Karel Williams |
 | Figure of Desire | Gene Gavin |
 | Figure of Desire | Lee Theodore |
 | Figure of Desire | Lolita San Miguel |
+| Figure of Desire; Mask; The Man From Upstairs; Trepak | Ronald Colton |
+| Figure of Desire; Waltz of the Flowers | Sally Streets |
 | Maestro | Frederic Franklin |
+| Maestro; Stanley | Frederic Franklin |
 | Mask | Naomi Boneck |
+| Mask; Miriltons; Pupil; The Woman From Upstairs; Waltz of the Flowers | Sally Seven |
 | Portrait of a Ballerina (Epilogue) | Mia Slavenska |
 | Prince | Roland Vazquez |
 | Stella | Lois Ellyn |
+| Stella; Waltz of the Flowers; Young Dancer (Epilogue) | Lois Ellyn |
 | The Mother | Marvin Krauter |
 | The Mother (Epilogue) | Karel Williams |
 | The Woman From Upstairs | Sally Seven |
@@ -289,10 +465,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| "A Streetcar Named Desire" Music Adaptation and Orchestrations | Raymond Wright |
+| Ballet Orchestra Conductor | Otto Frolich |
+| Composer "A Streetcar Named Desire" | Alex North |
+| Composer "The Nutcracker Suite" | Peter Ilyich Tchaikovsky |
+| Composer "Variations on a Nursery Rhyme" | Ernst von Dohnanyi |
+| Music Orchestrator | Otto Frolich |
 | composer | Ernst von Dohnanyi |
 | orchestrator | Otto Frolich |
 
@@ -300,12 +486,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "A Streetcar Named Desire" Choreographer | Valerie Bettis |
+| "Danse Arbe" and "The Nutcracker Suite" Choreographer | Mme. La Meri |
+| "Portrait of a Ballerina" Choreographer | Mia Slavenska |
+| "The Nutcracker Suite" Choreographer | Lev Ivanov |
+| "The Nutcracker Suite" Re-Staging | Frederic Franklin, Mia Slavenska |
+| Artistic Director | Frederic Franklin, Mia Slavenska |
 | artistic director | Mia Slavenska |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Wig Design | Ira Senz |
 | production designer | Peter Larkin |
 | wig designer | Ira Senz |
 
@@ -313,6 +506,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Kurt Neumann |
+| Press Representative | Isadora Bennett |
+| Producer | Charles Green |
 | general manager | Kurt Neumann |
 | press representative | Isadora Bennett |
 | producer | Charles Green |
@@ -329,6 +525,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "A Streetcar Named Desire" based on the play by | Tennessee Williams |
+| "A Streetcar Named Desire" costumes | Saul Bolasni |
+| "Portrait of a Ballerina" Costumes | Mia Slavenska |
+| "Streetcar" Costumes | Eaves Costume Company |
+| Musical Advisor | Franz Allers |
+| Orchestra Contractor | Danny Epstein |
+| Production Design | Peter Larkin |
 | orchestra contractor | Danny Epstein |
 
 ## Box Office

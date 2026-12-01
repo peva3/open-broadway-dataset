@@ -136,12 +136,27 @@ people:
       role: "director"
       name: "Charles O'Brien Kennedy"
       person_id: "16794"
+    - department: "direction"
+      role: "Director"
+      name: "Charles O'Brien Kennedy"
+      person_id: "16794"
+    - department: "direction"
+      role: "Director"
+      name: "Eva M. Fay"
+      person_id: "pbp-evamfay"
     - department: "design"
       role: "scenic designer"
       name: "Frances Von Bernuth"
       person_id: "34860"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frances Von Bernuth"
+      person_id: "34860"
   producers:
     - role: "producer"
+      name: "Walter Hartwig"
+      person_id: "109098"
+    - role: "Producer"
       name: "Walter Hartwig"
       person_id: "109098"
   crew: []
@@ -209,6 +224,7 @@ sources:
 | --- | --- |
 | Opened | 1931-05-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-12 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -245,6 +261,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -253,18 +273,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Charles O'Brien Kennedy, Eva M. Fay |
 | director | Charles O'Brien Kennedy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frances Von Bernuth |
 | scenic designer | Frances Von Bernuth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Walter Hartwig |
 | producer | Walter Hartwig |
 
 ## Stage Crew
@@ -279,6 +302,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Charles O'Brien Kennedy |
 | playwright | Charles O'Brien Kennedy |
 
 ## Box Office

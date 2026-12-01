@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Walter Kerr Theatre"
+    - name: "Coronet Theatre"
       city: "New York"
       start: "1954-09-23"
       end: "1954-11-13"
@@ -87,8 +87,16 @@ people:
       role: "composer (incidental music)"
       name: "Albert Hague"
       person_id: "2098"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Albert Hague"
+      person_id: "2098"
     - department: "direction"
       role: "director (staging)"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Staging"
       name: "Alan Schneider"
       person_id: "1926"
     - department: "design"
@@ -99,12 +107,30 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "stage manager"
+      name: "Peter Zeisler"
+      person_id: "89495"
+    - role: "Stage Manager"
       name: "Peter Zeisler"
       person_id: "89495"
   orchestra: []
@@ -166,7 +192,7 @@ sources:
 
 # All Summer Long
 
-*Original play · opened 23 September 1954 at the Walter Kerr Theatre, New York*
+*Original play · opened 23 September 1954 at the Coronet Theatre, New York*
 
 ## Summary
 
@@ -180,11 +206,12 @@ The original Broadway production starred Carroll Baker. The New York Times calle
 | --- | --- |
 | Opened | 1954-09-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-11-13 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Walter Kerr Theatre, New York |
+| Broadway theatre | Coronet Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -209,22 +236,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Albert Hague |
 | composer (incidental music) | Albert Hague |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Alan Schneider |
 | director (staging) | Alan Schneider |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Anna Hill Johnstone |
 | scenic designer | Jo Mielziner |
 
@@ -232,12 +268,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Playwrights' Company |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Peter Zeisler |
 | stage manager | Peter Zeisler |
 
 ## Orchestra
@@ -248,6 +286,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based On The Novel By | Donald Wetzel |
+| Writer | Robert Anderson |
 | playwright | Robert Anderson |
 
 ## Box Office

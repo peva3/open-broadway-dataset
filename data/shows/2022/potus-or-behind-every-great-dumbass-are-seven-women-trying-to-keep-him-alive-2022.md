@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2022-04-14"
   opening: "2022-04-27"
   closing: "2022-08-14"
 counts:
-  previews: null
+  previews: 13
   performances: 126
   intermissions: null
 runtime_minutes: null
@@ -29,13 +29,291 @@ venues:
     engagements: []
   tours: []
 people:
-  cast: []
-  understudies: []
+  cast:
+    - character: "Chris"
+      performer: "Lilli Cooper"
+      person_id: "67260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bernadette"
+      performer: "Lea DeLaria"
+      person_id: "65468"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stephanie"
+      performer: "Rachel Dratch"
+      person_id: "90837"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dusty"
+      performer: "Julianne Hough"
+      person_id: "pbp-juliannehough"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jean"
+      performer: "Suzy Nakamura"
+      person_id: "pbp-suzynakamura"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harriet"
+      performer: "Julie White"
+      person_id: "61253"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Margaret"
+      performer: "Vanessa Williams"
+      person_id: "106718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voiceover"
+      performer: "E Clayton Cornelious"
+      person_id: "26059"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voiceover"
+      performer: "Richard Gatta"
+      person_id: "92755"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voiceover"
+      performer: "Pat Kiernan"
+      person_id: "pbp-patkiernan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voiceover"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voiceover"
+      performer: "JC Montgomery"
+      person_id: "49877"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voiceover"
+      performer: "Ari Shapiro"
+      person_id: "pbp-arishapiro"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chris; Dusty; Stephanie"
+      performer: "Anita Abdinezhad"
+      person_id: "pbp-anitaabdinezhad"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernadette; Harriet; Jean; Margaret"
+      performer: "Gisela Chípe"
+      person_id: "pbp-giselachipe"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernadette; Harriet; Jean; Margaret"
+      performer: "Jennifer Fouché"
+      person_id: "pbp-jenniferfouche"
+      covers: null
+      start: null
+      end: null
+    - character: "Chris; Dusty; Stephanie"
+      performer: "Lisa Helmi Johanson"
+      person_id: "pbp-lisahelmijohanson"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
-  creative: []
-  producers: []
-  crew: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Casting Director"
+      name: "Taylor Williams"
+      person_id: "103146"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Leah Hofmann"
+      person_id: "pbp-leahhofmann"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Naomi Kakuk"
+      person_id: "83673"
+    - department: "direction"
+      role: "Fight and Intimacy Director"
+      name: "Rocio Mendez"
+      person_id: "pbp-rociomendez"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Michele Groner"
+      person_id: "pbp-michelegroner"
+    - department: "direction"
+      role: "Marketing Director"
+      name: "Brand Nexus"
+      person_id: "pbp-brandnexus"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beowulf Boritt"
+      person_id: "9520"
+    - department: "design"
+      role: "Costume Design"
+      name: "Linda Cho"
+      person_id: "67727"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Sonoyo Nishikawa"
+      person_id: "pbp-sonoyonishikawa"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jessica Paz"
+      person_id: "55191"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Cookie Jordan"
+      person_id: "19665"
+    - department: "design"
+      role: "Makeup Designer"
+      name: "Kirk Cambridge-Del Pesche"
+      person_id: "pbp-kirkcambridgedelpesche"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Alexis Distler"
+      person_id: "2804"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jared Rutherford"
+      person_id: "pbp-jaredrutherford"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Katie Kupferberg"
+      person_id: "pbp-katiekupferberg"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Isabella Fernandez Rasdal"
+      person_id: "pbp-isabellafernandezrasdal"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Karen Spahn"
+      person_id: "61836"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Josh Samuels"
+      person_id: "60325"
+    - department: "design"
+      role: "Associate Hair & Wig Designer"
+      name: "Joya Giambrone"
+      person_id: "pbp-joyagiambrone"
+    - department: "design"
+      role: "Associate Make-Up Designer"
+      name: "Kyle Krueger"
+      person_id: "pbp-kylekrueger"
+  producers:
+    - role: "Executive Producer"
+      name: "Mark Shacket"
+      person_id: "pbp-markshacket"
+    - role: "Producer"
+      name: "Seaview"
+      person_id: "pbp-seaview"
+    - role: "Producer"
+      name: "51 Entertainment"
+      person_id: "pbp-51entertainment"
+    - role: "Producer"
+      name: "Glass Half Full Productions"
+      person_id: "pbp-glasshalffullproductions"
+    - role: "Producer"
+      name: "Level Forward"
+      person_id: "pbp-levelforward"
+    - role: "Co-Producer"
+      name: "Salman Al-Rashid"
+      person_id: "pbp-salmanalrashid"
+    - role: "Co-Producer"
+      name: "Runyonland Productions"
+      person_id: "pbp-runyonlandproductions"
+    - role: "Co-Producer"
+      name: "Sony Music Masterworks"
+      person_id: "pbp-sonymusicmasterworks"
+    - role: "Co-Producer"
+      name: "One Community"
+      person_id: "pbp-onecommunity"
+    - role: "Co-Producer"
+      name: "Jay Alix &amp; Una Jackman"
+      person_id: "pbp-jayalixampunajackman"
+    - role: "Co-Producer"
+      name: "Jonathan Demar"
+      person_id: "59118"
+    - role: "Co-Producer"
+      name: "Imagine Equal Entertainment"
+      person_id: "pbp-imagineequalentertainment"
+    - role: "Co-Producer"
+      name: "Lucas Katler"
+      person_id: "pbp-lucaskatler"
+    - role: "Co-Producer"
+      name: "David J. Lynch"
+      person_id: "pbp-davidjlynch"
+    - role: "Co-Producer"
+      name: "Leonid Makaron"
+      person_id: "pbp-leonidmakaron"
+    - role: "Co-Producer"
+      name: "Mark Gordon Pictures"
+      person_id: "pbp-markgordonpictures"
+    - role: "Co-Producer"
+      name: "Liz Slager"
+      person_id: "pbp-lizslager"
+    - role: "Co-Producer"
+      name: "Ted Snowdon"
+      person_id: "103282"
+    - role: "Co-Producer"
+      name: "Natalie Gorman/Tish Brennan Throop"
+      person_id: "pbp-nataliegormantishbrennanthroop"
+    - role: "Co-Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Co-Producer"
+      name: "Abigail Disney"
+      person_id: "pbp-abigaildisney"
+    - role: "Associate Producer"
+      name: "Lawryn Lacroix"
+      person_id: "pbp-lawrynlacroix"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Johnny Milani"
+      person_id: "58959"
+    - role: "Stage Manager"
+      name: "J E Nash"
+      person_id: "49379"
+    - role: "Props Supervision"
+      name: "Kathy FabianPropstar"
+      person_id: "62716"
   orchestra: []
   replacements: []
 box_office:
@@ -158,7 +436,7 @@ awards:
     result: "nominated"
     recipient: "Rachel Dratch"
     recipient_type: "person"
-    person_id: null
+    person_id: "90837"
     productions:
       - "POTUS: Or, Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive"
     production_ids:
@@ -173,7 +451,7 @@ awards:
     result: "nominated"
     recipient: "Julie White"
     recipient_type: "person"
-    person_id: null
+    person_id: "61253"
     productions:
       - "POTUS: Or, Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive"
     production_ids:
@@ -188,7 +466,7 @@ awards:
     result: "nominated"
     recipient: "Beowulf Boritt"
     recipient_type: "person"
-    person_id: null
+    person_id: "9520"
     productions:
       - "POTUS: Or, Behind Every Great Dumbass are Seven Women Trying to Keep Him Alive"
     production_ids:
@@ -202,17 +480,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-cast"
-  - "no-credits"
-  - "no-understudies"
   - "no-wikipedia-match"
   - "discovered-from-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No cast credits recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -241,7 +512,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 2022-04-27 |
-| Previewed from | — |
+| Previewed from | 2022-04-14 |
+| Previews | 13 |
 | Closed | 2022-08-14 |
 | Performances | 126 |
 | Intermissions | unknown |
@@ -255,11 +527,36 @@ No pre-Broadway engagement recorded.
 
 ## Cast
 
-No cast credits recorded.
+| Character | Performer |
+| --- | --- |
+| Bernadette | Lea DeLaria |
+| Chris | Lilli Cooper |
+| Dusty | Julianne Hough |
+| Harriet | Julie White |
+| Jean | Suzy Nakamura |
+| Margaret | Vanessa Williams |
+| Stephanie | Rachel Dratch |
+| Voiceover | E Clayton Cornelious |
+| Voiceover | JC Montgomery |
+| Voiceover | Kevin Ligon |
+| Voiceover | Richard Gatta |
+| Voiceover | Ari Shapiro |
+| Voiceover | Pat Kiernan |
+
+Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bernadette; Harriet; Jean; Margaret | Gisela Chípe | Understudy/Swing |
+| Bernadette; Harriet; Jean; Margaret | Jennifer Fouché | Understudy/Swing |
+| Chris; Dusty; Stephanie | Anita Abdinezhad | Understudy/Swing |
+| Chris; Dusty; Stephanie | Lisa Helmi Johanson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -267,19 +564,56 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Director | Naomi Kakuk |
+| Associate Director | Leah Hofmann |
+| Casting Director | Taylor Williams |
+| Director | Susan Stroman |
+| Fight and Intimacy Director | Rocio Mendez |
+| Marketing Director | Brand Nexus, Michele Groner |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Costume Designer | Isabella Fernandez Rasdal |
+| Assistant Scenic Designer | Jared Rutherford |
+| Associate Costume Designer | Katie Kupferberg |
+| Associate Hair & Wig Designer | Joya Giambrone |
+| Associate Lighting Designer | Karen Spahn, Ryan O'Gara |
+| Associate Make-Up Designer | Kyle Krueger |
+| Associate Scenic Designer | Alexis Distler |
+| Associate Sound Designer | Josh Samuels |
+| Costume Design | Linda Cho |
+| Hair and Wig Design | Cookie Jordan |
+| Lighting Design | Sonoyo Nishikawa |
+| Makeup Designer | Kirk Cambridge-Del Pesche |
+| Scenic Design | Beowulf Boritt |
+| Sound Design | Jessica Paz |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Reanne Barrett |
+| Associate General Manager | Jalaina Ross |
+| Associate Producer | Lawryn Lacroix |
+| Co-Producer | Abigail Disney, David J. Lynch, Imagine Equal Entertainment, Jay Alix &amp; Una Jackman, Jonathan Demar, Leonid Makaron, Liz Slager, Lucas Katler, Mark Gordon Pictures, Natalie Gorman/Tish Brennan Throop, One Community, Runyonland Productions, Salman Al-Rashid, Sony Music Masterworks, Ted Snowdon, The Shubert Organization |
+| Company Manager | Elizabeth M Talmadge, Rebecca F. Sherman |
+| Executive Producer | Mark Shacket |
+| General Press Representative | Vivacity Media Group |
+| Press Representative | Leslie Papa, Macy Sullivan, Whitney Holden Gore |
+| Producer | 51 Entertainment, Glass Half Full Productions, Level Forward, Seaview |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Johnny Milani |
+| Props Supervision | Kathy FabianPropstar |
+| Stage Manager | J E Nash |
 
 ## Orchestra
 
@@ -287,7 +621,18 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Arrangements | Sonny Paladino |
+| Dramaturg | HaJ |
+| Fight Captain | J E Nash |
+| General Management | Foresight Theatrical, Mark Shacket |
+| Music Direction | Sonny Paladino |
+| Playwright | Selina Fillinger |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Paul Kolnik |
+| Social Media | Marathon Digital |
+| Talent & Influencer Strategy | Special Projects |
 
 ## Box Office
 
@@ -328,18 +673,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No cast credits recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - This run was discovered from weekly box-office reports, not the seed dataset; credits, awards and opening-night details still need verification.
 - The closing date is the last week with a box-office report, not a verified closing date.
 
-Flags: `no-cast`, `no-credits`, `no-understudies`, `no-wikipedia-match`, `discovered-from-box-office`
+Flags: `no-wikipedia-match`, `discovered-from-box-office`
 
 ## Sources
 

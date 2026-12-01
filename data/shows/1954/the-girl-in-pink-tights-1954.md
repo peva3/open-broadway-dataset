@@ -408,7 +408,224 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lisette Gervais"
+      performer: "Zizi Jeanmaire"
+      person_id: "pbp-zizijeanmaire"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bartlett Robinson"
+      person_id: "8629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eddington; Singer"
+      performer: "David Aiken"
+      person_id: "21483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie; Singer"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Simone"
+      performer: "Katia Geleznova"
+      person_id: "62743"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Paulette"
+      performer: "Mickey Gunnersen"
+      person_id: "79484"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mike; Singer"
+      performer: "Kalem Kermoyan"
+      person_id: "61713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Odette"
+      performer: "Nancy King"
+      person_id: "83516"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Lucette"
+      performer: "Lynne Marcus"
+      person_id: "70506"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hollister; Singer"
+      performer: "Ray Mason"
+      person_id: "91576"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Gisele"
+      performer: "Lila Popper"
+      person_id: "67207"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gypsy Violinist; Singer"
+      performer: "Douglas Rideout"
+      person_id: "25738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Tar; Singer"
+      performer: "Thomas Reider"
+      person_id: "104725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mimi"
+      performer: "Eva Rubinstein"
+      person_id: "32667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce; Policeman; Singer"
+      performer: "John Stamford"
+      person_id: "58591"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "British Tar; Fire Chief; Singer; Sommelier"
+      performer: "John Taliaferro"
+      person_id: "58663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emile; Fire Chief; Singer"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blanchette; Dancer"
+      performer: "Beryl Towbin"
+      person_id: "10129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Jenny"
+      performer: "Jenny Workman"
+      person_id: "54680"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bruce; Policeman"
+      performer: "Herbert Banke"
+      person_id: "46523"
+      covers: null
+      start: null
+      end: null
+    - character: "Boris"
+      performer: "Perry Bruskin"
+      person_id: "88929"
+      covers: null
+      start: null
+      end: null
+    - character: "Gypsy Violinist"
+      performer: "Robert Driscoll"
+      person_id: "94003"
+      covers: null
+      start: null
+      end: null
+    - character: "Blanchette"
+      performer: "Rhoda Kerns"
+      person_id: "92383"
+      covers: null
+      start: null
+      end: null
+    - character: "Lisette Gervais"
+      performer: "Dania Krupska"
+      person_id: "20848"
+      covers: null
+      start: null
+      end: null
+    - character: "Clyde Hallam"
+      performer: "Ray Mason"
+      person_id: "91576"
+      covers: null
+      start: null
+      end: null
+    - character: "Hattie Hopkins"
+      performer: "Marni Nixon"
+      person_id: "74913"
+      covers: null
+      start: null
+      end: null
+    - character: "Lotta Leslie"
+      performer: "Michelle Reiner"
+      person_id: "79446"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddington"
+      performer: "Douglas Rideout"
+      person_id: "25738"
+      covers: null
+      start: null
+      end: null
+    - character: "Mike; Van Beuren"
+      performer: "Thomas Reider"
+      person_id: "104725"
+      covers: null
+      start: null
+      end: null
+    - character: "Hollister"
+      performer: "James Schlader"
+      person_id: "52135"
+      covers: null
+      start: null
+      end: null
+    - character: "Emile; Fire Chief"
+      performer: "John Stamford"
+      person_id: "58591"
+      covers: null
+      start: null
+      end: null
+    - character: "Maestro Gallo"
+      performer: "Ted Thurston"
+      person_id: "103295"
+      covers: null
+      start: null
+      end: null
+    - character: "Volodya Kuzentsov"
+      performer: "William Weslow"
+      person_id: "111698"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -416,6 +633,18 @@ people:
       role: "choral director"
       name: "Sylvan Levin"
       person_id: "102596"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sylvan Levin"
+      person_id: "102596"
+    - department: "music"
+      role: "Choral Director"
+      name: "Sylvan Levin"
+      person_id: "102596"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "choreographer"
       name: "Agnes De Mille"
@@ -424,11 +653,34 @@ people:
       role: "assistant to the choreographer"
       name: "Dania Krupska"
       person_id: "20848"
+    - department: "direction"
+      role: "Director"
+      name: "Shepard Traube"
+      person_id: "99749"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Agnes de+Mille"
+      person_id: "1397"
     - department: "design"
       role: "scenic designer"
       name: "Eldon Elder"
       person_id: "28962"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Eldon Elder"
+      person_id: "28962"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
+  producers:
+    - role: "Producer"
+      name: "Shepard Traube"
+      person_id: "99749"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
@@ -436,8 +688,25 @@ people:
     - role: "stage manager"
       name: "Bruce Savan"
       person_id: "13244"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Bruce Savan"
+      person_id: "13244"
+    - role: "Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Peggy Kincard"
+      person_id: "pbp-peggykincard"
+      character: "Hattie Hopkins"
+    - role: "Replacement Performer"
+      name: "Therese Mari"
+      person_id: "104282"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -467,11 +736,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -511,6 +778,7 @@ A planned film version was cancelled after Marilyn Monroe refused the role in de
 | --- | --- |
 | Opened | 1954-03-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-06-12 |
 | Performances | 115 |
 | Intermissions | 1 |
@@ -526,9 +794,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Blanchette; Dancer | Beryl Towbin |
 | Boris | Joshua Shelley |
 | Boris | Perry Bruskin |
+| British Tar; Fire Chief; Singer; Sommelier | John Taliaferro |
+| British Tar; Singer | Thomas Reider |
 | Bruce | Herb Banke |
+| Bruce; Policeman; Singer | John Stamford |
 | Clyde Hallam | David Atkinson |
 | Dancer | Beryl Towbin |
 | Dancer | Beverly Simms |
@@ -547,16 +819,30 @@ No pre-Broadway engagement recorded.
 | Dancer | Nancy King |
 | Dancer | Paul Olson |
 | Dancer | Rhoda Kerns |
+| Dancer; Gisele | Lila Popper |
+| Dancer; Jenny | Jenny Workman |
+| Dancer; Lucette | Lynne Marcus |
+| Dancer; Mimi | Eva Rubinstein |
+| Dancer; Odette | Nancy King |
+| Dancer; Paulette | Mickey Gunnersen |
+| Dancer; Simone | Katia Geleznova |
+| Eddington; Singer | David Aiken |
+| Emile; Fire Chief; Singer | Ted Thurston |
 | Gypsy Violinist | Douglas Rideout |
+| Gypsy Violinist; Singer | Douglas Rideout |
 | Hattie Hopkins | Dania Krupska |
 | Hollister | Ray Mason |
+| Hollister; Singer | Ray Mason |
 | Jenny | Jenny Workman |
 | Lisette Gervais | Jeanmaire |
+| Lisette Gervais | Zizi Jeanmaire |
 | Lotta Leslie | Brenda Lewis |
 | Lucette | Lynne Marcus |
 | Maestro Gallo | Charles Goldner |
+| Mike; Singer | Kalem Kermoyan |
 | Mimi | Eva Rubinstein |
 | Nellie | Lydia Fredericks |
+| Nellie; Singer | Lydia Fredericks |
 | Newspaper Boy | Maurice Hines |
 | Paulette | Mickey Gunnersen |
 | Shoe Shine Boy | Gregory Hines |
@@ -578,6 +864,7 @@ No pre-Broadway engagement recorded.
 | Singer | Michelle Reiner |
 | Singer | Peggy Kinard |
 | Singer | Robert Driscoll |
+| Unnamed role | Bartlett Robinson |
 | Van Beuren | Robert Smith |
 | Volodya Kuzentsov | Alexandre Kalioujny |
 
@@ -585,18 +872,45 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Blanchette | Rhoda Kerns | Understudy/Swing |
+| Boris | Perry Bruskin | Understudy/Swing |
+| Bruce; Policeman | Herbert Banke | Understudy/Swing |
+| Clyde Hallam | Ray Mason | Understudy/Swing |
+| Eddington | Douglas Rideout | Understudy/Swing |
+| Emile; Fire Chief | John Stamford | Understudy/Swing |
+| Gypsy Violinist | Robert Driscoll | Understudy/Swing |
+| Hattie Hopkins | Marni Nixon | Understudy/Swing |
+| Hollister | James Schlader | Understudy/Swing |
+| Lisette Gervais | Dania Krupska | Understudy/Swing |
+| Lotta Leslie | Michelle Reiner | Understudy/Swing |
+| Maestro Gallo | Ted Thurston | Understudy/Swing |
+| Mike; Van Beuren | Thomas Reider | Understudy/Swing |
+| Volodya Kuzentsov | William Weslow | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Hattie Hopkins | Peggy Kincard | Replacement Performer |
+| Singer | Therese Mari | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Choral Director | Sylvan Levin |
+| Music Orchestrations | Don Walker |
+| Musical Director | Sylvan Levin |
 | choral director | Sylvan Levin |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Agnes de+Mille |
+| Director | Shepard Traube |
 | assistant to the choreographer | Dania Krupska |
 | choreographer | Agnes De Mille |
 
@@ -604,12 +918,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Eldon Elder |
+| Scenic Design | Eldon Elder |
 | scenic designer | Eldon Elder |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | John H. Del Bondio |
+| Press Representative | George Ross, Madelin Blitzstein |
+| Producer | Shepard Traube |
 | general manager | JH Del Bondio |
 | press representative | George Ross |
 
@@ -617,6 +937,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Bruce Savan, Perry Bruskin |
 | production stage manager | Bill Ross |
 | stage manager | Bruce Savan |
 
@@ -628,6 +950,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballet Music Arrangements | Trude Rittman |
+| Book | Jerome Chodorov, Joseph A Fields |
+| Lyrics | Leo Robin |
+| Music | Sigmund Romberg |
+| Music Adaptation | Don Walker |
+| Music Preparation | Mathilde Pincus |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Produced in association with | Anthony B Farrell |
 | assistant to eldon elder | Warwick Brown |
 | assistant to miles white | Elinor Robbins |
 | bookwriter | Joseph Fields |
@@ -655,7 +985,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -663,7 +992,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

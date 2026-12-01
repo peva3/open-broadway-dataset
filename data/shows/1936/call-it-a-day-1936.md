@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-01-28"
-  closing: null
+  closing: "1936-07-04"
 counts:
   previews: null
   performances: 194
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1936-01-28"
-      end: null
+      end: "1936-07-04"
       note: null
   pre_broadway:
     flagged: false
@@ -142,6 +142,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Kathleen Comegys"
+      person_id: "62455"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -150,8 +157,16 @@ people:
       role: "director"
       name: "Tyrone Guthrie"
       person_id: "106367"
+    - department: "direction"
+      role: "Director"
+      name: "Tyrone Guthrie"
+      person_id: "106367"
     - department: "design"
       role: "scenic designer"
+      name: "Lee Simonson"
+      person_id: "65733"
+    - department: "design"
+      role: "Scenic Design"
       name: "Lee Simonson"
       person_id: "65733"
   producers:
@@ -161,11 +176,26 @@ people:
     - role: "producer"
       name: "Inc. Theatre Guild"
       person_id: "103983"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Associated Producer"
+      name: "Lee Ephraim"
+      person_id: "65609"
   crew:
     - role: "stage manager"
       name: "Leonard Loan"
       person_id: "66410"
     - role: "assistant stage manager"
+      name: "Margot Stevenson"
+      person_id: "72895"
+    - role: "Stage Manager"
+      name: "Leonard Loan"
+      person_id: "66410"
+    - role: "Assistant Stage Manager"
+      name: "Frank Downing"
+      person_id: "35399"
+    - role: "Assistant Stage Manager"
       name: "Margot Stevenson"
       person_id: "72895"
   orchestra: []
@@ -202,7 +232,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -241,12 +270,13 @@ In 1937 it was adapted into a film of the same title by the Hollywood studio War
 | --- | --- |
 | Opened | 1936-01-28 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-07-04 |
 | Performances | 194 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -271,6 +301,7 @@ No pre-Broadway engagement recorded.
 | Muriel Weston | Viola Roache |
 | Paul Francis | Glenn Anders |
 | Roger Hilton | Philip Merivale |
+| Unnamed role | Kathleen Comegys |
 | Vera | Valerie Cossart |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -278,6 +309,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -287,18 +322,23 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Tyrone Guthrie |
 | director | Tyrone Guthrie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Lee Simonson |
 | scenic designer | Lee Simonson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associated Producer | Lee Ephraim |
+| Company Manager | Max A Meyer |
+| Producer | The Theatre Guild |
 | company manager | Max A Meyer |
 | producer | Inc. Theatre Guild |
 | producer (in association with) | Lee Ephraim |
@@ -307,6 +347,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Downing, Margot Stevenson |
+| Stage Manager | Leonard Loan |
 | assistant stage manager | Margot Stevenson |
 | stage manager | Leonard Loan |
 
@@ -318,6 +360,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dodie Smith |
 | playwright | Dodie Smith |
 
 ## Box Office
@@ -338,7 +381,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

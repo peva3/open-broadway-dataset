@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-10-09"
   opening: "1974-10-14"
   closing: "1974-11-03"
 counts:
-  previews: null
+  previews: 4
   performances: 24
   intermissions: 0
 runtime_minutes: null
@@ -52,8 +52,16 @@ people:
       role: "director"
       name: "Bill Glassco"
       person_id: "11134"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Glassco"
+      person_id: "11134"
     - department: "design"
       role: "lighting designer"
+      name: "Vladimir Svetlovsky"
+      person_id: "108277"
+    - department: "design"
+      role: "Lighting Design"
       name: "Vladimir Svetlovsky"
       person_id: "108277"
   producers:
@@ -63,8 +71,14 @@ people:
     - role: "producer"
       name: "Norman Kean"
       person_id: "85425"
+    - role: "Producer"
+      name: "Norman Kean"
+      person_id: "85425"
   crew:
     - role: "production stage manager"
+      name: "Penelope Ritco"
+      person_id: "88757"
+    - role: "Stage Manager"
       name: "Penelope Ritco"
       person_id: "88757"
   orchestra: []
@@ -101,7 +115,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -138,7 +151,8 @@ The play deals with several issues including gender identity, sexual identity, t
 | Field | Value |
 | --- | --- |
 | Opened | 1974-10-14 |
-| Previewed from | — |
+| Previewed from | 1974-10-09 |
+| Previews | 4 |
 | Closed | 1974-11-03 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -163,6 +177,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -171,18 +189,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bill Glassco |
 | director | Bill Glassco |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Vladimir Svetlovsky |
 | lighting designer | Vladimir Svetlovsky |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Henry Luhrman, Les Schecter Associates |
+| Producer | Norman Kean |
 | press representative | Henry Luhrman |
 | producer | Norman Kean |
 | producer (in association with) | John C Goodwin |
@@ -191,6 +213,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Penelope Ritco |
 | production stage manager | Penelope Ritco |
 
 ## Orchestra
@@ -201,6 +224,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Design | John Ferguson |
+| New York Costume Supervision | Molly Harris Campbell |
+| New York lighting supervision | Ken Billington |
+| New York scenery supervision | Stuart Wurtzel |
+| Produced in Association with | John C Goodwin, Tarragon Theatre of Toronto |
+| Translator | Bill Glassco |
+| Writer | John Van Burek, Michel Tremblay |
 | playwright | Michel Tremblay |
 
 ## Box Office
@@ -221,7 +251,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

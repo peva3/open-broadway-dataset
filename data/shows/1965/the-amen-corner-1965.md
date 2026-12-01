@@ -135,7 +135,56 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sister Margaret"
+      performer: "Beah Richards"
+      person_id: "8720"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sister Boxer; Sister Moore"
+      performer: "Brunetta Barnett"
+      person_id: "13271"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Margaret"
+      performer: "Cynthia Belgrave"
+      person_id: "20178"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Sally"
+      performer: "Amentha Dymally"
+      person_id: "4286"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Jackson"
+      performer: "Yvette Hawkins"
+      person_id: "112376"
+      covers: null
+      start: null
+      end: null
+    - character: "Luke"
+      performer: "Whitman Mayo"
+      person_id: "109798"
+      covers: null
+      start: null
+      end: null
+    - character: "Odessa"
+      performer: "Toby Russ"
+      person_id: "105195"
+      covers: null
+      start: null
+      end: null
+    - character: "Brother Boxer"
+      performer: "CP Walker"
+      person_id: "13934"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -143,14 +192,25 @@ people:
       role: "director"
       name: "Frank Silvera"
       person_id: "35959"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Silvera"
+      person_id: "35959"
     - department: "design"
       role: "scenic designer"
+      name: "Vantile Whitfield"
+      person_id: "106728"
+    - department: "design"
+      role: "Scenic Designer"
       name: "Vantile Whitfield"
       person_id: "106728"
   producers:
     - role: "producer"
       name: "Nat Cole"
       person_id: "82788"
+    - role: "Producer"
+      name: "Mrs. Nat Cole"
+      person_id: "pbp-mrsnatcole"
   crew:
     - role: "stage manager"
       name: "Ed Cambridge"
@@ -158,6 +218,12 @@ people:
     - role: "production stage manager"
       name: "James Gelb"
       person_id: "51555"
+    - role: "Production Stage Manager"
+      name: "James S Gelb"
+      person_id: "52116"
+    - role: "Stage Manager"
+      name: "Ed Cambridge"
+      person_id: "26539"
   orchestra: []
   replacements: []
 box_office:
@@ -204,10 +270,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -246,6 +311,7 @@ Internet Broadway Database(IBDB) Broadway Cast: Art Evans, Gertude Jeanette, Ame
 | --- | --- |
 | Opened | 1965-04-15 |
 | Previewed from | 1965-04-08 |
+| Previews | unknown |
 | Closed | 1965-06-26 |
 | Performances | 84 |
 | Intermissions | 0 |
@@ -272,6 +338,7 @@ No pre-Broadway engagement recorded.
 | Sister Douglas | Helen Martin |
 | Sister Jackson | Josie Dotson |
 | Sister Margaret | Bea Richards |
+| Sister Margaret | Beah Richards |
 | Sister Moore | Brunetta Barnett |
 | Sister Moore | Isabel Sanford |
 | Sister Rice | Toby Russ |
@@ -281,7 +348,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Brother Boxer | CP Walker | Understudy/Swing |
+| Luke | Whitman Mayo | Understudy/Swing |
+| Odessa | Toby Russ | Understudy/Swing |
+| Sister Boxer; Sister Moore | Brunetta Barnett | Understudy/Swing |
+| Sister Jackson | Yvette Hawkins | Understudy/Swing |
+| Sister Margaret | Cynthia Belgrave | Understudy/Swing |
+| Sister Sally | Amentha Dymally | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -291,18 +370,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank Silvera |
 | director | Frank Silvera |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | Vantile Whitfield |
 | scenic designer | Vantile Whitfield |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross |
+| Producer | Mrs. Nat Cole |
 | press representative | Dorothy Ross |
 | producer | Nat Cole |
 
@@ -310,6 +393,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James S Gelb |
+| Stage Manager | Ed Cambridge |
 | production stage manager | James Gelb |
 | stage manager | Ed Cambridge |
 
@@ -321,6 +406,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | James Baldwin |
 | playwright | James Baldwin |
 
 ## Box Office
@@ -349,13 +435,13 @@ After an important conversation with his dying father, David informs Margaret th
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

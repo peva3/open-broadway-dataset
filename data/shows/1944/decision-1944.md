@@ -149,6 +149,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Masters"
+      performer: "Matthew Crowley"
+      person_id: "76676"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -157,12 +164,23 @@ people:
       role: "director"
       name: "Edward Chodorov"
       person_id: "27765"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Chodorov"
+      person_id: "27765"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Edward Choate"
+      person_id: "27764"
+    - role: "Producer"
       name: "Edward Choate"
       person_id: "27764"
   crew: []
@@ -230,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1944-02-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-06-17 |
 | Performances | 160 |
 | Intermissions | 0 |
@@ -254,6 +273,7 @@ No pre-Broadway engagement recorded.
 | Harriet Howard | Gwen Anderson |
 | Jim Morgan | Herbert Junior |
 | Masters | Matt Crowley |
+| Masters | Matthew Crowley |
 | Miss Baines | Jean Casto |
 | Mrs. Bowen | Grace Mills |
 | Mrs. May Howard | Merle Maddern |
@@ -269,6 +289,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -277,18 +301,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Chodorov |
 | director | Edward Chodorov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward Choate |
 | producer | Edward Choate |
 
 ## Stage Crew
@@ -303,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Chodorov |
 | playwright | Edward Chodorov |
 
 ## Box Office

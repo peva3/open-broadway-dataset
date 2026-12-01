@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Rosita Barlow"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,10 +171,17 @@ people:
       role: "director (staging)"
       name: "Horace Sinclair"
       person_id: "47303"
+    - department: "direction"
+      role: "Staging"
+      name: "Horace Sinclair"
+      person_id: "47303"
   producers:
     - role: "producer"
       name: "Inc. Whitbar Co."
       person_id: "109787"
+    - role: "Producer"
+      name: "Whitbar Co., Inc."
+      person_id: "pbp-whitbarcoinc"
   crew: []
   orchestra: []
   replacements: []
@@ -234,6 +248,7 @@ sources:
 | --- | --- |
 | Opened | 1928-12-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -263,6 +278,7 @@ No pre-Broadway engagement recorded.
 | Lady Sylvia Cardington | Ann Delafield |
 | Major Tony Barlow | Roland Hogue |
 | Mr. Justice Henry | Arthur Lewis |
+| Rosita Barlow | Audrey Ridgewell |
 | Rosita Barlow | Audrey Ridgwell |
 | Stevens | Harry Lillford |
 | Therese | Juliette Velty |
@@ -274,6 +290,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -282,6 +302,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Horace Sinclair |
 | director (staging) | Horace Sinclair |
 
 ## Design
@@ -292,6 +313,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Whitbar Co., Inc. |
 | producer | Inc. Whitbar Co. |
 
 ## Stage Crew
@@ -306,6 +328,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edgar C Middleton |
 | playwright | Edgar C Middleton |
 
 ## Box Office

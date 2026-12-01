@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-12-20"
   opening: "1972-01-02"
   closing: "1972-01-08"
 counts:
-  previews: null
+  previews: 8
   performances: 9
   intermissions: 0
 runtime_minutes: null
@@ -128,7 +128,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Estelle Fogelman"
+      performer: "Thelma Lee"
+      person_id: "104041"
+      covers: null
+      start: null
+      end: null
+    - character: "Fritzie Ziroka; Jill Fairchild"
+      performer: "Laura May Lewis"
+      person_id: "64968"
+      covers: null
+      start: null
+      end: null
+    - character: "Jose Rodriguez; Mailman; Mr. Ziroka"
+      performer: "Gene Varrone"
+      person_id: "38047"
+      covers: null
+      start: null
+      end: null
+    - character: "Ptl. McCarthy; Ptl. Toomey"
+      performer: "Noel Young"
+      person_id: "85118"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -138,6 +162,10 @@ people:
       person_id: "77997"
     - department: "direction"
       role: "director"
+      name: "Jerry Adler"
+      person_id: "54877"
+    - department: "direction"
+      role: "Director"
       name: "Jerry Adler"
       person_id: "54877"
     - department: "design"
@@ -152,6 +180,18 @@ people:
       role: "scenic designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -159,6 +199,15 @@ people:
     - role: "associate producer"
       name: "Roy Somlyo"
       person_id: "96634"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Producer"
+      name: "Rocky A. Aoki"
+      person_id: "pbp-rockyaaoki"
+    - role: "Associate Producer"
+      name: "Roy A Somlyo"
+      person_id: "96474"
   crew:
     - role: "stage manager"
       name: "Gene Varrone"
@@ -166,6 +215,12 @@ people:
     - role: "production stage manager"
       name: "Robert L Borod"
       person_id: "94362"
+    - role: "Production Stage Manager"
+      name: "Robert L Borod"
+      person_id: "94362"
+    - role: "Stage Manager"
+      name: "Gene Varrone"
+      person_id: "38047"
   orchestra: []
   replacements: []
 box_office:
@@ -197,12 +252,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -228,7 +280,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-01-02 |
-| Previewed from | — |
+| Previewed from | 1971-12-20 |
+| Previews | 8 |
 | Closed | 1972-01-08 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -263,7 +316,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Estelle Fogelman | Thelma Lee | Understudy/Swing |
+| Fritzie Ziroka; Jill Fairchild | Laura May Lewis | Understudy/Swing |
+| Jose Rodriguez; Mailman; Mr. Ziroka | Gene Varrone | Understudy/Swing |
+| Ptl. McCarthy; Ptl. Toomey | Noel Young | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -275,12 +337,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jerry Adler |
 | director | Jerry Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ann Roth |
 | lighting designer | Jules Fisher |
 | scenic designer | Ralph Alswang |
@@ -289,6 +355,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Roy A Somlyo |
+| Press Representative | James D Proctor, Richard Hummler |
+| Producer | Alexander H Cohen, Rocky A. Aoki |
 | associate producer | Roy Somlyo |
 | press representative | James D Proctor |
 | producer | Alexander H Cohen |
@@ -297,6 +366,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert L Borod |
+| Stage Manager | Gene Varrone |
 | production stage manager | Robert L Borod |
 | stage manager | Gene Varrone |
 
@@ -308,6 +379,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Mel 'n' Dee |
+| Production Associate | Hildy Parks |
+| Writer | Edgar Rosenberg, Joan Rivers, Lester Colodny |
 | playwright | Edgar Rosenberg |
 | production associate | Hildy Parks |
 
@@ -329,8 +403,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -338,7 +410,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

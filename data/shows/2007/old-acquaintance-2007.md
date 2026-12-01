@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2007-06-01"
   opening: "2007-06-28"
   closing: "2007-08-19"
 counts:
-  previews: null
+  previews: 31
   performances: 61
   intermissions: 2
 runtime_minutes: null
@@ -93,7 +93,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Mildred Watson Drake"
+      performer: "Cynthia Darlow"
+      person_id: "20195"
+      covers: null
+      start: null
+      end: null
+    - character: "Katherine Markham"
+      performer: "Gordana Rashovich"
+      person_id: "41233"
+      covers: null
+      start: null
+      end: null
+    - character: "Preston Drake; Rudd Kendall"
+      performer: "Tony Carlin"
+      person_id: "105855"
+      covers: null
+      start: null
+      end: null
+    - character: "Deirdre Drake; Karina; Susan"
+      performer: "Virginia Kull"
+      person_id: "107927"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -125,6 +149,54 @@ people:
       role: "roundabout associate artistic director"
       name: "Scott Ellis"
       person_id: "98960"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Wilson"
+      person_id: "79298"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Max Williams"
+      person_id: "77441"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Ben West"
+      person_id: "9337"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Director of Development"
+      name: "Jeffory Lawson"
+      person_id: "54264"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Alexander Dodge"
@@ -165,8 +237,71 @@ people:
       role: "assistant lighting designer"
       name: "Stephen Boulmetis"
       person_id: "101207"
+    - department: "design"
+      role: "Sound Design"
+      name: "John Gromada"
+      person_id: "57599"
+    - department: "design"
+      role: "Costume Design"
+      name: "David C Woolard"
+      person_id: "21586"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Rui Rita"
+      person_id: "96857"
+    - department: "design"
+      role: "Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Kevin Judge"
+      person_id: "63652"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Robin Vest"
+      person_id: "95187"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Kenichi Takahashi"
+      person_id: "pbp-kenichitakahashi"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Andrew Layton"
+      person_id: "pbp-andrewlayton"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Daniele Hollywood"
+      person_id: "21107"
+    - department: "design"
+      role: "Assistant to the Costume Designer"
+      name: "Angela Harner"
+      person_id: "pbp-angelaharner"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Stephen Boulmetis"
+      person_id: "101207"
+    - department: "design"
+      role: "Assistant to the Lighting Designer"
+      name: "Jake DeGroot"
+      person_id: "51086"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Daniel Baker"
+      person_id: "pbp-danielbaker"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "David S Baker"
+      person_id: "22233"
   producers:
     - role: "producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
+    - role: "Producer"
       name: "Roundabout Theatre Company"
       person_id: "96436"
   crew:
@@ -176,6 +311,12 @@ people:
     - role: "production stage manager"
       name: "Roy Harris"
       person_id: "96547"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -266,11 +407,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -307,7 +445,8 @@ Old Acquaintance was first produced on Broadway by Dwight Deere Wiman, staged by
 | Field | Value |
 | --- | --- |
 | Opened | 2007-06-28 |
-| Previewed from | — |
+| Previewed from | 2007-06-01 |
+| Previews | 31 |
 | Closed | 2007-08-19 |
 | Performances | 61 |
 | Intermissions | 2 |
@@ -337,7 +476,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Deirdre Drake; Karina; Susan | Virginia Kull | Understudy/Swing |
+| Katherine Markham | Gordana Rashovich | Understudy/Swing |
+| Mildred Watson Drake | Cynthia Darlow | Understudy/Swing |
+| Preston Drake; Rudd Kendall | Tony Carlin | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -349,6 +497,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Ben West, Max Williams |
+| Director | Michael Wilson |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Development | Jeffory Lawson |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Max Williams |
 | director | Michael Wilson |
 | roundabout associate artistic director | Scott Ellis |
@@ -360,6 +519,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Daniele Hollywood |
+| Assistant Lighting Design | Stephen Boulmetis |
+| Assistant Scenic Design | Robin Vest |
+| Assistant Sound Design | Daniel Baker, David S Baker |
+| Assistant to Scenic Designer | Andrew Layton, Kenichi Takahashi |
+| Assistant to the Costume Designer | Angela Harner |
+| Assistant to the Lighting Designer | Jake DeGroot |
+| Associate Scenic Design | Kevin Judge |
+| Costume Design | David C Woolard |
+| Hair Design | Paul Huntley |
+| Lighting Design | Rui Rita |
+| Sound Design | John Gromada |
+| Wig Design | Paul Huntley |
 | assistant costume designer | Daniele Hollywood |
 | assistant lighting designer | Stephen Boulmetis |
 | assistant scenic designer | Robin Vest |
@@ -375,6 +547,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group |
+| Company Manager | Nichole Jennino |
+| General Press Representative | Aperture Public Relations |
+| Marketing/Publications Manager | Margaret Casagrande |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
+| Roundabout General Manager | Sydney Beers |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Nichole Jennino |
 | press representative | Boneau  Bryan Brown |
@@ -385,6 +564,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
 
@@ -396,6 +577,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Deborah Hecht |
+| Dramaturg | Ben West |
+| Events Photography | Anita Shevett, Steve Shevett |
+| Fight Coordinator | Mark Olsen |
+| Original Music | John Gromada |
+| Playwright | John Van+Druten |
+| Production Photographer | Joan Marcus |
+| Properties Coordinator | Kathy FabianPropstar |
+| Roundabout Technical Supervisor | Steve Beers |
+| Set Design | Alexander Dodge |
 | assistant technical supervisor | Elisa Kuhar |
 | dialect coach | Deborah Hecht |
 | fight coordinator | Mark Olsen |
@@ -440,14 +631,10 @@ Act III
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Reginald Denham"
       person_id: "92035"
+    - department: "direction"
+      role: "Director"
+      name: "Reginald Denham"
+      person_id: "92035"
     - department: "design"
       role: "production designer"
       name: "Raymond Sovey"
@@ -116,6 +120,9 @@ people:
     - role: "producer"
       name: "Warner Brothers"
       person_id: "109459"
+    - role: "Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
   crew: []
   orchestra: []
   replacements: []
@@ -189,6 +196,7 @@ Jupiter Laughs is A. J. Cronin's 1940 play in three acts about a doctor who fall
 | --- | --- |
 | Opened | 1940-09-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-09-28 |
 | Performances | 24 |
 | Intermissions | 0 |
@@ -221,6 +229,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -229,6 +241,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Reginald Denham |
 | director | Reginald Denham |
 
 ## Design
@@ -241,6 +254,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Warner Brothers Theatre Ventures |
 | producer | Warner Brothers |
 
 ## Stage Crew
@@ -255,6 +269,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced under the Management of | Bernard Klawans |
+| Production Design | Raymond Sovey |
+| Writer | Dr. A.J. Cronin |
 | playwright | A.j. Cronin |
 
 ## Box Office

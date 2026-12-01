@@ -205,12 +205,30 @@ people:
       start: null
       end: null
       note: null
+    - character: "Harriet Beecher Stowe"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Catharine Beecher"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Elia Kazan"
+      person_id: "29305"
+    - department: "direction"
+      role: "Staging"
       name: "Elia Kazan"
       person_id: "29305"
     - department: "design"
@@ -221,8 +239,19 @@ people:
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Aline Bernstein"
+      person_id: "3554"
   producers:
     - role: "producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Gilbert Miller"
       person_id: "40491"
   crew: []
@@ -290,6 +319,7 @@ sources:
 | --- | --- |
 | Opened | 1944-09-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-10-05 |
 | Performances | 11 |
 | Intermissions | 0 |
@@ -307,6 +337,7 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Auntie Zeb | Alberta Perkins |
 | Calvin Stowe | Robert Emhardt |
+| Catharine Beecher | Jane Seymour |
 | Celestine | Mildred Taswell |
 | Dr. Lyman Beecher | Robert Harrison |
 | Edward Beecher | Ralph Stantley |
@@ -315,6 +346,7 @@ No pre-Broadway engagement recorded.
 | Georgie Stowe | Jean Lewis |
 | Haley | Benedict MacQuarrie |
 | Harriet Beecher Stowe | "i" Helen Hayes |
+| Harriet Beecher Stowe | Helen Hayes |
 | Hatty Stowe | Phyllis Rene Campbell |
 | Henry Ward Beecher | Richard Wilder |
 | Isabella Beecher | Ethel Craft |
@@ -337,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -345,12 +381,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Aline Bernstein |
+| Scenic Design | Lemuel Ayers |
 | costume designer | Aline Bernstein |
 | scenic designer | Lemuel Ayers |
 
@@ -358,6 +397,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 
 ## Stage Crew
@@ -372,6 +412,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Colin Clements, Florence Ryerson |
 | playwright | Florence Ryerson |
 
 ## Box Office

@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-03-09"
   opening: "2005-03-31"
   closing: "2006-07-02"
 counts:
-  previews: null
+  previews: 25
   performances: 525
   intermissions: 0
 runtime_minutes: null
@@ -79,7 +79,46 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Eileen Atkins"
+      person_id: "28717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ron Eldard"
+      person_id: "95618"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jena Malone"
+      person_id: "pbp-jenamalone"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Sister James"
+      performer: "Nadia Bowers"
+      person_id: "83291"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Muller"
+      performer: "Caroline Stefanie Clay"
+      person_id: "14966"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Flynn"
+      performer: "Chris McGarry"
+      person_id: "17736"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -95,6 +134,38 @@ people:
       role: "assistant director"
       name: "Mark Schneider"
       person_id: "74792"
+    - department: "direction"
+      role: "Director"
+      name: "Doug Hughes"
+      person_id: "25587"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Mark Schneider"
+      person_id: "74792"
+    - department: "direction"
+      role: "Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "Director of Development"
+      name: "Jennifer Zaslow"
+      person_id: "54634"
+    - department: "direction"
+      role: "Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "Director of Artistic Production"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "costume designer"
       name: "Catherine Zuber"
@@ -119,6 +190,26 @@ people:
       role: "assistant scenic designer"
       name: "Yoshinori Tanakura"
       person_id: "112316"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Costume Design"
+      name: "Catherine Zuber"
+      person_id: "15490"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Walter Trarbach"
+      person_id: "109339"
   producers:
     - role: "executive producer"
       name: "Greg Holland"
@@ -126,6 +217,27 @@ people:
     - role: "producer"
       name: "Scott Rudin"
       person_id: "99051"
+    - role: "Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "Producer"
+      name: "Carole Shorenstein Hays"
+      person_id: "14881"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Original Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Scott Rudin"
+      person_id: "99051"
+    - role: "Executive Producer"
+      name: "Greg Holland"
+      person_id: "41886"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -134,6 +246,15 @@ people:
       name: "Charles Means"
       person_id: "16737"
     - role: "stage manager"
+      name: "Elizabeth Moloney"
+      person_id: "29683"
+    - role: "Production Manager"
+      name: "Aurora Productions"
+      person_id: "7773"
+    - role: "Production Stage Manager"
+      name: "Charles Means"
+      person_id: "16737"
+    - role: "Stage Manager"
       name: "Elizabeth Moloney"
       person_id: "29683"
   orchestra: []
@@ -588,7 +709,7 @@ awards:
     result: "nominated"
     recipient: "Pat Collins"
     recipient_type: "person"
-    person_id: null
+    person_id: "86779"
     productions:
       - "Doubt"
     production_ids:
@@ -631,11 +752,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -674,7 +792,8 @@ In 2008, the play was adapted as a feature film titled Doubt.
 | Field | Value |
 | --- | --- |
 | Opened | 2005-03-31 |
-| Previewed from | — |
+| Previewed from | 2005-03-09 |
+| Previews | 25 |
 | Closed | 2006-07-02 |
 | Performances | 525 |
 | Intermissions | 0 |
@@ -697,12 +816,23 @@ No pre-Broadway engagement recorded.
 | Sister Aloysius | Cherry Jones |
 | Sister James | Heather Goldenhersh |
 | Sister James | Nadia Bowers |
+| Unnamed role | Eileen Atkins |
+| Unnamed role | Ron Eldard |
+| Unnamed role | Jena Malone |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Father Flynn | Chris McGarry | Understudy/Swing |
+| Mrs. Muller | Caroline Stefanie Clay | Understudy/Swing |
+| Sister James | Nadia Bowers | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -714,6 +844,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Lynne Meadow |
+| Assistant Director | Mark Schneider |
+| Director | Doug Hughes |
+| Director of Artistic Development | Paige Evans |
+| Director of Artistic Operations | Mandy Greenfield |
+| Director of Artistic Production | Michael Bush |
+| Director of Development | Jennifer Zaslow |
+| Director of Marketing | Debra Waxman Pilla |
 | assistant director | Mark Schneider |
 | director | Doug Hughes |
 
@@ -721,6 +859,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Design | Walter Trarbach |
+| Associate Lighting Design | D M Wood |
+| Costume Design | Catherine Zuber |
+| Lighting Design | Pat Collins |
+| Sound Design | David Van+Tieghem |
 | assistant scenic designer | Yoshinori Tanakura |
 | assistant sound designer | Walter Trarbach |
 | associate lighting designer | D M Wood |
@@ -732,6 +875,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | David Caparelliotis, Nancy Piccione |
+| Company Manager | Bobby Driggers |
+| Executive Producer | Barry Grove, Greg Holland |
+| General Manager | James Triner, Stuart Thompson Productions |
+| General Press Representative | Aperture Public Relations |
+| Marketing | TMG - The Marketing Group |
+| Original Producer | Manhattan+Theatre+Club |
+| Press Representative | Jim Byk |
+| Producer | Carole Shorenstein Hays, Manhattan+Theatre+Club, Roger Berlind, Scott Rudin |
 | advertising | Inc. Spotco |
 | assistant company manager | Laura Penney |
 | associate general manager | James Triner |
@@ -747,6 +900,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Aurora Productions |
+| Production Stage Manager | Charles Means |
+| Stage Manager | Elizabeth Moloney |
 | production manager | Aurora Productions |
 | production stage manager | Charles Means |
 | stage manager | Elizabeth Moloney |
@@ -759,6 +915,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Set Design | Yoshinori Tanakura |
+| Associate Set Design | Eric Renschler |
+| Dialect Coach | Stephen Gabis |
+| Original Music | David Van+Tieghem |
+| Photographer | Joan Marcus |
+| Playwright | John Patrick Shanley |
+| Set Design | John Lee Beatty |
 | assistant to scott rudin | Aaron Janus |
 | dialect coach | Stephen Gabis |
 | playwright | John Patrick Shanley |
@@ -813,13 +976,9 @@ After hearing the news, Aloysius reveals to Sister James that the decisive phone
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

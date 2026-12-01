@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-03-27"
   opening: "1972-04-03"
   closing: "1972-04-08"
 counts:
-  previews: null
+  previews: 8
   performances: 8
   intermissions: 0
 runtime_minutes: null
@@ -79,12 +79,35 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Mother"
+      performer: "Patricia Wheel"
+      person_id: "87124"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Claire"
+      performer: "Laurie Franks"
+      person_id: "65184"
+      covers: null
+      start: null
+      end: null
+    - character: "Robert"
+      performer: "Robert Stattel"
+      person_id: "94840"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Gilbert Cates"
+      person_id: "40460"
+    - department: "direction"
+      role: "Director"
       name: "Gilbert Cates"
       person_id: "40460"
     - department: "design"
@@ -103,10 +126,43 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Sound Design"
+      name: "Teiji Ito"
+      person_id: "103375"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ted Azar"
+      person_id: "103171"
   producers:
     - role: "producer"
       name: "Jerry Schlossberg"
       person_id: "55018"
+    - role: "Producer"
+      name: "Jerry Schlossberg"
+      person_id: "55018"
+    - role: "Producer"
+      name: "Jerry Hammer"
+      person_id: "54939"
+    - role: "Producer"
+      name: "Adela Holzer"
+      person_id: "875"
   crew:
     - role: "stage manager"
       name: "Jean Weigel"
@@ -114,6 +170,12 @@ people:
     - role: "production stage manager"
       name: "Martin Gold"
       person_id: "75259"
+    - role: "Production Stage Manager"
+      name: "Martin Gold"
+      person_id: "75259"
+    - role: "Stage Manager"
+      name: "Jean Weigel"
+      person_id: "53804"
   orchestra: []
   replacements: []
 box_office:
@@ -145,12 +207,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -176,7 +235,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1972-04-03 |
-| Previewed from | — |
+| Previewed from | 1972-03-27 |
+| Previews | 8 |
 | Closed | 1972-04-08 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -196,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Claire | Laurie Franks |
 | Jessica | Lisa Essary |
 | John | Scott Firestone |
+| Mother | Patricia Wheel |
 | Mother | Patrick Wheel |
 | Robert | Richard Kiley |
 | Robert | Robert Stattel |
@@ -204,7 +265,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claire | Laurie Franks | Understudy/Swing |
+| Robert | Robert Stattel | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -214,12 +282,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Gilbert Cates |
 | director | Gilbert Cates |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Ted Azar |
+| Lighting Design | Jo Mielziner |
+| Make-Up Design | Ted Azar |
+| Scenic Design | Jo Mielziner |
+| Sound Design | Teiji Ito |
 | costume designer | Theoni V Aldredge |
 | lighting designer | Jo Mielziner |
 | make-up designer | Ted Azar |
@@ -229,6 +304,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Willson / Frissora, Inc. |
+| Casting | Howard Feuer |
+| General Manager | George Thorn, Leonard A Mulhern |
+| General Press Representative | Gifford / Wallace, Inc. |
+| Press Representative | Michael Gifford |
+| Producer | Adela Holzer, Jerry Hammer, Jerry Schlossberg |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate general manager | David Relyea |
 | casting | Howard Feuer |
@@ -241,6 +322,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Martin Gold |
+| Stage Manager | Jean Weigel |
 | production stage manager | Martin Gold |
 | stage manager | Jean Weigel |
 
@@ -252,6 +335,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Original music by | Peggy Stuart Coolidge |
+| Production Associate | Seymour Gendal |
+| Writer | Richard Lortz |
 | playwright | Richard Lortz |
 | production associate | Seymour Gendal |
 | theatre owner / operator | The Shubert Organization |
@@ -274,8 +360,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -283,7 +367,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

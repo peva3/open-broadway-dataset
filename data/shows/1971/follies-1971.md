@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1971-03-24"
   opening: "1971-04-04"
   closing: "1972-07-01"
 counts:
@@ -19,15 +19,15 @@ counts:
   intermissions: 0
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1971-04-04"
+      end: "1972-07-01"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Colonial Theatre"
-        city: "Boston"
-        start: "1971-04-04"
-        end: "1972-07-01"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -395,7 +395,145 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Jan Clayton"
+      person_id: "52384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terry Saunders"
+      person_id: "103582"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Willy Wheeler"
+      performer: "Fredric N Kelly"
+      person_id: "37124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Nelson"
+      person_id: "59883"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marion Marlowe"
+      person_id: "74137"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Camila Ashland"
+      person_id: "14056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ted Lawrie"
+      person_id: "pbp-tedlawrie"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer; Young Vanessa"
+      performer: "Graciela Daniele"
+      person_id: "41747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer; Young Hattie"
+      performer: "Mary Jane Houdina"
+      person_id: "75904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer and Dancer; Young Vincent"
+      performer: "Michael Misita"
+      person_id: "78995"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin; Singer and Dancer"
+      performer: "Ralph Nelson"
+      person_id: "91139"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Carlotta Campion; Phyllis Rogers Stone; Solange LaFitte"
+      performer: "Sheila Smith"
+      person_id: "99652"
+      covers: null
+      start: null
+      end: null
+    - character: "Dimitri Weismann"
+      performer: "Edwin Steffe"
+      person_id: "28582"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Crane; Hattie Walker; Stella Deems"
+      performer: "Helon Blount"
+      person_id: "45867"
+      covers: null
+      start: null
+      end: null
+    - character: "Heidi Schiller; Sally Durant Plummer"
+      performer: "Ethel Barrymore Colt"
+      person_id: "31939"
+      covers: null
+      start: null
+      end: null
+    - character: "Dimitri Weismann; Major-Domo; Theodore Whitman"
+      performer: "Fredric N Kelly"
+      person_id: "37124"
+      covers: null
+      start: null
+      end: null
+    - character: "Buddy Plummer"
+      performer: "Dick Latessa"
+      person_id: "23494"
+      covers: null
+      start: null
+      end: null
+    - character: "Vanessa"
+      performer: "Sonja Levkova"
+      person_id: "100553"
+      covers: null
+      start: null
+      end: null
+    - character: "Benjamin Stone"
+      performer: "Peter Walker"
+      person_id: "89464"
+      covers: null
+      start: null
+      end: null
+    - character: "Vincent"
+      performer: "Donald Weissmuller"
+      person_id: "24400"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -419,6 +557,26 @@ people:
       role: "composer"
       name: "Stephen Sondheim"
       person_id: "101404"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Paul Cianci"
+      person_id: "87515"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Jonathan Tunick"
+      person_id: "59210"
+    - department: "music"
+      role: "Choral Arrangements"
+      name: "Harold Hastings"
+      person_id: "43306"
     - department: "direction"
       role: "associate choreographer"
       name: "Bob Avian"
@@ -431,6 +589,22 @@ people:
       role: "choreographer"
       name: "Michael Bennett"
       person_id: "78460"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Director"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Michael Bennett"
+      person_id: "78460"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Bob Avian"
+      person_id: "11920"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
@@ -451,10 +625,41 @@ people:
       role: "lighting designer"
       name: "Tharon Musser"
       person_id: "103653"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jack Mann"
+      person_id: "50460"
+    - department: "design"
+      role: "Hairstylist"
+      name: "Joe Tubens"
+      person_id: "56528"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Ted Azar"
+      person_id: "103171"
+    - department: "design"
+      role: "Make-up Executor"
+      name: "Charles La France"
+      person_id: "16605"
   producers:
     - role: "producer (in association with)"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "assistant stage manager"
       name: "Donald Weissmuller"
@@ -462,8 +667,100 @@ people:
     - role: "production stage manager"
       name: "Fritz Holt"
       person_id: "37199"
+    - role: "Production Stage Manager"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Stage Manager"
+      name: "George Martin"
+      person_id: "39096"
+    - role: "Assistant Stage Manager"
+      name: "John Grigas"
+      person_id: "57594"
+    - role: "Assistant Stage Manager"
+      name: "Donald Weissmuller"
+      person_id: "24400"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Ted Lawrie"
+      person_id: "pbp-tedlawrie"
+      character: "Buddy Plummer"
+    - role: "Replacement Performer"
+      name: "Marion Marlowe"
+      person_id: "74137"
+      character: "Carlotta Campion; Phyllis Rogers Stone"
+    - role: "Replacement Performer"
+      name: "Roy Barry"
+      person_id: "96488"
+      character: "Kevin"
+    - role: "Replacement Performer"
+      name: "Jan Clayton"
+      person_id: "52384"
+      character: "Sally Durant Plummer"
+    - role: "Replacement Performer"
+      name: "Jennifer Nairn Smith"
+      person_id: "54576"
+      character: "Showgirl"
+    - role: "Replacement Performer"
+      name: "Rosemary Shevlin"
+      person_id: "pbp-rosemaryshevlin"
+      character: "Showgirl"
+    - role: "Replacement Performer"
+      name: "Susanna Clemm"
+      person_id: "pbp-susannaclemm"
+      character: "Showgirl"
+    - role: "Replacement Performer"
+      name: "Denise Pence"
+      person_id: "22977"
+      character: "Singer and Dancer"
+    - role: "Replacement Performer"
+      name: "Joel Craig"
+      person_id: "56570"
+      character: "Singer and Dancer"
+    - role: "Replacement Performer"
+      name: "Patricia Garland"
+      person_id: "86987"
+      character: "Singer and Dancer"
+    - role: "Replacement Performer"
+      name: "Rita Rudner"
+      person_id: "93539"
+      character: "Singer and Dancer"
+    - role: "Replacement Performer"
+      name: "David Roman"
+      person_id: "pbp-davidroman"
+      character: "Singer and Dancer"
+    - role: "Replacement Performer"
+      name: "Jacqueline Payne"
+      person_id: "50979"
+      character: "Singer and Dancer; Young Hattie"
+    - role: "Replacement Performer"
+      name: "Sonja Levkova"
+      person_id: "100553"
+      character: "Solange LaFitte"
+    - role: "Replacement Performer"
+      name: "John Johann"
+      person_id: "57843"
+      character: "Young Ben"
+    - role: "Replacement Performer"
+      name: "Kenneth Urmston"
+      person_id: "63466"
+      character: "Young Ben"
+    - role: "Replacement Performer"
+      name: "Marti Rolph"
+      person_id: "75196"
+      character: "Young Heidi"
+    - role: "Replacement Performer"
+      name: "Suzanne Rogers"
+      person_id: "102379"
+      character: "Young Phyllis"
+    - role: "Replacement Performer"
+      name: "Alexandra Borrie"
+      person_id: "2737"
+      character: "Young Phyllis"
+    - role: "Replacement Performer"
+      name: "Margot Travers"
+      person_id: "72896"
+      character: "Young Vanessa"
 box_office:
   source: null
   first_week: null
@@ -658,18 +955,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -690,7 +982,7 @@ sources:
 
 # Follies
 
-*Original musical · opened 04 April 1971 at the Colonial Theatre, Boston*
+*Original musical · opened 04 April 1971 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -703,21 +995,18 @@ The original Broadway production, directed by Harold Prince and Michael Bennett,
 | Field | Value |
 | --- | --- |
 | Opened | 1971-04-04 |
-| Previewed from | — |
+| Previewed from | 1971-03-24 |
+| Previews | unknown |
 | Closed | 1972-07-01 |
 | Performances | 522 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Colonial Theatre | Boston | 1971-04-04 | 1972-07-01 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -736,6 +1025,7 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Hattie Walker | Ethel Shutta |
 | Heidi Schiller | Justine Johnston |
 | Kevin | Ralph Nelson |
+| Kevin; Singer and Dancer | Ralph Nelson |
 | Major-Domo | Dick Latessa |
 | Max Deems | John J Martin |
 | Meredith Lane | Sheila Smith |
@@ -762,12 +1052,23 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singer and Dancer | Michael Misita |
 | Singer and Dancer | Rita O'Connor |
 | Singer and Dancer | Roy Barry |
+| Singer and Dancer; Young Hattie | Mary Jane Houdina |
+| Singer and Dancer; Young Vanessa | Graciela Daniele |
+| Singer and Dancer; Young Vincent | Michael Misita |
 | Solange LaFitte | Fifi D'Orsay |
 | Stella Deems | Mary McCarty |
 | Theodore Whitman | Charles Welch |
+| Unnamed role | Terry Saunders |
+| Unnamed role | Camila Ashland |
+| Unnamed role | Donald Weissmuller |
+| Unnamed role | Jan Clayton |
+| Unnamed role | Joseph Nelson |
+| Unnamed role | Marion Marlowe |
+| Unnamed role | Ted Lawrie |
 | Vanessa | Jayne Turner |
 | Vincent | Victor Griffin |
 | Willy Wheeler | Fred Kelly |
+| Willy Wheeler | Fredric N Kelly |
 | Young Ben | Kurt Peterson |
 | Young Buddy | Harvey Evans |
 | Young Hattie | Mary Jane Houdina |
@@ -780,12 +1081,51 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Benjamin Stone | Peter Walker | Understudy/Swing |
+| Buddy Plummer | Dick Latessa | Understudy/Swing |
+| Carlotta Campion; Phyllis Rogers Stone; Solange LaFitte | Sheila Smith | Understudy/Swing |
+| Christine Crane; Hattie Walker; Stella Deems | Helon Blount | Understudy/Swing |
+| Dimitri Weismann | Edwin Steffe | Understudy/Swing |
+| Dimitri Weismann; Major-Domo; Theodore Whitman | Fredric N Kelly | Understudy/Swing |
+| Heidi Schiller; Sally Durant Plummer | Ethel Barrymore Colt | Understudy/Swing |
+| Vanessa | Sonja Levkova | Understudy/Swing |
+| Vincent | Donald Weissmuller | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Buddy Plummer | Ted Lawrie | Replacement Performer |
+| Carlotta Campion; Phyllis Rogers Stone | Marion Marlowe | Replacement Performer |
+| Kevin | Roy Barry | Replacement Performer |
+| Sally Durant Plummer | Jan Clayton | Replacement Performer |
+| Showgirl | Jennifer Nairn Smith | Replacement Performer |
+| Showgirl | Rosemary Shevlin | Replacement Performer |
+| Showgirl | Susanna Clemm | Replacement Performer |
+| Singer and Dancer | Denise Pence | Replacement Performer |
+| Singer and Dancer | Joel Craig | Replacement Performer |
+| Singer and Dancer | Patricia Garland | Replacement Performer |
+| Singer and Dancer | Rita Rudner | Replacement Performer |
+| Singer and Dancer | David Roman | Replacement Performer |
+| Singer and Dancer; Young Hattie | Jacqueline Payne | Replacement Performer |
+| Solange LaFitte | Sonja Levkova | Replacement Performer |
+| Young Ben | John Johann | Replacement Performer |
+| Young Ben | Kenneth Urmston | Replacement Performer |
+| Young Heidi | Marti Rolph | Replacement Performer |
+| Young Phyllis | Suzanne Rogers | Replacement Performer |
+| Young Phyllis | Alexandra Borrie | Replacement Performer |
+| Young Vanessa | Margot Travers | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Paul Cianci |
+| Choral Arrangements | Harold Hastings |
+| Music Orchestrator | Jonathan Tunick |
+| Musical Director | Harold Hastings, Paul Gemignani |
 | assistant musical director | Paul Cianci |
 | composer | Stephen Sondheim |
 | dance music arranger | John Berkman |
@@ -796,6 +1136,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Bob Avian |
+| Choreographer | Michael Bennett |
+| Director | Harold Prince, Michael Bennett |
 | associate choreographer | Bob Avian |
 | choreographer | Michael Bennett |
 | director | Harold Prince |
@@ -804,6 +1147,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Hairstylist | Joe Tubens |
+| Lighting Design | Tharon Musser |
+| Make-Up Design | Ted Azar |
+| Make-up Executor | Charles La France |
+| Scenic Design | Boris Aronson |
+| Sound Design | Jack Mann |
 | costume designer | Florence Klotz |
 | lighting designer | Tharon Musser |
 | make-up designer | Ted Azar |
@@ -814,6 +1164,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Joanna Merlin |
+| Company Manager | John Caruso |
+| General Manager | Carl Fisher |
+| Press Representative | Mary Bryant, Sadie Stein, Stanley F Kamkinsky, Susan L Schulman |
+| Producer | Harold Prince |
 | advertising | Ingram Ash |
 | casting | Joanna Merlin |
 | company manager | John Caruso |
@@ -825,6 +1181,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Donald Weissmuller, John Grigas |
+| Production Stage Manager | Fritz Holt |
+| Stage Manager | George Martin |
 | assistant stage manager | Donald Weissmuller |
 | production stage manager | Fritz Holt |
 
@@ -836,6 +1195,21 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Miss Klotz | Domingo A Rodriguez, Joseph E Miller |
+| Assistant to Mr. Aronson | James F Göhl, John J. Moore, Lisa Jalowetz |
+| Assistant to Mr. Bennett | Graciela Daniele, Mary Jane Houdina |
+| Assistant to Mr. Prince | Annette Brafman Meyers |
+| Assistant to Ms. Musser | Spencer Mosse |
+| Book | James Goldman |
+| Dance Arrangements | John Berkman |
+| Dance Captain | George Martin |
+| Lyrics | Stephen Sondheim |
+| Music | Stephen Sondheim |
+| Music Preparation Supervisor | Al Miller, Mathilde Pincus |
+| Party Musician | Aaron Bell, Charles Spies, John Blowers, Robert Curtis, Taft Jordan |
+| Produced in Association with | Ruth Mitchell |
+| Production Assistant | Ted Chapin |
+| Production Supervisor | Ruth Mitchell |
 | assistant to miss klotz | Domingo Rodriguez |
 | assistant to mr. aronson | John Jay Moore |
 | assistant to mr. bennett | Mary Jane Houdina |
@@ -887,16 +1261,13 @@ Phyllis interrupts this tender moment and has a biting encounter with Sally. Bef
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

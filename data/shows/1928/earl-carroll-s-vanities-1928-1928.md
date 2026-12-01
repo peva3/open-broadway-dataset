@@ -7,11 +7,11 @@ aliases: []
 show_type: null
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-08-06"
-  closing: null
+  closing: "1929-02-02"
 counts:
   previews: null
   performances: 200
@@ -22,7 +22,7 @@ venues:
     - name: "Earl Carroll Theatre"
       city: "New York"
       start: "1928-08-06"
-      end: null
+      end: "1929-02-02"
       note: null
   pre_broadway:
     flagged: false
@@ -457,6 +457,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Barto &amp; Mann"
+      person_id: "pbp-bartoampmann"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Lilian Bond"
+      person_id: "67232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Vincent Lopez"
+      person_id: "107441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Brian Macdonald"
+      person_id: "12903"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Bobbie Storey"
+      person_id: "12231"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -477,6 +512,10 @@ people:
       role: "musical director"
       name: "Ray Kavanaugh"
       person_id: "91551"
+    - department: "music"
+      role: "Musical Director"
+      name: "Ray Kavanaugh"
+      person_id: "91551"
     - department: "direction"
       role: "choreographer"
       name: "Busby Berkeley"
@@ -485,6 +524,22 @@ people:
       role: "director (staging)"
       name: "Edgar J MacGregor"
       person_id: "26915"
+    - department: "direction"
+      role: "Director"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar MacGregor"
+      person_id: "26928"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
+    - department: "direction"
+      role: "Machinery Ballet Creation and Staging"
+      name: "Marmein Sisters"
+      person_id: "pbp-marmeinsisters"
     - department: "design"
       role: "scenic designer"
       name: "Hugh Willoughby"
@@ -493,8 +548,23 @@ people:
       role: "costume designer"
       name: "William H Matthews"
       person_id: "110759"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hugh Willoughby"
+      person_id: "47753"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mabel E Johnston"
+      person_id: "70978"
+    - department: "design"
+      role: "Costume Design"
+      name: "W.h. Matthews Jr."
+      person_id: "108695"
   producers:
     - role: "producer"
+      name: "Earl Carroll"
+      person_id: "26358"
+    - role: "Producer"
       name: "Earl Carroll"
       person_id: "26358"
   crew: []
@@ -533,7 +603,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -563,12 +632,13 @@ sources:
 | --- | --- |
 | Opened | 1928-08-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-02-02 |
 | Performances | 200 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Earl Carroll Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -581,15 +651,18 @@ No pre-Broadway engagement recorded.
 | Performer | Beryl Halley |
 | Performer | Beryl Wallace |
 | Performer | Ted Bradford |
+| Performer | Vincent Lopez |
 | Performer | Vincent Lopez' Band |
 | Performer | Violet Arnold |
 | Performer | Vivian Wilson |
 | Performer | WC Fields |
 | Performer | Wanda Stevenson |
 | Performer | Blanche Satchell |
+| Performer | Bobbie Storey |
 | Performer | Bobby Storey |
 | Performer | Bonnie Blackwood |
 | Performer | Brian MacDonald |
+| Performer | Brian Macdonald |
 | Performer | Catherine Clark |
 | Performer | Dana Merrill |
 | Performer | Diana White |
@@ -617,6 +690,7 @@ No pre-Broadway engagement recorded.
 | Performer | Joe Frisco |
 | Performer | Joey Ray |
 | Performer | Katherine Vercelle |
+| Performer | Lilian Bond |
 | Performer | Lillian Bond |
 | Performer | Lillian Roth |
 | Performer | Louise Brooks |
@@ -639,6 +713,7 @@ No pre-Broadway engagement recorded.
 | Performer | Rose Wenzel |
 | Performer | Ruth Kent |
 | Performer | Ruth Patterson |
+| Performer | Barto &amp; Mann |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -646,10 +721,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Ray Kavanaugh |
 | composer | Morris Hamilton |
 | composer (additional music) | George Whiting |
 | lyricist | Grace Henry |
@@ -659,6 +739,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley |
+| Director | Earl Carroll |
+| Machinery Ballet Creation and Staging | Marmein Sisters |
+| Staging | Edgar MacGregor |
 | choreographer | Busby Berkeley |
 | director (staging) | Edgar J MacGregor |
 
@@ -666,6 +750,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mabel E Johnston, W.h. Matthews Jr. |
+| Scenic Design | Hugh Willoughby |
 | costume designer | William H Matthews |
 | scenic designer | Hugh Willoughby |
 
@@ -673,6 +759,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Earl Carroll |
 | producer | Earl Carroll |
 
 ## Stage Crew
@@ -687,6 +774,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Ernie Golden, Jack LeSoir, Joe Burke, Ned Washington, Paul Jones, Raymond Klages, Roy Doll |
+| Additional Music | Abner Silver, Ernie Golden, G Romilli, George Bagby, George Whiting, Jesse Greer, Louis Alter, Mario Savino, Michael H Cleary |
+| Art and Technical Direction | Bernard Lohmuller |
+| Book | Herman Meyer, Joe Frisco, Paul Gerard Smith, Robert T Tarrant, WC Fields |
+| Lyrics | Grace Henry |
+| Music | Morris Hamilton |
 | bookwriter | Robert T Tarrant |
 
 ## Box Office
@@ -707,7 +800,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

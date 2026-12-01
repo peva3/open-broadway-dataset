@@ -310,6 +310,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carland"
+      performer: "Franklin Bendsten"
+      person_id: "36156"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Soldier; Ned Spangler"
+      performer: "Clancy Cooper"
+      person_id: "18442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Garrett; Mrs. Lincoln"
+      performer: "Mary Dorne"
+      person_id: "75708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lieut. Baker; Officer"
+      performer: "Howard Ferguson"
+      person_id: "47404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Congressman; Garrett"
+      performer: "Willard Foster"
+      person_id: "110094"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Soldier; Sergeant Boston Corbett"
+      performer: "Pendleton Harrison"
+      person_id: "88744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Colonel Conger; Parker"
+      performer: "William Hitch"
+      person_id: "110855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Deery; Murphy"
+      performer: "John L Kearney"
+      person_id: "57925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "1st Congressman; Col. Lafayette C. Baker"
+      performer: "Robert Pitkin"
+      person_id: "94671"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -318,12 +381,23 @@ people:
       role: "director (staging)"
       name: "Felix Brentano"
       person_id: "33602"
+    - department: "direction"
+      role: "Staging"
+      name: "Felix Brentano"
+      person_id: "33602"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
   producers:
     - role: "producer"
+      name: "Joseph M Gaites"
+      person_id: "59791"
+    - role: "Producer"
       name: "Joseph M Gaites"
       person_id: "59791"
   crew: []
@@ -391,6 +465,7 @@ sources:
 | --- | --- |
 | Opened | 1940-01-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1940-01-20 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -407,13 +482,20 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 1st Congressman | Robert Pitkin |
+| 1st Congressman; Col. Lafayette C. Baker | Robert Pitkin |
 | 1st Soldier | Pendleton Harrison |
+| 1st Soldier; Sergeant Boston Corbett | Pendleton Harrison |
 | 2nd Congressman | Willard Foster |
+| 2nd Congressman; Garrett | Willard Foster |
+| 2nd Soldier; Ned Spangler | Clancy Cooper |
 | A Waiter | Horace McNally |
 | Bill Garrett | Henry Hull Jr. |
 | Carland | Frank Bendtsen |
+| Carland | Franklin Bendsten |
+| Colonel Conger; Parker | William Hitch |
 | Davy Herold | Sam Byrd |
 | Deery | John L Kearney |
+| Deery; Murphy | John L Kearney |
 | Ensemble | Douglas Stark |
 | Ensemble | Elaine Kent |
 | Ensemble | Ellen Morgan |
@@ -433,11 +515,13 @@ No pre-Broadway engagement recorded.
 | John Wilkes Booth | Richard Waring |
 | Lewis Paine | John Morny |
 | Lieut. Baker | Howard Ferguson |
+| Lieut. Baker; Officer | Howard Ferguson |
 | Lieut. Doherty | L Lawrence Weber |
 | Lloyd | Frank McCormack |
 | Louise | Lily Brent |
 | Major Rathbone | Blaine Harris |
 | Miss Clara Harris | Gloria Washburn |
+| Mrs. Garrett; Mrs. Lincoln | Mary Dorne |
 | Mrs. Lincoln | Mary Dorne |
 | Ned Spangler | Clancy Cooper |
 | Parker | William Hitch |
@@ -453,6 +537,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -461,18 +549,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Felix Brentano |
 | director (staging) | Felix Brentano |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph M Gaites |
 | producer | Joseph M Gaites |
 
 ## Stage Crew
@@ -485,7 +576,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Source Material | Philip Van Doren Stern |
+| Writer | Elmer Harris |
 
 ## Box Office
 

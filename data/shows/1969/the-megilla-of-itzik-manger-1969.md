@@ -72,6 +72,48 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ahasueras; Mordechai"
+      performer: "Pesach Burstein"
+      person_id: "88958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fanfosso; Fastrigosso; Interlocuter"
+      performer: "Mike Burstyn"
+      person_id: "79574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vayzatha; Second Interlocutor"
+      performer: "Ariel Furman"
+      person_id: "6535"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Haman; Fanfosso's Daughter; Tailor"
+      performer: "Zisha Gold"
+      person_id: "112602"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Esther; 1st Girl; 2nd Girl; Tailor's Apprentice"
+      performer: "Evelyn Kingsley"
+      person_id: "32925"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vashti; Zeresh; Innkeeper; Various Mothers"
+      performer: "Lillian Lux"
+      person_id: "67458"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -86,6 +128,15 @@ people:
       person_id: "99980"
   producers:
     - role: "producer"
+      name: "Solomon Sagall"
+      person_id: "100499"
+    - role: "Producer"
+      name: "Zvi Kolitz"
+      person_id: "pbp-zvikolitz"
+    - role: "Producer"
+      name: "Alice Peerce"
+      person_id: "pbp-alicepeerce"
+    - role: "Producer"
       name: "Solomon Sagall"
       person_id: "100499"
   crew: []
@@ -153,6 +204,7 @@ sources:
 | --- | --- |
 | Opened | 1969-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-04-27 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -170,16 +222,26 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | 1st Girl | Evelyn Kingsley |
 | Ahasueras | Pesach Burstein |
+| Ahasueras; Mordechai | Pesach Burstein |
+| Esther; 1st Girl; 2nd Girl; Tailor's Apprentice | Evelyn Kingsley |
+| Fanfosso; Fastrigosso; Interlocuter | Mike Burstyn |
 | Haman | Zisha Gold |
+| Haman; Fanfosso's Daughter; Tailor | Zisha Gold |
 | Interlocutor | Michael Burstein |
 | Various Mothers | Lillian Lux |
+| Vashti; Zeresh; Innkeeper; Various Mothers | Lillian Lux |
 | Vayzatha | Ariel Furman |
+| Vayzatha; Second Interlocutor | Ariel Furman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -201,6 +263,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alice Peerce, Solomon Sagall, Zvi Kolitz |
 | producer | Solomon Sagall |
 
 ## Stage Crew
@@ -213,7 +276,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation | Samuel Bunim |
+| Book | Dov Seltzer, Hayim Hefer, Itzik Manger, Samuel Bunim |
+| English Commentaries | Joe Darion |
+| Lyrics | Dov Seltzer, Hayim Hefer, Itzik Manger, Samuel Bunim |
+| Music | Dov Seltzer |
 
 ## Box Office
 

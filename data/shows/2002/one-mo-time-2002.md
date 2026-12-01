@@ -7,13 +7,13 @@ aliases: []
 show_type: "revue"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-02-21"
   opening: "2002-03-06"
-  closing: null
+  closing: "2002-03-24"
 counts:
-  previews: null
+  previews: 16
   performances: 21
   intermissions: 1
 runtime_minutes: null
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "2002-03-06"
-      end: null
+      end: "2002-03-24"
       note: null
   pre_broadway:
     flagged: false
@@ -86,10 +86,47 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Carol Woods"
+      person_id: "14844"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Theatre Owner"
+      performer: "John Ahlin"
+      person_id: "56746"
+      covers: null
+      start: null
+      end: null
+    - character: "Thelma"
+      performer: "Enga Davis"
+      person_id: "31016"
+      covers: null
+      start: null
+      end: null
+    - character: "Papa Du"
+      performer: "Eugene Fleming"
+      person_id: "32350"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Orange Kellin"
+      person_id: "86107"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Lars Edegran"
+      person_id: "pbp-larsedegran"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Topsy Chapman"
+      person_id: "pbp-topsychapman"
     - department: "direction"
       role: "choreographer"
       name: "Eddie D Robinson"
@@ -98,6 +135,14 @@ people:
       role: "director"
       name: "Vernel Bagneris"
       person_id: "106985"
+    - department: "direction"
+      role: "Director"
+      name: "Vernel Bagneris"
+      person_id: "106985"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Eddie D Robinson"
+      person_id: "26717"
     - department: "design"
       role: "hair and wig designer"
       name: "Bettie O Rogers"
@@ -118,6 +163,46 @@ people:
       role: "costume designer"
       name: "Toni Leslie James"
       person_id: "105802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Campbell Baird"
+      person_id: "14102"
+    - department: "design"
+      role: "Costume Design"
+      name: "Toni Leslie James"
+      person_id: "105802"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John McKernon"
+      person_id: "58124"
+    - department: "design"
+      role: "Sound Design"
+      name: "Kurt Kellenberger"
+      person_id: "64223"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Bettie Rogers"
+      person_id: "10435"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Bonnie McCoy"
+      person_id: "12435"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "David Evans Morris"
+      person_id: "pbp-davidevansmorris"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Julie Doyle"
+      person_id: "pbp-juliedoyle"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Chris Akins"
+      person_id: "17668"
   producers:
     - role: "producer (in association with)"
       name: "Bob Boyett"
@@ -128,6 +213,15 @@ people:
     - role: "producer"
       name: "Williamstown Theatre Festival"
       person_id: "111746"
+    - role: "Producer"
+      name: "The Williamstown Theatre Festival"
+      person_id: "pbp-thewilliamstowntheatrefestival"
+    - role: "Williamstown Theatre Festival Producer"
+      name: "Michael Ritchie"
+      person_id: "79112"
+    - role: "Associate Producer"
+      name: "Lisa Albright"
+      person_id: "67949"
   crew:
     - role: "production stage manager"
       name: "Grayson Meritt"
@@ -138,6 +232,15 @@ people:
     - role: "stage manager"
       name: "Leila Knox"
       person_id: "65846"
+    - role: "Production Stage Manager"
+      name: "Grayson Meritt"
+      person_id: "41857"
+    - role: "Stage Manager"
+      name: "Leila Knox"
+      person_id: "65846"
+    - role: "Assistant Stage Manager"
+      name: "John Ahlin"
+      person_id: "56746"
   orchestra:
     - instrument: "piano"
       performer: "Conal Fowkes"
@@ -154,6 +257,26 @@ people:
     - instrument: "clarinet"
       performer: "Orange Kellin"
       person_id: "86107"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Orange Kellin"
+      person_id: "86107"
+      chair: null
+    - instrument: "Drums & Percussion"
+      performer: "Kenneth Sara"
+      person_id: "63443"
+      chair: null
+    - instrument: "Piano"
+      performer: "Conal Fowkes"
+      person_id: "19414"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Mark Braud"
+      person_id: "74592"
+      chair: null
+    - instrument: "Tuba"
+      performer: "Walter Payton"
+      person_id: "pbp-walterpayton"
       chair: null
   replacements: []
 box_office:
@@ -209,12 +332,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No closing date recorded."
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -249,13 +368,14 @@ One Mo' Time is a musical revue conceived by Vernel Bagneris. It is an evening o
 | Field | Value |
 | --- | --- |
 | Opened | 2002-03-06 |
-| Previewed from | — |
-| Closed | open-ended |
+| Previewed from | 2002-02-21 |
+| Previews | 16 |
+| Closed | 2002-03-24 |
 | Performances | 21 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -273,21 +393,35 @@ No pre-Broadway engagement recorded.
 | Theatre Owner | John Ahlin |
 | Thelma | Enga Davis |
 | Thelma | Rosalind Brown |
+| Unnamed role | Carol Woods |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Papa Du | Eugene Fleming | Understudy/Swing |
+| Theatre Owner | John Ahlin | Understudy/Swing |
+| Thelma | Enga Davis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
-No music credits recorded.
+| Role | Person |
+| --- | --- |
+| Musical Supervisor | Orange Kellin |
+| Vocal Arrangements | Lars Edegran, Topsy Chapman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Eddie D Robinson |
+| Director | Vernel Bagneris |
 | choreographer | Eddie D Robinson |
 | director | Vernel Bagneris |
 
@@ -295,6 +429,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Julie Doyle |
+| Assistant Lighting Designer | Chris Akins, John Demous |
+| Assistant Scenic Designer | David Evans Morris |
+| Associate Costume Designer | Bonnie McCoy |
+| Costume Design | Toni Leslie James |
+| Hair and Wig Design | Bettie Rogers |
+| Lighting Design | John McKernon |
+| Scenic Design | Campbell Baird |
+| Sound Design | Kurt Kellenberger |
 | costume designer | Toni Leslie James |
 | hair and wig designer | Bettie O Rogers |
 | lighting designer | John McKernon |
@@ -305,6 +448,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Lisa Albright |
+| Casting | Amy Christopher |
+| Company Manager | Rick Shulman |
+| General Manager | Albert Poland |
+| General Press Representative | The Pete Sanders Group |
+| Marketing | The Walton Group |
+| Press Representative | Glenna Freedman, Pete Sanders, Rick Miramontez |
+| Producer | The Williamstown Theatre Festival |
+| Special Marketing | Irene Gandy |
+| Williamstown Theatre Festival Producer | Michael Ritchie |
 | advertising | Inc. Serino Coyne |
 | associate producer | Lisa Albright |
 | casting | Amy Christopher |
@@ -319,6 +473,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John Ahlin |
+| Production Stage Manager | Grayson Meritt |
+| Stage Manager | Leila Knox |
 | assistant stage manager | John Ahlin |
 | production stage manager | Grayson Meritt |
 | stage manager | Leila Knox |
@@ -327,6 +484,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Clarinet | Orange Kellin |
+| Drums & Percussion | Kenneth Sara |
+| Piano | Conal Fowkes |
+| Trumpet | Mark Braud |
+| Tuba | Walter Payton |
 | clarinet | Orange Kellin |
 | drums & percussion | Kenneth Sara |
 | piano | Conal Fowkes |
@@ -336,6 +498,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Technical Supervisor | David Howe |
+| Book | Vernel Bagneris |
+| Creative Consultant | Pepsi Bethel |
+| Dance Captain | Enga Davis |
+| In Association with | Bob Boyett |
+| Music Arrangements | Lars Edegran, Orange Kellin |
+| Music Performed by | The New Orleans Blue Serenaders |
+| Photographer | Carol Rosegg |
+| Technical Supervisor | Neil A Mazzella |
 | creative consultant | Pepsi Bethel |
 | dance captain | Enga Davis |
 | production photographer | Carol Rosegg |
@@ -373,14 +544,9 @@ One Mo' Time follows an evening of African-American vaudeville at the Lyric Thea
 
 ## Data Gaps
 
-- No closing date recorded.
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

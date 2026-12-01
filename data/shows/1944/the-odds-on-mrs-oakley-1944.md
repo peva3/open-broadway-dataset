@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1944-10-02"
       end: "1944-10-21"
@@ -122,12 +122,23 @@ people:
       role: "director"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Robert Reud"
+      person_id: "94727"
+    - role: "Producer"
       name: "Robert Reud"
       person_id: "94727"
   crew: []
@@ -187,7 +198,7 @@ sources:
 
 # The Odds on Mrs. Oakley
 
-*Original play · opened 02 October 1944 at the Cort Theatre (Broadway), New York*
+*Original play · opened 02 October 1944 at the Cort Theatre, New York*
 
 ## Run
 
@@ -195,11 +206,12 @@ sources:
 | --- | --- |
 | Opened | 1944-10-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-10-21 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -229,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -237,18 +253,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Sircom |
 | director | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Reud |
 | producer | Robert Reud |
 
 ## Stage Crew
@@ -263,6 +282,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harry Segall |
 | playwright | Harry Segall |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1933-05-16"
-  closing: null
+  closing: "1933-06-10"
 counts:
   previews: null
   performances: 34
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1933-05-16"
-      end: null
+      end: "1933-06-10"
       note: null
   pre_broadway:
     flagged: false
@@ -108,8 +108,18 @@ people:
       role: "director (staging)"
       name: "Harlan Briggs"
       person_id: "43169"
+    - department: "direction"
+      role: "Staging"
+      name: "Harlan Briggs"
+      person_id: "43169"
   producers:
     - role: "producer"
+      name: "O E Wee"
+      person_id: "85604"
+    - role: "Producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "O E Wee"
       person_id: "85604"
   crew: []
@@ -148,7 +158,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -170,7 +179,7 @@ sources:
 
 # It's a Wise Child
 
-*Revival play · opened 16 May 1933 at the Hudson Theatre (Broadway), New York*
+*Revival play · opened 16 May 1933 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -178,12 +187,13 @@ sources:
 | --- | --- |
 | Opened | 1933-05-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1933-06-10 |
 | Performances | 34 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -210,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +232,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Harlan Briggs |
 | director (staging) | Harlan Briggs |
 
 ## Design
@@ -228,6 +243,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal, O E Wee |
 | producer | O E Wee |
 
 ## Stage Crew
@@ -242,6 +258,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laurence E Johnson |
 | playwright | Laurence E Johnson |
 
 ## Box Office
@@ -262,7 +279,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

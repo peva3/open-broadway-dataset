@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1995-03-02"
   opening: "1995-03-30"
   closing: "1995-08-27"
 counts:
-  previews: null
+  previews: 31
   performances: 173
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "1995-03-30"
       end: "1995-08-27"
@@ -156,7 +156,57 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Augustus Coverly; Gus Coverly"
+      performer: "John Griffin"
+      person_id: "57592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chloë Coverly"
+      performer: "Haviland Morris"
+      person_id: "44663"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Chloë Coverly; Thomasina Coverly"
+      performer: "Mary Bacon"
+      person_id: "75575"
+      covers: null
+      start: null
+      end: null
+    - character: "Hannah Jarvis; Lady Croom"
+      performer: "Gloria Biegler"
+      person_id: "41025"
+      covers: null
+      start: null
+      end: null
+    - character: "Augustus Coverly; Gus Coverly"
+      performer: "Josh Bromberg"
+      person_id: "60291"
+      covers: null
+      start: null
+      end: null
+    - character: "Bernard Nightingale; Captain Brice, RN"
+      performer: "Terrence Caza"
+      person_id: "103486"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Brice, RN; Ezra Chater; Jellaby; Richard Noakes"
+      performer: "Anderson Matthews"
+      person_id: "4508"
+      covers: null
+      start: null
+      end: null
+    - character: "Septimus Hodge; Valentine Coverly"
+      performer: "Don Reilly"
+      person_id: "24081"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -170,6 +220,18 @@ people:
       person_id: "60370"
     - department: "music"
       role: "musical supervisor"
+      name: "Steven Edis"
+      person_id: "101642"
+    - department: "music"
+      role: "Musical Director"
+      name: "Joshua Rosenblum"
+      person_id: "60370"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Jeremy Sams"
+      person_id: "54751"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Steven Edis"
       person_id: "101642"
     - department: "direction"
@@ -188,6 +250,34 @@ people:
       role: "director"
       name: "Trevor Nunn"
       person_id: "106147"
+    - department: "direction"
+      role: "Director"
+      name: "Trevor Nunn"
+      person_id: "106147"
+    - department: "direction"
+      role: "Movement Director"
+      name: "Jane Gibson"
+      person_id: "pbp-janegibson"
+    - department: "direction"
+      role: "LCT Casting Director"
+      name: "Daniel Swee"
+      person_id: "21074"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
+    - department: "direction"
+      role: "Royal National Theatre Director"
+      name: "Richard Eyre"
+      person_id: "92701"
     - department: "design"
       role: "sound designer"
       name: "Charles Bugbee III"
@@ -204,10 +294,35 @@ people:
       role: "lighting designer"
       name: "Paul Pyant"
       person_id: "87923"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mark Thompson"
+      person_id: "74821"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Pyant"
+      person_id: "87923"
+    - department: "design"
+      role: "Sound Design"
+      name: "Charles Bugbee III"
+      person_id: "16020"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "Original Producer"
+      name: "National Theatre"
+      person_id: "pbp-nationaltheatre"
   crew:
     - role: "production stage manager"
       name: "Alan Hall"
@@ -216,6 +331,15 @@ people:
       name: "Jeff Hamlin"
       person_id: "54180"
     - role: "stage manager"
+      name: "Ruth E Rinklin"
+      person_id: "97133"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Production Stage Manager"
+      name: "Alan Hall"
+      person_id: "1834"
+    - role: "Stage Manager"
       name: "Ruth E Rinklin"
       person_id: "97133"
   orchestra: []
@@ -423,11 +547,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -454,7 +575,7 @@ sources:
 
 # Arcadia
 
-*Original play · opened 30 March 1995 at the Vivian Beaumont Theatre, New York*
+*Original play · opened 30 March 1995 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -465,12 +586,13 @@ Arcadia is a 1993 stage play written by English playwright Tom Stoppard, which e
 | Field | Value |
 | --- | --- |
 | Opened | 1995-03-30 |
-| Previewed from | — |
+| Previewed from | 1995-03-02 |
+| Previews | 31 |
 | Closed | 1995-08-27 |
 | Performances | 173 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -482,8 +604,10 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Augustus Coverly | John Griffin |
+| Augustus Coverly; Gus Coverly | John Griffin |
 | Bernard Nightingale | Victor Garber |
 | Captain Brice, RN | David Manis |
+| Chloë Coverly | Haviland Morris |
 | Ezra Chater | Paul Giamatti |
 | Gus Coverly | Josh Bromberg |
 | Hannah Jarvis | Blair Brown |
@@ -504,12 +628,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Augustus Coverly; Gus Coverly | Josh Bromberg | Understudy/Swing |
+| Bernard Nightingale; Captain Brice, RN | Terrence Caza | Understudy/Swing |
+| Captain Brice, RN; Ezra Chater; Jellaby; Richard Noakes | Anderson Matthews | Understudy/Swing |
+| Chloë Coverly; Thomasina Coverly | Mary Bacon | Understudy/Swing |
+| Hannah Jarvis; Lady Croom | Gloria Biegler | Understudy/Swing |
+| Septimus Hodge; Valentine Coverly | Don Reilly | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Jeremy Sams |
+| Musical Director | Joshua Rosenblum |
+| Musical Supervisor | Steven Edis |
 | composer (incidental music) | Jeremy Sams |
 | musical director | Joshua Rosenblum |
 | musical supervisor | Steven Edis |
@@ -518,6 +656,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Trevor Nunn |
+| LCT Artistic Director | Andre Bishop |
+| LCT Casting Director | Daniel Swee |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
+| Movement Director | Jane Gibson |
+| Royal National Theatre Director | Richard Eyre |
 | director | Trevor Nunn |
 | lct casting director | Daniel Swee |
 | lct director of development | Hattie K Jutagir |
@@ -527,6 +672,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mark Thompson |
+| Lighting Design | Paul Pyant |
+| Scenic Design | Mark Thompson |
+| Sound Design | Charles Bugbee III |
 | costume designer | Mark Thompson |
 | lighting designer | Paul Pyant |
 | poster designer | James McMullan |
@@ -536,6 +685,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Edward J Nelson |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Representative | Merle Debuskey |
+| Original Producer | National Theatre |
+| Producer | Lincoln Center Theater |
 | advertising | Russek Advertising |
 | company manager | Edward J Nelson |
 | lct general manager | Steven C Callahan |
@@ -546,6 +702,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Production Manager | Jeff Hamlin |
+| Production Stage Manager | Alan Hall |
+| Stage Manager | Ruth E Rinklin |
 | lct production manager | Jeff Hamlin |
 | production stage manager | Alan Hall |
 | stage manager | Ruth E Rinklin |
@@ -558,6 +717,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dialect Coach | Elizabeth Smith |
+| LCT Dramaturg | Anne Cattaneo |
+| Musical Coordinator | Seymour Red Press |
+| Writer | Tom Stoppard |
 | dialect coach | Elizabeth Smith |
 | lct dramaturg | Anne Cattaneo |
 | musical coordinator | "Red" Seymour Press |
@@ -603,13 +766,9 @@ In 1809, Thomasina Coverly, the daughter of the house, is a precocious teenager 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

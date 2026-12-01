@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1999-12-07"
   opening: "1999-12-15"
   closing: "2000-05-14"
 counts:
-  previews: null
+  previews: 10
   performances: 173
   intermissions: 0
 runtime_minutes: null
@@ -177,7 +177,182 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Emperor Joseph II of Austria"
+      performer: "David McCallum"
+      person_id: "22047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Citizen of Vienna"
+      performer: "Jeffrey Bean"
+      person_id: "54273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teresa Salieri/Citizen of Vienna"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Citizen of Vienna"
+      performer: "Geoffrey Blaisdell"
+      person_id: "38182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venticello II"
+      performer: "Jake Broder"
+      person_id: "51084"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Venticello I"
+      performer: "Charles Janasz"
+      person_id: "16532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salieri's Cook/Citizen of Vienna"
+      performer: "Robert Machray"
+      person_id: "94478"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Citizen of Vienna"
+      performer: "Dan Mason"
+      person_id: "20696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Katherina Cavalieri/Citizen of Vienna"
+      performer: "Kate Miller"
+      person_id: "62089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Servant/Citizen of Vienna"
+      performer: "Kevin Orton"
+      person_id: "63693"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Domo/Citizen of Vienna"
+      performer: "John Rainer"
+      person_id: "58390"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Salieri's Valet/Citizen of Vienna"
+      performer: "William Ryall"
+      person_id: "111426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kapellmeister Bonno"
+      performer: "John Towey"
+      person_id: "58688"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Antonio Salieri"
+      performer: "Rocco Sisto"
+      person_id: "95228"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio Salieri"
+      performer: "Charles Janasz"
+      person_id: "16532"
+      covers: null
+      start: null
+      end: null
+    - character: "Wolfgang Amadeus Mozart"
+      performer: "Jake Broder"
+      person_id: "51084"
+      covers: null
+      start: null
+      end: null
+    - character: "Constanze Weber; Teresa Salieri"
+      performer: "Kate Miller"
+      person_id: "62089"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Johann Kilian Von Strack"
+      performer: "William Ryall"
+      person_id: "111426"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Orsini-Rosenberg"
+      performer: "John Rainer"
+      person_id: "58390"
+      covers: null
+      start: null
+      end: null
+    - character: "Baron van Swieten"
+      performer: "Robert Machray"
+      person_id: "94478"
+      covers: null
+      start: null
+      end: null
+    - character: "Venticello I"
+      performer: "Dan Mason"
+      person_id: "20696"
+      covers: null
+      start: null
+      end: null
+    - character: "Venticello II"
+      performer: "Kevin Orton"
+      person_id: "63693"
+      covers: null
+      start: null
+      end: null
+    - character: "Major Domo; Salieri's Valet"
+      performer: "Geoffrey Blaisdell"
+      person_id: "38182"
+      covers: null
+      start: null
+      end: null
+    - character: "Kapellmeister Bonno; Salieri's Cook"
+      performer: "Jeffrey Bean"
+      person_id: "54273"
+      covers: null
+      start: null
+      end: null
+    - character: "Katherina Cavalieri"
+      performer: "Glynis Bell"
+      person_id: "41177"
+      covers: null
+      start: null
+      end: null
+    - character: "Emperor Joseph II of Austria"
+      performer: "John Towey"
+      person_id: "58688"
+      covers: null
+      start: null
+      end: null
+    - character: "Servants"
+      performer: "Brian Rardin"
+      person_id: "12934"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -185,6 +360,22 @@ people:
       role: "director"
       name: "Peter Hall"
       person_id: "89204"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hall"
+      person_id: "89204"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Gari Jones"
+      person_id: "pbp-garijones"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Cordelia Monsey"
+      person_id: "19730"
+    - department: "direction"
+      role: "Center Theatre Group / Ahmanson Theatre Artistic / Producing Director"
+      name: "Gordon Davidson"
+      person_id: "41263"
     - department: "design"
       role: "sound designer"
       name: "Matt McKenzie"
@@ -205,6 +396,26 @@ people:
       role: "scenic designer"
       name: "William Dudley"
       person_id: "110522"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Dudley"
+      person_id: "110522"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paule Constable"
+      person_id: "88198"
+    - department: "design"
+      role: "Sound Design"
+      name: "Matt McKenzie"
+      person_id: "76609"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Nancy Thun"
+      person_id: "83600"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "Tony Simpson"
+      person_id: "105968"
   producers:
     - role: "producer"
       name: "Kim Poster"
@@ -215,6 +426,30 @@ people:
     - role: "producer (in association with)"
       name: "Old Ivy Productions"
       person_id: "85703"
+    - role: "Producer"
+      name: "Kim Poster"
+      person_id: "63814"
+    - role: "Producer"
+      name: "PW Productions Ltd"
+      person_id: "86528"
+    - role: "Producer"
+      name: "Adam Epstein"
+      person_id: "pbp-adamepstein"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Associate Producer"
+      name: "Old Ivy Productions"
+      person_id: "85703"
+    - role: "Associate Producer"
+      name: "Bradley R. Bernstein"
+      person_id: "pbp-bradleyrbernstein"
+    - role: "Associate Producer"
+      name: "Marc Epstein"
+      person_id: "71999"
   crew:
     - role: "stage manager"
       name: "Allison Sommers"
@@ -228,6 +463,18 @@ people:
     - role: "production stage manager"
       name: "Susie Cordon"
       person_id: "102263"
+    - role: "Production Manager"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - role: "Production Stage Manager"
+      name: "Susie Cordon"
+      person_id: "102263"
+    - role: "Stage Manager"
+      name: "Allison Sommers"
+      person_id: "3884"
+    - role: "Assistant Stage Manager"
+      name: "Brian Rardin"
+      person_id: "12934"
   orchestra: []
   replacements: []
 box_office:
@@ -403,11 +650,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -446,7 +690,8 @@ The play makes significant use of the music of Mozart, Salieri and other compose
 | Field | Value |
 | --- | --- |
 | Opened | 1999-12-15 |
-| Previewed from | — |
+| Previewed from | 1999-12-07 |
+| Previews | 10 |
 | Closed | 2000-05-14 |
 | Performances | 173 |
 | Intermissions | 0 |
@@ -470,25 +715,57 @@ No pre-Broadway engagement recorded.
 | Constanze Weber | Cindy Katz |
 | Count Johann Kilian Von Strack | JP Linton |
 | Count Orsini-Rosenberg | Terence Rigby |
+| Emperor Joseph II of Austria | David McCallum |
 | Guiseppe Bonno | John Towey |
 | Joseph II | David McCallum |
+| Kapellmeister Bonno | John Towey |
 | Katherina Cavalieri | Kate Miller |
+| Katherina Cavalieri/Citizen of Vienna | Kate Miller |
+| Major Domo/Citizen of Vienna | John Rainer |
 | Salieri's Cook | Robert Machray |
+| Salieri's Cook/Citizen of Vienna | Robert Machray |
 | Salieri's Valet | William Ryall |
+| Salieri's Valet/Citizen of Vienna | William Ryall |
 | Servant | Brian Rardin |
 | Servant | Dan Mason |
 | Servant | Geoffrey Blaisdell |
 | Servant | Jeffrey Bean |
 | Servant | John Rainer |
 | Servant | Kevin Orton |
+| Servant/Citizen of Vienna | Dan Mason |
+| Servant/Citizen of Vienna | Geoffrey Blaisdell |
+| Servant/Citizen of Vienna | Jeffrey Bean |
+| Servant/Citizen of Vienna | Kevin Orton |
 | Teresa Salieri | Glynis Bell |
+| Teresa Salieri/Citizen of Vienna | Glynis Bell |
+| Venticello I | Charles Janasz |
+| Venticello II | Jake Broder |
 | Wolfgang Amadeus Mozart | Michael Sheen |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio Salieri | Charles Janasz | Understudy/Swing |
+| Antonio Salieri | Rocco Sisto | Understudy/Swing |
+| Baron van Swieten | Robert Machray | Understudy/Swing |
+| Constanze Weber; Teresa Salieri | Kate Miller | Understudy/Swing |
+| Count Johann Kilian Von Strack | William Ryall | Understudy/Swing |
+| Count Orsini-Rosenberg | John Rainer | Understudy/Swing |
+| Emperor Joseph II of Austria | John Towey | Understudy/Swing |
+| Kapellmeister Bonno; Salieri's Cook | Jeffrey Bean | Understudy/Swing |
+| Katherina Cavalieri | Glynis Bell | Understudy/Swing |
+| Major Domo; Salieri's Valet | Geoffrey Blaisdell | Understudy/Swing |
+| Servants | Brian Rardin | Understudy/Swing |
+| Venticello I | Dan Mason | Understudy/Swing |
+| Venticello II | Kevin Orton | Understudy/Swing |
+| Wolfgang Amadeus Mozart | Jake Broder | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -498,12 +775,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Cordelia Monsey, Gari Jones |
+| Center Theatre Group / Ahmanson Theatre Artistic / Producing Director | Gordon Davidson |
+| Director | Peter Hall |
 | director | Peter Hall |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | Tony Simpson |
+| Associate Scenic Design | Nancy Thun |
+| Lighting Design | Paule Constable |
+| Scenic Design | William Dudley |
+| Sound Design | Matt McKenzie |
 | associate lighting designer | Tony Simpson |
 | associate scenic designer | Nancy Thun |
 | lighting designer | Paule Constable |
@@ -514,6 +799,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Bradley R. Bernstein, Marc Epstein, Old Ivy Productions |
+| Company Manager | LA Glassburn |
+| General Manager | 101 Productions, Ltd. |
+| General Press Representative | Aperture Public Relations |
+| Press Representative | Adrian Bryan Brown, Jackie Green, Steven Padla |
+| Producer | Adam Epstein, Center Theatre Group, Clear Channel Entertainment, Kim Poster, PW Productions Ltd |
+| UK Casting | Gillian Diamond |
+| UK Marketing | A. K. A. Ltd. |
+| US Casting | Pat McCorkle |
+| US Marketing | The Nancy Richards Group |
 | associate producer | Marc Epstein |
 | company manager | LA Glassburn |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -525,6 +821,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brian Rardin |
+| Production Manager | Peter Fulbright |
+| Production Stage Manager | Susie Cordon |
+| Stage Manager | Allison Sommers |
 | assistant stage manager | Brian Rardin |
 | production manager | Peter Fulbright |
 | production stage manager | Susie Cordon |
@@ -538,6 +838,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Joan Marcus |
+| Technical Supervisor | Tech Production Services, Inc. |
+| Writer | Peter Shaffer |
 | playwright | Peter Shaffer |
 | technical supervisor | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Irving Berlin |
@@ -585,13 +888,9 @@ Salieri recounts how for the next thirty years, he was honored as the "greatest"
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

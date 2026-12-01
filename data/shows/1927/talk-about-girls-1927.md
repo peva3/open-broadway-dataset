@@ -324,7 +324,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Charles Parsons; Ensemble"
+      performer: "Floyd Marion"
+      person_id: "34391"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J. W. Savage"
+      performer: "Bernard J McOwen"
+      person_id: "9620"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie; Ensemble"
+      performer: "Lillian Michel"
+      person_id: "67480"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Henry Quill"
+      performer: "Robert Jarvis"
+      person_id: "94304"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -344,6 +371,14 @@ people:
       role: "orchestrator"
       name: "Stephen Jones"
       person_id: "101302"
+    - department: "music"
+      role: "Musical Director"
+      name: "Louis Gress"
+      person_id: "69101"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Stephen Jones"
+      person_id: "101302"
     - department: "direction"
       role: "director"
       name: "Daniel Kusell"
@@ -356,6 +391,18 @@ people:
       role: "choreographer"
       name: "Sammy Lee"
       person_id: "98282"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Kusell"
+      person_id: "20975"
+    - department: "direction"
+      role: "Staging"
+      name: "John Harwood"
+      person_id: "57668"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Sammy Lee"
+      person_id: "98282"
     - department: "design"
       role: "costume designer"
       name: "Gertrude Johnson"
@@ -364,10 +411,24 @@ people:
       role: "scenic designer"
       name: "Walter Harvey"
       person_id: "109099"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Walter Harvey"
+      person_id: "109099"
+    - department: "design"
+      role: "Costume Design"
+      name: "Gertrude Johnson"
+      person_id: "40271"
   producers:
     - role: "producer"
       name: "Harry H Oshrin"
       person_id: "44017"
+    - role: "Producer"
+      name: "Harry H Oshrin"
+      person_id: "44017"
+    - role: "Producer"
+      name: "Sam H Grisman"
+      person_id: "98097"
   crew: []
   orchestra: []
   replacements: []
@@ -400,12 +461,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -433,6 +492,7 @@ sources:
 | --- | --- |
 | Opened | 1927-06-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-06-25 |
 | Performances | 15 |
 | Intermissions | 0 |
@@ -451,7 +511,9 @@ No pre-Broadway engagement recorded.
 | Abigail | Madelyn Killeen |
 | Andrew Lowe | William Cook |
 | Calvin Lowe | Spencer Charters |
+| Charles Parsons; Ensemble | Floyd Marion |
 | Dan Mason | Andrew Tombes |
+| Elsie; Ensemble | Lillian Michel |
 | Ensemble | Beth Milton |
 | Ensemble | Betty Wright |
 | Ensemble | William Bailey |
@@ -483,6 +545,7 @@ No pre-Broadway engagement recorded.
 | George Grubble | Joseph Smiley |
 | Henry Quill | William Frawley |
 | Henry Quill | Robert Jarvis |
+| J. W. Savage | Bernard J McOwen |
 | J.W. Savage | Bernard McOwen |
 | Jane Riker | Frances Upton |
 | May James | Constance McKenzie |
@@ -495,12 +558,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Henry Quill | Robert Jarvis | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Stephen Jones |
+| Musical Director | Louis Gress |
 | composer | Harold Orlob |
 | lyricist | Irving Caesar |
 | musical director | Louis Gress |
@@ -510,6 +581,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Sammy Lee |
+| Director | Daniel Kusell |
+| Staging | John Harwood |
 | choreographer | Sammy Lee |
 | director | Daniel Kusell |
 | director (staging) | John Harwood |
@@ -518,6 +592,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Gertrude Johnson |
+| Scenic Design | Walter Harvey |
 | costume designer | Gertrude Johnson |
 | scenic designer | Walter Harvey |
 
@@ -525,6 +601,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry H Oshrin, Sam H Grisman |
 | producer | Harry H Oshrin |
 
 ## Stage Crew
@@ -539,6 +616,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Daniel Kusell, William Carey Duncan |
+| From A Play | John Hunter Booth |
+| Lyrics | Irving Caesar |
+| Music | Harold Orlob, Stephen Jones |
+| Music Arrangements | Stephen Jones |
 | bookwriter | Daniel Kusell |
 
 ## Box Office
@@ -560,7 +642,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -569,7 +650,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

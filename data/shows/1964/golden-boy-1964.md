@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-09-23"
   opening: "1964-10-20"
   closing: "1966-03-05"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1964-10-20"
       end: "1966-03-05"
@@ -282,7 +282,129 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Frank"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Driscoll; Ensemble; Reporter"
+      performer: "Bob Daley"
+      person_id: "11970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hoodlum"
+      performer: "Buck Heller"
+      person_id: "13355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; Ensemble"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Louise Quick"
+      person_id: "69585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mabel"
+      performer: "Mabel Robinson"
+      person_id: "71090"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Lamont Washington"
+      person_id: "64541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Les"
+      performer: "Lester Wilson"
+      person_id: "66879"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Lorna Moon"
+      performer: "Sheila Sullivan"
+      person_id: "99653"
+      covers: null
+      start: null
+      end: null
+    - character: "Tom Moody"
+      performer: "Don Crabtree"
+      person_id: "23931"
+      covers: null
+      start: null
+      end: null
+    - character: "Drake; Driscoll"
+      performer: "Bob Daley"
+      person_id: "11970"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Wellington"
+      performer: "Maxwell Glanville"
+      person_id: "77526"
+      covers: null
+      start: null
+      end: null
+    - character: "Eddie Satin"
+      performer: "Louis Gossett, Jr."
+      person_id: "pbp-louisgossettjr"
+      covers: null
+      start: null
+      end: null
+    - character: "Terry"
+      performer: "Baayork Lee"
+      person_id: "8018"
+      covers: null
+      start: null
+      end: null
+    - character: "Lopez"
+      performer: "Harold Pierson"
+      person_id: "43397"
+      covers: null
+      start: null
+      end: null
+    - character: "Frank; Ronnie"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      covers: null
+      start: null
+      end: null
+    - character: "Anna"
+      performer: "Amy Rousselle"
+      person_id: "4425"
+      covers: null
+      start: null
+      end: null
+    - character: "Roxy Gottlieb; Tokio"
+      performer: "Ralph Vucci"
+      person_id: "91213"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe Wellington"
+      performer: "Lamont Washington"
+      person_id: "64541"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -310,6 +432,22 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Assistant Musical Director"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Conductor"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Ralph Burns"
+      person_id: "91023"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -322,6 +460,18 @@ people:
       role: "assistant choreographer"
       name: "Jaime Rogers"
       person_id: "51076"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Penn"
+      person_id: "7233"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Donald McKayle"
+      person_id: "24327"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Jaime Rogers"
+      person_id: "51076"
     - department: "design"
       role: "lighting designer"
       name: "Tharon Musser"
@@ -330,6 +480,22 @@ people:
       role: "settings/costumes/projections"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Projection Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
   producers:
     - role: "associate producer"
       name: "George Platt"
@@ -337,6 +503,15 @@ people:
     - role: "producer"
       name: "Hillard Elkins"
       person_id: "47061"
+    - role: "Producer"
+      name: "Hillard Elkins"
+      person_id: "47061"
+    - role: "Associate Producer"
+      name: "George Platt"
+      person_id: "39251"
+    - role: "Original Producer"
+      name: "Epic"
+      person_id: "pbp-epic"
   crew:
     - role: "production manager"
       name: "Michael Thoma"
@@ -347,8 +522,39 @@ people:
     - role: "assistant stage manager"
       name: "Ralph Vucci"
       person_id: "91213"
+    - role: "Production Manager"
+      name: "Michael Thoma"
+      person_id: "79226"
+    - role: "Stage Manager"
+      name: "Ralph Linn"
+      person_id: "91110"
+    - role: "Assistant Stage Manager"
+      name: "Vincent Lynne"
+      person_id: "107443"
+    - role: "Assistant Stage Manager"
+      name: "Bruce W Stark"
+      person_id: "13259"
+    - role: "Assistant Stage Manager"
+      name: "Ralph Vucci"
+      person_id: "91213"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Nat Horne"
+      person_id: "83725"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Barbara Charles"
+      person_id: "pbp-barbaracharles"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Buck Heller"
+      person_id: "13355"
+      character: "Lopez"
+    - role: "Replacement Performer"
+      name: "Stephen Taylor"
+      person_id: "101413"
+      character: "Terry"
 box_office:
   source: null
   first_week: null
@@ -438,11 +644,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -468,7 +672,7 @@ sources:
 
 # Golden Boy
 
-*Original musical · opened 20 October 1964 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 20 October 1964 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -480,12 +684,13 @@ Based on the 1937 play of the same name by Odets, it focuses on Joe Wellington, 
 | Field | Value |
 | --- | --- |
 | Opened | 1964-10-20 |
-| Previewed from | — |
+| Previewed from | 1964-09-23 |
+| Previews | unknown |
 | Closed | 1966-03-05 |
 | Performances | 568 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -496,10 +701,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al; Ensemble | Albert Popwell |
 | Anna | Jeanette Du Bois |
 | Anna | Jeanette Dubois |
 | Benny | Benny Payne |
 | Drake | Don Crabtree |
+| Driscoll; Ensemble; Reporter | Bob Daley |
 | Eddie Satin | Billy Daniels |
 | Eddie Satin | "ii" Billy Daniels |
 | Ensemble | Stephen Taylor |
@@ -509,7 +716,9 @@ No pre-Broadway engagement recorded.
 | Ensemble | Harold Pierson |
 | Ensemble | Amy Rousselle |
 | Ensemble | Kenneth Scott |
+| Ensemble | Lamont Washington |
 | Ensemble | Lester Wilson |
+| Ensemble | Louise Quick |
 | Ensemble | Mabel Robinson |
 | Ensemble | Marguerite Delain |
 | Ensemble | Baayork Lee |
@@ -517,8 +726,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Robin Miller |
 | Ensemble | Sandy Neal |
 | Ensemble/Other Roles | Lamont Washington |
+| Ensemble; Hoodlum | Buck Heller |
+| Ensemble; Les | Lester Wilson |
+| Ensemble; Mabel | Mabel Robinson |
 | Fight Announcer | Maxwell Glanville |
 | Frank | Louis Gossett |
+| Frank | Louis Gossett, Jr. |
 | Hoodlum | Buck Heller |
 | Joe Wellington | Sammy Davis Jr. |
 | Lola | Lola Falana |
@@ -537,12 +750,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Anna | Amy Rousselle | Understudy/Swing |
+| Drake; Driscoll | Bob Daley | Understudy/Swing |
+| Eddie Satin | Louis Gossett, Jr. | Understudy/Swing |
+| Frank; Ronnie | Albert Popwell | Understudy/Swing |
+| Joe Wellington | Lamont Washington | Understudy/Swing |
+| Lopez | Harold Pierson | Understudy/Swing |
+| Lorna Moon | Sheila Sullivan | Understudy/Swing |
+| Mr. Wellington | Maxwell Glanville | Understudy/Swing |
+| Roxy Gottlieb; Tokio | Ralph Vucci | Understudy/Swing |
+| Terry | Baayork Lee | Understudy/Swing |
+| Tom Moody | Don Crabtree | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ensemble | Nat Horne | Replacement Performer |
+| Ensemble | Barbara Charles | Replacement Performer |
+| Lopez | Buck Heller | Replacement Performer |
+| Terry | Stephen Taylor | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Musical Director | Joyce Brown |
+| Conductor | Joyce Brown |
+| Music Orchestrator | Ralph Burns |
+| Musical Director | Elliot Lawrence |
 | assistant musical director | Joyce Brown |
 | composer | Charles Strouse |
 | dance music arranger | Dorothea Freitag |
@@ -554,6 +792,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Jaime Rogers |
+| Choreographer | Donald McKayle |
+| Director | Arthur Penn |
 | assistant choreographer | Jaime Rogers |
 | choreographer | Donald McKayle |
 | director | Arthur Penn |
@@ -562,6 +803,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Tony Walton |
+| Lighting Design | Tharon Musser |
+| Projection Design | Tony Walton |
+| Scenic Design | Tony Walton |
 | lighting designer | Tharon Musser |
 | settings/costumes/projections | Tony Walton |
 
@@ -569,6 +814,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash, The Blaine Thompson Agency |
+| Associate Producer | George Platt |
+| Company Manager | Sam Pagliaro |
+| General Manager | Joseph Harris |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Original Producer | Epic |
+| Press Representative | Harry Nigro |
+| Producer | Hillard Elkins |
 | advertising | Blaine Thompson |
 | associate producer | George Platt |
 | company manager | Sam Pagliaro |
@@ -581,6 +834,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bruce W Stark, Ralph Vucci, Vincent Lynne |
+| Production Manager | Michael Thoma |
+| Stage Manager | Ralph Linn |
 | assistant stage manager | Ralph Vucci |
 | production manager | Michael Thoma |
 | stage manager | Ralph Linn |
@@ -593,6 +849,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional music scoring | Elliot Lawrence |
+| Based on the play | Clifford Odets |
+| Book | Clifford Odets, William Gibson |
+| Copyist | Scott Fisher |
+| Dance Arrangements | Dorothea Freitag |
+| Lyrics | Lee Adams |
+| Music | Charles Strouse |
+| Music for Fight Ballet Assembled | Dorothea Freitag |
 | copyist | Scott Fisher |
 | source material (based on play) | Clifford Odets |
 
@@ -623,15 +887,14 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

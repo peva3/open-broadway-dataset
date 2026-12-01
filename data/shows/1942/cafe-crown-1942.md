@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1942-01-23"
       end: "1942-05-23"
@@ -191,6 +191,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sam"
+      performer: "Jay Adler"
+      person_id: "53230"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Burton"
+      performer: "George Petrie"
+      person_id: "90503"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -203,12 +217,30 @@ people:
       role: "orchestra director"
       name: "Morris Stonzek"
       person_id: "81885"
+    - department: "direction"
+      role: "Orchestra Director"
+      name: "Morris Stonzek"
+      person_id: "81885"
+    - department: "direction"
+      role: "Staging"
+      name: "Elia Kazan"
+      person_id: "29305"
     - department: "design"
       role: "scenic designer"
       name: "Boris Aronson"
       person_id: "12475"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
   producers:
     - role: "producer"
+      name: "Carly Wharton"
+      person_id: "14584"
+    - role: "Producer"
+      name: "Martin Gabel"
+      person_id: "75255"
+    - role: "Producer"
       name: "Carly Wharton"
       person_id: "14584"
   crew:
@@ -218,8 +250,18 @@ people:
     - role: "stage manager"
       name: "Wil Washcoe"
       person_id: "109821"
+    - role: "Stage Manager"
+      name: "Wil Washcoe"
+      person_id: "109821"
+    - role: "Assistant Stage Manager"
+      name: "Brand Harvey"
+      person_id: "12638"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Zero Mostel"
+      person_id: "112582"
+      character: "Patron"
 box_office:
   source: null
   first_week: null
@@ -277,7 +319,7 @@ sources:
 
 # Cafe Crown
 
-*Original play · opened 23 January 1942 at the Cort Theatre (Broadway), New York*
+*Original play · opened 23 January 1942 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -293,11 +335,12 @@ A musical version with the same name premiered in 1964. It had music by Albert H
 | --- | --- |
 | Opened | 1942-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-05-23 |
 | Performances | 141 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -314,6 +357,7 @@ No pre-Broadway engagement recorded.
 | David Cole | Morris Carnovsky |
 | Florist | Michael Gorrin |
 | George Burton | George Petrie |
+| George Burton | George Petrie |
 | Hymie | Sam Jaffe |
 | Ida Polan | Mitzi Hajos |
 | Jacobson | Frank Gould |
@@ -327,6 +371,7 @@ No pre-Broadway engagement recorded.
 | Newspaper Man | Abraham J Spelvin |
 | Norma Cole | Mary Mason |
 | Rubin | Jed Cogut |
+| Sam | Jay Adler |
 | Sam | "ii" Jay Adler |
 | Toplitz | Eduard Franz |
 | Waiter | John Brone |
@@ -338,6 +383,12 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Patron | Zero Mostel | Replacement Performer |
+
 ## Music
 
 No music credits recorded.
@@ -346,6 +397,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Orchestra Director | Morris Stonzek |
+| Staging | Elia Kazan |
 | director (staging) | Elia Kazan |
 | orchestra director | Morris Stonzek |
 
@@ -353,12 +406,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Boris Aronson |
 | scenic designer | Boris Aronson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Milton Baron |
+| Press Representative | James D Proctor, Peggy Phillips |
+| Producer | Carly Wharton, Martin Gabel |
 | general manager | Milton Baron |
 | press representative | J D Proctor |
 | producer | Carly Wharton |
@@ -367,6 +424,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Brand Harvey |
+| Stage Manager | Wil Washcoe |
 | assistant stage manager | Brand Harvey |
 | stage manager | Wil Washcoe |
 
@@ -378,6 +437,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Supervisor | Wil Washcoe |
+| Theatre Owner/Operator | 138 West 48th St. Theatre Co., Inc. |
+| Writer | HS Kraft |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office

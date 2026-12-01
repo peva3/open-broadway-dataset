@@ -10,7 +10,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-03-25"
   opening: "2006-04-25"
   closing: "2006-05-28"
 counts:
@@ -19,15 +19,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Palace Theatre"
+      city: "New York"
+      start: "2006-04-25"
+      end: "2006-05-28"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Curran Theatre"
-        city: "San Francisco"
-        start: "2006-04-25"
-        end: "2006-05-28"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -178,7 +178,101 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Eleni; Ensemble"
+      performer: "Nikki Renee Daniels"
+      person_id: "84849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Magnus; Ensemble"
+      performer: "Joseph Dellger"
+      person_id: "59538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Beautiful Woman; Ensemble"
+      performer: "Megan Reinking"
+      person_id: "77970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marquis; Laurent; Ensemble"
+      performer: "Will Swenson"
+      person_id: "110052"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Claudia"
+      performer: "Amy Sparrow"
+      person_id: "4440"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Armand"
+      performer: "Sean MacLaughlin"
+      person_id: "99147"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Sarah Solie"
+      person_id: "98803"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Marius"
+      performer: "Steve Wilson"
+      person_id: "101609"
+      covers: null
+      start: null
+      end: null
+    - character: "Lestat"
+      performer: "Drew Sarich"
+      person_id: "25833"
+      covers: null
+      start: null
+      end: null
+    - character: "Lestat; Armand"
+      performer: "Will Swenson"
+      person_id: "110052"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle"
+      performer: "Rachel Coloff"
+      person_id: "90834"
+      covers: null
+      start: null
+      end: null
+    - character: "Gabrielle"
+      performer: "Colleen Fitzpatrick"
+      person_id: "19355"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicolas; Louis"
+      performer: "Chris Peluso"
+      person_id: "17756"
+      covers: null
+      start: null
+      end: null
+    - character: "Nicolas; Louis"
+      performer: "Tommar Wilson"
+      person_id: "105700"
+      covers: null
+      start: null
+      end: null
+    - character: "Marius"
+      performer: "Joseph Dellger"
+      person_id: "59538"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -210,6 +304,46 @@ people:
       role: "vocal music arranger"
       name: "Todd Ellison"
       person_id: "105223"
+    - department: "music"
+      role: "Conductor"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Andy Grobengieser"
+      person_id: "4870"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Thad Wheeler"
+      person_id: "103634"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Guy Babylon"
+      person_id: "42307"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Guy Babylon"
+      person_id: "42307"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Steve Margoshes"
+      person_id: "101546"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "Bruce Coughlin"
+      person_id: "13145"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Additional Vocal Arrangements"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Todd Ellison"
+      person_id: "105223"
     - department: "direction"
       role: "choreographer (additional choreography)"
       name: "Jonathan Butterell"
@@ -230,6 +364,22 @@ people:
       role: "associate director"
       name: "Sam Scalamoni"
       person_id: "98191"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Jess Roth"
+      person_id: "94310"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Matt West"
+      person_id: "76641"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Sam Scalamoni"
+      person_id: "98191"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Rick Sordelet"
+      person_id: "93359"
     - department: "design"
       role: "assistant costume designer"
       name: "Amy Clark"
@@ -294,10 +444,85 @@ people:
       role: "hair and wig designer"
       name: "Tom Watson"
       person_id: "105667"
+    - department: "design"
+      role: "Costume Design"
+      name: "Susan Hilferty"
+      person_id: "102108"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Jonathan Deans"
+      person_id: "59116"
+    - department: "design"
+      role: "Projections Coordinator"
+      name: "Howard Werner"
+      person_id: "47564"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Tom Watson"
+      person_id: "105667"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Maiko Matsushima"
+      person_id: "71700"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nancy Palmatier"
+      person_id: "83559"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Shoko Kambara"
+      person_id: "99984"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Michael Auszura"
+      person_id: "pbp-michaelauszura"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Raul Abrego"
+      person_id: "91442"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Court Watson"
+      person_id: "19887"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Amy Clark"
+      person_id: "4349"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Patricia Nichols"
+      person_id: "87071"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Brian Hsieh"
+      person_id: "12875"
+    - department: "design"
+      role: "Assistant Projections Coordinator"
+      name: "C. Andrew Bauer"
+      person_id: "pbp-candrewbauer"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Warner Brothers Theatre Ventures"
+      person_id: "pbp-warnerbrotherstheatreventures"
   crew:
     - role: "production stage manager"
       name: "Bonnie L Becker"
@@ -306,6 +531,15 @@ people:
       name: "J Philip Bassett"
       person_id: "49691"
     - role: "assistant stage manager"
+      name: "Kimberly Russell"
+      person_id: "63860"
+    - role: "Production Stage Manager"
+      name: "Bonnie L Becker"
+      person_id: "12426"
+    - role: "Stage Manager"
+      name: "J Philip Bassett"
+      person_id: "49691"
+    - role: "Assistant Stage Manager"
       name: "Kimberly Russell"
       person_id: "63860"
   orchestra:
@@ -360,6 +594,78 @@ people:
     - instrument: "percussion"
       performer: "Thad Wheeler"
       person_id: "103634"
+      chair: null
+    - instrument: "Keyboard II"
+      performer: "Andy Grobengieser"
+      person_id: "4870"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "Concertmaster"
+      performer: "Martin Agee"
+      person_id: "75206"
+      chair: null
+    - instrument: "Bass"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Cello"
+      performer: "Chungsun Kim"
+      person_id: "18241"
+      chair: null
+    - instrument: "Drums/Percussion"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "Flute/Clarinet"
+      performer: "Chuck Wilson"
+      person_id: "18236"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Brad Gemeinhardt"
+      person_id: "12566"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Chris Komer"
+      person_id: "17728"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Bruce Uchitel"
+      person_id: "13255"
+      chair: null
+    - instrument: "Keyboard I"
+      performer: "Jason DeBord"
+      person_id: "53114"
+      chair: null
+    - instrument: "Keyboard III"
+      performer: "Jose Simbulan"
+      person_id: "59325"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Lynne Cohen"
+      person_id: "70493"
+      chair: null
+    - instrument: "Trombone/Euphonium"
+      performer: "Matthew Ingman"
+      person_id: "76713"
+      chair: null
+    - instrument: "Viola"
+      performer: "Maxine Roach"
+      person_id: "77505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cecilia Hobbs Gardner"
+      person_id: "15668"
       chair: null
   replacements: []
 box_office:
@@ -470,16 +776,11 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "non-new-york-venue"
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -503,7 +804,7 @@ sources:
 
 # Lestat
 
-*Original musical · opened 25 April 2006 at the Curran Theatre, San Francisco*
+*Original musical · opened 25 April 2006 at the Palace Theatre, New York*
 
 ## Summary
 
@@ -514,29 +815,28 @@ Lestat is a Broadway musical inspired by Anne Rice's The Vampire Chronicles. The
 | Field | Value |
 | --- | --- |
 | Opened | 2006-04-25 |
-| Previewed from | — |
+| Previewed from | 2006-03-25 |
+| Previews | unknown |
 | Closed | 2006-05-28 |
 | Performances | 39 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Palace Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Curran Theatre | San Francisco | 2006-04-25 | 2006-05-28 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Armand | Drew Sarich |
+| Beautiful Woman; Ensemble | Megan Reinking |
 | Claudia | Allison Fischer |
 | Claudia | Amy Sparrow |
+| Eleni; Ensemble | Nikki Renee Daniels |
 | Ensemble | Tommar Wilson |
 | Ensemble | Chris Peluso |
 | Ensemble | Colleen Fitzpatrick |
@@ -549,8 +849,10 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Gabrielle | Carolee Carmello |
 | Lestat | Hugh Panaro |
 | Louis | Jim Stanek |
+| Magnus; Ensemble | Joseph Dellger |
 | Marius | Michael Genet |
 | Marquis | Will Swenson |
+| Marquis; Laurent; Ensemble | Will Swenson |
 | Nicolas | Roderick Hill |
 | Performer | Steve Wilson |
 | Performer | Sarah Solie |
@@ -560,12 +862,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claudia | Amy Sparrow | Understudy/Swing |
+| Gabrielle | Colleen Fitzpatrick | Understudy/Swing |
+| Gabrielle | Rachel Coloff | Understudy/Swing |
+| Lestat | Drew Sarich | Understudy/Swing |
+| Lestat; Armand | Will Swenson | Understudy/Swing |
+| Marius | Joseph Dellger | Understudy/Swing |
+| Nicolas; Louis | Tommar Wilson | Understudy/Swing |
+| Nicolas; Louis | Chris Peluso | Understudy/Swing |
+| Swing | Sarah Solie | Understudy/Swing |
+| Swing; Armand | Sean MacLaughlin | Understudy/Swing |
+| Swing; Marius | Steve Wilson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | Bruce Coughlin |
+| Additional Vocal Arrangements | Brad Haak |
+| Assistant Conductor | Thad Wheeler |
+| Associate Conductor | Andy Grobengieser |
+| Conductor | Brad Haak |
+| Incidental Music | Brad Haak |
+| Musical Supervisor | Guy Babylon |
+| Orchestrations | Guy Babylon, Steve Margoshes |
+| Vocal Arrangements | Todd Ellison |
 | associate conductor | Andy Grobengieser |
 | composer | Elton John |
 | composer (incidental music) | Brad Haak |
@@ -578,6 +905,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Director | Sam Scalamoni |
+| Director | Robert Jess Roth |
+| Fight Director | Rick Sordelet |
+| Musical Staging | Matt West |
 | associate director | Sam Scalamoni |
 | choreographer (additional choreography) | Jonathan Butterell |
 | choreographer (musical staging) | Matt West |
@@ -588,6 +919,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Amy Clark |
+| Assistant Lighting Designer | Patricia Nichols |
+| Assistant Projections Coordinator | C. Andrew Bauer |
+| Assistant Scenic Designer | Court Watson, Michael Auszura, Raul Abrego, Shoko Kambara |
+| Assistant Sound Designer | Brian Hsieh |
+| Associate Costume Designer | Maiko Matsushima, Nancy Palmatier |
+| Associate Lighting Designer | Philip S Rosenberg |
+| Associate Scenic Designer | Bryan Johnson |
+| Costume Design | Susan Hilferty |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Angelina Avallone |
+| Projections Coordinator | Howard Werner |
+| Sound Design | Jonathan Deans |
+| Wig & Hair Design | Tom Watson |
 | assistant costume designer | Amy Clark |
 | assistant lighting designer | Patricia Nichols |
 | assistant projections coordinator | Andrew Bauer |
@@ -609,6 +954,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Company Manager | Maria Mazza |
+| Associate General Manager | Aaron Lustbader |
+| Casting | Jay Binder, Mark Brandon |
+| Company Manager | Mark Shacket |
+| General Press Representative | Barlow Hartman |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Andy Snyder, John Barlow, Michael Hartman, Wayne Wolfe |
+| Producer | Warner Brothers Theatre Ventures |
+| Website Design/Online Marketing | Situation Interactive |
 | advertising | Inc. Spotco |
 | associate company manager | Maria Mazza |
 | associate general manager | Aaron Lustbader |
@@ -624,6 +979,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Kimberly Russell |
+| Production Stage Manager | Bonnie L Becker |
+| Stage Manager | J Philip Bassett |
 | assistant stage manager | Kimberly Russell |
 | production stage manager | Bonnie L Becker |
 | stage manager | J Philip Bassett |
@@ -632,6 +990,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Brian Hamm |
+| Cello | Chungsun Kim, Stephanie Cummins |
+| Concertmaster | Martin Agee |
+| Drums/Percussion | Dave Ratajczak |
+| Flute/Clarinet | Chuck Wilson |
+| French Horn | Brad Gemeinhardt, Chris Komer |
+| Guitars | Bruce Uchitel |
+| Keyboard I | Jason DeBord |
+| Keyboard II | Andy Grobengieser |
+| Keyboard III | Jose Simbulan |
+| Oboe/English Horn | Lynne Cohen |
+| Percussion | Thad Wheeler |
+| Trombone/Euphonium | Matthew Ingman |
+| Viola | Maxine Roach |
+| Violin | Cecilia Hobbs Gardner, Cenovia Cummins |
 | bass | Brian Hamm |
 | cello | Chungsun Kim |
 | drums/percussion | Dave Ratajczak |
@@ -650,6 +1023,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>The Vampire Chronicles</i> by | Anne Rice |
+| Book | Linda Woolverton |
+| Dance Captain | Sarah Solie |
+| Fight Captain | Steve Wilson |
+| General Management | Alan Wasser Associates, Allan Williams |
+| Lyrics | Bernie Taupin |
+| Music | Elton John |
+| Music Coordinator | John Miller |
+| Music Direction | Brad Haak |
+| Music Preparation | Chelsea Music Services, Inc. |
+| Production Photographer | Paul Kolnik |
+| Set Design | Derek McLane |
+| Synthesizer Programmer | Guy Babylon |
+| Technical Supervision | Juniper Street Productions |
+| Visual Concept Design | Dave McKean |
 | automated lights programmer | David Arch |
 | bookwriter | Linda Woolverton |
 | concert master | Dale Stuckenbruck |
@@ -715,14 +1103,9 @@ The light goes off. Lestat appears, dressed in modern clothes, and says "I am th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
-
-Flags: `non-new-york-venue`, `no-understudies`
 
 ## Sources
 

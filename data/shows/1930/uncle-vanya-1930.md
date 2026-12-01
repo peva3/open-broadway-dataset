@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-04-15"
-  closing: null
+  closing: "1930-06-20"
 counts:
   previews: null
   performances: 96
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1930-04-15"
-      end: null
+      end: "1930-06-20"
       note: null
   pre_broadway:
     flagged: false
@@ -97,66 +97,46 @@ people:
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Staging"
+      name: "Jed Harris"
+      person_id: "54127"
     - department: "design"
       role: "costume designer"
       name: "Herman Patrick Tappe"
       person_id: "46831"
+    - department: "design"
+      role: "Costume Design"
+      name: "Herman Patrick Tappe"
+      person_id: "46831"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fania Mindell"
+      person_id: "pbp-faniamindell"
   producers:
     - role: "producer"
+      name: "Jed Harris"
+      person_id: "54127"
+    - role: "Producer"
       name: "Jed Harris"
       person_id: "54127"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1995-02-05"
-  last_week: "1995-03-19"
-  weeks: 7
-  total_gross: 421847
-  total_attendance: 17968
-  total_performances: 29
-  average_ticket: 23.48
-  average_capacity_pct: 48.2
-  best_week: "1995-02-19"
-  best_week_gross: 80760
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1995-02-05"
-      gross: 31152
-      attendance: 1540
-      capacity_pct: 53.25
-      performances: 0
-    - week: "1995-02-12"
-      gross: 66361
-      attendance: 3379
-      capacity_pct: 58.42
-      performances: 0
-    - week: "1995-02-19"
-      gross: 80760
-      attendance: 3800
-      capacity_pct: 65.7
-      performances: 0
-    - week: "1995-02-26"
-      gross: 70129
-      attendance: 2994
-      capacity_pct: 51.76
-      performances: 5
-    - week: "1995-03-05"
-      gross: 51045
-      attendance: 1232
-      capacity_pct: 21.3
-      performances: 8
-    - week: "1995-03-12"
-      gross: 58827
-      attendance: 2481
-      capacity_pct: 42.89
-      performances: 8
-    - week: "1995-03-19"
-      gross: 63573
-      attendance: 2542
-      capacity_pct: 43.95
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "Uncle Vanya"
   url: "https://en.wikipedia.org/wiki/Uncle_Vanya"
@@ -173,12 +153,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -195,14 +176,11 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # Uncle Vanya
 
-*Revival play · opened 15 April 1930 at the Cort Theatre (Broadway), New York*
+*Revival play · opened 15 April 1930 at the Cort Theatre, New York*
 
 ## Summary
 
@@ -215,12 +193,13 @@ The play portrays the visit of an elderly professor and his glamorous, much youn
 | --- | --- |
 | Opened | 1930-04-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-06-20 |
 | Performances | 96 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Cort Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -246,24 +225,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Staging | Jed Harris |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fania Mindell, Herman Patrick Tappe |
 | costume designer | Herman Patrick Tappe |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Richard Maney |
+| Producer | Jed Harris |
 | general manager | Richard Maney |
 | producer | Jed Harris |
 
@@ -277,24 +265,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adaptation | Rose Caylor |
+| Writer | Anton Chekhov |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 7 |
-| First report | 1995-02-05 |
-| Last report | 1995-03-19 |
-| Total gross | $421,847 |
-| Paid attendance | 17,968 |
-| Reported performances | 29 |
-| Average ticket | $23.48 |
-| Average capacity | 48.2% |
-| Best week | 1995-02-19 · $80,760 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -319,19 +297,18 @@ Serebryakov proposes to solve the family's financial problems by selling the est
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Uncle Vanya](https://en.wikipedia.org/wiki/Uncle_Vanya) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

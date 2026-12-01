@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1946-09-05"
       end: "1946-10-05"
@@ -332,6 +332,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "High Priest; Singing Ensemble"
+      performer: "Fred Briess"
+      person_id: "36321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Yvonne"
+      performer: "Natalye Greene"
+      person_id: "83869"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marie; Singing Ensemble"
+      performer: "Jean Heisey"
+      person_id: "53590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifi; Singing Ensemble"
+      performer: "Dorothy Karrol"
+      person_id: "25187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pierre; Singing Ensemble"
+      performer: "Harold Lazaron"
+      person_id: "43347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lou; Singing Ensemble"
+      performer: "Jane Mackle"
+      person_id: "52671"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Master of Ceremonies; Singing Ensemble"
+      performer: "Albert Shoengold"
+      person_id: "2242"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucille; Singing Ensemble"
+      performer: "Helene Whitney"
+      person_id: "45840"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -348,6 +404,10 @@ people:
       role: "lyricist"
       name: "Harry Graham"
       person_id: "44001"
+    - department: "music"
+      role: "Musical Director"
+      name: "George Schick"
+      person_id: "39379"
     - department: "direction"
       role: "choreographer"
       name: "Henry Shwarze"
@@ -356,6 +416,14 @@ people:
       role: "director"
       name: "Theodore Bache"
       person_id: "104114"
+    - department: "direction"
+      role: "Director"
+      name: "Theodore Bache"
+      person_id: "104114"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Henry Shwarze"
+      person_id: "46383"
     - department: "design"
       role: "scenic designer"
       name: "HA Condell"
@@ -364,8 +432,23 @@ people:
       role: "lighting designer"
       name: "Milton Lowe"
       person_id: "80103"
+    - department: "design"
+      role: "Scenic Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Costume Design"
+      name: "HA Condell"
+      person_id: "42755"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Milton Lowe"
+      person_id: "80103"
   producers:
     - role: "producer"
+      name: "Arthur Spitz"
+      person_id: "7318"
+    - role: "Producer"
       name: "Arthur Spitz"
       person_id: "7318"
   crew:
@@ -373,6 +456,9 @@ people:
       name: "Edward Groag"
       person_id: "27931"
     - role: "stage manager"
+      name: "Monroe Manning"
+      person_id: "81694"
+    - role: "Stage Manager"
       name: "Monroe Manning"
       person_id: "81694"
   orchestra: []
@@ -430,7 +516,7 @@ sources:
 
 # Yours is My Heart
 
-*Original musical · opened 05 September 1946 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 05 September 1946 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -438,11 +524,12 @@ sources:
 | --- | --- |
 | Opened | 1946-09-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-10-05 |
 | Performances | 36 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -472,13 +559,20 @@ No pre-Broadway engagement recorded.
 | Dance Ensemble | Mary Kane |
 | Fernand D'Orville | Alexander D'Arcy |
 | Fifi | Dorothy Karrol |
+| Fifi; Singing Ensemble | Dorothy Karrol |
 | Guy | Monroe Manning |
 | High Priest | Fred Briess |
+| High Priest; Singing Ensemble | Fred Briess |
 | Hsi Fueng | Fred Keating |
 | Huang Wei | Edward Groag |
 | Li Tsi | Beatrice Eden |
+| Lou; Singing Ensemble | Jane Mackle |
+| Lucille; Singing Ensemble | Helene Whitney |
 | Marie | Jean Heisey |
+| Marie; Singing Ensemble | Jean Heisey |
 | Master of Ceremonies | Albert Shoengold |
+| Master of Ceremonies; Singing Ensemble | Albert Shoengold |
+| Pierre; Singing Ensemble | Harold Lazaron |
 | Prince Sou Chong | Richard Tauber |
 | Prince Tschang | Arnold Spector |
 | Princess Mi | Lillian Held |
@@ -491,6 +585,7 @@ No pre-Broadway engagement recorded.
 | Singing Ensemble | Julie Jefferson |
 | Singing Ensemble | Phyllis Lockard |
 | Singing Ensemble | Scotty Miller |
+| Singing Ensemble; Yvonne | Natalye Greene |
 | Solo Dancer | Trudy Goth |
 | Solo Dancer | Wayne Lamb |
 | Solo Dancer | Alberto Feliciano |
@@ -503,10 +598,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | George Schick |
 | lyricist | Harry Graham |
 | music arranger | Felix Guenther |
 | musical director | George Schick |
@@ -515,6 +615,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Henry Shwarze |
+| Director | Theodore Bache |
 | choreographer | Henry Shwarze |
 | director | Theodore Bache |
 
@@ -522,6 +624,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | HA Condell |
+| Lighting Design | Milton Lowe |
+| Scenic Design | HA Condell |
 | lighting designer | Milton Lowe |
 | scenic designer | HA Condell |
 
@@ -529,6 +634,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Felix G Gerstman |
+| Company Manager | Charles Stewart |
+| General Manager | Jacob L Steisel |
+| Press Representative | Karl N Bernstein, Martha Dreiblatt |
+| Producer | Arthur Spitz |
 | business manager | Felix G Gerstman |
 | company manager | Charles Stewart |
 | general manager | Jacob L Steisel |
@@ -539,6 +649,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Monroe Manning |
 | assistant stage manager | Edward Groag |
 | stage manager | Monroe Manning |
 
@@ -550,6 +661,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Harry Graham, Ira Cobb, Karl Farkas |
+| Dialogue Direction | Monroe Manning |
+| Featured Songs | Paul Durant |
+| Lyrics | Harry Graham, Ira Cobb, Karl Farkas |
+| Music | Franz Lehár |
+| Music Adaption | Felix Guenther |
+| Music Arrangements | Felix Guenther |
+| Orchestra Personnel Manager | Charles Kunen |
 | orchestra personnel manager | Charles Kunen |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner | The Shubert Organization |

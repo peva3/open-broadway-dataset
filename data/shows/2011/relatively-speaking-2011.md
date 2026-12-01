@@ -13,7 +13,7 @@ dates:
   opening: "2011-10-20"
   closing: "2012-01-29"
 counts:
-  previews: null
+  previews: 35
   performances: 153
   intermissions: 1
 runtime_minutes: null
@@ -388,6 +388,7 @@ Relatively Speaking is a 1965 play by British playwright Alan Ayckbourn, origina
 | --- | --- |
 | Opened | 2011-10-20 |
 | Previewed from | 2011-09-20 |
+| Previews | 35 |
 | Closed | 2012-01-29 |
 | Performances | 153 |
 | Intermissions | 1 |
@@ -428,6 +429,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

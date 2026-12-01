@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-09-30"
-  closing: null
+  closing: "1937-10-01"
 counts:
   previews: null
   performances: 2
@@ -22,7 +22,7 @@ venues:
     - name: "49th Street Theatre"
       city: "New York"
       start: "1937-09-30"
-      end: null
+      end: "1937-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Slacks"
+      performer: "Alec Lovejoy"
+      person_id: "2393"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pa"
+      performer: "J Homer Tutt"
+      person_id: "49514"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,14 +143,25 @@ people:
       role: "director (staging)"
       name: "Charles J Adler"
       person_id: "16508"
+    - department: "direction"
+      role: "Staging"
+      name: "Charles J Adler"
+      person_id: "16508"
     - department: "design"
       role: "scenic designer"
+      name: "Stagecraft Studios"
+      person_id: "100779"
+    - department: "design"
+      role: "Scenic Design"
       name: "Stagecraft Studios"
       person_id: "100779"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Negro Theatre Guild"
+      person_id: "pbp-thenegrotheatreguild"
   crew: []
   orchestra: []
   replacements: []
@@ -173,7 +198,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -203,12 +227,13 @@ sources:
 | --- | --- |
 | Opened | 1937-09-30 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-10-01 |
 | Performances | 2 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 49th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -226,8 +251,10 @@ No pre-Broadway engagement recorded.
 | Jackknife | James Fuller |
 | Mom | Mercedes Gilbert |
 | Pa | Homer Tutt |
+| Pa | J Homer Tutt |
 | Rasmus | Edgar Martin |
 | Sammy | Harry D Ingram |
+| Slacks | Alec Lovejoy |
 | Slacks | Alex Lovejoy |
 | Wallstreet | Columbus Jackson |
 | Yamacraw | George L Ingram |
@@ -238,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -246,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Charles J Adler |
 | director (staging) | Charles J Adler |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stagecraft Studios |
 | scenic designer | Stagecraft Studios |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | The Negro Theatre Guild |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -272,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Donald Heywood |
 | playwright | Donald Heywood |
 
 ## Box Office
@@ -292,7 +327,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

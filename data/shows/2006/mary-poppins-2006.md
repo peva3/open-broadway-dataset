@@ -9,12 +9,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-10-14"
   opening: "2006-11-16"
   closing: "2013-03-03"
 counts:
   previews: null
-  performances: 0
+  performances: 2619
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -338,7 +338,726 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Steffanie Leigh"
+      person_id: "101022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ashley Brown"
+      person_id: "7471"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laura Michelle Kelly"
+      person_id: "64977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Scarlett Strallen"
+      person_id: "98905"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicolas Dromard"
+      person_id: "84759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Borle"
+      person_id: "17807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Adam Fiorentino"
+      person_id: "pbp-adamfiorentino"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Banks"
+      performer: "Daniel Jenkins"
+      person_id: "20959"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Karl Kenzler"
+      person_id: "61902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Laird Mackintosh"
+      person_id: "64519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Binder"
+      person_id: "54141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Megan Osterhaus"
+      person_id: "77969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Blythe Wilson"
+      person_id: "pbp-blythewilson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Valerie Boyle"
+      person_id: "pbp-valerieboyle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Izen"
+      person_id: "pbp-rachelizen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jenny Galloway"
+      person_id: "54651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janet MacEwen"
+      person_id: "pbp-janetmacewen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Janelle Anne Robinson"
+      person_id: "52815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jessica Sheridan"
+      person_id: "55204"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Arvia"
+      person_id: "5187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dennis Moench"
+      person_id: "23056"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barrett Davis"
+      person_id: "pbp-barrettdavis"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Shua Potter"
+      person_id: "pbp-shuapotter"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Keenan Bolger"
+      person_id: "4732"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Andrew; Miss Smythe; Queen Victoria"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ruth Gottschall"
+      person_id: "97182"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Q Smith"
+      person_id: "90559"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Admiral Boom; Bank Chairman; Ensemble"
+      performer: "Michael McCarty"
+      person_id: "78956"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ed Dixon"
+      person_id: "26549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeff Steitzer"
+      person_id: "54228"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Banks [at certain performances]"
+      performer: "Katherine Leigh Doherty"
+      person_id: "62314"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carly Paige Baron"
+      person_id: "pbp-carlypaigebaron"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Maya Jade Frank"
+      person_id: "pbp-mayajadefrank"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Teeter"
+      person_id: "29777"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Annie Baltic"
+      person_id: "pbp-anniebaltic"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kara Oates"
+      person_id: "pbp-karaoates"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Camille Mancuso"
+      person_id: "pbp-camillemancuso"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rozi Baker"
+      person_id: "pbp-rozibaker"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brigid Harrington"
+      person_id: "pbp-brigidharrington"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sadie Seelert"
+      person_id: "pbp-sadieseelert"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rachel Resheff"
+      person_id: "90867"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Catherine Missal"
+      person_id: "15426"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Juliette Allen Angelo"
+      person_id: "61294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lila Coogan"
+      person_id: "pbp-lilacoogan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Devynn Pedell"
+      person_id: "pbp-devynnpedell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nicole Bocchi"
+      person_id: "84770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Cassady Leonard"
+      person_id: "pbp-cassadyleonard"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelsey Fowler"
+      person_id: "63119"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alison Jaye"
+      person_id: "pbp-alisonjaye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alexandra Berro"
+      person_id: "pbp-alexandraberro"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Banks [at certain performances]"
+      performer: "Kathryn Faughnan"
+      person_id: "62613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Banks [at certain performances]"
+      performer: "Matthew Gumley"
+      person_id: "76701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aidan Gemme"
+      person_id: "1430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Pierini"
+      person_id: "6240"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hayden Signoretti"
+      person_id: "44675"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Reese Sebastian Diaz"
+      person_id: "pbp-reesesebastiandiaz"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Noah Marlowe"
+      person_id: "85060"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tyler Merna"
+      person_id: "pbp-tylermerna"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lewis Grosso"
+      person_id: "67022"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anthony Scarpone Lambert"
+      person_id: "6261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Gabriel Lerner"
+      person_id: "pbp-davidgabriellerner"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ethan Haberfield"
+      person_id: "pbp-ethanhaberfield"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christopher Flaim"
+      person_id: "pbp-christopherflaim"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeremiah Kissane"
+      person_id: "pbp-jeremiahkissane"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Andrew Shipman"
+      person_id: "pbp-andrewshipman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matthew Schechter"
+      person_id: "76766"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marlon Sherman"
+      person_id: "pbp-marlonsherman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jacob Levine"
+      person_id: "50885"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Daniel Marconi"
+      person_id: "pbp-danielmarconi"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Neil McCaffrey"
+      person_id: "84146"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Zach Rand"
+      person_id: "pbp-zachrand"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Banks [at certain performances]"
+      performer: "Henry Hodges"
+      person_id: "46185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jane Banks [at certain performances]"
+      performer: "Delaney Moro"
+      person_id: "22831"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Michael Banks [at certain performances]"
+      performer: "Alexander Scheitinger"
+      person_id: "2694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Miss Lark"
+      performer: "Ann Arvia"
+      person_id: "5187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Park Keeper"
+      performer: "Nick Corley"
+      person_id: "84657"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mr. Punch; Policeman"
+      performer: "James Hindman"
+      person_id: "51652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Neleus"
+      performer: "Brian Letendre"
+      person_id: "12895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Northbrook"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Von Hussler"
+      performer: "Sean McCourt"
+      person_id: "99152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Mrs. Corry"
+      performer: "Janelle Anne Robinson"
+      person_id: "52815"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; William"
+      performer: "Eric Anthony"
+      person_id: "pbp-ericanthony"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Valentine"
+      performer: "Tyler Maynard"
+      person_id: "106348"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Fannie"
+      performer: "Vasthy Mompoint"
+      person_id: "106747"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Annie; Ensemble; Katie Nanna"
+      performer: "Megan Osterhaus"
+      person_id: "77969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Glamorous Doll"
+      performer: "Catherine Walker"
+      person_id: "15480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Kevin Yee"
+      person_id: "pbp-kevinyee"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Pam Bradley"
+      person_id: "86591"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Brian Collier"
+      person_id: "12818"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Northbrook; Von Hussler"
+      performer: "Nicolas Dromard"
+      person_id: "84759"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Suzanne Hylenski"
+      person_id: "102345"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Mrs. Brill"
+      performer: "Stephanie Kurtzuba"
+      person_id: "101149"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Rommy Sandhu"
+      person_id: "95588"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Poppins; Winifred Banks"
+      performer: "Kristin Carbone"
+      person_id: "64150"
+      covers: null
+      start: null
+      end: null
+    - character: "Mary Poppins"
+      performer: "Catherine Walker"
+      person_id: "15480"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert"
+      performer: "Eric Anthony"
+      person_id: "pbp-ericanthony"
+      covers: null
+      start: null
+      end: null
+    - character: "Bert"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      covers: null
+      start: null
+      end: null
+    - character: "George Banks"
+      performer: "James Hindman"
+      person_id: "51652"
+      covers: null
+      start: null
+      end: null
+    - character: "George Banks"
+      performer: "Sean McCourt"
+      person_id: "99152"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Corry; Winifred Banks"
+      performer: "Megan Osterhaus"
+      person_id: "77969"
+      covers: null
+      start: null
+      end: null
+    - character: "Mrs. Brill"
+      performer: "Ann Arvia"
+      person_id: "5187"
+      covers: null
+      start: null
+      end: null
+    - character: "Robertson Ay"
+      performer: "Tyler Maynard"
+      person_id: "106348"
+      covers: null
+      start: null
+      end: null
+    - character: "Robertson Ay"
+      performer: "Dominic Roberts"
+      person_id: "23877"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -362,6 +1081,46 @@ people:
       role: "orchestratrator"
       name: "William David Brohn"
       person_id: "110475"
+    - department: "music"
+      role: "Music Director"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Conductor"
+      name: "Brad Haak"
+      person_id: "12570"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Milton Granger"
+      person_id: "80078"
+    - department: "music"
+      role: "Music Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dale Rieling"
+      person_id: "20539"
+    - department: "music"
+      role: "Dance & Vocal Arrangements"
+      name: "George Stiles"
+      person_id: "39443"
+    - department: "music"
+      role: "Orchestrations"
+      name: "William David Brohn"
+      person_id: "110475"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "David Caddick"
+      person_id: "21587"
     - department: "direction"
       role: "associate director"
       name: "Anthony Lyn"
@@ -394,6 +1153,42 @@ people:
       role: "resident choreographer"
       name: "Tom Kosis"
       person_id: "105474"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Eyre"
+      person_id: "92701"
+    - department: "direction"
+      role: "Co-Director"
+      name: "Matthew Bourne"
+      person_id: "76666"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Matthew Bourne"
+      person_id: "76666"
+    - department: "direction"
+      role: "Co-Choreographer"
+      name: "Stephen Mear"
+      person_id: "101344"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Anthony Lyn"
+      person_id: "6203"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Geoffrey Garratt"
+      person_id: "38195"
+    - department: "direction"
+      role: "Resident Choreographer"
+      name: "Tom Kosis"
+      person_id: "105474"
+    - department: "direction"
+      role: "Technical Director"
+      name: "David Benken"
+      person_id: "21536"
+    - department: "direction"
+      role: "Resident Director"
+      name: "Shaun Kerrison"
+      person_id: "99572"
     - department: "design"
       role: "wig designer"
       name: "Angela Cobbin"
@@ -442,6 +1237,70 @@ people:
       role: "sound designer"
       name: "Steve C Kennedy"
       person_id: "101492"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Bob Crowley"
+      person_id: "11967"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "Howard Harrison"
+      person_id: "47427"
+    - department: "design"
+      role: "Broadway Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Wig Creator"
+      name: "Angela Cobbin"
+      person_id: "4948"
+    - department: "design"
+      role: "Make-Up Designer"
+      name: "Naomi Donne"
+      person_id: "83666"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Bryan Johnson"
+      person_id: "13302"
+    - department: "design"
+      role: "Scenic Design Associate"
+      name: "Rosalind Coombes"
+      person_id: "95974"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Christine Rowland"
+      person_id: "17971"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Mitchell Bloom"
+      person_id: "81186"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Daniel L. Walker"
+      person_id: "pbp-daniellwalker"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Patrick Wiley"
+      person_id: "87278"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Rick Kelly"
+      person_id: "93334"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Illusions Designer"
+      name: "Jim Steinmeyer"
+      person_id: "55566"
   producers:
     - role: "associate producer"
       name: "James Thane"
@@ -449,6 +1308,18 @@ people:
     - role: "president and producer, disney theatrical group"
       name: "Thomas Schumacher"
       person_id: "104746"
+    - role: "Producer"
+      name: "Cameron Mackintosh"
+      person_id: "14047"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Associate Producer"
+      name: "James Thane"
+      person_id: "52216"
+    - role: "Associate Producer"
+      name: "Anne Quart"
+      person_id: "5897"
   crew:
     - role: "stage manager"
       name: "Jason Trubitt"
@@ -459,6 +1330,45 @@ people:
     - role: "production stage manager"
       name: "Tom Capps"
       person_id: "105321"
+    - role: "Production Stage Manager"
+      name: "Tom Capps"
+      person_id: "105321"
+    - role: "Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Assistant Stage Manager"
+      name: "Valerie Lau Kee"
+      person_id: "106605"
+    - role: "Assistant Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Production Stage Manager"
+      name: "Mark Dobrow"
+      person_id: "74617"
+    - role: "Production Stage Manager"
+      name: "Clifford Schwartz"
+      person_id: "19112"
+    - role: "Production Stage Manager"
+      name: "Jimmie Lee Smith"
+      person_id: "55618"
+    - role: "Stage Manager"
+      name: "Jason Trubitt"
+      person_id: "53204"
+    - role: "Stage Manager"
+      name: "David Sugarman"
+      person_id: "22327"
+    - role: "Assistant Stage Manager"
+      name: "Terence Orleans Alexander"
+      person_id: "pbp-terenceorleansalexander"
+    - role: "Assistant Stage Manager"
+      name: "Alexis R. Prussack"
+      person_id: "pbp-alexisrprussack"
+    - role: "Assistant Stage Manager"
+      name: "Michael Wilhoite"
+      person_id: "79293"
+    - role: "Assistant Stage Manager"
+      name: "Nancy Elizabeth Vest"
+      person_id: "83471"
   orchestra:
     - instrument: "oboe/english horn"
       performer: "Alexandra Knoll"
@@ -532,7 +1442,371 @@ people:
       performer: "Stuart Andrews"
       person_id: "101804"
       chair: null
-  replacements: []
+    - instrument: "2nd Keyboard"
+      performer: "Kristen Allen Blodgette"
+      person_id: "pbp-kristenallenblodgette"
+      chair: null
+    - instrument: "Piano"
+      performer: "Milton Granger"
+      person_id: "80078"
+      chair: null
+    - instrument: "Bass"
+      performer: "Peter Donovan"
+      person_id: "89116"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Randall Andos"
+      person_id: "pbp-randallandos"
+      chair: null
+    - instrument: "Cello"
+      performer: "Stephanie Cummins"
+      person_id: "101128"
+      chair: null
+    - instrument: "Clarinet"
+      performer: "Paul Garment"
+      person_id: "87622"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dave Ratajczak"
+      person_id: "21438"
+      chair: null
+    - instrument: "Flutes"
+      performer: "Brian Miller"
+      person_id: "12914"
+      chair: null
+    - instrument: "Guitar/Banjo/E-Bow"
+      performer: "Nate Brown"
+      person_id: "83884"
+      chair: null
+    - instrument: "Horn"
+      performer: "Russell Rizner"
+      person_id: "96994"
+      chair: null
+    - instrument: "Horn"
+      performer: "Lawrence DiBello"
+      person_id: "65282"
+      chair: null
+    - instrument: "Oboe/English Horn"
+      performer: "Alexandra Knoll"
+      person_id: "2754"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Daniel Haskins"
+      person_id: "20943"
+      chair: null
+    - instrument: "Trombone/Euphonium"
+      performer: "Marc Donatelle"
+      person_id: "71996"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jon Sheppard"
+      person_id: "59064"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Louis Hanzlik"
+      person_id: "69110"
+      chair: null
+    - instrument: "Keyboard Programming"
+      performer: "Stuart Andrews"
+      person_id: "101804"
+      chair: null
+    - instrument: "2nd Keyboard"
+      performer: "Dale Rieling"
+      person_id: "20539"
+      chair: null
+    - instrument: "Horn"
+      performer: "Shelagh Abate"
+      person_id: "pbp-shelaghabate"
+      chair: null
+    - instrument: "Bass Trombone/Tuba"
+      performer: "Jeff Caswell"
+      person_id: "54152"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jason Covey"
+      person_id: "pbp-jasoncovey"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Catherine Walker"
+      person_id: "15480"
+      character: "Annie; Ensemble; Mary Poppins"
+    - role: "Replacement Performer"
+      name: "Sarah Bakker"
+      person_id: "pbp-sarahbakker"
+      character: "Annie; Ensemble; Mary Poppins"
+    - role: "Replacement Performer"
+      name: "Catherine Brunell"
+      person_id: "15319"
+      character: "Annie; Ensemble; Mrs. Corry; Mary Poppins"
+    - role: "Replacement Performer"
+      name: "Nicolas Dromard"
+      person_id: "84759"
+      character: "Bert; Jack-In-A-Box; Mr. Punch; Neleus; Park Keeper; Policeman; Valentine; William"
+    - role: "Replacement Performer"
+      name: "Brian Collier"
+      person_id: "12818"
+      character: "Bert; Neleus; Robertson Ay; Valentine; Jack-In-A-Box; William"
+    - role: "Replacement Performer"
+      name: "Tony Mansker"
+      person_id: "105923"
+      character: "Bert; Park Keeper"
+    - role: "Replacement Performer"
+      name: "Tyler Maynard"
+      person_id: "106348"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Brandon Bieber"
+      person_id: "12645"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Brian Letendre"
+      person_id: "12895"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "David Baum"
+      person_id: "21525"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Justin Keyes"
+      person_id: "61575"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Christopher Shin"
+      person_id: "pbp-christophershin"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Ian Campayno"
+      person_id: "pbp-iancampayno"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Koh Mochizuki"
+      person_id: "pbp-kohmochizuki"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Nic Thompson"
+      person_id: "pbp-nicthompson"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Sam Kiernan"
+      person_id: "pbp-samkiernan"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Stephan Stubbins"
+      person_id: "pbp-stephanstubbins"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Tiffany Evariste"
+      person_id: "pbp-tiffanyevariste"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Case Dillard"
+      person_id: "15229"
+      character: "Ensemble; Bert"
+    - role: "Replacement Performer"
+      name: "Amber Owens"
+      person_id: "pbp-amberowens"
+      character: "Ensemble; Fannie"
+    - role: "Replacement Performer"
+      name: "Jayne Paterson"
+      person_id: "53393"
+      character: "Ensemble; Katie Nanna; Winifred Banks"
+    - role: "Replacement Performer"
+      name: "Elizabeth DeRosa"
+      person_id: "pbp-elizabethderosa"
+      character: "Ensemble; Mary Poppins"
+    - role: "Replacement Performer"
+      name: "Michelle Lookadoo"
+      person_id: "pbp-michellelookadoo"
+      character: "Ensemble; Miss Lark"
+    - role: "Replacement Performer"
+      name: "Emily Cramer"
+      person_id: "30682"
+      character: "Ensemble; Miss Lark; Bird Woman; Miss Andrew/Queen Victoria/Miss Smythe; Mrs. Brill"
+    - role: "Replacement Performer"
+      name: "Jessica Sheridan"
+      person_id: "55204"
+      character: "Ensemble; Miss Lark; Bird Woman; Miss Andrew; Miss Smythe; Queen Victoria"
+    - role: "Replacement Performer"
+      name: "Emily Harvey"
+      person_id: "pbp-emilyharvey"
+      character: "Ensemble; Miss Lark; Miss Andrew; Miss Smythe; Mrs. Brill; Queen Victoria"
+    - role: "Replacement Performer"
+      name: "Laura Schutter"
+      person_id: "65005"
+      character: "Ensemble; Miss Lark; Winifred Banks"
+    - role: "Replacement Performer"
+      name: "Tia Altinay"
+      person_id: "104873"
+      character: "Ensemble; Mrs. Corry"
+    - role: "Replacement Performer"
+      name: "Janelle Anne Robinson"
+      person_id: "52815"
+      character: "Ensemble; Mrs. Corry; Bird Woman; Miss Andrew; Miss Smythe; Mrs. Brill; Queen Victoria"
+    - role: "Replacement Performer"
+      name: "Kate Chapman"
+      person_id: "62007"
+      character: "Ensemble; Mrs. Corry; Miss Lark; Katie Nanna; Bird Woman; Miss Andrew; Miss Smythe; Queen Victoria"
+    - role: "Replacement Performer"
+      name: "Garett Hawe"
+      person_id: "37601"
+      character: "Ensemble; Neleus"
+    - role: "Replacement Performer"
+      name: "Josh Assor"
+      person_id: "pbp-joshassor"
+      character: "Ensemble; Neleus"
+    - role: "Replacement Performer"
+      name: "Nick Kepley"
+      person_id: "pbp-nickkepley"
+      character: "Ensemble; Neleus; Valentine; Valentine"
+    - role: "Replacement Performer"
+      name: "Sam Strasfeld"
+      person_id: "98211"
+      character: "Ensemble; Northbrook; Bert"
+    - role: "Replacement Performer"
+      name: "Chuck Rea"
+      person_id: "pbp-chuckrea"
+      character: "Ensemble; Northbrook; Bert; Park Keeper"
+    - role: "Replacement Performer"
+      name: "Chad Seib"
+      person_id: "15777"
+      character: "Ensemble; Northbrook; William; Swing; Park Keeper; Jack-In-A-Box; Northbrook"
+    - role: "Replacement Performer"
+      name: "Benjamin Howes"
+      person_id: "9411"
+      character: "Ensemble; Park Keeper"
+    - role: "Replacement Performer"
+      name: "Nick Corley"
+      person_id: "84657"
+      character: "Ensemble; Park Keeper; Admiral Boom; Bank Chairman"
+    - role: "Replacement Performer"
+      name: "James Hindman"
+      person_id: "51652"
+      character: "Ensemble; Park Keeper; Northbrook; Admiral Boom; Bank Chairman; George Banks"
+    - role: "Replacement Performer"
+      name: "T+Oliver Reid"
+      person_id: "102823"
+      character: "Ensemble; Park Keeper; William; Von Hussler"
+    - role: "Replacement Performer"
+      name: "Corey Skaggs"
+      person_id: "pbp-coreyskaggs"
+      character: "Ensemble; Policeman; Admiral Boom; Bank Chairman; George Banks; Jack-In-A-Box; Northbrook; Park Keeper; Von Hussler"
+    - role: "Replacement Performer"
+      name: "Jeff Metzler"
+      person_id: "54204"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Regan Kays"
+      person_id: "pbp-regankays"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Jesse Swimm"
+      person_id: "55131"
+      character: "Ensemble; Swing; Bert; Northbrook"
+    - role: "Replacement Performer"
+      name: "Kelly Jacobs"
+      person_id: "pbp-kellyjacobs"
+      character: "Ensemble; Swing; Katie Nanna; Miss Lark; Mrs. Corry"
+    - role: "Replacement Performer"
+      name: "Geoffrey Goldberg"
+      person_id: "pbp-geoffreygoldberg"
+      character: "Ensemble; Swing; Neleus; Northbrook; Valentine"
+    - role: "Replacement Performer"
+      name: "Nick Sanchez"
+      person_id: "84709"
+      character: "Ensemble; Valentine"
+    - role: "Replacement Performer"
+      name: "Mark Ledbetter"
+      person_id: "74704"
+      character: "Ensemble; Valentine; Bert; Northbrook"
+    - role: "Replacement Performer"
+      name: "Dennis Moench"
+      person_id: "23056"
+      character: "Ensemble; Valentine; Robertson Ay"
+    - role: "Replacement Performer"
+      name: "Dominic Roberts"
+      person_id: "23877"
+      character: "Ensemble; Valentine; Robertson Ay"
+    - role: "Replacement Performer"
+      name: "Aaron J Albano"
+      person_id: "481"
+      character: "Ensemble; Valentine; Robertson Ay"
+    - role: "Replacement Performer"
+      name: "Brian Ogilvie"
+      person_id: "12926"
+      character: "Ensemble; Valentine; Robertson Ay; Valentine; Bert"
+    - role: "Replacement Performer"
+      name: "Kevin Yee"
+      person_id: "pbp-kevinyee"
+      character: "Ensemble; Valentine; Robertson Ay; Valentine; Neleus"
+    - role: "Replacement Performer"
+      name: "Eric Hatch"
+      person_id: "31162"
+      character: "Ensemble; Valentine; William; Bert; Neleus; Robertson Ay; Valentine"
+    - role: "Replacement Performer"
+      name: "Tom Souhrada"
+      person_id: "pbp-tomsouhrada"
+      character: "Ensemble; Von Hussler; Admiral Boom; Bank Chairman; George Banks; Policeman"
+    - role: "Replacement Performer"
+      name: "Sean McCourt"
+      person_id: "99152"
+      character: "Ensemble; Von Hussler; Jack-In-A-Box; Policeman; Admiral Boom; Bank Chairman; George Banks; Mr. Punch"
+    - role: "Replacement Performer"
+      name: "Melissa Lone"
+      person_id: "pbp-melissalone"
+      character: "Ensemble; Winifred Banks"
+    - role: "Replacement Performer"
+      name: "Rommy Sandhu"
+      person_id: "95588"
+      character: "Jack-In-A-Box; Mr. Punch; Park Keeper; Policeman; Von Hussler; William"
+    - role: "Replacement Performer"
+      name: "Kristin Carbone"
+      person_id: "64150"
+      character: "Katie Nanna; Bird Woman"
+    - role: "Replacement Performer"
+      name: "Pam Bradley"
+      person_id: "86591"
+      character: "Katie Nanna; Miss Lark; Mrs. Brill; Mrs. Corry"
+    - role: "Replacement Performer"
+      name: "Megan Osterhaus"
+      person_id: "77969"
+      character: "Mary Poppins; Mrs. Corry"
+    - role: "Replacement Performer"
+      name: "Ann Arvia"
+      person_id: "5187"
+      character: "Miss Smythe; Miss Andrew; Queen Victoria; Bird Woman"
+    - role: "Replacement Performer"
+      name: "Sarah Solie"
+      person_id: "98803"
+      character: "Swing; Glamorous Doll; Katie Nanna; Miss Lark; Mrs. Corry"
+    - role: "Replacement Performer"
+      name: "Kathy Calahan"
+      person_id: "pbp-kathycalahan"
+      character: "Swing; Glamorous Doll; Katie Nanna; Miss Lark; Mrs. Corry"
+    - role: "Replacement Performer"
+      name: "Jonathan Richard Sandler"
+      person_id: "59183"
+      character: "Swing; Jack-In-A-Box; Neleus; Northbrook; Valentine; William"
+    - role: "Replacement Performer"
+      name: "Suzanne Hylenski"
+      person_id: "102345"
+      character: "Swing; Katie Nanna; Glamorous Doll"
+    - role: "Replacement Performer"
+      name: "Jen Taylor"
+      person_id: "54399"
+      character: "Swing; Katie Nanna; Miss Lark; Mrs. Corry"
+    - role: "Replacement Performer"
+      name: "Julie Barnes"
+      person_id: "61139"
+      character: "Swing; Miss Lark; Mrs. Brill; Katie Nanna"
+    - role: "Replacement Performer"
+      name: "James Tabeek"
+      person_id: "52210"
+      character: "Swing; Neleus"
+    - role: "Replacement Performer"
+      name: "Barrett Davis"
+      person_id: "pbp-barrettdavis"
+      character: "Valentine; Ensemble; Swing; Neleus; Robertson Ay; Valentine"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2006-10-15"
@@ -2336,11 +3610,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2379,9 +3651,10 @@ The musical has become a popular choice for schools and community theatres to pr
 | Field | Value |
 | --- | --- |
 | Opened | 2006-11-16 |
-| Previewed from | — |
+| Previewed from | 2006-10-14 |
+| Previews | unknown |
 | Closed | 2013-03-03 |
-| Performances | unknown |
+| Performances | 2,619 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | New Amsterdam Theatre, New York |
@@ -2396,6 +3669,8 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Admiral Boom | Michael McCarty |
+| Admiral Boom; Bank Chairman; Ensemble | Michael McCarty |
+| Annie; Ensemble; Katie Nanna | Megan Osterhaus |
 | Bert | Gavin Lee |
 | Bird Woman | Cass Morgan |
 | Ensemble | Tony Mansker |
@@ -2417,15 +3692,36 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Gottschall |
 | Ensemble | Sean McCourt |
 | Ensemble | Shekitra Starke |
+| Ensemble | Kevin Yee |
+| Ensemble | Michelle Lookadoo |
+| Ensemble; Fannie | Vasthy Mompoint |
+| Ensemble; Glamorous Doll | Catherine Walker |
+| Ensemble; Miss Andrew; Miss Smythe; Queen Victoria | Ruth Gottschall |
+| Ensemble; Miss Lark | Ann Arvia |
+| Ensemble; Mr. Punch; Policeman | James Hindman |
+| Ensemble; Mrs. Corry | Janelle Anne Robinson |
+| Ensemble; Neleus | Brian Letendre |
+| Ensemble; Northbrook | Matt Loehr |
+| Ensemble; Park Keeper | Nick Corley |
+| Ensemble; Valentine | Tyler Maynard |
+| Ensemble; Von Hussler | Sean McCourt |
+| Ensemble; William | Eric Anthony |
 | George Banks | Daniel H Jenkins |
+| George Banks | Daniel Jenkins |
 | Glamorous Doll | Catherine Walker |
 | Jane Banks | Delaney Moro |
 | Jane Banks | Katherine Leigh Doherty |
 | Jane Banks | Kathryn Faughnan |
+| Jane Banks [at certain performances] | Delaney Moro |
+| Jane Banks [at certain performances] | Katherine Leigh Doherty |
+| Jane Banks [at certain performances] | Kathryn Faughnan |
 | Mary Poppins | Ashley Brown |
 | Michael Banks | Alexander Scheitinger |
 | Michael Banks | Henry Hodges |
 | Michael Banks | Matthew Gumley |
+| Michael Banks [at certain performances] | Alexander Scheitinger |
+| Michael Banks [at certain performances] | Henry Hodges |
+| Michael Banks [at certain performances] | Matthew Gumley |
 | Mrs. Brill | Jane Carr |
 | Mrs. Corry | Janelle Anne Robinson |
 | Park Keeper | Nick Corley |
@@ -2437,6 +3733,72 @@ No pre-Broadway engagement recorded.
 | Performer | Rommy Sandhu |
 | Policeman | James Hindman |
 | Robertson Ay | Mark Price |
+| Unnamed role | Steffanie Leigh |
+| Unnamed role | Aidan Gemme |
+| Unnamed role | Catherine Missal |
+| Unnamed role | Christian Borle |
+| Unnamed role | Dennis Moench |
+| Unnamed role | Ed Dixon |
+| Unnamed role | Elizabeth Teeter |
+| Unnamed role | Hayden Signoretti |
+| Unnamed role | Andrew Keenan Bolger |
+| Unnamed role | Jacob Levine |
+| Unnamed role | Ann Arvia |
+| Unnamed role | Janelle Anne Robinson |
+| Unnamed role | Jeff Binder |
+| Unnamed role | Jeff Steitzer |
+| Unnamed role | Jenny Galloway |
+| Unnamed role | Jessica Sheridan |
+| Unnamed role | Jonathan Freeman |
+| Unnamed role | Juliette Allen Angelo |
+| Unnamed role | Karl Kenzler |
+| Unnamed role | Anthony Pierini |
+| Unnamed role | Anthony Scarpone Lambert |
+| Unnamed role | Kelsey Fowler |
+| Unnamed role | Laird Mackintosh |
+| Unnamed role | Laura Michelle Kelly |
+| Unnamed role | Lewis Grosso |
+| Unnamed role | Ashley Brown |
+| Unnamed role | Matthew Schechter |
+| Unnamed role | Megan Osterhaus |
+| Unnamed role | Neil McCaffrey |
+| Unnamed role | Nicolas Dromard |
+| Unnamed role | Nicole Bocchi |
+| Unnamed role | Noah Marlowe |
+| Unnamed role | Q Smith |
+| Unnamed role | Rachel Resheff |
+| Unnamed role | Ruth Gottschall |
+| Unnamed role | Scarlett Strallen |
+| Unnamed role | Adam Fiorentino |
+| Unnamed role | Alexandra Berro |
+| Unnamed role | Alison Jaye |
+| Unnamed role | Andrew Shipman |
+| Unnamed role | Annie Baltic |
+| Unnamed role | Barrett Davis |
+| Unnamed role | Blythe Wilson |
+| Unnamed role | Brigid Harrington |
+| Unnamed role | Camille Mancuso |
+| Unnamed role | Carly Paige Baron |
+| Unnamed role | Cassady Leonard |
+| Unnamed role | Christopher Flaim |
+| Unnamed role | Daniel Marconi |
+| Unnamed role | David Gabriel Lerner |
+| Unnamed role | Devynn Pedell |
+| Unnamed role | Ethan Haberfield |
+| Unnamed role | Janet MacEwen |
+| Unnamed role | Jeremiah Kissane |
+| Unnamed role | Kara Oates |
+| Unnamed role | Lila Coogan |
+| Unnamed role | Marlon Sherman |
+| Unnamed role | Maya Jade Frank |
+| Unnamed role | Rachel Izen |
+| Unnamed role | Reese Sebastian Diaz |
+| Unnamed role | Rozi Baker |
+| Unnamed role | Sadie Seelert |
+| Unnamed role | Shua Potter |
+| Unnamed role | Tyler Merna |
+| Unnamed role | Valerie Boyle |
+| Unnamed role | Zach Rand |
 | Valentine | Mark Ledbetter |
 | Winifred Banks | Rebecca Luker |
 
@@ -2444,12 +3806,111 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bert | Matt Loehr | Understudy/Swing |
+| Bert | Eric Anthony | Understudy/Swing |
+| George Banks | James Hindman | Understudy/Swing |
+| George Banks | Sean McCourt | Understudy/Swing |
+| Mary Poppins | Catherine Walker | Understudy/Swing |
+| Mary Poppins; Winifred Banks | Kristin Carbone | Understudy/Swing |
+| Mrs. Brill | Ann Arvia | Understudy/Swing |
+| Mrs. Corry; Winifred Banks | Megan Osterhaus | Understudy/Swing |
+| Robertson Ay | Tyler Maynard | Understudy/Swing |
+| Robertson Ay | Dominic Roberts | Understudy/Swing |
+| Swing | Suzanne Hylenski | Understudy/Swing |
+| Swing | Brian Collier | Understudy/Swing |
+| Swing | Pam Bradley | Understudy/Swing |
+| Swing | Rommy Sandhu | Understudy/Swing |
+| Swing; Mrs. Brill | Stephanie Kurtzuba | Understudy/Swing |
+| Swing; Northbrook; Von Hussler | Nicolas Dromard | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Annie; Ensemble; Mary Poppins | Catherine Walker | Replacement Performer |
+| Annie; Ensemble; Mary Poppins | Sarah Bakker | Replacement Performer |
+| Annie; Ensemble; Mrs. Corry; Mary Poppins | Catherine Brunell | Replacement Performer |
+| Bert; Jack-In-A-Box; Mr. Punch; Neleus; Park Keeper; Policeman; Valentine; William | Nicolas Dromard | Replacement Performer |
+| Bert; Neleus; Robertson Ay; Valentine; Jack-In-A-Box; William | Brian Collier | Replacement Performer |
+| Bert; Park Keeper | Tony Mansker | Replacement Performer |
+| Ensemble | Tyler Maynard | Replacement Performer |
+| Ensemble | Brandon Bieber | Replacement Performer |
+| Ensemble | Brian Letendre | Replacement Performer |
+| Ensemble | David Baum | Replacement Performer |
+| Ensemble | Justin Keyes | Replacement Performer |
+| Ensemble | Christopher Shin | Replacement Performer |
+| Ensemble | Ian Campayno | Replacement Performer |
+| Ensemble | Koh Mochizuki | Replacement Performer |
+| Ensemble | Nic Thompson | Replacement Performer |
+| Ensemble | Sam Kiernan | Replacement Performer |
+| Ensemble | Stephan Stubbins | Replacement Performer |
+| Ensemble | Tiffany Evariste | Replacement Performer |
+| Ensemble; Bert | Case Dillard | Replacement Performer |
+| Ensemble; Fannie | Amber Owens | Replacement Performer |
+| Ensemble; Katie Nanna; Winifred Banks | Jayne Paterson | Replacement Performer |
+| Ensemble; Mary Poppins | Elizabeth DeRosa | Replacement Performer |
+| Ensemble; Miss Lark | Michelle Lookadoo | Replacement Performer |
+| Ensemble; Miss Lark; Bird Woman; Miss Andrew/Queen Victoria/Miss Smythe; Mrs. Brill | Emily Cramer | Replacement Performer |
+| Ensemble; Miss Lark; Bird Woman; Miss Andrew; Miss Smythe; Queen Victoria | Jessica Sheridan | Replacement Performer |
+| Ensemble; Miss Lark; Miss Andrew; Miss Smythe; Mrs. Brill; Queen Victoria | Emily Harvey | Replacement Performer |
+| Ensemble; Miss Lark; Winifred Banks | Laura Schutter | Replacement Performer |
+| Ensemble; Mrs. Corry | Tia Altinay | Replacement Performer |
+| Ensemble; Mrs. Corry; Bird Woman; Miss Andrew; Miss Smythe; Mrs. Brill; Queen Victoria | Janelle Anne Robinson | Replacement Performer |
+| Ensemble; Mrs. Corry; Miss Lark; Katie Nanna; Bird Woman; Miss Andrew; Miss Smythe; Queen Victoria | Kate Chapman | Replacement Performer |
+| Ensemble; Neleus | Garett Hawe | Replacement Performer |
+| Ensemble; Neleus | Josh Assor | Replacement Performer |
+| Ensemble; Neleus; Valentine; Valentine | Nick Kepley | Replacement Performer |
+| Ensemble; Northbrook; Bert | Sam Strasfeld | Replacement Performer |
+| Ensemble; Northbrook; Bert; Park Keeper | Chuck Rea | Replacement Performer |
+| Ensemble; Northbrook; William; Swing; Park Keeper; Jack-In-A-Box; Northbrook | Chad Seib | Replacement Performer |
+| Ensemble; Park Keeper | Benjamin Howes | Replacement Performer |
+| Ensemble; Park Keeper; Admiral Boom; Bank Chairman | Nick Corley | Replacement Performer |
+| Ensemble; Park Keeper; Northbrook; Admiral Boom; Bank Chairman; George Banks | James Hindman | Replacement Performer |
+| Ensemble; Park Keeper; William; Von Hussler | T+Oliver Reid | Replacement Performer |
+| Ensemble; Policeman; Admiral Boom; Bank Chairman; George Banks; Jack-In-A-Box; Northbrook; Park Keeper; Von Hussler | Corey Skaggs | Replacement Performer |
+| Ensemble; Swing | Jeff Metzler | Replacement Performer |
+| Ensemble; Swing | Regan Kays | Replacement Performer |
+| Ensemble; Swing; Bert; Northbrook | Jesse Swimm | Replacement Performer |
+| Ensemble; Swing; Katie Nanna; Miss Lark; Mrs. Corry | Kelly Jacobs | Replacement Performer |
+| Ensemble; Swing; Neleus; Northbrook; Valentine | Geoffrey Goldberg | Replacement Performer |
+| Ensemble; Valentine | Nick Sanchez | Replacement Performer |
+| Ensemble; Valentine; Bert; Northbrook | Mark Ledbetter | Replacement Performer |
+| Ensemble; Valentine; Robertson Ay | Dennis Moench | Replacement Performer |
+| Ensemble; Valentine; Robertson Ay | Dominic Roberts | Replacement Performer |
+| Ensemble; Valentine; Robertson Ay | Aaron J Albano | Replacement Performer |
+| Ensemble; Valentine; Robertson Ay; Valentine; Bert | Brian Ogilvie | Replacement Performer |
+| Ensemble; Valentine; Robertson Ay; Valentine; Neleus | Kevin Yee | Replacement Performer |
+| Ensemble; Valentine; William; Bert; Neleus; Robertson Ay; Valentine | Eric Hatch | Replacement Performer |
+| Ensemble; Von Hussler; Admiral Boom; Bank Chairman; George Banks; Policeman | Tom Souhrada | Replacement Performer |
+| Ensemble; Von Hussler; Jack-In-A-Box; Policeman; Admiral Boom; Bank Chairman; George Banks; Mr. Punch | Sean McCourt | Replacement Performer |
+| Ensemble; Winifred Banks | Melissa Lone | Replacement Performer |
+| Jack-In-A-Box; Mr. Punch; Park Keeper; Policeman; Von Hussler; William | Rommy Sandhu | Replacement Performer |
+| Katie Nanna; Bird Woman | Kristin Carbone | Replacement Performer |
+| Katie Nanna; Miss Lark; Mrs. Brill; Mrs. Corry | Pam Bradley | Replacement Performer |
+| Mary Poppins; Mrs. Corry | Megan Osterhaus | Replacement Performer |
+| Miss Smythe; Miss Andrew; Queen Victoria; Bird Woman | Ann Arvia | Replacement Performer |
+| Swing; Glamorous Doll; Katie Nanna; Miss Lark; Mrs. Corry | Sarah Solie | Replacement Performer |
+| Swing; Glamorous Doll; Katie Nanna; Miss Lark; Mrs. Corry | Kathy Calahan | Replacement Performer |
+| Swing; Jack-In-A-Box; Neleus; Northbrook; Valentine; William | Jonathan Richard Sandler | Replacement Performer |
+| Swing; Katie Nanna; Glamorous Doll | Suzanne Hylenski | Replacement Performer |
+| Swing; Katie Nanna; Miss Lark; Mrs. Corry | Jen Taylor | Replacement Performer |
+| Swing; Miss Lark; Mrs. Brill; Katie Nanna | Julie Barnes | Replacement Performer |
+| Swing; Neleus | James Tabeek | Replacement Performer |
+| Valentine; Ensemble; Swing; Neleus; Robertson Ay; Valentine | Barrett Davis | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Milton Granger |
+| Associate Conductor | Dale Rieling, Kristen Allen Blodgette |
+| Conductor | Annbritt duChateau, Brad Haak |
+| Dance & Vocal Arrangements | George Stiles |
+| Music Director | Annbritt duChateau, Brad Haak |
+| Music Supervisor | David Caddick |
+| Orchestrations | William David Brohn |
 | composer (additional music) | George Stiles |
 | musical director | Brad Haak |
 | musical supervisor | David Caddick |
@@ -2460,6 +3921,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Geoffrey Garratt |
+| Associate Director | Anthony Lyn |
+| Choreographer | Matthew Bourne |
+| Co-Choreographer | Stephen Mear |
+| Co-Director | Matthew Bourne |
+| Director | Richard Eyre |
+| Resident Choreographer | Tom Kosis |
+| Resident Director | Shaun Kerrison |
+| Technical Director | David Benken |
 | associate choreographer | Geoffrey Garratt |
 | associate director | Anthony Lyn |
 | choreographer | Stephen Mear |
@@ -2473,6 +3943,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Patrick Wiley, Rick Kelly |
+| Assistant Lighting Designer | Kristina Kloss |
+| Associate Costume Designer | Christine Rowland, Mitchell Bloom |
+| Associate Lighting Designer | Daniel L. Walker |
+| Associate Scenic Designer | Bryan Johnson |
+| Associate Sound Design | John Shivers |
+| Broadway Sound Design | Steve Canyon Kennedy |
+| Costume Designer | Bob Crowley |
+| Illusions Designer | Jim Steinmeyer |
+| Lighting Designer | Howard Harrison |
+| Make-Up Designer | Naomi Donne |
+| Scenic Design Associate | Rosalind Coombes |
+| Scenic Designer | Bob Crowley |
+| Wig Creator | Angela Cobbin |
 | assistant costume designer | Patrick Wiley |
 | assistant lighting designer | Kristina Kloss |
 | associate costume designer | Christine Rowland |
@@ -2490,6 +3974,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Laura Eichholz |
+| Associate General Manager | Alan Wasser |
+| Associate Producer | Anne Quart, James Thane |
+| Casting | The TRC Company |
+| Company Manager | Dave Ehle |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Aaron Meier, Adriana Douzos, Chris Boneau, Christine Olver, Jackie Green, Matt Polk, Matt Ross |
+| Producer | Cameron Mackintosh, Disney Theatrical Productions |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Laura Eichholz |
 | associate general manager | Alan Wasser |
@@ -2504,6 +3998,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Alexis R. Prussack, Jason Trubitt, Michael Wilhoite, Nancy Elizabeth Vest, Terence Orleans Alexander, Valerie Lau Kee |
+| Production Stage Manager | Clifford Schwartz, Jimmie Lee Smith, Mark Dobrow, Tom Capps |
+| Stage Manager | David Sugarman, Jason Trubitt, Mark Dobrow |
 | assistant stage manager | Michael Wilhoite |
 | production stage manager | Tom Capps |
 | stage manager | Jason Trubitt |
@@ -2512,7 +4009,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| 2nd Keyboard | Dale Rieling, Kristen Allen Blodgette |
 | 2nd keyboard | Dale Rieling |
+| Bass | Peter Donovan |
+| Bass Trombone/Tuba | Jeff Caswell, Randall Andos |
+| Cello | Stephanie Cummins |
+| Clarinet | Paul Garment |
+| Drums | Dave Ratajczak |
+| Flutes | Brian Miller |
+| Guitar/Banjo/E-Bow | Nate Brown |
+| Horn | Lawrence DiBello, Russell Rizner, Shelagh Abate |
+| Keyboard Programming | Stuart Andrews |
+| Oboe/English Horn | Alexandra Knoll |
+| Percussion | Daniel Haskins |
+| Piano | Milton Granger |
+| Trombone/Euphonium | Marc Donatelle |
+| Trumpet | Jason Covey, Jon Sheppard, Louis Hanzlik |
 | bass | Peter Donovan |
 | bass trombone/tuba | Jeff Caswell |
 | cello | Stephanie Cummins |
@@ -2535,6 +4047,32 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Lyrics | Anthony Drewe |
+| Additional Music | George Stiles |
+| Assistant Dance Captain | Barrett Davis, Brian Collier, Jonathan Richard Sandler, Kathy Calahan, Suzanne Hylenski |
+| Assistant Technical Supervisor | Rose Palombo |
+| Associate Publicist | Michelle Bergmann, Ryan Hallett |
+| Author of the Mary Poppins stories | PL Travers |
+| Based on the film by | Disney Theatrical Productions |
+| Book | Julian Fellowes |
+| Co-Creator | Cameron Mackintosh |
+| Dance Captain | Barrett Davis, Brian Collier, Geoffrey Goldberg, Kelly Jacobs, Rommy Sandhu, Suzanne Hylenski |
+| Design Consultant | Tony Walton |
+| Dialect & Vocal Coach | Deborah Hecht |
+| Flying | Flying by Foy |
+| Music Coordinator | David Lai |
+| Music Copyist | Emily Grishman Music Preparation |
+| New Songs | Anthony Drewe, George Stiles |
+| Original Music & Lyrics | Richard M Sherman, Robert B Sherman |
+| Original film screenplay for Walt Disney's <i>Mary Poppins</i> | Bill Walsh, Don Da Gradi |
+| Photographer | Joan Marcus |
+| Produced for Disney Theatrical Productions by | Thomas Schumacher |
+| Production Staff | Actors' Equity Association |
+| Resident Dialect Coach | Shane Ann Younts |
+| Scenic Production Supervisor | Patrick Eviston |
+| Senior Publicist | Dennis Crowley |
+| U.K. Scenic Assistant | Adam Wiltshire, Al Turner, Charles Quiggin |
+| U.S. Scenic Assistant | Daniel Kuchar, Frank McCullough, Rachel Short Janocko |
 | assistant dance captain | Jonathan Richard Sandler |
 | automated lighting programmer | Robert Halliday |
 | dance captain | Rommy Sandhu |
@@ -2597,12 +4135,9 @@ The children return home in high spirits, unaware that things have gone wrong fo
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

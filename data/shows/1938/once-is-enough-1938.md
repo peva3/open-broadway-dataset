@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1938-02-15"
-  closing: null
+  closing: "1938-05-14"
 counts:
   previews: null
   performances: 105
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1938-02-15"
-      end: null
+      end: "1938-05-14"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Lord RayneReggie"
+      performer: "Archibald Batty"
+      person_id: "6449"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duchess of HampshireNancy"
+      performer: "Ina Claire"
+      person_id: "48201"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady BletchleyEmily"
+      performer: "Rosalind Ivan"
+      person_id: "95981"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord WhitehallHugo"
+      performer: "Walter Piers"
+      person_id: "109257"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady WhitehallMolly"
+      performer: "Nancy Ryan"
+      person_id: "83585"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord PlynneArchie"
+      performer: "Wilfrid Seagram"
+      person_id: "109894"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady PlynneDorothy"
+      performer: "Margaret Vyner"
+      person_id: "72704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Duke of HampshireJohnny"
+      performer: "Hugh Williams"
+      person_id: "47751"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,11 +192,22 @@ people:
       role: "director (staging)"
       name: "Gilbert Miller"
       person_id: "40491"
+    - department: "direction"
+      role: "Staging"
+      name: "Gilbert Miller"
+      person_id: "40491"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+  producers:
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -177,7 +244,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -207,12 +273,13 @@ sources:
 | --- | --- |
 | Opened | 1938-02-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1938-05-14 |
 | Performances | 105 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -225,15 +292,23 @@ No pre-Broadway engagement recorded.
 | A Footman | Guy Kingsford |
 | Charles Pleydell | Eric Cowley |
 | Duchess of Hampshire | Ina Claire |
+| Duchess of HampshireNancy | Ina Claire |
 | Duke of Hampshire | Hugh Williams |
+| Duke of HampshireJohnny | Hugh Williams |
 | Eric Lindon | John Williams |
 | Lady Bletchley | Rosalind Ivan |
+| Lady BletchleyEmily | Rosalind Ivan |
 | Lady Plynne | Margaret Vyner |
+| Lady PlynneDorothy | Margaret Vyner |
 | Lady Whitehall | Nancy Ryan |
+| Lady WhitehallMolly | Nancy Ryan |
 | Liz Pleydell | Viola Keats |
 | Lord Plynne | Wilfrid Seagram |
+| Lord PlynneArchie | Wilfrid Seagram |
 | Lord Rayne | Archibald Batty |
+| Lord RayneReggie | Archibald Batty |
 | Lord Whitehall | Walter Piers |
+| Lord WhitehallHugo | Walter Piers |
 | Morton | Lewis Dayton |
 | Paul | Austin Trevor |
 
@@ -243,6 +318,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -251,17 +330,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Gilbert Miller |
 | director (staging) | Gilbert Miller |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Gilbert Miller |
 
 ## Stage Crew
 
@@ -275,6 +358,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Lonsdale |
 | playwright | Frederick Lonsdale |
 
 ## Box Office
@@ -295,7 +379,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1935-10-19"
-  closing: null
+  closing: "1935-11-01"
 counts:
   previews: null
   performances: 33
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1935-10-19"
-      end: null
+      end: "1935-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -245,16 +245,31 @@ people:
       role: "lyricist"
       name: "Jill Rainsford"
       person_id: "55403"
+    - department: "music"
+      role: "Conductor"
+      name: "Sol Bomser"
+      person_id: "pbp-solbomser"
     - department: "direction"
       role: "director (staging)"
+      name: "José Ruben"
+      person_id: "60423"
+    - department: "direction"
+      role: "Staging"
       name: "José Ruben"
       person_id: "60423"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "L Lawrence Weber"
+      person_id: "64357"
+    - role: "Producer"
       name: "L Lawrence Weber"
       person_id: "64357"
   crew: []
@@ -293,7 +308,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -323,12 +337,13 @@ sources:
 | --- | --- |
 | Opened | 1935-10-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-11-01 |
 | Performances | 33 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -374,10 +389,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Sol Bomser |
 | composer | Harry Archer |
 | lyricist | Jill Rainsford |
 
@@ -385,18 +405,21 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | José Ruben |
 | director (staging) | José Ruben |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | L Lawrence Weber |
 | producer | L Lawrence Weber |
 
 ## Stage Crew
@@ -411,6 +434,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Jill Rainsford |
+| Music | Harry Archer |
+| Writer | Henry Rosendahl |
 | playwright | Henry Rosendahl |
 
 ## Box Office
@@ -431,7 +457,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

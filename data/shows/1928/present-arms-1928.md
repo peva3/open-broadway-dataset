@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-04-26"
-  closing: null
+  closing: "1928-09-01"
 counts:
   previews: null
   performances: 155
@@ -22,7 +22,7 @@ venues:
     - name: "Lew Fields' Mansfield Theatre"
       city: "New York"
       start: "1928-04-26"
-      end: null
+      end: "1928-09-01"
       note: null
   pre_broadway:
     flagged: false
@@ -345,12 +345,51 @@ people:
       start: null
       end: null
       note: null
+    - character: "Hortense Mossback"
+      performer: "Gaile Beverly"
+      person_id: "37538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fay; Ensemble"
+      performer: "Rachel Chester"
+      person_id: "90833"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minerva; Ensemble"
+      performer: "Aline Green"
+      person_id: "3561"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Luana; Moulika"
+      performer: "Alma Ross"
+      person_id: "3969"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Charlotte LaRose"
+      person_id: "17334"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical director"
+      name: "Roy Webb"
+      person_id: "96648"
+    - department: "music"
+      role: "Musical Director"
       name: "Roy Webb"
       person_id: "96648"
     - department: "direction"
@@ -361,6 +400,14 @@ people:
       role: "choreographer"
       name: "Busby Berkeley"
       person_id: "13591"
+    - department: "direction"
+      role: "Staging"
+      name: "Alexander Leftwich"
+      person_id: "2653"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Busby Berkeley"
+      person_id: "13591"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -369,8 +416,19 @@ people:
       role: "scenic designer"
       name: "Herbert Ward"
       person_id: "46750"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Herbert Ward"
+      person_id: "46750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Milgrims"
+      person_id: "pbp-milgrims"
   producers:
     - role: "producer"
+      name: "Lew M Fields"
+      person_id: "66959"
+    - role: "Producer"
       name: "Lew M Fields"
       person_id: "66959"
   crew: []
@@ -408,7 +466,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -446,12 +503,13 @@ Present Arms is a Broadway musical comedy that opened April 26, 1928, with music
 | --- | --- |
 | Opened | 1928-04-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-09-01 |
 | Performances | 155 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Lew Fields' Mansfield Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -474,6 +532,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Wilburn Riviere |
 | Ensemble | William Culloo |
 | Ensemble | Charlotte La Rose |
+| Ensemble | Charlotte LaRose |
 | Ensemble | Dorothy Brown |
 | Ensemble | Edward Larkin |
 | Ensemble | Evelyn Crowell |
@@ -495,17 +554,21 @@ No pre-Broadway engagement recorded.
 | Ensemble | Polly Ray |
 | Ensemble | Sherry Gale |
 | Fay | Rachel Chester |
+| Fay; Ensemble | Rachel Chester |
 | Frank Derryberry | Franker Woods |
 | Gadget | Robert Spencer |
 | Herr Ludwig von Richter | Anthony Knilling |
 | Hortense Mossback | Gaile Beverley |
+| Hortense Mossback | Gaile Beverly |
 | Karl | Alexander Lewis |
 | Lady Delphine | Flora Le Breton |
 | Lord Oliver Witherspoon | Sydney Smith |
 | Luana | Alma Ross |
+| Luana; Moulika | Alma Ross |
 | Maria | Florence Hunter |
 | McKabe | Jock McGraw |
 | McKenna | Fuller Mellish |
+| Minerva; Ensemble | Aline Green |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -513,16 +576,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Roy Webb |
 | musical director | Roy Webb |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Busby Berkeley |
+| Staging | Alexander Leftwich |
 | choreographer | Busby Berkeley |
 | director (staging) | Alexander Leftwich |
 
@@ -530,6 +600,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Milgrims |
+| Scenic Design | Herbert Ward |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Herbert Ward |
 
@@ -537,6 +609,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Lew M Fields |
 | producer | Lew M Fields |
 
 ## Stage Crew
@@ -551,6 +624,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Herbert Fields |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 | bookwriter | Herbert Fields |
 
 ## Box Office
@@ -571,7 +647,6 @@ The show starred Charles King, Flora Le Breton, Joyce Barbour and Busby Berkeley
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

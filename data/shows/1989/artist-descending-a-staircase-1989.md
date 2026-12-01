@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-11-22"
   opening: "1989-11-30"
   closing: "1989-12-31"
 counts:
-  previews: null
+  previews: 11
   performances: 36
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1989-11-30"
       end: "1989-12-31"
@@ -79,7 +79,32 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sophie"
+      performer: "Stephanie Roth Haberle"
+      person_id: "101167"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Beauchamp; Martello; Donner"
+      performer: "Edmund Lyndeck"
+      person_id: "27326"
+      covers: null
+      start: null
+      end: null
+    - character: "Young Beauchamp; Young Martello; Young Donner"
+      performer: "Brian Cousins"
+      person_id: "12823"
+      covers: null
+      start: null
+      end: null
+    - character: "Sophie"
+      performer: "Marcia Cross"
+      person_id: "pbp-marciacross"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -87,8 +112,16 @@ people:
       role: "composer (incidental music)"
       name: "Kevin Malpass"
       person_id: "63668"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Kevin Malpass"
+      person_id: "63668"
     - department: "direction"
       role: "director"
+      name: "Tim Luscombe"
+      person_id: "104964"
+    - department: "direction"
+      role: "Director"
       name: "Tim Luscombe"
       person_id: "104964"
     - department: "design"
@@ -111,11 +144,63 @@ people:
       role: "scenic designer"
       name: "Tony Straiges"
       person_id: "105972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Straiges"
+      person_id: "105972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Joseph G Aulisi"
+      person_id: "59605"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Tharon Musser"
+      person_id: "103653"
+    - department: "design"
+      role: "Sound Design"
+      name: "Thomas Morse"
+      person_id: "104668"
+    - department: "design"
+      role: "Projections"
+      name: "Brian Lynch"
+      person_id: "12898"
+    - department: "design"
+      role: "Hair Design"
+      name: "David Brian Brown"
+      person_id: "21564"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Richard Jaris"
+      person_id: "92854"
   producers:
     - role: "producer"
       name: "Dennis Grimaldi"
       person_id: "23037"
     - role: "associate producer"
+      name: "Michael Brandman"
+      person_id: "78487"
+    - role: "Producer"
+      name: "Emanuel Azenberg"
+      person_id: "30525"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Dick Button"
+      person_id: "pbp-dickbutton"
+    - role: "Producer"
+      name: "Dennis Grimaldi"
+      person_id: "23037"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Kathy Levin"
+      person_id: "pbp-kathylevin"
+    - role: "Associate Producer"
       name: "Michael Brandman"
       person_id: "78487"
   crew:
@@ -125,6 +210,15 @@ people:
     - role: "production manager"
       name: "Peter Lawrence"
       person_id: "89290"
+    - role: "Production Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Don Judge"
+      person_id: "24002"
   orchestra: []
   replacements: []
 box_office:
@@ -185,11 +279,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -214,7 +305,7 @@ sources:
 
 # Artist Descending a Staircase
 
-*Original play · opened 30 November 1989 at the Hayes Theatre, New York*
+*Original play · opened 30 November 1989 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -225,12 +316,13 @@ Artist Descending a Staircase is a radio play by Tom Stoppard, first broadcast b
 | Field | Value |
 | --- | --- |
 | Opened | 1989-11-30 |
-| Previewed from | — |
+| Previewed from | 1989-11-22 |
+| Previews | 11 |
 | Closed | 1989-12-31 |
 | Performances | 36 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -245,6 +337,7 @@ No pre-Broadway engagement recorded.
 | Donner | John McMartin |
 | Martello | Paxton Whitehead |
 | Sophie | Stephanie Roth |
+| Sophie | Stephanie Roth Haberle |
 | Young Beauchamp | Michael Cumpsty |
 | Young Donner | Michael Winther |
 | Young Martello | Jim Fyfe |
@@ -253,24 +346,41 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beauchamp; Martello; Donner | Edmund Lyndeck | Understudy/Swing |
+| Sophie | Marcia Cross | Understudy/Swing |
+| Young Beauchamp; Young Martello; Young Donner | Brian Cousins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Kevin Malpass |
 | composer (incidental music) | Kevin Malpass |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Tim Luscombe |
 | director | Tim Luscombe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Associate Set Designer | Richard Jaris |
+| Costume Design | Joseph G Aulisi |
+| Hair Design | David Brian Brown |
+| Lighting Design | Tharon Musser |
+| Projections | Brian Lynch |
+| Scenic Design | Tony Straiges |
+| Sound Design | Thomas Morse |
 | costume designer | Joseph G Aulisi |
 | hair designer | David Brown |
 | lighting designer | Tharon Musser |
@@ -281,6 +391,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | Michael Brandman |
+| Casting | Fran Kumin, Meg Simon |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
+| Producer | Dennis Grimaldi, Dick Button, Emanuel Azenberg, Kathy Levin, Robert Whitehead, Roger Berlind, Roger L Stevens |
 | advertising | Inc. Serino Coyne |
 | associate producer | Michael Brandman |
 | casting | Meg Simon |
@@ -293,6 +409,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Peter Lawrence |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Don Judge |
 | production manager | Peter Lawrence |
 | stage manager | Don Judge |
 
@@ -304,6 +423,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author | Tom Stoppard |
+| By Arrangement with | Bill Kenwright, Dan Crawford |
+| Manager | Abby Evans |
+| Originally Performed at | Duke University |
+| Originally commissioned and transmitted as a radio play by | British Broadcasting Corporation |
+| Sound Effects | Kevin Malpass |
+| Technical Supervisor | Theatrical Services, Inc. |
+| Visual Consultant | Wendall K Harrington |
 | playwright | Tom Stoppard |
 | technical supervisor | Inc. Theatrical Services |
 | theatre owner / operator | Donald Tick |
@@ -339,14 +466,10 @@ The play opens with the sound of the artist, Donner, falling down the stairs. Th
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

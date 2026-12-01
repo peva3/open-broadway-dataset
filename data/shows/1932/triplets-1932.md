@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-21"
-  closing: null
+  closing: "1932-09-30"
 counts:
   previews: null
   performances: 3
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Masque"
       city: "New York"
       start: "1932-09-21"
-      end: null
+      end: "1932-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Essie Schindelheim"
+      performer: "Helena Glenn"
+      person_id: "45733"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,23 @@ people:
       role: "director (staging)"
       name: "Walter Wilson"
       person_id: "109371"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Wilson"
+      person_id: "109371"
     - department: "design"
       role: "scenic designer"
       name: "Ned Crane"
       person_id: "84037"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ned Crane"
+      person_id: "84037"
   producers:
     - role: "producer"
+      name: "Mark Linder"
+      person_id: "74709"
+    - role: "Producer"
       name: "Mark Linder"
       person_id: "74709"
   crew: []
@@ -180,7 +198,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +227,13 @@ sources:
 | --- | --- |
 | Opened | 1932-09-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-09-30 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Masque, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -228,6 +246,7 @@ No pre-Broadway engagement recorded.
 | Bessie Schindelheim | Ruth Edell |
 | Dr. Ludwig Strouse | William Dorbin |
 | Essie Schindelheim | Helen Glenn |
+| Essie Schindelheim | Helena Glenn |
 | Heinrich Schindelheim | Chester Clute |
 | Jerry O'Day | John A Willard |
 | Jim O'Day | James Eby Jr. |
@@ -246,6 +265,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -254,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Walter Wilson |
 | director (staging) | Walter Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Ned Crane |
 | scenic designer | Ned Crane |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Mark Linder |
 | producer | Mark Linder |
 
 ## Stage Crew
@@ -280,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Mark Linder |
 | playwright | Mark Linder |
 
 ## Box Office
@@ -300,7 +327,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

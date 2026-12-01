@@ -94,6 +94,10 @@ people:
       role: "director"
       name: "Herbert Berghof"
       person_id: "46528"
+    - department: "direction"
+      role: "Director"
+      name: "Herbert Berghof"
+      person_id: "46528"
     - department: "design"
       role: "lighting designer"
       name: "Lee Watson"
@@ -102,6 +106,18 @@ people:
       role: "costume designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
   producers:
     - role: "producer"
       name: "Anderson Lawler"
@@ -109,10 +125,22 @@ people:
     - role: "producer (in association with)"
       name: "Will Lester Productions"
       person_id: "109997"
+    - role: "Producer"
+      name: "Anderson Lawler"
+      person_id: "4504"
   crew:
     - role: "stage manager"
       name: "George Quick"
       person_id: "39271"
+    - role: "Stage Manager"
+      name: "George Quick"
+      person_id: "39271"
+    - role: "Stage Manager"
+      name: "Mitchell Erickson"
+      person_id: "81190"
+    - role: "Stage Manager"
+      name: "Oliver Berg"
+      person_id: "pbp-oliverberg"
   orchestra: []
   replacements: []
 box_office:
@@ -176,6 +204,7 @@ sources:
 | --- | --- |
 | Opened | 1956-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-12-29 |
 | Performances | 3 |
 | Intermissions | 0 |
@@ -206,6 +235,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -214,12 +247,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Herbert Berghof |
 | director | Herbert Berghof |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Peter Larkin |
+| Lighting Design | Lee Watson |
+| Scenic Design | Peter Larkin |
 | costume designer | Peter Larkin |
 | lighting designer | Lee Watson |
 
@@ -227,6 +264,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Lee Martinec |
+| General Manager | Samuel Schwartz |
+| Press Representative | David Lipsky, Phillip Bloom, Wilbur Pippin |
+| Producer | Anderson Lawler |
 | press representative | David Lipsky |
 | producer | Anderson Lawler |
 | producer (in association with) | Will Lester Productions |
@@ -235,6 +276,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | George Quick, Mitchell Erickson, Oliver Berg |
 | stage manager | George Quick |
 
 ## Orchestra
@@ -245,6 +287,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association With | Will Lester Productions |
+| Writer | Howard Richardson, William Berney |
 | playwright | Howard Richardson |
 
 ## Box Office

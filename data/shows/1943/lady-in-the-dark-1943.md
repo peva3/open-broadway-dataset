@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1943-02-27"
       end: "1943-05-15"
@@ -422,6 +422,125 @@ people:
       start: null
       end: null
       note: null
+    - character: "Marcia; Alberta Rasch Group Dancer"
+      performer: "Christine Horn"
+      person_id: "17928"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jack; Mapleton High Glee Club"
+      performer: "Lynn Alden"
+      person_id: "70401"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer; Joe"
+      performer: "Edward Browne"
+      person_id: "27729"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Richard D'Arcy"
+      person_id: "92638"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mapleton High Glee Club; Soloist"
+      performer: "Arthur Davies"
+      person_id: "6945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer; Carol"
+      performer: "Margaret Gibson"
+      person_id: "72432"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barbara; Mapleton High Glee Club"
+      performer: "Jane Irving"
+      person_id: "52629"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jane Davies"
+      person_id: "52531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mapleton High Glee Club; Soloist"
+      performer: "Warren Jones"
+      person_id: "109517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alison Du Bois"
+      performer: "Ann Lee"
+      person_id: "pbp-annlee"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mapleton High Glee Club; Ruthie"
+      performer: "Rose Marie Elliot"
+      person_id: "96173"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Scott Merrill"
+      person_id: "99025"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mapleton High Glee Club; Soloist"
+      performer: "Byron Milligan"
+      person_id: "13646"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer"
+      performer: "Alla Shishkina"
+      person_id: "3645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musical Staging"
+      performer: "Hassard Short"
+      person_id: "44615"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Alberta Rasch Group Dancer; Tom"
+      performer: "Walter Stane"
+      person_id: "109318"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mapleton High Glee Club"
+      performer: "Edwin Ziegler"
+      person_id: "28610"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -434,15 +553,58 @@ people:
       role: "orchestrator"
       name: "Kurt Weill"
       person_id: "64241"
+    - department: "music"
+      role: "Musical Director"
+      name: "Maurice Abravanel"
+      person_id: "77094"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kurt Weill"
+      person_id: "64241"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Kurt Weill"
+      person_id: "64241"
     - department: "direction"
       role: "assistant to the choreographer"
       name: "Agnes Roy"
       person_id: "1375"
+    - department: "direction"
+      role: "Staging"
+      name: "Moss Hart"
+      person_id: "81986"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Albertina Rasch"
+      person_id: "2325"
     - department: "design"
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
-  producers: []
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Harry Horner"
+      person_id: "99427"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Gown Designer"
+      name: "Hattie Carnegie"
+      person_id: "44626"
+  producers:
+    - role: "Producer"
+      name: "Sam H Harris"
+      person_id: "98098"
   crew:
     - role: "assistant stage manager"
       name: "Earl J Brisgal"
@@ -453,12 +615,39 @@ people:
     - role: "general stage manager"
       name: "William McFadden"
       person_id: "111148"
+    - role: "General Stage Manager"
+      name: "William McFadden"
+      person_id: "111148"
+    - role: "Stage Manager"
+      name: "John McCahill"
+      person_id: "58093"
+    - role: "Stage Manager"
+      name: "Art Mayberry"
+      person_id: "pbp-artmayberry"
+    - role: "Assistant Stage Manager"
+      name: "Gene Ashley"
+      person_id: "37894"
+    - role: "Assistant Stage Manager"
+      name: "Earl J Brisgal"
+      person_id: "26396"
   orchestra:
     - instrument: "assistant to mr. horner"
       performer: "Lester Polakov"
       person_id: "66863"
       chair: null
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lester Wolf"
+      person_id: "pbp-lesterwolf"
+      character: "Mapleton High Glee Club"
+    - role: "Replacement Performer"
+      name: "Wayne Walker"
+      person_id: "pbp-waynewalker"
+      character: "Mapleton High Glee Club"
+    - role: "Replacement Performer"
+      name: "Geoffrey Warren"
+      person_id: "pbp-geoffreywarren"
+      character: "Mapleton High Glee Club; Soloist"
 box_office:
   source: null
   first_week: null
@@ -514,7 +703,7 @@ sources:
 
 # Lady in the Dark
 
-*Revival musical · opened 27 February 1943 at the Broadway Theatre (Broadway), New York*
+*Revival musical · opened 27 February 1943 at the Broadway Theatre, New York*
 
 ## Summary
 
@@ -526,11 +715,12 @@ Lady in the Dark is a musical with music by Kurt Weill, lyrics by Ira Gershwin a
 | --- | --- |
 | Opened | 1943-02-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-05-15 |
 | Performances | 83 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -542,14 +732,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alberta Rasch Group Dancer | Edward Browne |
+| Alberta Rasch Group Dancer | Alla Shishkina |
 | Alberta Rasch Group Dancer | George Martin |
 | Alberta Rasch Group Dancer | Joan Lee |
 | Alberta Rasch Group Dancer | Anne Helm |
 | Alberta Rasch Group Dancer | John Scott |
 | Alberta Rasch Group Dancer | June MacLaren |
 | Alberta Rasch Group Dancer | Nikolai Fatula |
+| Alberta Rasch Group Dancer | Richard D'Arcy |
 | Alberta Rasch Group Dancer | Rita Charise |
+| Alberta Rasch Group Dancer | Scott Merrill |
+| Alberta Rasch Group Dancer; Carol | Margaret Gibson |
+| Alberta Rasch Group Dancer; Joe | Edward Browne |
+| Alberta Rasch Group Dancer; Tom | Walter Stane |
+| Alison Du Bois | Ann Lee |
 | Barbara | Jane Irving |
+| Barbara; Mapleton High Glee Club | Jane Irving |
 | Ben Butler | Lee Bergere |
 | Charley Johnson | Hugh Marlowe |
 | Child | William Welch |
@@ -571,11 +769,13 @@ No pre-Broadway engagement recorded.
 | Dancer | Scott Merrill |
 | Dr. Brooks | Richard Hale |
 | Helen | Helene Young |
+| Jack; Mapleton High Glee Club | Lynn Alden |
 | Kendall Nesbitt | John Leslie |
 | Liza Elliott | Gertrude Lawrence |
 | Liza's Father | Nicholas Saunders |
 | Maggie Grant | Margaret Dale |
 | Mapleton High Glee Club | Warren Jones |
+| Mapleton High Glee Club | Edwin Ziegler |
 | Mapleton High Glee Club | Florence White |
 | Mapleton High Glee Club | Florence Wyman |
 | Mapleton High Glee Club | Fred Perrone |
@@ -589,14 +789,21 @@ No pre-Broadway engagement recorded.
 | Mapleton High Glee Club | Matthew Ferrugio |
 | Mapleton High Glee Club | Adelaide Abbot |
 | Mapleton High Glee Club | Rose Marie Elliott |
+| Mapleton High Glee Club; Ruthie | Rose Marie Elliot |
+| Mapleton High Glee Club; Soloist | Warren Jones |
+| Mapleton High Glee Club; Soloist | Byron Milligan |
+| Mapleton High Glee Club; Soloist | Arthur Davies |
 | Marcia | Christine Horn |
+| Marcia; Alberta Rasch Group Dancer | Christine Horn |
 | Miss Bowers | Jeanne Shelby |
 | Miss Foster | Gedda Petry |
 | Miss Stevens | Adrienne Moore |
+| Musical Staging | Hassard Short |
 | Randy Curtis | Willard Parker |
 | Russell Paxton | Eric Brotherson |
 | Soloist | Byron Milligan |
 | Soloist | Arthur Davies |
+| Unnamed role | Jane Davies |
 
 Roles are alphabetical; the source does not preserve billing order.
 
@@ -604,10 +811,21 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mapleton High Glee Club | Lester Wolf | Replacement Performer |
+| Mapleton High Glee Club | Wayne Walker | Replacement Performer |
+| Mapleton High Glee Club; Soloist | Geoffrey Warren | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Maurice Abravanel |
+| Orchestrations | Kurt Weill |
+| Vocal Arrangements | Kurt Weill |
 | composer | Kurt Weill |
 | orchestrator | Kurt Weill |
 
@@ -615,18 +833,31 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Albertina Rasch |
+| Musical Staging | Hassard Short |
+| Staging | Moss Hart |
 | assistant to the choreographer | Agnes Roy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Gown Designer | Hattie Carnegie |
+| Lighting Design | Hassard Short |
+| Scenic Design | Harry Horner |
 | costume designer | Irene Sharaff |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Casting | Myra Hampton Streger |
+| Company Manager | John H Potter |
+| General Manager | Morris Jacobs |
+| Press Representative | John Peter Toohey, Marian Byram |
+| Producer | Sam H Harris |
 | advertising | Lawrence Weiner |
 | casting | Myra Hampton Streger |
 | company manager | John H Potter |
@@ -637,6 +868,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Earl J Brisgal, Gene Ashley |
+| General Stage Manager | William McFadden |
+| Stage Manager | Art Mayberry, John McCahill |
 | assistant stage manager | Earl J Brisgal |
 | general stage manager | William McFadden |
 | stage manager | John McCahill |
@@ -651,6 +885,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Moss Hart |
+| Lyrics | Ira Gershwin |
+| Music | Kurt Weill |
+| Production Design | Hassard Short |
 | bookwriter | Moss Hart |
 | gowns designed by | Hattie Carnegie |
 | theatre owner / operator | The Shubert Organization |

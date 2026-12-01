@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2001-03-21"
   opening: "2001-04-19"
   closing: "2007-04-22"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "2001-04-19"
       end: "2007-04-22"
@@ -226,7 +226,389 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Tony Danza"
+      person_id: "105871"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Richard Kind"
+      person_id: "92878"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Treacy Egan"
+      person_id: "58692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Fred Applegate"
+      person_id: "36288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lewis J Stadlen"
+      person_id: "67033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Henry Goodman"
+      person_id: "46151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Alan Ruck"
+      person_id: "1921"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Hunter Foster"
+      person_id: "47803"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Bart"
+      person_id: "95350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Stephenson"
+      person_id: "24111"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steven Weber"
+      person_id: "101730"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brad Musgrove"
+      person_id: "12579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sam Harris"
+      person_id: "98102"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Brooks Ashmanskas"
+      person_id: "13086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jai Rodriguez"
+      person_id: "51069"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jonathan Freeman"
+      person_id: "59132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gary Beach"
+      person_id: "37674"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lee Roy Reams"
+      person_id: "65718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Cornell"
+      person_id: "pbp-sarahcornell"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Angie Schworer"
+      person_id: "5039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Nolte"
+      person_id: "11226"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Peter Samuel"
+      person_id: "89412"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Hold-me Touch-me"
+      performer: "Madeleine Doherty"
+      person_id: "71250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lisa Rothauser"
+      person_id: "pbp-lisarothauser"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Foreman of Jury; Kiss-me Feel-me; Shirley"
+      performer: "Kathy Fitzgerald"
+      person_id: "62717"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Pamela Dayton"
+      person_id: "pbp-pameladayton"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lead Tenor"
+      performer: "Eric Gunhus"
+      person_id: "31157"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "John Boag"
+      person_id: "pbp-johnboag"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bryan; Ensemble; Jack Lepidus; Judge"
+      performer: "Peter Marinos"
+      person_id: "89315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mel Brooks"
+      person_id: "78002"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Lick-me Bite-me; Usherette"
+      performer: "Jennifer Smith"
+      person_id: "54606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christina Marie Norrup"
+      person_id: "17868"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Jason Green; Kevin; Mr. Marks; Sergeant; Trustee"
+      performer: "Ray Wills"
+      person_id: "91650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mark Lotito"
+      person_id: "74713"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kevin Ligon"
+      person_id: "63663"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Dinsmore; Ensemble; Guard; Scott"
+      performer: "Jeffry Denman"
+      person_id: "54374"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Usherette"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; O'Houllihan"
+      performer: "Robert Fowler"
+      person_id: "94118"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ida Gilliams"
+      person_id: "48016"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Naomi Kakuk"
+      person_id: "83673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; O'Riley"
+      performer: "Matt Loehr"
+      person_id: "76600"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Angie Schworer"
+      person_id: "5039"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Ensemble; O'Rourke"
+      performer: "Abe Sylvia"
+      person_id: "574"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Tracy Terstriep"
+      person_id: "106089"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Franz Liebkind; Roger De Bris"
+      performer: "Jim Borstelmann"
+      person_id: "55444"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Adrienne Gibbons"
+      person_id: "1221"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Carmen Ghia; Leo Bloom"
+      performer: "Jamie LaVerdiere"
+      person_id: "52352"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Carmen Ghia; Roger De Bris"
+      performer: "Brad Musgrove"
+      person_id: "12579"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Christina Marie Norrup"
+      person_id: "17868"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Bialystock"
+      performer: "Ray Wills"
+      person_id: "91650"
+      covers: null
+      start: null
+      end: null
+    - character: "Max Bialystock; Roger De Bris"
+      performer: "Brad Oscar"
+      person_id: "12580"
+      covers: null
+      start: null
+      end: null
+    - character: "Franz Liebkind; Leo Bloom"
+      performer: "Jeffry Denman"
+      person_id: "54374"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Ida Gilliams"
+      person_id: "48016"
+      covers: null
+      start: null
+      end: null
+    - character: "Ulla"
+      performer: "Angie Schworer"
+      person_id: "5039"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -246,6 +628,38 @@ people:
       role: "musical director"
       name: "Patrick S Brady"
       person_id: "87255"
+    - department: "music"
+      role: "Music Director"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Conductor"
+      name: "Patrick Brady"
+      person_id: "87151"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Phil Reno"
+      person_id: "89615"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "David Gursky"
+      person_id: "21803"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Doug Besterman"
+      person_id: "25574"
+    - department: "music"
+      role: "Uncredited Orchestrations"
+      name: "Larry Blank"
+      person_id: "64649"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Glen Kelly"
+      person_id: "40925"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Patrick Brady"
+      person_id: "87151"
     - department: "direction"
       role: "assistant choreographer"
       name: "Lisa Shriver"
@@ -266,6 +680,30 @@ people:
       role: "associate choreographer"
       name: "Warren Carlyle"
       person_id: "109480"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Warren Carlyle"
+      person_id: "109480"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Scott Bishop"
+      person_id: "98936"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Lisa Shriver"
+      person_id: "68054"
     - department: "design"
       role: "associate scenic designer"
       name: "Dave Peterson"
@@ -314,6 +752,62 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robin Wagner"
+      person_id: "95189"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "Steve Canyon Kennedy"
+      person_id: "101493"
+    - department: "design"
+      role: "Wig & Hair Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Randy Houston Mercer"
+      person_id: "91372"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "David Peterson"
+      person_id: "22136"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Martha Bromelmeier"
+      person_id: "75048"
+    - department: "design"
+      role: "Associate Sound Design"
+      name: "John Shivers"
+      person_id: "58553"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Atkin Pace"
+      person_id: "7542"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "First Assistant Lighting Designer"
+      name: "Paul Miller"
+      person_id: "87847"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Mick Smith"
+      person_id: "79474"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
   producers:
     - role: "producer"
       name: "Harvey Weinstein"
@@ -324,6 +818,39 @@ people:
     - role: "associate producer"
       name: "Rhoda Mayerson"
       person_id: "92386"
+    - role: "Producer"
+      name: "Mel Brooks"
+      person_id: "78002"
+    - role: "Producer"
+      name: "Rocco Landesman"
+      person_id: "95226"
+    - role: "Producer"
+      name: "Clear Channel Entertainment"
+      person_id: "18943"
+    - role: "Producer"
+      name: "The RFBV Group"
+      person_id: "103889"
+    - role: "Producer"
+      name: "Bob Weinstein"
+      person_id: "12176"
+    - role: "Producer"
+      name: "Harvey Weinstein"
+      person_id: "44605"
+    - role: "Producer"
+      name: "Rick Steiner"
+      person_id: "93364"
+    - role: "Producer"
+      name: "Robert F.X. Sillerman"
+      person_id: "pbp-robertfxsillerman"
+    - role: "Associate Producer"
+      name: "Frederic H Mayerson"
+      person_id: "36804"
+    - role: "Associate Producer"
+      name: "Rhoda Mayerson"
+      person_id: "92386"
+    - role: "Associate Producer"
+      name: "Lynn Landis"
+      person_id: "70447"
   crew:
     - role: "assistant stage manager"
       name: "Alexis Shorter"
@@ -331,6 +858,18 @@ people:
     - role: "stage manager"
       name: "Ira Mont"
       person_id: "48368"
+    - role: "Production Stage Manager"
+      name: "Steven Zweigbaum"
+      person_id: "101734"
+    - role: "Stage Manager"
+      name: "Ira Mont"
+      person_id: "48368"
+    - role: "Assistant Stage Manager"
+      name: "Casey Aileen Rafter"
+      person_id: "pbp-caseyaileenrafter"
+    - role: "Assistant Stage Manager"
+      name: "Àra Marx"
+      person_id: "112673"
   orchestra:
     - instrument: "harp"
       performer: "Anna Reinersman"
@@ -384,7 +923,303 @@ people:
       performer: "Tim Sessions"
       person_id: "104998"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Phil Reno"
+      person_id: "89615"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Chris Olness"
+      person_id: "17752"
+      chair: null
+    - instrument: "Cello"
+      performer: "Laura Bontrager"
+      person_id: "64859"
+      chair: null
+    - instrument: "Drums"
+      performer: "Cubby O'Brien"
+      person_id: "20087"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Jill Williamson"
+      person_id: "55417"
+      chair: null
+    - instrument: "Harp"
+      performer: "Anna Reinersman"
+      person_id: "5679"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Benjamin Herman"
+      person_id: "9405"
+      chair: null
+    - instrument: "String Bass"
+      performer: "Robert Renino"
+      person_id: "94725"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Timothy Sessions"
+      person_id: "105100"
+      chair: null
+    - instrument: "Tenor Trombone"
+      performer: "Dan Levine"
+      person_id: "20684"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Nicholas Marchione"
+      person_id: "84591"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Frank Greene"
+      person_id: "35505"
+      chair: null
+    - instrument: "Violin"
+      performer: "Ashley Horne"
+      person_id: "pbp-ashleyhorne"
+      chair: null
+    - instrument: "Violin"
+      performer: "Louise Owen"
+      person_id: "69572"
+      chair: null
+    - instrument: "Violin"
+      performer: "Helen Kim"
+      person_id: "45328"
+      chair: null
+    - instrument: "Violin"
+      performer: "Karen M. Karlsrud"
+      person_id: "pbp-karenmkarlsrud"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Steven J Greenfield"
+      person_id: "101661"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Jay Hassler"
+      person_id: "pbp-jayhassler"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Alva Hunt"
+      person_id: "4071"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Vincent DellaRocca"
+      person_id: "107409"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Frank Santagata"
+      person_id: "35932"
+      chair: null
+    - instrument: "Cello"
+      performer: "Leo Grinhauz"
+      person_id: "66079"
+      chair: null
+    - instrument: "Drums"
+      performer: "Larry Lelli"
+      person_id: "64743"
+      chair: null
+    - instrument: "French Horn"
+      performer: "Nancy Billmann"
+      person_id: "83428"
+      chair: null
+    - instrument: "String Bass"
+      performer: "John Arbo"
+      person_id: "56780"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Christine MacDonnell"
+      person_id: "17943"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Mike McGowan"
+      person_id: "79615"
+      character: "Bailiff; Ensemble; O'Rourke"
+    - role: "Replacement Performer"
+      name: "James Gray"
+      person_id: "51578"
+      character: "Bailiff; Ensemble; O'Rourke; Swing"
+    - role: "Replacement Performer"
+      name: "Jason Patrick Sands"
+      person_id: "53172"
+      character: "Bailiff; Ensemble; O'Rourke; Swing"
+    - role: "Replacement Performer"
+      name: "Will Taylor"
+      person_id: "110054"
+      character: "Bailiff; O'Rourke"
+    - role: "Replacement Performer"
+      name: "Brad Musgrove"
+      person_id: "12579"
+      character: "Carmen Ghia"
+    - role: "Replacement Performer"
+      name: "Jim Borstelmann"
+      person_id: "55444"
+      character: "Donald Dinsmore; Ensemble; Guard; Scott"
+    - role: "Replacement Performer"
+      name: "Wendy Waring"
+      person_id: "109716"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Christina Marie Norrup"
+      person_id: "17868"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Melissa Rae Mahon"
+      person_id: "78112"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Renée Feder"
+      person_id: "92269"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Jessica Perrizo"
+      person_id: "pbp-jessicaperrizo"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Kimberly Jones"
+      person_id: "pbp-kimberlyjones"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Lisa Rothauser"
+      person_id: "pbp-lisarothauser"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Melanie Allen"
+      person_id: "pbp-melanieallen"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Pamela Dayton"
+      person_id: "pbp-pameladayton"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Shauna Hoskin"
+      person_id: "pbp-shaunahoskin"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Mark Lotito"
+      person_id: "74713"
+      character: "Ensemble; Franz Liebkind; Max Bialystock; Roger De Bris"
+    - role: "Replacement Performer"
+      name: "Philip Michael Baskerville"
+      person_id: "89795"
+      character: "Ensemble; O'Houlihan"
+    - role: "Replacement Performer"
+      name: "Steve Geary"
+      person_id: "101515"
+      character: "Ensemble; O'Riley"
+    - role: "Replacement Performer"
+      name: "Justin Bohon"
+      person_id: "61558"
+      character: "Ensemble; O'Riley"
+    - role: "Replacement Performer"
+      name: "Angie C. Creighton"
+      person_id: "pbp-angieccreighton"
+      character: "Ensemble; Swing"
+    - role: "Replacement Performer"
+      name: "Ida Gilliams"
+      person_id: "48016"
+      character: "Ensemble; Ulla"
+    - role: "Replacement Performer"
+      name: "Jennifer Paige Chambers"
+      person_id: "54580"
+      character: "Ensemble; Ulla"
+    - role: "Replacement Performer"
+      name: "Jenny Lynn Suckling"
+      person_id: "54682"
+      character: "Ensemble; Ulla"
+    - role: "Replacement Performer"
+      name: "Sarrah Strimel"
+      person_id: "98845"
+      character: "Ensemble; Ulla"
+    - role: "Replacement Performer"
+      name: "Charley Izabella King"
+      person_id: "pbp-charleyizabellaking"
+      character: "Ensemble; Ulla"
+    - role: "Replacement Performer"
+      name: "Katrina Loncaric"
+      person_id: "pbp-katrinaloncaric"
+      character: "Ensemble; Ulla"
+    - role: "Replacement Performer"
+      name: "Jennifer Clippinger"
+      person_id: "pbp-jenniferclippinger"
+      character: "Ensemble; Usherette"
+    - role: "Replacement Performer"
+      name: "Courtney Young"
+      person_id: "19917"
+      character: "Ensemble; Usherette; Swing"
+    - role: "Replacement Performer"
+      name: "Ray Wills"
+      person_id: "91650"
+      character: "Franz Liebkind"
+    - role: "Replacement Performer"
+      name: "John Treacy Egan"
+      person_id: "58692"
+      character: "Franz Liebkind; Max Bialystock; Roger De Bris"
+    - role: "Replacement Performer"
+      name: "Kevin Ligon"
+      person_id: "63663"
+      character: "Franz Liebkind; Max Bialystock; Roger De Bris"
+    - role: "Replacement Performer"
+      name: "Matt Loehr"
+      person_id: "76600"
+      character: "Leo Bloom"
+    - role: "Replacement Performer"
+      name: "Roger Bart"
+      person_id: "95350"
+      character: "Leo Bloom"
+    - role: "Replacement Performer"
+      name: "Bill Nolte"
+      person_id: "11226"
+      character: "Max Bialystock"
+    - role: "Replacement Performer"
+      name: "Brad Oscar"
+      person_id: "12580"
+      character: "Max Bialystock"
+    - role: "Replacement Performer"
+      name: "Andre Ward"
+      person_id: "4559"
+      character: "O'Houlihan"
+    - role: "Replacement Performer"
+      name: "Chris Holly"
+      person_id: "17718"
+      character: "O'Riley"
+    - role: "Replacement Performer"
+      name: "Chris Klink"
+      person_id: "pbp-chrisklink"
+      character: "O'Riley"
+    - role: "Replacement Performer"
+      name: "Justin Greer"
+      person_id: "61569"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Liz McKendry"
+      person_id: "pbp-lizmckendry"
+      character: "Swing"
+    - role: "Replacement Performer"
+      name: "Patrick Wetzel"
+      person_id: "87275"
+      character: "Swing; Carmen Ghia; Franz Liebkind; Franz Liebkind; Leo Bloom"
+    - role: "Replacement Performer"
+      name: "Stacey Todd Holt"
+      person_id: "100750"
+      character: "Swing; Carmen Ghia; Leo Bloom"
+    - role: "Replacement Performer"
+      name: "Larry Raben"
+      person_id: "64777"
+      character: "Swing; Carmen Ghia; Leo Bloom"
+    - role: "Replacement Performer"
+      name: "Joel Newsome"
+      person_id: "pbp-joelnewsome"
+      character: "Swing; Carmen Ghia; Leo Bloom"
+    - role: "Replacement Performer"
+      name: "Tracy Terstriep"
+      person_id: "106089"
+      character: "Ulla"
+    - role: "Replacement Performer"
+      name: "Ashley Yeater"
+      person_id: "7496"
+      character: "Usherette"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2001-03-25"
@@ -2185,7 +3020,7 @@ awards:
     result: "won"
     recipient: "Doug Besterman"
     recipient_type: "person"
-    person_id: null
+    person_id: "25574"
     productions:
       - "The Producers, the new Mel Brooks musical"
     production_ids:
@@ -2228,11 +3063,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2258,7 +3091,7 @@ sources:
 
 # The Producers
 
-*Original musical · opened 19 April 2001 at the St. James Theatre (Broadway), New York*
+*Original musical · opened 19 April 2001 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -2270,12 +3103,13 @@ After 33 previews, the original Broadway production opened at the St. James Thea
 | Field | Value |
 | --- | --- |
 | Opened | 2001-04-19 |
-| Previewed from | — |
+| Previewed from | 2001-03-21 |
+| Previews | unknown |
 | Closed | 2007-04-22 |
 | Performances | 2,502 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -2286,17 +3120,32 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bailiff; Ensemble; O'Rourke | Abe Sylvia |
+| Bryan; Ensemble; Jack Lepidus; Judge | Peter Marinos |
 | Carmen Ghia | Roger Bart |
+| Donald Dinsmore; Ensemble; Guard; Scott | Jeffry Denman |
+| Ensemble | Tracy Terstriep |
 | Ensemble | Bryn Dowling |
+| Ensemble | Ida Gilliams |
 | Ensemble | Angie L Schworer |
+| Ensemble | Angie Schworer |
 | Ensemble | Jeffry Denman |
 | Ensemble | Abe Sylvia |
 | Ensemble | Kimberly Hester |
+| Ensemble | Naomi Kakuk |
 | Ensemble/Other Roles | Tracy Terstriep |
 | Ensemble/Other Roles | Ida Gilliams |
 | Ensemble/Other Roles | Madeleine Doherty |
 | Ensemble/Other Roles | Naomi Kakuk |
 | Ensemble/Other Roles | Robert H Fowler |
+| Ensemble; Foreman of Jury; Kiss-me Feel-me; Shirley | Kathy Fitzgerald |
+| Ensemble; Hold-me Touch-me | Madeleine Doherty |
+| Ensemble; Jason Green; Kevin; Mr. Marks; Sergeant; Trustee | Ray Wills |
+| Ensemble; Lead Tenor | Eric Gunhus |
+| Ensemble; Lick-me Bite-me; Usherette | Jennifer Smith |
+| Ensemble; O'Houllihan | Robert Fowler |
+| Ensemble; O'Riley | Matt Loehr |
+| Ensemble; Usherette | Bryn Dowling |
 | Franz Liebkind | Brad Oscar |
 | Judge | Peter Marinos |
 | Kiss-me Feel-me | Kathy Fitzgerald |
@@ -2313,18 +3162,119 @@ No pre-Broadway engagement recorded.
 | Performer | Jim Borstelmann |
 | Roger De Bris | Gary Beach |
 | Ulla | Cady Huffman |
+| Unnamed role | Steven Weber |
+| Unnamed role | Tony Danza |
+| Unnamed role | Bill Nolte |
+| Unnamed role | Brad Musgrove |
+| Unnamed role | Brad Oscar |
+| Unnamed role | Brooks Ashmanskas |
+| Unnamed role | Christina Marie Norrup |
+| Unnamed role | Alan Ruck |
+| Unnamed role | Don Stephenson |
+| Unnamed role | Fred Applegate |
+| Unnamed role | Gary Beach |
+| Unnamed role | Henry Goodman |
+| Unnamed role | Hunter Foster |
+| Unnamed role | Angie Schworer |
+| Unnamed role | Jai Rodriguez |
+| Unnamed role | Jim Borstelmann |
+| Unnamed role | John Treacy Egan |
+| Unnamed role | Jonathan Freeman |
+| Unnamed role | Kevin Ligon |
+| Unnamed role | Lee Roy Reams |
+| Unnamed role | Lewis J Stadlen |
+| Unnamed role | Mark Lotito |
+| Unnamed role | Mel Brooks |
+| Unnamed role | Peter Samuel |
+| Unnamed role | Richard Kind |
+| Unnamed role | Roger Bart |
+| Unnamed role | Sam Harris |
+| Unnamed role | John Boag |
+| Unnamed role | Lisa Rothauser |
+| Unnamed role | Pamela Dayton |
+| Unnamed role | Sarah Cornell |
 | Usherette | Jennifer Smith |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Franz Liebkind; Leo Bloom | Jeffry Denman | Understudy/Swing |
+| Max Bialystock | Ray Wills | Understudy/Swing |
+| Max Bialystock; Roger De Bris | Brad Oscar | Understudy/Swing |
+| Swing | Adrienne Gibbons | Understudy/Swing |
+| Swing | Christina Marie Norrup | Understudy/Swing |
+| Swing; Carmen Ghia; Leo Bloom | Jamie LaVerdiere | Understudy/Swing |
+| Swing; Carmen Ghia; Roger De Bris | Brad Musgrove | Understudy/Swing |
+| Swing; Franz Liebkind; Roger De Bris | Jim Borstelmann | Understudy/Swing |
+| Ulla | Ida Gilliams | Understudy/Swing |
+| Ulla | Angie Schworer | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bailiff; Ensemble; O'Rourke | Mike McGowan | Replacement Performer |
+| Bailiff; Ensemble; O'Rourke; Swing | James Gray | Replacement Performer |
+| Bailiff; Ensemble; O'Rourke; Swing | Jason Patrick Sands | Replacement Performer |
+| Bailiff; O'Rourke | Will Taylor | Replacement Performer |
+| Carmen Ghia | Brad Musgrove | Replacement Performer |
+| Donald Dinsmore; Ensemble; Guard; Scott | Jim Borstelmann | Replacement Performer |
+| Ensemble | Wendy Waring | Replacement Performer |
+| Ensemble | Christina Marie Norrup | Replacement Performer |
+| Ensemble | Melissa Rae Mahon | Replacement Performer |
+| Ensemble | Renée Feder | Replacement Performer |
+| Ensemble | Jessica Perrizo | Replacement Performer |
+| Ensemble | Kimberly Jones | Replacement Performer |
+| Ensemble | Lisa Rothauser | Replacement Performer |
+| Ensemble | Melanie Allen | Replacement Performer |
+| Ensemble | Pamela Dayton | Replacement Performer |
+| Ensemble | Shauna Hoskin | Replacement Performer |
+| Ensemble; Franz Liebkind; Max Bialystock; Roger De Bris | Mark Lotito | Replacement Performer |
+| Ensemble; O'Houlihan | Philip Michael Baskerville | Replacement Performer |
+| Ensemble; O'Riley | Steve Geary | Replacement Performer |
+| Ensemble; O'Riley | Justin Bohon | Replacement Performer |
+| Ensemble; Swing | Angie C. Creighton | Replacement Performer |
+| Ensemble; Ulla | Ida Gilliams | Replacement Performer |
+| Ensemble; Ulla | Jennifer Paige Chambers | Replacement Performer |
+| Ensemble; Ulla | Jenny Lynn Suckling | Replacement Performer |
+| Ensemble; Ulla | Sarrah Strimel | Replacement Performer |
+| Ensemble; Ulla | Charley Izabella King | Replacement Performer |
+| Ensemble; Ulla | Katrina Loncaric | Replacement Performer |
+| Ensemble; Usherette | Jennifer Clippinger | Replacement Performer |
+| Ensemble; Usherette; Swing | Courtney Young | Replacement Performer |
+| Franz Liebkind | Ray Wills | Replacement Performer |
+| Franz Liebkind; Max Bialystock; Roger De Bris | John Treacy Egan | Replacement Performer |
+| Franz Liebkind; Max Bialystock; Roger De Bris | Kevin Ligon | Replacement Performer |
+| Leo Bloom | Matt Loehr | Replacement Performer |
+| Leo Bloom | Roger Bart | Replacement Performer |
+| Max Bialystock | Bill Nolte | Replacement Performer |
+| Max Bialystock | Brad Oscar | Replacement Performer |
+| O'Houlihan | Andre Ward | Replacement Performer |
+| O'Riley | Chris Holly | Replacement Performer |
+| O'Riley | Chris Klink | Replacement Performer |
+| Swing | Justin Greer | Replacement Performer |
+| Swing | Liz McKendry | Replacement Performer |
+| Swing; Carmen Ghia; Franz Liebkind; Franz Liebkind; Leo Bloom | Patrick Wetzel | Replacement Performer |
+| Swing; Carmen Ghia; Leo Bloom | Stacey Todd Holt | Replacement Performer |
+| Swing; Carmen Ghia; Leo Bloom | Larry Raben | Replacement Performer |
+| Swing; Carmen Ghia; Leo Bloom | Joel Newsome | Replacement Performer |
+| Ulla | Tracy Terstriep | Replacement Performer |
+| Usherette | Ashley Yeater | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | David Gursky, Phil Reno |
+| Conductor | Patrick Brady |
+| Music Director | Patrick Brady |
+| Musical Supervisor | Glen Kelly |
+| Orchestrations | Doug Besterman |
+| Uncredited Orchestrations | Larry Blank |
+| Vocal Arrangements | Patrick Brady |
 | composer | Mel Brooks |
 | music arranger | Glen Kelly |
 | musical director | Patrick S Brady |
@@ -2334,6 +3284,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Lisa Shriver |
+| Assistant Director | Scott Bishop |
+| Associate Choreographer | Warren Carlyle |
+| Associate Director | Steven Zweigbaum |
+| Choreographer | Susan Stroman |
+| Director | Susan Stroman |
 | assistant choreographer | Lisa Shriver |
 | assistant director | Scott Bishop |
 | associate choreographer | Warren Carlyle |
@@ -2344,6 +3300,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Thomas M Beall |
+| Assistant Lighting Designer | Mick Smith, Philip S Rosenberg |
+| Assistant Set Designer | Atkin Pace |
+| Associate Costume Designer | Martha Bromelmeier |
+| Associate Set Designer | David Peterson |
+| Associate Sound Design | John Shivers |
+| Costume Design | William Ivey Long |
+| First Assistant Lighting Designer | Paul Miller |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Randy Houston Mercer |
+| Scenic Design | Robin Wagner |
+| Sound Design | Steve Canyon Kennedy |
+| Wig & Hair Design | Paul Huntley |
 | assistant costume designer | Tom Beall |
 | assistant lighting designer | Mick Smith |
 | assistant scenic designer | Thomas Peter Sarr |
@@ -2361,6 +3330,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Company Manager | Jackie Newman |
+| Associate Producer | Frederic H Mayerson, Lynn Landis, Rhoda Mayerson |
+| Casting | Johnson Liff Associates, The TRC Company |
+| Company Manager | Kathy Lowe |
+| General Manager | Laura Green, Richard Frankel Productions |
+| General Press Representative | Barlow Hartman |
+| Press Representative | Bill Coyle, John Barlow, Michael Hartman, Rick Miramontez |
+| Producer | Bob Weinstein, Clear Channel Entertainment, Harvey Weinstein, Mel Brooks, Rick Steiner, Robert F.X. Sillerman, Rocco Landesman, The RFBV Group |
+| Promotions/Marketing | TMG - The Marketing Group |
 | advertising | Inc. Serino Coyne |
 | associate company manager | Jackie Newman |
 | associate producer | Rhoda Mayerson |
@@ -2375,6 +3354,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Casey Aileen Rafter, Àra Marx |
+| Production Stage Manager | Steven Zweigbaum |
+| Stage Manager | Ira Mont |
 | assistant stage manager | Alexis Shorter |
 | stage manager | Ira Mont |
 
@@ -2382,6 +3364,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass Trombone | Chris Olness |
+| Cello | Laura Bontrager, Leo Grinhauz |
+| Drums | Cubby O'Brien, Larry Lelli |
+| French Horn | Jill Williamson, Nancy Billmann |
+| Harp | Anna Reinersman |
+| Keyboard | Phil Reno |
+| Percussion | Benjamin Herman |
+| String Bass | John Arbo, Robert Renino |
+| Tenor Trombone | Dan Levine, Timothy Sessions |
+| Trumpet | David Rogers, Frank Greene, Nicholas Marchione |
+| Violin | Ashley Horne, Helen Kim, Karen M. Karlsrud, Louise Owen |
+| Woodwinds | Alva Hunt, Christine MacDonnell, Frank Santagata, Jay Hassler, Steven J Greenfield, Vincent DellaRocca |
 | bass trombone | Chris Olness |
 | cello | Leo Grinhauz |
 | drums | Cubby O'Brien |
@@ -2400,6 +3394,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Music Coordinator | Todd Cutrona |
+| Automated Light Programmer | Josh Weitzman |
+| Book | Mel Brooks, Thomas Meehan |
+| By Special Arrangement with | STUDIOCANAL |
+| Concert Master | Rick Dolan |
+| Dance Captain | Brad Musgrove, Christina Marie Norrup, Courtney Young, Justin Greer |
+| Head Property Master | Laura Koch |
+| Lyrics | Mel Brooks |
+| Music | Mel Brooks |
+| Music Coordinator | John Miller |
+| Music Preparation | Miller Music Services |
+| Musical Arrangements | Glen Kelly |
+| Photographer | Norma Jean Roy, Paul Kolnik |
+| Produced in Association with | Douglas L. Meyer, James D Stern |
+| Rehearsal Drummer | Cubby O'Brien |
+| Synthesizer Programming | Brett Alan Sommer, Music Arts Technologies |
+| Technical Supervisor | Juniper Street Productions |
 | assistant to william ivey long | Laura Oppenheimer |
 | automated lighting programmer | Josh Weitzman |
 | bookwriter | Thomas Meehan |
@@ -2468,12 +3479,9 @@ At the auditions for the role of Hitler, Roger rejects one actor after another i
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

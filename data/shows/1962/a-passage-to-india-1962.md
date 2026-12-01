@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-01-30"
   opening: "1962-01-31"
   closing: "1962-04-28"
 counts:
-  previews: null
+  previews: 1
   performances: 109
   intermissions: 0
 runtime_minutes: null
@@ -163,12 +163,93 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Tony Converse"
+      person_id: "pbp-tonyconverse"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Hugh Faegan"
+      person_id: "pbp-hughfaegan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Gene Gordon"
+      person_id: "37950"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Larry Kamm"
+      person_id: "pbp-larrykamm"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "David Kurzon"
+      person_id: "pbp-davidkurzon"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Joan Lauria"
+      person_id: "pbp-joanlauria"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Frank Lauria"
+      person_id: "pbp-franklauria"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ralph Lee"
+      person_id: "91105"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Philip Magdalany"
+      person_id: "pbp-philipmagdalany"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Nick Malekos"
+      person_id: "84689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Valerie Paone"
+      person_id: "pbp-valeriepaone"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Donald McWhinnie"
+      person_id: "24332"
+    - department: "direction"
+      role: "Director"
       name: "Donald McWhinnie"
       person_id: "24332"
     - department: "design"
@@ -179,14 +260,44 @@ people:
       role: "scenic designer"
       name: "Rouben Ter Arutunian"
       person_id: "96433"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rouben Ter Arutunian"
+      person_id: "96433"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Harvey"
+      person_id: "57667"
   producers:
     - role: "producer"
+      name: "W John Herman"
+      person_id: "108519"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "Robert Fryer"
+      person_id: "94126"
+    - role: "Producer"
+      name: "Lawrence Carr"
+      person_id: "65265"
+    - role: "Producer"
       name: "W John Herman"
       person_id: "108519"
   crew:
     - role: "stage manager"
       name: "Edward Stevlingson"
       person_id: "28313"
+    - role: "Stage Manager"
+      name: "Edward Stevlingson"
+      person_id: "28313"
+    - role: "Stage Manager"
+      name: "Ken Mays"
+      person_id: "63196"
   orchestra: []
   replacements: []
 box_office:
@@ -251,7 +362,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -288,7 +398,8 @@ A Passage to India is a stage play written by Indian-American playwright Santha 
 | Field | Value |
 | --- | --- |
 | Opened | 1962-01-31 |
-| Previewed from | — |
+| Previewed from | 1962-01-30 |
+| Previews | 1 |
 | Closed | 1962-04-28 |
 | Performances | 109 |
 | Intermissions | 0 |
@@ -308,6 +419,17 @@ No pre-Broadway engagement recorded.
 | A Lieutenant | David O'Brien |
 | Dr. Aziz | Zia Mohyeddin |
 | Dr. Callender | Patrick Hines |
+| Ensemble | Gene Gordon |
+| Ensemble | Nick Malekos |
+| Ensemble | Ralph Lee |
+| Ensemble | David Kurzon |
+| Ensemble | Frank Lauria |
+| Ensemble | Hugh Faegan |
+| Ensemble | Joan Lauria |
+| Ensemble | Larry Kamm |
+| Ensemble | Philip Magdalany |
+| Ensemble | Tony Converse |
+| Ensemble | Valerie Paone |
 | Miss Adela Quested | Anne Meacham |
 | Mr. Amritrao | Noel Davis |
 | Mr. Burton | Albert Quinton |
@@ -330,6 +452,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -338,12 +464,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donald McWhinnie |
 | director | Donald McWhinnie |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rouben Ter Arutunian |
+| Lighting Design | John Harvey |
+| Scenic Design | Rouben Ter Arutunian |
 | lighting designer | John Harvey |
 | scenic designer | Rouben Ter Arutunian |
 
@@ -351,6 +481,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Nat N Dorfman |
+| Producer | Lawrence Carr, Robert Fryer, The Theatre Guild, W John Herman |
 | press representative | Nat Dorfman |
 | producer | W John Herman |
 
@@ -358,6 +490,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward Stevlingson, Ken Mays |
 | stage manager | Edward Stevlingson |
 
 ## Orchestra
@@ -368,6 +501,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>A Passage to India</i> | E. M. Forster |
+| Produced by Arrangement with | Donald Albery, Tennent Productions Ltd |
+| Writer | Santha Rama Rau |
 | playwright | Santha Rama Rau |
 
 ## Box Office
@@ -395,7 +531,6 @@ The play begins with two English women, Mrs. Moore and Adela Quested. They trave
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

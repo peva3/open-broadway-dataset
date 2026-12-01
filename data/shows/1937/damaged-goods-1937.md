@@ -115,8 +115,15 @@ people:
       role: "director (staging)"
       name: "Henry Herbert"
       person_id: "46180"
+    - department: "direction"
+      role: "Staging"
+      name: "Henry Herbert"
+      person_id: "46180"
   producers:
     - role: "producer"
+      name: "Richard Highley"
+      person_id: "92819"
+    - role: "Producer"
       name: "Richard Highley"
       person_id: "92819"
   crew: []
@@ -185,6 +192,7 @@ sources:
 | --- | --- |
 | Opened | 1937-05-17 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -218,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Henry Herbert |
 | director (staging) | Henry Herbert |
 
 ## Design
@@ -236,6 +249,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard Highley |
 | producer | Richard Highley |
 
 ## Stage Crew
@@ -250,6 +264,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Henry Herbert |
+| Translation | John Pollock |
+| Writer | Eugene Brieux |
 | playwright | James Warbasse |
 
 ## Box Office

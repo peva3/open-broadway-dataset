@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1972-01-15"
   opening: "1972-01-27"
   closing: "1972-01-29"
 counts:
-  previews: null
+  previews: 13
   performances: 4
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1972-01-27"
       end: "1972-01-29"
@@ -79,12 +79,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Jerry"
+      performer: "Tobias Haller"
+      person_id: "105182"
+      covers: null
+      start: null
+      end: null
+    - character: "Janice"
+      performer: "Peggy Kirkpatrick"
+      person_id: "88606"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Booker; Mrs. Artminster"
+      performer: "Richard Neilson"
+      person_id: "93004"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - department: "direction"
+      role: "Director"
       name: "James Hammerstein"
       person_id: "51616"
     - department: "design"
@@ -99,12 +121,30 @@ people:
       role: "scenic designer"
       name: "Peter Larkin"
       person_id: "89287"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Peter Larkin"
+      person_id: "89287"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
   producers:
     - role: "producer"
       name: "Paul Alter"
       person_id: "87420"
+    - role: "Producer"
+      name: "Paul Alter"
+      person_id: "87420"
   crew:
     - role: "production stage manager"
+      name: "Robert Vandergriff"
+      person_id: "94924"
+    - role: "Stage Manager"
       name: "Robert Vandergriff"
       person_id: "94924"
   orchestra: []
@@ -153,11 +193,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -182,7 +219,7 @@ sources:
 
 # Wise Child
 
-*Original play · opened 27 January 1972 at the Hayes Theatre, New York*
+*Original play · opened 27 January 1972 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -193,12 +230,13 @@ Wise Child is a 1967 play by English playwright Simon Gray.
 | Field | Value |
 | --- | --- |
 | Opened | 1972-01-27 |
-| Previewed from | — |
+| Previewed from | 1972-01-15 |
+| Previews | 13 |
 | Closed | 1972-01-29 |
 | Performances | 4 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -221,7 +259,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Janice | Peggy Kirkpatrick | Understudy/Swing |
+| Jerry | Tobias Haller | Understudy/Swing |
+| Mr. Booker; Mrs. Artminster | Richard Neilson | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -231,12 +277,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Hammerstein |
 | director | James Hammerstein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Peter Larkin |
 | costume designer | Jane Greenwood |
 | lighting designer | Neil Peter Jampolis |
 | scenic designer | Peter Larkin |
@@ -245,6 +295,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Max Eisen, Milly Schoenbaum |
+| Producer | Paul Alter |
 | press representative | Milly Schoenbaum |
 | producer | Paul Alter |
 
@@ -252,6 +304,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Robert Vandergriff |
 | production stage manager | Robert Vandergriff |
 
 ## Orchestra
@@ -262,6 +315,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Simon Gray |
 | playwright | Simon Gray |
 
 ## Box Office
@@ -288,14 +342,12 @@ The play concerns orphaned Jerry Artminster, who blackmails a criminal named Joc
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

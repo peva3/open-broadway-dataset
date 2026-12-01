@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-02-07"
-  closing: null
+  closing: "1927-05-01"
 counts:
   previews: null
   performances: 128
@@ -22,7 +22,7 @@ venues:
     - name: "Klaw Theatre"
       city: "New York"
       start: "1927-02-07"
-      end: null
+      end: "1927-05-01"
       note: null
   pre_broadway:
     flagged: false
@@ -100,6 +100,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "John Pemberton, Jr."
+      performer: "Raymond Walburn"
+      person_id: "91818"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,11 +115,21 @@ people:
       role: "director (staging)"
       name: "Alan Dinehart"
       person_id: "1800"
+    - department: "direction"
+      role: "Staging"
+      name: "Alan Dinehart"
+      person_id: "1800"
   producers:
     - role: "producer"
       name: "Richard Herndon"
       person_id: "92815"
     - role: "producer (by arrangement with)"
+      name: "W Herbert Adams"
+      person_id: "108476"
+    - role: "Producer"
+      name: "Richard G Herndon"
+      person_id: "92740"
+    - role: "Arranging Producer"
       name: "W Herbert Adams"
       person_id: "108476"
   crew: []
@@ -151,7 +168,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,12 +197,13 @@ sources:
 | --- | --- |
 | Opened | 1927-02-07 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-05-01 |
 | Performances | 128 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Klaw Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -202,6 +219,7 @@ No pre-Broadway engagement recorded.
 | Estelle Pemberton | Vera Allen |
 | Jimmy La Farge | Hugh Huntley |
 | John Pemberton, Jr. | Ray Walburn |
+| John Pemberton, Jr. | Raymond Walburn |
 | John Pemberton, Sr. | Richard Temple |
 | Mrs. John Pemberton, Sr. | Merle Maddern |
 | Tom Page | Alan Dinehart |
@@ -213,6 +231,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -221,6 +243,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alan Dinehart |
 | director (staging) | Alan Dinehart |
 
 ## Design
@@ -231,6 +254,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Arranging Producer | W Herbert Adams |
+| Producer | Richard G Herndon |
 | producer | Richard Herndon |
 | producer (by arrangement with) | W Herbert Adams |
 
@@ -246,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Thompson Buchanan |
 | playwright | Thompson Buchanan |
 
 ## Box Office
@@ -266,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

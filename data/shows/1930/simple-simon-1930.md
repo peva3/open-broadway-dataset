@@ -338,6 +338,62 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gilly Flower; Jazz"
+      performer: "Bobbe Arnst"
+      person_id: "12191"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy Goddess; The Hat Saleslady"
+      performer: "Marion Dodge"
+      person_id: "74021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Muffet; The Soda Fountain Girl"
+      performer: "Caja Eric"
+      person_id: "13984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gladys Dove; Miss Hazel; Rapunsel"
+      performer: "Hazel Forbes"
+      person_id: "44752"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Goldylocks; Nona Goyne"
+      performer: "Virginia McNaughton"
+      person_id: "107967"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jonah"
+      performer: "Master George Offerman"
+      person_id: "pbp-mastergeorgeofferman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fairy Goddess; The Photography Girl"
+      performer: "Blanche Satchell"
+      person_id: "11853"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jewel Pearce; Red Riding Hood; The Hostess"
+      performer: "Helen Walsh"
+      person_id: "45678"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -350,10 +406,21 @@ people:
       role: "director"
       name: "Zeke Colvan"
       person_id: "112538"
+    - department: "direction"
+      role: "Director"
+      name: "Zeke Colvan"
+      person_id: "112538"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Seymour Felix"
+      person_id: "99370"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew: []
   orchestra: []
   replacements: []
@@ -444,6 +511,7 @@ The musical numbers written for the show included:
 | --- | --- |
 | Opened | 1930-02-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-06-14 |
 | Performances | 135 |
 | Intermissions | 1 |
@@ -468,17 +536,25 @@ No pre-Broadway engagement recorded.
 | Dog | Dorothy Patterson |
 | Elaine King | Doree Leslie |
 | Fairy Goddess | Blanche Satchell |
+| Fairy Goddess; The Hat Saleslady | Marion Dodge |
+| Fairy Goddess; The Photography Girl | Blanche Satchell |
 | Fingy | Alfred P James |
+| Gilly Flower; Jazz | Bobbe Arnst |
 | Gladys Dove | Hazel Forbes |
+| Gladys Dove; Miss Hazel; Rapunsel | Hazel Forbes |
 | Goldylocks | Agnes Franey |
+| Goldylocks; Nona Goyne | Virginia McNaughton |
 | Gretel | Mabel Baade |
 | Hansel | Elsie Behrens |
 | Jack Horner | Will Ahern |
 | Jazz | Bobbe Arnst |
+| Jewel Pearce; Red Riding Hood; The Hostess | Helen Walsh |
 | Jonah | George Offerman |
+| Jonah | Master George Offerman |
 | Little Boy Blue | Mary Coyle |
 | Miss Muffet | Caja Eric |
 | Miss Muffet | Georgia Payne |
+| Miss Muffet; The Soda Fountain Girl | Caja Eric |
 | Nona Goyne | Virginia McNaughton |
 | Old Lady in the Shoe | Frieda Mierse |
 | Olee King | Lennox Pawle |
@@ -510,6 +586,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -518,6 +598,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Seymour Felix |
+| Director | Zeke Colvan |
 | choreographer | Seymour Felix |
 | director | Zeke Colvan |
 
@@ -529,6 +611,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florenz Ziegfeld Jr. |
 | producer | Florenz Ziegfeld Jr. |
 
 ## Stage Crew
@@ -541,7 +624,11 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Ed Wynn, Guy Bolton |
+| Lyrics | Lorenz Hart |
+| Music | Richard Rodgers |
 
 ## Box Office
 

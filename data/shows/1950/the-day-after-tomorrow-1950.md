@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1950-10-26"
       end: "1950-11-11"
@@ -128,6 +128,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Venetia (Lady Crayne)"
+      performer: "Madeleine Clive"
+      person_id: "71247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles (Lord Crayne)"
+      performer: "Melville Cooper"
+      person_id: "78150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George (the Duke of Bristol)"
+      performer: "Bramwell Fletcher"
+      person_id: "12634"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,16 +157,30 @@ people:
       role: "director (staging)"
       name: "Frederick Lonsdale"
       person_id: "36976"
+    - department: "direction"
+      role: "Staging"
+      name: "Frederick Lonsdale"
+      person_id: "36976"
     - department: "design"
       role: "scenic designer"
+      name: "Edward Gilbert"
+      person_id: "27913"
+    - department: "design"
+      role: "Scenic Design"
       name: "Edward Gilbert"
       person_id: "27913"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew:
     - role: "stage manager"
+      name: "Edward McHugh"
+      person_id: "28128"
+    - role: "Stage Manager"
       name: "Edward McHugh"
       person_id: "28128"
   orchestra: []
@@ -203,7 +238,7 @@ sources:
 
 # The Day After Tomorrow
 
-*Original play · opened 26 October 1950 at the Booth Theatre (Broadway), New York*
+*Original play · opened 26 October 1950 at the Booth Theatre, New York*
 
 ## Run
 
@@ -211,11 +246,12 @@ sources:
 | --- | --- |
 | Opened | 1950-10-26 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-11-11 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -229,9 +265,11 @@ No pre-Broadway engagement recorded.
 | An Old Lady | Eva Leonard Boyne |
 | Anne | Valerie Cossart |
 | Charles | Melville Cooper |
+| Charles (Lord Crayne) | Melville Cooper |
 | Dr. Shaw | George Mitchell |
 | Ernest | John Merivale |
 | George | Bramwell Fletcher |
+| George (the Duke of Bristol) | Bramwell Fletcher |
 | Gerard | Ralph Michael |
 | Helen | Monica Lang |
 | John | Jack Watling |
@@ -240,12 +278,17 @@ No pre-Broadway engagement recorded.
 | The Bishop | Noel Leslie |
 | Tinne | Ralph Sumpter |
 | Venetia | Madeleine Clive |
+| Venetia (Lady Crayne) | Madeleine Clive |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -255,24 +298,28 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frederick Lonsdale |
 | director (staging) | Frederick Lonsdale |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Edward Gilbert |
 | scenic designer | Edward Gilbert |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Edward McHugh |
 | stage manager | Edward McHugh |
 
 ## Orchestra
@@ -283,6 +330,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Lonsdale |
 | playwright | Frederick Lonsdale |
 
 ## Box Office

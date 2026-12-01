@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-06-12"
   opening: "1981-06-25"
   closing: "1981-07-19"
 counts:
-  previews: null
+  previews: 15
   performances: 29
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1981-06-25"
       end: "1981-07-19"
@@ -86,12 +86,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Uncle Jacob"
+      performer: "Joseph Warren"
+      person_id: "60087"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "musical supervisor"
+      name: "Earl Shendell"
+      person_id: "26438"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Earl Shendell"
       person_id: "26438"
     - department: "direction"
@@ -102,6 +112,22 @@ people:
       role: "director"
       name: "Sheldon Epps"
       person_id: "99678"
+    - department: "direction"
+      role: "Director"
+      name: "Sheldon Epps"
+      person_id: "99678"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "Jane Thurn"
@@ -114,15 +140,36 @@ people:
       role: "lighting designer"
       name: "William Armstrong"
       person_id: "110189"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jane Thurn"
+      person_id: "52777"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeanette Oleksa"
+      person_id: "pbp-jeanetteoleksa"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Armstrong"
+      person_id: "110189"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Rick Ralston"
       person_id: "93351"
     - role: "stage manager"
+      name: "Tracy B Cohen"
+      person_id: "106061"
+    - role: "Production Stage Manager"
+      name: "Rick Ralston"
+      person_id: "93351"
+    - role: "Stage Manager"
       name: "Tracy B Cohen"
       person_id: "106061"
   orchestra: []
@@ -156,12 +203,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -180,19 +224,20 @@ sources:
 
 # Scenes and Revelations
 
-*Original play · opened 25 June 1981 at the Circle in the Square (Broadway), New York*
+*Original play · opened 25 June 1981 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1981-06-25 |
-| Previewed from | — |
+| Previewed from | 1981-06-12 |
+| Previews | 15 |
 | Closed | 1981-07-19 |
 | Performances | 29 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -216,18 +261,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Uncle Jacob | Joseph Warren | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Supervisor | Earl Shendell |
 | musical supervisor | Earl Shendell |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Sheldon Epps |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Sheldon Epps |
 
@@ -235,6 +291,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeanette Oleksa |
+| Lighting Design | William Armstrong |
+| Scenic Design | Jane Thurn |
 | costume designer | Oleksa |
 | lighting designer | William Armstrong |
 | scenic designer | Jane Thurn |
@@ -243,6 +302,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Lynn Kressel |
+| Company Manager | William Conn |
+| Press Representative | David Roggensack |
+| Producer | Circle in the Square |
 | casting | Lynn Kressel |
 | circle in the square press representative | David Roggensack |
 | company manager | William Conn |
@@ -252,6 +315,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Rick Ralston |
+| Stage Manager | Tracy B Cohen |
 | production stage manager | Rick Ralston |
 | stage manager | Tracy B Cohen |
 
@@ -263,6 +328,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Originally Produced Off-Broadway | The Production Company |
+| Writer | Elan Garonzik |
 | playwright | Elan Garonzik |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -284,8 +351,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -293,7 +358,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-09-19"
-  closing: null
+  closing: "1932-10-01"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1932-09-19"
-      end: null
+      end: "1932-10-01"
       note: null
   pre_broadway:
     flagged: false
@@ -115,14 +115,29 @@ people:
       role: "director (staging)"
       name: "Philip Dunning"
       person_id: "89708"
+    - department: "direction"
+      role: "Staging"
+      name: "George Abbott"
+      person_id: "38274"
+    - department: "direction"
+      role: "Staging"
+      name: "Philip Dunning"
+      person_id: "89708"
     - department: "design"
       role: "scenic designer"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Scenic Design"
       name: "Livingston Platt"
       person_id: "68124"
   producers:
     - role: "producer"
       name: "Inc. Abbott-Dunning"
       person_id: "531"
+    - role: "Producer"
+      name: "Abbott-Dunning Inc."
+      person_id: "pbp-abbottdunninginc"
   crew: []
   orchestra: []
   replacements: []
@@ -158,7 +173,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -197,12 +211,13 @@ The film was produced by First National Pictures and distributed under their ban
 | --- | --- |
 | Opened | 1932-09-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-10-01 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -230,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -238,18 +257,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | George Abbott, Philip Dunning |
 | director (staging) | Philip Dunning |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Livingston Platt |
 | scenic designer | Livingston Platt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Abbott-Dunning Inc. |
 | producer | Inc. Abbott-Dunning |
 
 ## Stage Crew
@@ -264,6 +286,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Abbott, Philip Dunning |
 | playwright | Philip Dunning |
 
 ## Box Office
@@ -287,7 +310,6 @@ While staying a hotel, Bob receives a telegram notifying him he has been offered
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

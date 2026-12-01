@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-17"
-  closing: null
+  closing: "1931-11-30"
 counts:
   previews: null
   performances: 7
@@ -22,7 +22,7 @@ venues:
     - name: "Selwyn Theatre"
       city: "New York"
       start: "1931-11-17"
-      end: null
+      end: "1931-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "M. De Stael; A French Reporter"
+      performer: "Rene Roberti"
+      person_id: "92163"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bell Boy; Second French Reporter"
+      performer: "Howard Lane"
+      person_id: "47460"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,7 +157,14 @@ people:
       role: "director (staging)"
       name: "Edgar Selwyn"
       person_id: "26951"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+  producers:
+    - role: "Producer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
   crew: []
   orchestra: []
   replacements: []
@@ -180,7 +201,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -210,12 +230,13 @@ sources:
 | --- | --- |
 | Opened | 1931-11-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-30 |
 | Performances | 7 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Selwyn Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -229,10 +250,12 @@ No pre-Broadway engagement recorded.
 | "Flaming" Varick | Millicent Hanley |
 | A French Reporter | Rene Roberti |
 | A Man | Jed Cogut |
+| Bell Boy; Second French Reporter | Howard Lane |
 | Doris Borden | Florence Shirley |
 | Dr. Balch | Harold Woolf |
 | Gordon McIlvaine | Jack Raine |
 | John Blair | J C Nugent |
+| M. De Stael; A French Reporter | Rene Roberti |
 | Man's Wife | Jean Mann |
 | Neila Anderson | Muriel Kirkland |
 | Pablo | Joey Montague |
@@ -247,6 +270,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -255,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Edgar Selwyn |
 | director (staging) | Edgar Selwyn |
 
 ## Design
@@ -263,7 +291,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Edgar Selwyn |
 
 ## Stage Crew
 
@@ -277,6 +307,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Elliott Nugent, J C Nugent |
 | playwright | Elliott Nugent |
 
 ## Box Office
@@ -297,7 +328,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

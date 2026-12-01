@@ -143,12 +143,23 @@ people:
       role: "director"
       name: "John Cecil Holm"
       person_id: "57104"
+    - department: "direction"
+      role: "Director"
+      name: "John Cecil Holm"
+      person_id: "57104"
     - department: "design"
       role: "scenic designer"
       name: "Perry Watkins"
       person_id: "88952"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Perry Watkins"
+      person_id: "88952"
   producers:
     - role: "producer"
+      name: "Alexander Yokel"
+      person_id: "2729"
+    - role: "Producer"
       name: "Alexander Yokel"
       person_id: "2729"
   crew: []
@@ -223,6 +234,7 @@ Three Men on a Horse is a three-act farce co-authored by John Cecil Holm and Geo
 | --- | --- |
 | Opened | 1942-10-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-10-31 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -260,6 +272,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -268,18 +284,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Cecil Holm |
 | director | John Cecil Holm |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Perry Watkins |
 | scenic designer | Perry Watkins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Alexander Yokel |
 | producer | Alexander Yokel |
 
 ## Stage Crew
@@ -294,6 +313,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | George Abbott, John Cecil Holm |
 | playwright | John Cecil Holm |
 
 ## Box Office

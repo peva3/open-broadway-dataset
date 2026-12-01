@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1968-11-16"
       end: "1969-08-09"
@@ -332,7 +332,114 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Nikos"
+      performer: "John Cunningham"
+      person_id: "57197"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zacharias"
+      performer: "Ed Nolfi"
+      person_id: "26607"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Terry Violino"
+      person_id: "103590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Leib Lensky"
+      person_id: "65793"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lloyd Wells"
+      person_id: "pbp-lloydwells"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Anna Maria Fanizzi"
+      person_id: "5626"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Terry Violino"
+      person_id: "103590"
+      covers: null
+      start: null
+      end: null
+    - character: "Leader"
+      performer: "Peggy Cooper"
+      person_id: "88516"
+      covers: null
+      start: null
+      end: null
+    - character: "Madame Hortense"
+      performer: "Nina Dova"
+      person_id: "84918"
+      covers: null
+      start: null
+      end: null
+    - character: "Mimiko"
+      performer: "Louis Garcia"
+      person_id: "69085"
+      covers: null
+      start: null
+      end: null
+    - character: "The Widow"
+      performer: "Lee Hooper"
+      person_id: "65631"
+      covers: null
+      start: null
+      end: null
+    - character: "Manolakas"
+      performer: "Johnny La Motta"
+      person_id: "58944"
+      covers: null
+      start: null
+      end: null
+    - character: "Zorba"
+      performer: "James Luisi"
+      person_id: "51828"
+      covers: null
+      start: null
+      end: null
+    - character: "Konstandi"
+      performer: "Martin Meyers"
+      person_id: "75319"
+      covers: null
+      start: null
+      end: null
+    - character: "Alexis; Loukas"
+      performer: "Richard Nieves"
+      person_id: "93009"
+      covers: null
+      start: null
+      end: null
+    - character: "Nikos"
+      performer: "Loukas Skipitaris"
+      person_id: "69672"
+      covers: null
+      start: null
+      end: null
+    - character: "Mavrodani"
+      performer: "David Wilder"
+      person_id: "22420"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -356,6 +463,14 @@ people:
       role: "composer"
       name: "John Kander"
       person_id: "57857"
+    - department: "music"
+      role: "Musical Director"
+      name: "Harold Hastings"
+      person_id: "43306"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Don Walker"
+      person_id: "24133"
     - department: "direction"
       role: "director"
       name: "Harold Prince"
@@ -366,6 +481,18 @@ people:
       person_id: "95752"
     - department: "direction"
       role: "associate choreographer"
+      name: "Tom Rolla"
+      person_id: "105588"
+    - department: "direction"
+      role: "Director"
+      name: "Harold Prince"
+      person_id: "43400"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ron Field"
+      person_id: "95623"
+    - department: "direction"
+      role: "Associate Choreographer"
       name: "Tom Rolla"
       person_id: "105588"
     - department: "design"
@@ -392,7 +519,34 @@ people:
       role: "lighting designer"
       name: "Richard Pilbrow"
       person_id: "93041"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Boris Aronson"
+      person_id: "12475"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Pilbrow"
+      person_id: "93041"
+    - department: "design"
+      role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Dick Smith"
+      person_id: "23525"
+    - department: "design"
+      role: "Associate Lighting Design"
+      name: "David Jenkins"
+      person_id: "21887"
+  producers:
+    - role: "Producer"
+      name: "Harold Prince"
+      person_id: "43400"
   crew:
     - role: "assistant stage manager"
       name: "Bob Burland"
@@ -403,8 +557,37 @@ people:
     - role: "production stage manager"
       name: "Ruth Mitchell"
       person_id: "97326"
+    - role: "Production Stage Manager"
+      name: "Ruth Mitchell"
+      person_id: "97326"
+    - role: "Stage Manager"
+      name: "James Bronson"
+      person_id: "51256"
+    - role: "Assistant Stage Manager"
+      name: "Bob Burland"
+      person_id: "11950"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Miriam Welch"
+      person_id: "80452"
+      character: "Belly Dancer"
+    - role: "Replacement Performer"
+      name: "Jill Diamond"
+      person_id: "pbp-jilldiamond"
+      character: "Leader"
+    - role: "Replacement Performer"
+      name: "Alfred Toigo"
+      person_id: "3067"
+      character: "Nikos"
+    - role: "Replacement Performer"
+      name: "Loukas Skipitaris"
+      person_id: "69672"
+      character: "Pavli"
+    - role: "Replacement Performer"
+      name: "Robert Carle"
+      person_id: "93851"
+      character: "Swing"
 box_office:
   source: null
   first_week: null
@@ -554,11 +737,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -583,7 +764,7 @@ sources:
 
 # Zorba
 
-*Original musical · opened 16 November 1968 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 16 November 1968 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -596,11 +777,12 @@ The musical premiered on Broadway in 1968 in a production directed by Harold Pri
 | --- | --- |
 | Opened | 1968-11-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1969-08-09 |
 | Performances | 305 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
+| Broadway theatre | Imperial Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -640,6 +822,7 @@ No pre-Broadway engagement recorded.
 | Meropi | Juliette Durand |
 | Mimiko | Al De Sio |
 | Niko | John Cunningham |
+| Nikos | John Cunningham |
 | Old Man | Robert Bernard |
 | Panayotis | Nat Horne |
 | Pavli | Richard Dmitri |
@@ -651,7 +834,11 @@ No pre-Broadway engagement recorded.
 | Tasso | Suzan Marciona |
 | Thanos | Lewis Gundunas |
 | The Widow | Carmen Alvarez |
+| Unnamed role | Terry Violino |
+| Unnamed role | Leib Lensky |
+| Unnamed role | Lloyd Wells |
 | Vasilis | Martin Meyers |
+| Zacharias | Ed Nolfi |
 | Zacharias | Edward Nolfi |
 | Zorba | Herschel Bernardi |
 
@@ -659,12 +846,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alexis; Loukas | Richard Nieves | Understudy/Swing |
+| Konstandi | Martin Meyers | Understudy/Swing |
+| Leader | Peggy Cooper | Understudy/Swing |
+| Madame Hortense | Nina Dova | Understudy/Swing |
+| Manolakas | Johnny La Motta | Understudy/Swing |
+| Mavrodani | David Wilder | Understudy/Swing |
+| Mimiko | Louis Garcia | Understudy/Swing |
+| Nikos | Loukas Skipitaris | Understudy/Swing |
+| Swing | Terry Violino | Understudy/Swing |
+| Swing | Anna Maria Fanizzi | Understudy/Swing |
+| The Widow | Lee Hooper | Understudy/Swing |
+| Zorba | James Luisi | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Belly Dancer | Miriam Welch | Replacement Performer |
+| Leader | Jill Diamond | Replacement Performer |
+| Nikos | Alfred Toigo | Replacement Performer |
+| Pavli | Loukas Skipitaris | Replacement Performer |
+| Swing | Robert Carle | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Don Walker |
+| Musical Director | Harold Hastings |
 | composer | John Kander |
 | dance music arranger | Dorothea Freitag |
 | lyricist | Fred Ebb |
@@ -675,6 +887,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | Tom Rolla |
+| Choreographer | Ron Field |
+| Director | Harold Prince |
 | associate choreographer | Tom Rolla |
 | choreographer | Ronald Field |
 | director | Harold Prince |
@@ -683,6 +898,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Lighting Design | David Jenkins |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | D Rusty Bonaccorso |
+| Lighting Design | Richard Pilbrow |
+| Make-Up Design | Dick Smith |
+| Scenic Design | Boris Aronson |
 | associate lighting designer | David Jenkins |
 | costume designer | Patricia Zipprodt |
 | hair designer | D Rusty Bonaccorso |
@@ -694,6 +915,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Shirley Rich |
+| Company Manager | Warren O'Hara |
+| General Manager | Carl Fisher |
+| Press Representative | David P Rothenberg, Ellen Levene, Mary Bryant |
+| Producer | Harold Prince |
 | casting | Shirley Rich |
 | company manager | Warren O'Hara |
 | general manager | Carl Fisher |
@@ -703,6 +929,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bob Burland |
+| Production Stage Manager | Ruth Mitchell |
+| Stage Manager | James Bronson |
 | assistant stage manager | Bob Burland |
 | production stage manager | Ruth Mitchell |
 | stage manager | James Bronson |
@@ -715,6 +944,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adapated from "Zorba the Greek" | Nikos Kazantzakis |
+| Book | Joseph Stein |
+| Dance Arrangements | Dorothea Freitag |
+| Dance Captain | George Martin |
+| Instrumental Interlude Soloist | Al Hafid, Angelo Saridis, Jerry Sappir |
+| Lyrics | Fred Ebb |
+| Music | John Kander |
+| Produced in association with | Ruth Mitchell |
 | assistant to miss zipprodt | Domingo Rodriguez |
 | assistant to mr. hastings | Arthur Wagner |
 | bookwriter | Joseph Stein |
@@ -754,13 +991,12 @@ Their plans and relationships are overtaken by a series of tragedies. The commun
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

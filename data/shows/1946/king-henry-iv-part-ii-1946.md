@@ -338,6 +338,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer; Lady Northumberland"
+      performer: "Bryony Chapman"
+      person_id: "13345"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Westmoreland; Morton"
+      performer: "Peter Copley"
+      person_id: "89078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fang; Shadow; Performer"
+      performer: "Frank Duncan"
+      person_id: "35404"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Warwick; Gower"
+      performer: "Kenneth Edwards"
+      person_id: "63332"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Francis; Prince Humphrey of Gloucester; Wart"
+      performer: "John Garley"
+      person_id: "57527"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bullcalf; Snare"
+      performer: "Joseph James"
+      person_id: "59694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Feeble; Lord Hastings"
+      performer: "David Kentish"
+      person_id: "21911"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Another Winedrawer; Prince John of Lancaster; Travers"
+      performer: "Robin Lloyd"
+      person_id: "95152"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl of Northumberland; Justice Silence"
+      performer: "Miles Malleson"
+      person_id: "79938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Bardolph; Mouldy; Peto; Thomas"
+      performer: "George Rose"
+      person_id: "39328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Lord Mowbray"
+      performer: "William Squire"
+      person_id: "111524"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Poins; Sir John Coleville"
+      performer: "Sidney Tafler"
+      person_id: "100184"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -346,8 +430,16 @@ people:
       role: "composer (incidental music)"
       name: "Herbert Menges"
       person_id: "46674"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Herbert Menges"
+      person_id: "46674"
     - department: "direction"
       role: "director"
+      name: "John Burrell"
+      person_id: "57000"
+    - department: "direction"
+      role: "Director"
       name: "John Burrell"
       person_id: "57000"
     - department: "design"
@@ -362,10 +454,28 @@ people:
       role: "costume designer"
       name: "Roger Furse"
       person_id: "95381"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Gower Parks"
+      person_id: "41385"
+    - department: "design"
+      role: "Costume Design"
+      name: "Roger K Furse"
+      person_id: "95403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Sullivan"
+      person_id: "58623"
   producers:
     - role: "producer"
       name: "Old Vic"
       person_id: "85704"
+    - role: "Producer"
+      name: "Theatre Incorporated"
+      person_id: "pbp-theatreincorporated"
+    - role: "Producer"
+      name: "The Old Vic Theatre"
+      person_id: "pbp-theoldvictheatre"
   crew: []
   orchestra: []
   replacements: []
@@ -431,6 +541,7 @@ sources:
 | --- | --- |
 | Opened | 1946-05-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1946-06-22 |
 | Performances | 9 |
 | Intermissions | 0 |
@@ -446,14 +557,22 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Another Winedrawer; Prince John of Lancaster; Travers | Robin Lloyd |
 | Bardolph | Michael Raghan |
 | Bullcalf | Joseph James |
+| Bullcalf; Snare | Joseph James |
 | Davy | William Monk |
 | Doll Tearsheet | Joyce Redman |
 | Earl of Northumberland | Miles Malleson |
+| Earl of Northumberland; Justice Silence | Miles Malleson |
+| Earl of Warwick; Gower | Kenneth Edwards |
 | Earl of Westmoreland | Peter Copley |
+| Earl of Westmoreland; Morton | Peter Copley |
 | Falstaff's Page | Brian Parker |
 | Fang | Frank Duncan |
+| Fang; Shadow; Performer | Frank Duncan |
+| Feeble; Lord Hastings | David Kentish |
+| Francis; Prince Humphrey of Gloucester; Wart | John Garley |
 | Gower | Kenneth Edwards |
 | Henry, Prince of Wales | Michael Warre |
 | Justice Shallow | Laurence Olivier |
@@ -461,6 +580,7 @@ No pre-Broadway engagement recorded.
 | Lady Northumberland | Bryony Chapman |
 | Lady Percy | Margaret Leighton |
 | Lord Bardolph | George Rose |
+| Lord Bardolph; Mouldy; Peto; Thomas | George Rose |
 | Lord Chief Justice's Servant | Max Brent |
 | Lord Hastings | David Kentish |
 | Lord Mowbray | William Squire |
@@ -482,8 +602,11 @@ No pre-Broadway engagement recorded.
 | Performer | Bernard Pollack |
 | Performer | Rudolph Cavell |
 | Performer | Sandy Roe |
+| Performer; Lady Northumberland | Bryony Chapman |
+| Performer; Lord Mowbray | William Squire |
 | Pistol | George Relph |
 | Poins | Sidney Tafler |
+| Poins; Sir John Coleville | Sidney Tafler |
 | Prince John of Lancaster | Robin Lloyd |
 | Rumour | Nicolette Bernard |
 | Scroop | Harry Andrews |
@@ -497,22 +620,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Herbert Menges |
 | composer (incidental music) | Herbert Menges |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | John Burrell |
 | director | John Burrell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Roger K Furse |
+| Lighting Design | John Sullivan |
+| Scenic Design | Gower Parks |
 | costume designer | Roger Furse |
 | lighting designer | John Sullivan |
 | scenic designer | Gower Parks |
@@ -521,6 +653,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Old Vic Theatre, Theatre Incorporated |
 | producer | Old Vic |
 
 ## Stage Crew
@@ -535,6 +668,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William Shakespeare |
 | playwright | William Shakespeare |
 
 ## Box Office

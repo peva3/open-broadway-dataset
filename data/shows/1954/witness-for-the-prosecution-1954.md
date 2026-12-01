@@ -252,6 +252,10 @@ people:
       role: "director"
       name: "Robert Lewis"
       person_id: "94418"
+    - department: "direction"
+      role: "Director"
+      name: "Robert Lewis"
+      person_id: "94419"
     - department: "design"
       role: "costume designer"
       name: "Kathryn B Miller"
@@ -260,8 +264,18 @@ people:
       role: "production designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kathryn B Miller"
+      person_id: "62580"
   producers:
     - role: "producer"
+      name: "Peter Saunders"
+      person_id: "89416"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
+    - role: "Producer"
       name: "Peter Saunders"
       person_id: "89416"
   crew:
@@ -271,6 +285,12 @@ people:
     - role: "production stage manager"
       name: "John Effrat"
       person_id: "57372"
+    - role: "Production Stage Manager"
+      name: "John Effrat"
+      person_id: "57372"
+    - role: "Assistant Stage Manager"
+      name: "Eugene Stuckmann"
+      person_id: "32454"
   orchestra: []
   replacements: []
 box_office:
@@ -374,6 +394,7 @@ Witness for the Prosecution is a play adapted by Agatha Christie from her 1925 s
 | --- | --- |
 | Opened | 1954-12-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1956-06-30 |
 | Performances | 645 |
 | Intermissions | 0 |
@@ -426,6 +447,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -434,6 +459,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Lewis |
 | assistant to the director | Judd Mathison |
 | director | Robert Lewis |
 
@@ -441,6 +467,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Kathryn B Miller |
 | costume designer | Kathryn B Miller |
 | production designer | Raymond Sovey |
 
@@ -448,6 +475,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Samuel H Schwartz |
+| General Manager | George Banyai |
+| Press Representative | Frank Goodman, Peggy Phillips, Richard Maney |
+| Producer | Gilbert Miller, Peter Saunders |
 | company manager | Samuel H Schwartz |
 | general manager | George Banyai |
 | press representative | Peggy Phillips |
@@ -457,6 +488,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Eugene Stuckmann |
+| Production Stage Manager | John Effrat |
 | assistant stage manager | Eugene Stuckmann |
 | production stage manager | John Effrat |
 
@@ -468,6 +501,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Design | Raymond Sovey |
+| Writer | Agatha Christie |
 | production assistant | Betsy Holland |
 | theatre owner / operator | Gilbert Miller |
 

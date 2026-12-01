@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1930-12-30"
       end: "1931-05-21"
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Charles; Dolly's Butler"
+      performer: "Boyd Davis"
+      person_id: "12537"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Henriette; Dolly's Maid"
+      performer: "Kay McKay"
+      person_id: "62862"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -134,14 +148,32 @@ people:
       role: "director (staging)"
       name: "William Mollison"
       person_id: "111192"
+    - department: "direction"
+      role: "Staging"
+      name: "William Mollison"
+      person_id: "111192"
+    - department: "direction"
+      role: "Choreography"
+      name: "John Pierce"
+      person_id: "58346"
     - department: "design"
       role: "scenic designer"
+      name: "Watson Barratt"
+      person_id: "109569"
+    - department: "design"
+      role: "Scenic Design"
       name: "Watson Barratt"
       person_id: "109569"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "JJ Shubert"
+      person_id: "49938"
+    - role: "Producer"
+      name: "Lee Shubert"
+      person_id: "65730"
   crew: []
   orchestra: []
   replacements: []
@@ -199,7 +231,7 @@ sources:
 
 # Meet My Sister
 
-*Original musical · opened 30 December 1930 at the Shubert Theatre (Broadway), New York*
+*Original musical · opened 30 December 1930 at the Sam S. Shubert Theatre, New York*
 
 ## Run
 
@@ -207,11 +239,12 @@ sources:
 | --- | --- |
 | Opened | 1930-12-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1931-05-21 |
 | Performances | 167 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -225,11 +258,13 @@ No pre-Broadway engagement recorded.
 | A Waiter | Julius Campo |
 | Assessor to the Court | Niska Stefanini |
 | Charles | Boyd Davis |
+| Charles; Dolly's Butler | Boyd Davis |
 | Clerk of the Court | Graham Velsey |
 | Dolly Molinar | Bettina Hall |
 | Dolly's Footman | George Spelvin |
 | Eric Molinar | Walter Slezak |
 | Henriette | Kay McKay |
+| Henriette; Dolly's Maid | Kay McKay |
 | Irma | Olive Olsen |
 | Marquis De Chatelard | George Grossmith |
 | Otto H. Finkel | Harry Welsh |
@@ -240,6 +275,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -252,6 +291,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | John Pierce |
+| Staging | William Mollison |
 | choreographer | John Pierce |
 | director (staging) | William Mollison |
 
@@ -259,12 +300,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Watson Barratt |
 | scenic designer | Watson Barratt |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | JJ Shubert, Lee Shubert |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -279,6 +322,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Harry Wagstaff Gribble |
+| Lyrics | Irving Schloss, Ralph Benatsky |
+| Music | Ralph Benatsky |
+| Source Material | Georges Berr, Louis Verneuil, Robert Blum |
 | bookwriter | Harry Wagstaff Gribble |
 
 ## Box Office

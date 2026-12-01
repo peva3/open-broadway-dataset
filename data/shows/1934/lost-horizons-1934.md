@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-15"
-  closing: null
+  closing: "1934-12-01"
 counts:
   previews: null
   performances: 56
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1934-10-15"
-      end: null
+      end: "1934-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,69 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Banker; Attorney for the Defense; Second Actor"
+      performer: "Robert Conness"
+      person_id: "93904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daniels; Third Actor"
+      performer: "Joseph Doncourt"
+      person_id: "59545"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fifth Actor; Judge Riley"
+      performer: "Harry Hanlon"
+      person_id: "44033"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court; Mr. Flusser"
+      performer: "Edwin Hodge"
+      person_id: "28504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Guide; Fourth Actor"
+      performer: "William Norton"
+      person_id: "111248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Scrubwoman; Character Woman; First Actress"
+      performer: "Mabel Paige"
+      person_id: "71070"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dudley; Second Stagehand"
+      performer: "Clarence Rock"
+      person_id: "18648"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "An Astrologer; First Stagehand"
+      performer: "Fred Sutton"
+      person_id: "36659"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Actress; Sybil"
+      performer: "Sally Washington"
+      person_id: "97999"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -297,12 +360,23 @@ people:
       role: "director (staging)"
       name: "John Hayden"
       person_id: "57677"
+    - department: "direction"
+      role: "Staging"
+      name: "John Hayden"
+      person_id: "57677"
     - department: "design"
       role: "scenic designer"
       name: "G Bradford Ashworth"
       person_id: "37272"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "G Bradford Ashworth"
+      person_id: "37272"
   producers:
     - role: "producer"
+      name: "Rowland Stebbins"
+      person_id: "96456"
+    - role: "Producer"
       name: "Rowland Stebbins"
       person_id: "96456"
   crew: []
@@ -341,7 +415,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -363,7 +436,7 @@ sources:
 
 # Lost Horizons
 
-*Original play · opened 15 October 1934 at the St. James Theatre (Broadway), New York*
+*Original play · opened 15 October 1934 at the St. James Theatre, New York*
 
 ## Run
 
@@ -371,12 +444,13 @@ sources:
 | --- | --- |
 | Opened | 1934-10-15 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-01 |
 | Performances | 56 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -387,23 +461,31 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | A Banker | Robert Conness |
+| A Banker; Attorney for the Defense; Second Actor | Robert Conness |
 | A Doctor | Charles Laite |
 | A Guide | William Norton |
+| A Guide; Fourth Actor | William Norton |
 | A Scrubwoman | Mabel Paige |
+| A Scrubwoman; Character Woman; First Actress | Mabel Paige |
 | A Young Man | Robert Smith |
 | A Youth | Vernon Crane |
 | Adam Thayer | Walter Gilbert |
 | Albert Grayson | J Arthur Young |
+| An Astrologer; First Stagehand | Fred Sutton |
 | An Attendant | Francesca Lenni |
 | Charles Dahlman | Lyster Chambers |
+| Clerk of the Court; Mr. Flusser | Edwin Hodge |
 | Daniels | Joseph Doncourt |
+| Daniels; Third Actor | Joseph Doncourt |
 | David Prescott | Jonathan Hole |
 | Diane Reynolds | Cynthia Rogers |
 | Dobbs | Alf Helton |
 | Dudley | Clarence Rock |
+| Dudley; Second Stagehand | Clarence Rock |
 | Eddie Lewis | Forrest Orr |
 | Edna Winters | Ruth Lee |
 | Elsie Marshall | Betty Lancaster |
+| Fifth Actor; Judge Riley | Harry Hanlon |
 | First Actor | Burton McEvilly |
 | First Stagehand | Fred Sutton |
 | Gary Farwell | Gage Clarke |
@@ -421,6 +503,7 @@ No pre-Broadway engagement recorded.
 | Ralph Bondley | Arthur Pierson |
 | Rita Rogers | Kathryn Givney |
 | Robert Potter | Lex Lindsay |
+| Second Actress; Sybil | Sally Washington |
 | Sybil | Sally Washington |
 | Wormser | Wallace Widdecombe |
 
@@ -430,6 +513,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -438,18 +525,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Hayden |
 | director (staging) | John Hayden |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | G Bradford Ashworth |
 | scenic designer | G Bradford Ashworth |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Rowland Stebbins |
 | producer | Rowland Stebbins |
 
 ## Stage Crew
@@ -464,6 +554,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Revisions | John Hayden |
+| Writer | Harry Segall |
 | playwright | Harry Segall |
 
 ## Box Office
@@ -484,7 +576,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

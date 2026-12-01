@@ -233,6 +233,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "A Bystander"
+      performer: "Joseph Harris"
+      person_id: "59656"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A French Girl"
+      performer: "Doris Lauray"
+      person_id: "24710"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "George Palfrey"
+      performer: "LeRoi Operti"
+      person_id: "65446"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -241,12 +262,23 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
     - department: "design"
       role: "scenic designer"
       name: "Mordecai Gorelik"
       person_id: "81777"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
   producers:
     - role: "producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
       name: "Courtney Burr"
       person_id: "19901"
   crew: []
@@ -315,6 +347,7 @@ sources:
 | --- | --- |
 | Opened | 1933-12-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 40 |
 | Intermissions | 0 |
@@ -330,10 +363,12 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Bystander | Joseph Harris |
 | A Bystander | Joseph P Harris |
 | A Colored Girl | Hazel Curry |
 | A Flower Woman | Lauza Riane |
 | A French Gentleman | George Spelvin |
+| A French Girl | Doris Lauray |
 | A French Girl | Doris Laurey |
 | A French Girl | Renee Cartier |
 | A French Man | C Francois Barrere |
@@ -344,6 +379,7 @@ No pre-Broadway engagement recorded.
 | Cassie Bond | Mary Philips |
 | Concierge | Michelette Burani |
 | George Palfrey | Le Roi Operti |
+| George Palfrey | LeRoi Operti |
 | Ginsberg | Hilda Bruce |
 | Ham Farnsworth | Eric Dressler |
 | Jimmy | George Todd |
@@ -366,6 +402,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -374,18 +414,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Mordecai Gorelik |
 | scenic designer | Mordecai Gorelik |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Courtney Burr |
 | producer | Courtney Burr |
 
 ## Stage Crew
@@ -400,6 +443,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laura Perelman, SJ Perelman |
 | playwright | Laura Perelman |
 
 ## Box Office

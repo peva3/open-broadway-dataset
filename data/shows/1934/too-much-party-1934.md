@@ -108,10 +108,17 @@ people:
       role: "director (staging)"
       name: "William B Friedlander"
       person_id: "110202"
+    - department: "direction"
+      role: "Staging"
+      name: "William B Friedlander"
+      person_id: "110202"
   producers:
     - role: "producer"
       name: "Players"
       person_id: "78355"
+    - role: "Producer"
+      name: "Metropolitan Players"
+      person_id: "pbp-metropolitanplayers"
   crew: []
   orchestra: []
   replacements: []
@@ -178,6 +185,7 @@ sources:
 | --- | --- |
 | Opened | 1934-03-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -210,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -218,6 +230,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William B Friedlander |
 | director (staging) | William B Friedlander |
 
 ## Design
@@ -228,6 +241,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Metropolitan Players |
 | producer | Players |
 
 ## Stage Crew
@@ -242,6 +256,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Hiram Sherman |
 | playwright | Hiram Sherman |
 
 ## Box Office

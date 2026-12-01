@@ -142,6 +142,7 @@ sources:
 | --- | --- |
 | Opened | 1930-07-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-12-13 |
 | Performances | 140 |
 | Intermissions | 0 |
@@ -169,6 +170,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -198,6 +203,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation | Elmer Harris |
+| Writer | Prince Bibesco |
 | playwright | Bibesco |
 
 ## Box Office

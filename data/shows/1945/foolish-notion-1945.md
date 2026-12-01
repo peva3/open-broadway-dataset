@@ -86,6 +86,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Flora; Rose"
+      performer: "Mildred Dunnock"
+      person_id: "79744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flora; Florence Denny"
+      performer: "Barbara Kent"
+      person_id: "8275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Elsie; Flora"
+      performer: "Maria Manton"
+      person_id: "73113"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Happy Hapgood"
+      performer: "Joan Shepard"
+      person_id: "56020"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -102,14 +130,29 @@ people:
       role: "director"
       name: "John C Wilson"
       person_id: "57054"
+    - department: "direction"
+      role: "Director"
+      name: "John C Wilson"
+      person_id: "57054"
     - department: "design"
       role: "scenic designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Guild"
       person_id: "103933"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
   crew:
     - role: "assistant stage manager"
       name: "Frances Harison"
@@ -117,6 +160,12 @@ people:
     - role: "general stage manager"
       name: "Karl Nielsen"
       person_id: "61921"
+    - role: "General Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "Frances Harison"
+      person_id: "34654"
   orchestra: []
   replacements: []
 box_office:
@@ -180,6 +229,7 @@ sources:
 | --- | --- |
 | Opened | 1945-03-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-06-09 |
 | Performances | 103 |
 | Intermissions | 0 |
@@ -196,9 +246,13 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Elsie | Maria Manton |
+| Elsie; Flora | Maria Manton |
 | Flora | Barbara Kent |
+| Flora; Florence Denny | Barbara Kent |
+| Flora; Rose | Mildred Dunnock |
 | Gordon Roark | Donald Cook |
 | Happy Hapgood | Joan H Shepard |
+| Happy Hapgood | Joan Shepard |
 | Horatio Wing | Aubrey Mather |
 | Jim Hapgood | Henry Hull |
 | Rose | Mildred Dunnock |
@@ -209,6 +263,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -221,18 +279,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John C Wilson |
 | director | John C Wilson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Assistant Business Manager | Sara Greenspan |
+| Casting Assistant | Bettina Cerf |
+| Company Manager | Peter Davis |
+| General Press Representative | Alfred H Tamarin |
+| Press Representative | Anne Woll, Richard Maney |
+| Producer | The Theatre Guild |
 | company manager | Peter Davis |
 | general press representative | Alfred H Tamarin |
 | press representative | Anne Woll |
@@ -242,6 +309,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frances Harison |
+| General Stage Manager | Karl Nielsen |
 | assistant stage manager | Frances Harison |
 | general stage manager | Karl Nielsen |
 
@@ -253,6 +322,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Bankhead's Costumes | Mainbocher |
+| Music | Arthur Norris |
+| Music Arrangements | Arthur Norris |
+| Production Supervisor | Armina Marshall |
+| Writer | Philip Barry |
 | assistant to mr. mielziner | John Harvey |
 | assistant to mr. wilson | Lisa Jalowetz |
 | playwright | Philip Barry |

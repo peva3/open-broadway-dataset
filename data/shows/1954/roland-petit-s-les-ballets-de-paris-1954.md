@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Broadway Theatre (Broadway)"
+    - name: "Broadway Theatre"
       city: "New York"
       start: "1954-01-19"
       end: "1954-02-28"
@@ -45,10 +45,20 @@ people:
       role: "choreographer"
       name: "Roland Petit"
       person_id: "95513"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Roland Petit"
+      person_id: "95513"
   producers:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
+    - role: "Producer"
+      name: "Messrs Shubert"
+      person_id: "78339"
   crew: []
   orchestra: []
   replacements: []
@@ -106,7 +116,7 @@ sources:
 
 # Roland Petit's Les Ballets de Paris
 
-*Revival production · opened 19 January 1954 at the Broadway Theatre (Broadway), New York*
+*Revival production · opened 19 January 1954 at the Broadway Theatre, New York*
 
 ## Run
 
@@ -114,11 +124,12 @@ sources:
 | --- | --- |
 | Opened | 1954-01-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-02-28 |
 | Performances | 48 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Broadway Theatre (Broadway), New York |
+| Broadway theatre | Broadway Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -137,6 +148,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -145,6 +160,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Roland Petit |
 | choreographer | Roland Petit |
 
 ## Design
@@ -155,6 +171,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Messrs Shubert, S Hurok |
 | producer | S Hurok |
 
 ## Stage Crew

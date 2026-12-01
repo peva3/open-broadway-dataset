@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-10-17"
-  closing: null
+  closing: "1935-12-18"
 counts:
   previews: null
   performances: 501
@@ -22,7 +22,7 @@ venues:
     - name: "Henry Miller's Theatre"
       city: "New York"
       start: "1934-10-17"
-      end: null
+      end: "1935-12-18"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Carole Arden; Cecily Careweplayed by Carole Arden in the film Drifting Lady"
+      performer: "Gladys George"
+      person_id: "40776"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chester NortonBud"
+      performer: "Philip Ober"
+      person_id: "89808"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Franklin Crawford; Gilbert Gordonplayed by Franklin Crawford in the film Drifting Lady"
+      performer: "Leonard Penn"
+      person_id: "66433"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. StruthersAddie"
+      performer: "Minna Phillips"
+      person_id: "80269"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,11 +143,26 @@ people:
       role: "director (staging)"
       name: "Brock Pemberton"
       person_id: "13045"
+    - department: "direction"
+      role: "Staging"
+      name: "Antoinette Perry"
+      person_id: "pbp-antoinetteperry"
+    - department: "direction"
+      role: "Staging"
+      name: "Brock Pemberton"
+      person_id: "13045"
     - department: "design"
       role: "scenic designer"
       name: "John Root"
       person_id: "58457"
-  producers: []
+    - department: "design"
+      role: "Scenic Designer"
+      name: "John Root"
+      person_id: "58457"
+  producers:
+    - role: "Producer"
+      name: "Brock Pemberton"
+      person_id: "13045"
   crew: []
   orchestra: []
   replacements: []
@@ -155,7 +198,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -196,12 +238,13 @@ The New York Times characterized Personal Appearance in an October 18, 1934, rev
 | --- | --- |
 | Opened | 1934-10-17 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1935-12-18 |
 | Performances | 501 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Henry Miller's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -212,22 +255,30 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Aunt Kate Barnaby | Eula Guy |
+| Carole Arden; Cecily Careweplayed by Carole Arden in the film Drifting Lady | Gladys George |
 | Cecily Carewe | Gladys George |
 | Chester Norton | Philip Ober |
+| Chester NortonBud | Philip Ober |
 | Clyde Pelton | Don Shelton |
 | Franklin Crawford | Leonard Penn |
+| Franklin Crawford; Gilbert Gordonplayed by Franklin Crawford in the film Drifting Lady | Leonard Penn |
 | Gene Tuttle | Otto Hulett |
 | Gladys Kelcey | Florence Robinson |
 | Jessie | Dorrit Kelton |
 | Johnson | John Robb |
 | Joyce Struthers | Merna Pace |
 | Mrs. Struthers | Minna Phillips |
+| Mrs. StruthersAddie | Minna Phillips |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -237,17 +288,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Antoinette Perry, Brock Pemberton |
 | director (staging) | Brock Pemberton |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Designer | John Root |
 | scenic designer | John Root |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Brock Pemberton |
 
 ## Stage Crew
 
@@ -261,6 +316,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lawrence Riley |
 | playwright | Lawrence Riley |
 
 ## Box Office
@@ -281,7 +337,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

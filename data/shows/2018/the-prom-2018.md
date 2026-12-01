@@ -14,7 +14,7 @@ dates:
   closing: "2019-08-11"
 counts:
   previews: null
-  performances: 0
+  performances: 310
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -233,7 +233,162 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Alyssa"
+      performer: "Isabelle McCalla"
+      person_id: "48989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Michael Genet"
+      person_id: "78690"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Greene"
+      performer: "Courtenay Collins"
+      person_id: "19890"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Olivia Keating; Ensemble"
+      performer: "Courtney Balan"
+      person_id: "19899"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Motel Clerk; Ensemble"
+      performer: "Josh Franklin"
+      person_id: "60301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Fernell Hogan"
+      person_id: "pbp-fernellhogan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kaylee; Ensemble"
+      performer: "Becca Lee"
+      person_id: "8963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wayne \"Juice\" Mackins"
+      person_id: "pbp-waynejuicemackins"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kevin; Ensemble"
+      performer: "Drew Redington"
+      person_id: "25832"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Reporter; Nick; Ensemble"
+      performer: "Teddy Toye"
+      person_id: "103360"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Shelby; Ensemble"
+      performer: "Kalyn West"
+      person_id: "61722"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Emma; Alyssa; Kaylee; Shelby; Olivia Keating"
+      performer: "Gabi Campo"
+      person_id: "37421"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Barry Glickman; Trent Oliver; Sheldon Saperstein; Mr. Hawkins; Second Reporter; Motel Clerk"
+      performer: "David Josefsberg"
+      person_id: "21896"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dee Dee Allen; Angie; Mrs. Greene; Olivia Keating"
+      performer: "Kate Marilley"
+      person_id: "62079"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Nick; Kevin; Second Reporter; Motel Clerk"
+      performer: "Jack Sippel"
+      person_id: "50655"
+      covers: null
+      start: null
+      end: null
+    - character: "Barry Glickman"
+      performer: "Josh Lamon"
+      person_id: "60311"
+      covers: null
+      start: null
+      end: null
+    - character: "Dee Dee Allen; Mrs. Greene"
+      performer: "Courtney Balan"
+      person_id: "19899"
+      covers: null
+      start: null
+      end: null
+    - character: "Trent Oliver; Sheldon Saperstein"
+      performer: "Josh Franklin"
+      person_id: "60301"
+      covers: null
+      start: null
+      end: null
+    - character: "Sheldon Saperstein; Mr. Hawkins"
+      performer: "Sheldon Henry"
+      person_id: "99681"
+      covers: null
+      start: null
+      end: null
+    - character: "Angie"
+      performer: "Vasthy Mompoint"
+      person_id: "106747"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma"
+      performer: "Brittany Zeinstra"
+      person_id: "13032"
+      covers: null
+      start: null
+      end: null
+    - character: "Alyssa"
+      performer: "Kalyn West"
+      person_id: "61722"
+      covers: null
+      start: null
+      end: null
+    - character: "Kaylee; Shelby"
+      performer: "Mary Antonini"
+      person_id: "75561"
+      covers: null
+      start: null
+      end: null
+    - character: "Nick; Kevin"
+      performer: "Anthony Norman"
+      person_id: "6224"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -241,10 +396,58 @@ people:
       role: "orchestrations"
       name: "Larry Hochman"
       person_id: "64720"
+    - department: "music"
+      role: "Conductor"
+      name: "Meg Zervoulis"
+      person_id: "pbp-megzervoulis"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Ted Arthur"
+      person_id: "pbp-tedarthur"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Matthew Sklar"
+      person_id: "76775"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Mary Mitchell Campbell"
+      person_id: "76121"
+    - department: "music"
+      role: "Music Director"
+      name: "Meg Zervoulis"
+      person_id: "pbp-megzervoulis"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Larry Hochman"
+      person_id: "64720"
+    - department: "music"
+      role: "Additional Orchestrations"
+      name: "John Clancy"
+      person_id: "57126"
     - department: "direction"
       role: "director"
       name: "Casey Nicholaw"
       person_id: "15244"
+    - department: "direction"
+      role: "Director"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Casey Nicholaw"
+      person_id: "15244"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Casey Hushion"
+      person_id: "15237"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "John MacInnis"
+      person_id: "58035"
     - department: "design"
       role: "costume design"
       name: "Ann Roth"
@@ -269,6 +472,70 @@ people:
       role: "scenic design"
       name: "Scott Pask"
       person_id: "99036"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Scott Pask"
+      person_id: "99036"
+    - department: "design"
+      role: "Costume Design"
+      name: "Matthew Pachtman"
+      person_id: "76749"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Natasha Katz"
+      person_id: "83878"
+    - department: "design"
+      role: "Sound Design"
+      name: "Brian Ronan"
+      person_id: "12938"
+    - department: "design"
+      role: "Hair Design"
+      name: "Josh Marquette"
+      person_id: "60315"
+    - department: "design"
+      role: "Makeup Design"
+      name: "Milagros Medina Cerdeira"
+      person_id: "79680"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Orit Jacoby Carroll"
+      person_id: "86143"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Jerome Martin"
+      person_id: "54823"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Gabriel Firestone"
+      person_id: "pbp-gabrielfirestone"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Caroline Spitzer"
+      person_id: "pbp-carolinespitzer"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brooke Henderson"
+      person_id: "pbp-brookehenderson"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Jon Goldman"
+      person_id: "59031"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Kristina Kloss"
+      person_id: "64173"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Harry Platt"
+      person_id: "pbp-harryplatt"
+    - department: "design"
+      role: "Associate Hair Designer"
+      name: "Sarah Levine"
+      person_id: "pbp-sarahlevine"
   producers:
     - role: "producer"
       name: "Nelda Sue Yaw"
@@ -276,7 +543,118 @@ people:
     - role: "producer (in association with)"
       name: "Reagan Silber"
       person_id: "91839"
-  crew: []
+    - role: "Producer"
+      name: "Bill Damaschke"
+      person_id: "11095"
+    - role: "Producer"
+      name: "Dori Berinstein"
+      person_id: "pbp-doriberinstein"
+    - role: "Producer"
+      name: "Jack Lane"
+      person_id: "pbp-jacklane"
+    - role: "Producer"
+      name: "James &amp; Catherine Berges"
+      person_id: "pbp-jamesampcatherineberges"
+    - role: "Producer"
+      name: "Nelda Yaw Buckman"
+      person_id: "pbp-neldayawbuckman"
+    - role: "Producer"
+      name: "Natasha Davison"
+      person_id: "pbp-natashadavison"
+    - role: "Producer"
+      name: "Joe Grandy"
+      person_id: "pbp-joegrandy"
+    - role: "Producer"
+      name: "Kimberlee Garris"
+      person_id: "pbp-kimberleegarris"
+    - role: "Producer"
+      name: "Lisa Morris"
+      person_id: "pbp-lisamorris"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Jane Dubin"
+      person_id: "pbp-janedubin"
+    - role: "Producer"
+      name: "Rosalind Productions, Inc."
+      person_id: "pbp-rosalindproductionsinc"
+    - role: "Producer"
+      name: "Fahs Productions"
+      person_id: "pbp-fahsproductions"
+    - role: "Producer"
+      name: "Seth A. Goldstein"
+      person_id: "pbp-sethagoldstein"
+    - role: "Producer"
+      name: "Mike Kriak"
+      person_id: "pbp-mikekriak"
+    - role: "Producer"
+      name: "Don &amp; Nancy Ross"
+      person_id: "pbp-donampnancyross"
+    - role: "Producer"
+      name: "Pamela Hurst-Della Pietra &amp; Stephen Della Pietra"
+      person_id: "pbp-pamelahurstdellapietraampstephendellapietra"
+    - role: "Producer"
+      name: "Cliff Hopkins"
+      person_id: "pbp-cliffhopkins"
+    - role: "Producer"
+      name: "Masie Productions"
+      person_id: "pbp-masieproductions"
+    - role: "Producer"
+      name: "Vivek Shah"
+      person_id: "pbp-vivekshah"
+    - role: "Producer"
+      name: "Three Belles &amp; a Bob"
+      person_id: "pbp-threebellesampabob"
+    - role: "Producer"
+      name: "Armstrong-Manocherian"
+      person_id: "pbp-armstrongmanocherian"
+    - role: "Producer"
+      name: "Fakler-Silver"
+      person_id: "pbp-faklersilver"
+    - role: "Producer"
+      name: "Fox Theatricals-Mosbacher-Lonow"
+      person_id: "pbp-foxtheatricalsmosbacherlonow"
+    - role: "Producer"
+      name: "Palitz-Stern-Smedes"
+      person_id: "pbp-palitzsternsmedes"
+    - role: "Producer"
+      name: "Nancy &amp; Ken Kranzberg/David Lyons"
+      person_id: "pbp-nancyampkenkranzbergdavidlyons"
+    - role: "Producer"
+      name: "Larry &amp; Elizabeth Lenke/Elizabeth L. Green"
+      person_id: "pbp-larryampelizabethlenkeelizabethlgreen"
+    - role: "Producer"
+      name: "InStone Productions/Arment-Tackel"
+      person_id: "pbp-instoneproductionsarmenttackel"
+    - role: "Producer"
+      name: "Kuhlman-Ketner/Wallace-ATxRandomProductions"
+      person_id: "pbp-kuhlmanketnerwallaceatxrandomproductions"
+    - role: "Producer"
+      name: "John Gore Organization"
+      person_id: "pbp-johngoreorganization"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Originating Producer"
+      name: "Alliance Theatre"
+      person_id: "pbp-alliancetheatre"
+    - role: "Producer"
+      name: "Stephen &amp; Heidi Disante"
+      person_id: "pbp-stephenampheididisante"
+    - role: "Producer"
+      name: "Elizabeth Armstrong"
+      person_id: "pbp-elizabetharmstrong"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Glynn David Turner"
+      person_id: "41180"
+    - role: "Stage Manager"
+      name: "Peyton Taylor Becker"
+      person_id: "pbp-peytontaylorbecker"
+    - role: "Assistant Stage Manager"
+      name: "Luke Anderson"
+      person_id: "pbp-lukeanderson"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -286,7 +664,59 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+    - instrument: "Keyboard 1"
+      performer: "Meg Zervoulis"
+      person_id: "pbp-megzervoulis"
+      chair: null
+    - instrument: "Keyboard 2"
+      performer: "Ted Arthur"
+      person_id: "pbp-tedarthur"
+      chair: null
+    - instrument: "Lead Trumpet"
+      performer: "Brian Pareschi"
+      person_id: "12928"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Rob Slowik"
+      person_id: "pbp-robslowik"
+      chair: null
+    - instrument: "Drums"
+      performer: "Jared Schonig"
+      person_id: "53073"
+      chair: null
+    - instrument: "Guitars & Banjo"
+      performer: "Eric B Davis"
+      person_id: "31106"
+      chair: null
+    - instrument: "Acoustic & Electric Basses"
+      performer: "Brian Hamm"
+      person_id: "12865"
+      chair: null
+    - instrument: "Drums"
+      performer: "Mason Ingram"
+      person_id: "pbp-masoningram"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Kalyn West"
+      person_id: "61722"
+      character: "Emma"
+    - role: "Replacement Performer"
+      name: "Brittany Conigatti"
+      person_id: "13024"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Cara Cooper"
+      person_id: "14171"
+      character: "Ensemble; Olivia Keating; Swing; Angie; Motel Clerk; Olivia Keating; Second Reporter"
+    - role: "Replacement Performer"
+      name: "Nick Eibler"
+      person_id: "pbp-nickeibler"
+      character: "Ensemble; Swing; Kevin; Nick; Second Reporter"
+    - role: "Replacement Performer"
+      name: "Susie Carroll"
+      person_id: "pbp-susiecarroll"
+      character: "Swing; Kaylee; Shelby"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2018-10-28"
@@ -630,11 +1060,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -674,8 +1102,9 @@ A film adaptation, starring Meryl Streep and James Corden, and produced/directed
 | --- | --- |
 | Opened | 2018-11-15 |
 | Previewed from | 2018-10-23 |
+| Previews | unknown |
 | Closed | 2019-08-11 |
-| Performances | unknown |
+| Performances | 310 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
@@ -689,6 +1118,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Alyssa | Isabelle McCalla |
 | Alyssa Greene | Isabelle McCalla |
 | Angie | Angie Schworer |
 | Barry Glickman | Brooks Ashmanskas |
@@ -711,36 +1141,94 @@ No pre-Broadway engagement recorded.
 | Ensemble | Becca Lee |
 | Ensemble | Shelby Finnie |
 | Ensemble | Sheldon Henry |
+| Ensemble | Fernell Hogan |
+| Ensemble | Wayne "Juice" Mackins |
+| Kaylee; Ensemble | Becca Lee |
+| Kevin; Ensemble | Drew Redington |
+| Motel Clerk; Ensemble | Josh Franklin |
 | Mr. Hawkins | Michael Potts |
 | Mrs. Green | Courtenay Collins |
+| Mrs. Greene | Courtenay Collins |
+| Olivia Keating; Ensemble | Courtney Balan |
 | Performer | David Josefsberg |
 | Performer | Gabi Campo |
 | Performer | Kate Marilley |
+| Second Reporter; Nick; Ensemble | Teddy Toye |
+| Shelby; Ensemble | Kalyn West |
 | Sheldon Saperstein | Josh Lamon |
 | Trent Oliver | Christopher Sieber |
+| Unnamed role | Michael Genet |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alyssa | Kalyn West | Understudy/Swing |
+| Angie | Vasthy Mompoint | Understudy/Swing |
+| Barry Glickman | Josh Lamon | Understudy/Swing |
+| Dee Dee Allen; Mrs. Greene | Courtney Balan | Understudy/Swing |
+| Emma | Brittany Zeinstra | Understudy/Swing |
+| Kaylee; Shelby | Mary Antonini | Understudy/Swing |
+| Nick; Kevin | Anthony Norman | Understudy/Swing |
+| Sheldon Saperstein; Mr. Hawkins | Sheldon Henry | Understudy/Swing |
+| Swing; Barry Glickman; Trent Oliver; Sheldon Saperstein; Mr. Hawkins; Second Reporter; Motel Clerk | David Josefsberg | Understudy/Swing |
+| Swing; Dee Dee Allen; Angie; Mrs. Greene; Olivia Keating | Kate Marilley | Understudy/Swing |
+| Swing; Emma; Alyssa; Kaylee; Shelby; Olivia Keating | Gabi Campo | Understudy/Swing |
+| Swing; Nick; Kevin; Second Reporter; Motel Clerk | Jack Sippel | Understudy/Swing |
+| Trent Oliver; Sheldon Saperstein | Josh Franklin | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emma | Kalyn West | Replacement Performer |
+| Ensemble | Brittany Conigatti | Replacement Performer |
+| Ensemble; Olivia Keating; Swing; Angie; Motel Clerk; Olivia Keating; Second Reporter | Cara Cooper | Replacement Performer |
+| Ensemble; Swing; Kevin; Nick; Second Reporter | Nick Eibler | Replacement Performer |
+| Swing; Kaylee; Shelby | Susie Carroll | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Additional Orchestrations | John Clancy |
+| Associate Conductor | Ted Arthur |
+| Conductor | Meg Zervoulis |
+| Music Director | Meg Zervoulis |
+| Music Supervisor | Mary Mitchell Campbell |
+| Orchestrations | Larry Hochman |
+| Vocal Arrangements | Mary Mitchell Campbell, Matthew Sklar |
 | orchestrations | Larry Hochman |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Associate Choreographer | John MacInnis |
+| Associate Director | Casey Hushion |
+| Choreographer | Casey Nicholaw |
+| Director | Casey Nicholaw |
 | director | Casey Nicholaw |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Brooke Henderson, Caroline Spitzer |
+| Assistant Lighting Designer | Kristina Kloss |
+| Assistant Scenic Designer | Gabriel Firestone, Jerome Martin |
+| Associate Hair Designer | Sarah Levine |
+| Associate Lighting Designer | Jon Goldman |
+| Associate Scenic Designer | Orit Jacoby Carroll |
+| Associate Sound Designer | Harry Platt |
+| Costume Design | Ann Roth, Matthew Pachtman |
+| Hair Design | Josh Marquette |
+| Lighting Design | Natasha Katz |
+| Makeup Design | Milagros Medina Cerdeira |
+| Scenic Design | Scott Pask |
+| Sound Design | Brian Ronan |
 | costume design | Ann Roth |
 | lighting design | Natasha Katz |
 | make-up design | Milagros Medina Cerdeira |
@@ -752,6 +1240,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Alexandra Wolfe |
+| Associate General Manager | Nick Ginsberg |
+| Casting | Bethany Knox, Telsey + Company |
+| Company Manager | Ashley Berman, Marc Borsak |
+| Digital Marketing | Situation Interactive |
+| General Manager | Aaron Lustbader, Foresight Theatrical, Lane Marsh |
+| General Press Representative | Polk &amp; Co. |
+| Marketing Direction | On the Rialto |
+| Marketing Partnerships | Rose Polidoro |
+| Originating Producer | Alliance Theatre |
+| Press Representative | Colgan McNeil, Kelly Stotmeister, Lauren Duffy, Levi Jacobson, Matt Polk |
+| Producer | Armstrong-Manocherian, Bill Damaschke, Cliff Hopkins, Don &amp; Nancy Ross, Dori Berinstein, Elizabeth Armstrong, Fahs Productions, Fakler-Silver, Fox Theatricals-Mosbacher-Lonow, InStone Productions/Arment-Tackel, Jack Lane, James &amp; Catherine Berges, Jane Dubin, Joe Grandy, John Gore Organization, Kimberlee Garris, Kuhlman-Ketner/Wallace-ATxRandomProductions, Larry &amp; Elizabeth Lenke/Elizabeth L. Green, Lisa Morris, Masie Productions, Mike Kriak, Nancy &amp; Ken Kranzberg/David Lyons, Natasha Davison, Nelda Yaw Buckman, Palitz-Stern-Smedes, Pamela Hurst-Della Pietra &amp; Stephen Della Pietra, Rosalind Productions, Inc., Seth A. Goldstein, Stephen &amp; Heidi Disante, Terry Schnuck, The Shubert Organization, Three Belles &amp; a Bob, Vivek Shah |
 | casting | Bethany Knox |
 | general manager | Foresight Theatrical |
 | producer | Nelda Sue Yaw |
@@ -759,12 +1260,23 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Luke Anderson |
+| Production Stage Manager | Glynn David Turner |
+| Stage Manager | Peyton Taylor Becker |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Acoustic & Electric Basses | Brian Hamm |
+| Drums | Jared Schonig, Mason Ingram |
+| Guitars & Banjo | Eric B Davis |
+| Keyboard 1 | Meg Zervoulis |
+| Keyboard 2 | Ted Arthur |
+| Lead Trumpet | Brian Pareschi |
+| Trumpet | Rob Slowik |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -772,6 +1284,22 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | Chris Petti |
+| Assistant Dance Captain | Kate Marilley |
+| Based on an original concept by | Jack Viertel |
+| Book | Bob Martin, Chad Beguelin |
+| Dance Captain | Jack Sippel |
+| Lyrics | Chad Beguelin |
+| Music | Matthew Sklar |
+| Music Arrangements | Glen Kelly |
+| Music Coordinator | Howard Joines |
+| Music Copying | Anne Kaye, Doug Houston, Kaye Houston Music |
+| Produced in association with | Independent Presenters Network, Jeremiah J. Harris &amp; Darren P. Deverna, Margot Astrachan, Reagan Silber |
+| Production Management | Juniper Street Productions |
+| Production Photographer | Deen Van+Meer |
+| Reed 1 | Julie Pacheco |
+| Reed 2 | John DiSanto |
+| Synthesizer Programmer | Jim Abbott |
 | book | Bob Martin |
 | book and lyrics | Chad Beguelin |
 | concept | Jack Viertel |
@@ -827,12 +1355,9 @@ Following the fake prom, the media frenzy around the whole event increases. The 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

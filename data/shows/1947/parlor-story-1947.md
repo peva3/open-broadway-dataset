@@ -100,12 +100,23 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mel Granite"
+      performer: "Royal Beal"
+      person_id: "pbp-royalbeal"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Bretaigne Windust"
+      person_id: "12773"
+    - department: "direction"
+      role: "Staging"
       name: "Bretaigne Windust"
       person_id: "12773"
     - department: "design"
@@ -116,8 +127,19 @@ people:
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Costume Design"
+      name: "Bianca Stroock"
+      person_id: "10996"
   producers:
     - role: "producer"
+      name: "Paul Streger"
+      person_id: "88032"
+    - role: "Producer"
       name: "Paul Streger"
       person_id: "88032"
   crew: []
@@ -185,6 +207,7 @@ sources:
 | --- | --- |
 | Opened | 1947-03-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-03-22 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -208,6 +231,7 @@ No pre-Broadway engagement recorded.
 | Lainson | Dennis King Jr. |
 | Marian Burnett | Edith Atwater |
 | Mel Granite | Beal |
+| Mel Granite | Royal Beal |
 | Mike | Frank Wilcox |
 | Mrs. Bright | Dorothy Eaton |
 
@@ -217,6 +241,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -225,12 +253,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Bretaigne Windust |
 | director (staging) | Bretaigne Windust |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Bianca Stroock |
+| Scenic Design | Raymond Sovey |
 | costume designer | Bianca Stroock |
 | scenic designer | Raymond Sovey |
 
@@ -238,6 +269,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Paul Streger |
 | producer | Paul Streger |
 
 ## Stage Crew
@@ -252,6 +284,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | William McCleery |
 | playwright | William McCleery |
 
 ## Box Office

@@ -133,12 +133,24 @@ people:
       role: "musical director"
       name: "Renee Solomon"
       person_id: "92231"
+    - department: "music"
+      role: "Musical Director"
+      name: "Renee Solomon"
+      person_id: "92231"
     - department: "direction"
       role: "director"
       name: "Joseph Buloff"
       person_id: "59447"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Sophie Maslow"
+      person_id: "100614"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Buloff"
+      person_id: "59447"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Sophie Maslow"
       person_id: "100614"
     - department: "design"
@@ -149,12 +161,33 @@ people:
       role: "costume designer"
       name: "Jeffrey B Moss"
       person_id: "54272"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jeffrey B Moss"
+      person_id: "54272"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jeffrey B Moss"
+      person_id: "54272"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Bob McCarthy"
+      person_id: "12087"
   producers:
     - role: "producer"
       name: "Harry Rothpearl"
       person_id: "44354"
+    - role: "Producer"
+      name: "Jewish Nostalgic Productions, Inc."
+      person_id: "pbp-jewishnostalgicproductionsinc"
+    - role: "Producer"
+      name: "Harry Rothpearl"
+      person_id: "44354"
   crew:
     - role: "production stage manager"
+      name: "Jay S Hoffman"
+      person_id: "53348"
+    - role: "Production Stage Manager"
       name: "Jay S Hoffman"
       person_id: "53348"
   orchestra: []
@@ -220,6 +253,7 @@ sources:
 | --- | --- |
 | Opened | 1975-10-12 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1976-01-25 |
 | Performances | 122 |
 | Intermissions | 0 |
@@ -255,10 +289,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Renee Solomon |
 | composer | Dick Manning |
 | musical director | Renee Solomon |
 
@@ -266,6 +305,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Buloff |
+| Musical Staging | Sophie Maslow |
 | choreographer (musical staging) | Sophie Maslow |
 | director | Joseph Buloff |
 
@@ -273,6 +314,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jeffrey B Moss |
+| Lighting Design | Bob McCarthy |
+| Scenic Design | Jeffrey B Moss |
 | costume designer | Jeffrey B Moss |
 | lighting designer | Bob McCarthy |
 
@@ -280,6 +324,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Barbara Glenn, Max Eisen |
+| Producer | Harry Rothpearl, Jewish Nostalgic Productions, Inc. |
 | press representative | Barbara Glenn |
 | producer | Harry Rothpearl |
 
@@ -287,6 +333,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jay S Hoffman |
 | production stage manager | Jay S Hoffman |
 
 ## Orchestra
@@ -295,7 +342,13 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Adapted in Yiddish and English | Luba Kadison |
+| Lyrics | Dick Manning |
+| Music | Dick Manning |
+| Writer of Musical Version of the Play | Sylvia Regan |
+| Yiddish adaptaion of lyrics | Isaac Dogim |
 
 ## Box Office
 

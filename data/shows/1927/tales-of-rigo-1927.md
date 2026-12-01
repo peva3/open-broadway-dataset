@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyric Theatre (Broadway)"
+    - name: "Lyric Theatre"
       city: "New York"
       start: "1927-05-30"
       end: "1927-06-04"
@@ -154,6 +154,10 @@ people:
       role: "director (staging)"
       name: "Clarence Derwent"
       person_id: "18605"
+    - department: "direction"
+      role: "Staging"
+      name: "Clarence Derwent"
+      person_id: "18605"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -162,8 +166,19 @@ people:
       role: "scenic designer"
       name: "August Vimnera Studios"
       person_id: "7677"
+    - department: "design"
+      role: "Scenic Design"
+      name: "August Vimnera Studios"
+      person_id: "7677"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mahieu"
+      person_id: "pbp-mahieu"
   producers:
     - role: "producer"
+      name: "Jacob Oppenheimer"
+      person_id: "50891"
+    - role: "Producer"
       name: "Jacob Oppenheimer"
       person_id: "50891"
   crew: []
@@ -223,7 +238,7 @@ sources:
 
 # Tales of Rigo
 
-*Original musical · opened 30 May 1927 at the Lyric Theatre (Broadway), New York*
+*Original musical · opened 30 May 1927 at the Lyric Theatre, New York*
 
 ## Run
 
@@ -231,11 +246,12 @@ sources:
 | --- | --- |
 | Opened | 1927-05-30 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-06-04 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyric Theatre (Broadway), New York |
+| Broadway theatre | Lyric Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -269,6 +285,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -279,12 +299,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mahieu |
+| Scenic Design | August Vimnera Studios |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | August Vimnera Studios |
 
@@ -292,6 +315,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jacob Oppenheimer |
 | producer | Jacob Oppenheimer |
 
 ## Stage Crew
@@ -306,6 +330,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Numbers | Evelyn Adler |
+| Book | Maurice V Samuels |
+| Lyrics | Ben Schwartz |
+| Music | Ben Schwartz |
+| Source Material (from a story) | Hyman Adler |
 | bookwriter | Maurice V Samuels |
 
 ## Box Office

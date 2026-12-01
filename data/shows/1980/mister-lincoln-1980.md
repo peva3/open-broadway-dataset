@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-21"
   opening: "1980-02-25"
   closing: "1980-03-09"
 counts:
-  previews: null
+  previews: 5
   performances: 16
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Peter Coe"
       person_id: "89070"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Coe"
+      person_id: "89070"
     - department: "design"
       role: "lighting designer"
       name: "Allan Stichbury"
@@ -53,12 +57,36 @@ people:
       role: "scenic designer"
       name: "David L Lovett"
       person_id: "21945"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David L Lovett"
+      person_id: "21945"
+    - department: "design"
+      role: "Costume Design"
+      name: "David L Lovett"
+      person_id: "21945"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Allan Stichbury"
+      person_id: "3718"
   producers:
     - role: "producer"
       name: "David Susskind"
       person_id: "22330"
+    - role: "Producer"
+      name: "David Susskind"
+      person_id: "22330"
+    - role: "Producer"
+      name: "Isobel Robins"
+      person_id: "49051"
+    - role: "Producer"
+      name: "The Citadel Theatre"
+      person_id: "pbp-thecitadeltheatre"
   crew:
     - role: "production stage manager"
+      name: "John Wilbur"
+      person_id: "58831"
+    - role: "Production Stage Manager"
       name: "John Wilbur"
       person_id: "58831"
   orchestra: []
@@ -96,7 +124,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -123,7 +150,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-25 |
-| Previewed from | — |
+| Previewed from | 1980-02-21 |
+| Previews | 5 |
 | Closed | 1980-03-09 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -147,6 +175,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -155,12 +187,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Coe |
 | director | Peter Coe |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David L Lovett |
+| Lighting Design | Allan Stichbury |
+| Scenic Design | David L Lovett |
 | lighting designer | Allan Stichbury |
 | scenic designer | David L Lovett |
 
@@ -168,6 +204,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | JWT Entertainment |
+| Company Manager | Louise M Bayer |
+| Press Representative | Arlene Goodman, Frank Goodman |
+| Producer | David Susskind, Isobel Robins, The Citadel Theatre |
 | advertising | JWT Entertainment |
 | company manager | Louise M Bayer |
 | press representative | Frank Goodman |
@@ -177,6 +217,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Wilbur |
 | production stage manager | John Wilbur |
 
 ## Orchestra
@@ -187,6 +228,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Supervisor | Richard Winkler |
+| Writer | Herbert Mitgang |
 | lighting supervisor | Richard Winkler |
 | playwright | Herbert Mitgang |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -210,7 +253,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

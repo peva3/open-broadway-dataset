@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-09-26"
   opening: "1964-10-15"
   closing: "1965-01-10"
 counts:
-  previews: null
+  previews: 14
   performances: 99
   intermissions: 0
 runtime_minutes: null
@@ -121,12 +121,73 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Policeman"
+      performer: "Joseph Elic"
+      person_id: "pbp-josephelic"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Gloria Parodus"
+      performer: "Cynthia O'Neal"
+      person_id: "pbp-cynthiaoneal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Louise Sorel"
+      person_id: "69626"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Iris Parodus Brustein"
+      performer: "Joyce Flynn"
+      person_id: "60509"
+      covers: null
+      start: null
+      end: null
+    - character: "Alton Scales; Sidney Brustein"
+      performer: "Alan Mixon"
+      person_id: "1884"
+      covers: null
+      start: null
+      end: null
+    - character: "Gloria Parodus; Mavis Parodus Bryson"
+      performer: "Dorothy Sefton"
+      person_id: "25388"
+      covers: null
+      start: null
+      end: null
+    - character: "Max"
+      performer: "Joseph Elic"
+      person_id: "pbp-josephelic"
+      covers: null
+      start: null
+      end: null
+    - character: "David Ragin"
+      performer: "Kenneth Geist"
+      person_id: "63344"
+      covers: null
+      start: null
+      end: null
+    - character: "Wally O'Hara"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Peter Kass"
+      person_id: "89262"
+    - department: "direction"
+      role: "Director"
       name: "Peter Kass"
       person_id: "89262"
     - department: "design"
@@ -141,6 +202,18 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jack Blackman"
+      person_id: "50087"
+    - department: "design"
+      role: "Costume Design"
+      name: "Fred Voelpel"
+      person_id: "36679"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
   producers:
     - role: "assistant to the producer"
       name: "Beverley Landau"
@@ -148,6 +221,15 @@ people:
     - role: "producer"
       name: "Robert Nemiroff"
       person_id: "94588"
+    - role: "Producer"
+      name: "Burton C. D'Lugoff"
+      person_id: "pbp-burtoncdlugoff"
+    - role: "Producer"
+      name: "Robert Nemiroff"
+      person_id: "94588"
+    - role: "Producer"
+      name: "J. I. Jahre"
+      person_id: "pbp-jijahre"
   crew:
     - role: "stage manager"
       name: "Kenneth Geist"
@@ -155,6 +237,15 @@ people:
     - role: "production stage manager"
       name: "Stephen Gardner"
       person_id: "101271"
+    - role: "Production Stage Manager"
+      name: "Stephen Gardner"
+      person_id: "101271"
+    - role: "Stage Manager"
+      name: "Kenneth Geist"
+      person_id: "63344"
+    - role: "Stage Manager"
+      name: "David Geist"
+      person_id: "21763"
   orchestra: []
   replacements: []
 box_office:
@@ -201,11 +292,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -242,7 +330,8 @@ The play premiered October 15, 1964 and received mixed reviews. Hansberry, who w
 | Field | Value |
 | --- | --- |
 | Opened | 1964-10-15 |
-| Previewed from | — |
+| Previewed from | 1964-09-26 |
+| Previews | 14 |
 | Closed | 1965-01-10 |
 | Performances | 99 |
 | Intermissions | 0 |
@@ -262,21 +351,35 @@ No pre-Broadway engagement recorded.
 | David Ragin | John Alderman |
 | David Ragin | Kenneth Geist |
 | Gloria Parodus | Tom Morse |
+| Gloria Parodus | Cynthia O'Neal |
 | Iris Parodus Brustein | Joyce Flynn |
 | Iris Parodus Brustein | Rita Moreno |
 | Mavis Parodus Bryson | Dorothy Sefton |
 | Mavis Parodus Bryson | Alice Ghostley |
 | Max | Dolph Sweet |
 | Policeman | Josip Elic |
+| Policeman | Joseph Elic |
 | Sidney Brustein | Alan Mixon |
 | Sidney Brustein | Gabriel Dell |
+| Unnamed role | Louise Sorel |
 | Wally O'Hara | Frank Schofield |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alton Scales; Sidney Brustein | Alan Mixon | Understudy/Swing |
+| David Ragin | Kenneth Geist | Understudy/Swing |
+| Gloria Parodus; Mavis Parodus Bryson | Dorothy Sefton | Understudy/Swing |
+| Iris Parodus Brustein | Joyce Flynn | Understudy/Swing |
+| Max | Joseph Elic | Understudy/Swing |
+| Wally O'Hara | Dolph Sweet | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -286,12 +389,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Peter Kass |
 | director | Peter Kass |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Fred Voelpel |
+| Lighting Design | Jules Fisher |
+| Scenic Design | Jack Blackman |
 | costume designer | Fred Voelpel |
 | lighting designer | Jules Fisher |
 | scenic designer | Jack Blackman |
@@ -300,6 +407,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Shirley Rich |
+| Company Manager | Michael Goldreyer |
+| General Manager | Norman Maibaum |
+| General Press Representative | Merle Debuskey, Seymour Krawitz |
+| Press Representative | Ted Goldsmith |
+| Producer | Burton C. D'Lugoff, J. I. Jahre, Robert Nemiroff |
 | assistant to the producer | Beverley Landau |
 | casting | Shirley Rich |
 | general press representative | Seymour Krawitz |
@@ -310,6 +423,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Stephen Gardner |
+| Stage Manager | David Geist, Kenneth Geist |
 | production stage manager | Stephen Gardner |
 | stage manager | Kenneth Geist |
 
@@ -321,6 +436,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lorraine Hansberry |
 | playwright | Lorraine Hansberry |
 | production associate | Alan Heyman |
 
@@ -352,14 +468,12 @@ The play is presented in various ways through its acts: Act I consists of dialog
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

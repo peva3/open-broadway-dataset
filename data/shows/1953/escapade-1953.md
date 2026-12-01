@@ -136,6 +136,10 @@ people:
       role: "director (staging)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "direction"
+      role: "Staging"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
     - department: "design"
       role: "production designer"
       name: "Donald Oenslager"
@@ -144,8 +148,17 @@ people:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Alfred De Liagre, Jr."
+      person_id: "pbp-alfreddeliagrejr"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "stage manager"
+      name: "Arthur Marlowe"
+      person_id: "7171"
+    - role: "Stage Manager"
       name: "Arthur Marlowe"
       person_id: "7171"
   orchestra: []
@@ -220,6 +233,7 @@ After premiering at the Theatre Royal, Brighton in December 1952 it transferred 
 | --- | --- |
 | Opened | 1953-11-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-11-28 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -256,6 +270,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -264,6 +282,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alfred De Liagre, Jr. |
 | director (staging) | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Design
@@ -276,12 +295,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Alfred De Liagre, Jr., Roger L Stevens |
 | producer | Roger L Stevens |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Arthur Marlowe |
 | stage manager | Arthur Marlowe |
 
 ## Orchestra
@@ -292,6 +313,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Roger MacDougall |
+| Produced in Collaboration with | Henry Sherek |
+| Production Design | Donald Oenslager |
 | playwright | Roger MacDougall |
 
 ## Box Office

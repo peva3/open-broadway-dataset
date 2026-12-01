@@ -100,7 +100,280 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Rosita"
+      performer: "Carmen Alvarez"
+      person_id: "14601"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Agnes"
+      performer: "Linda Andrews"
+      person_id: "pbp-lindaandrews"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Maria"
+      performer: "Shirley Booth"
+      person_id: "99891"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Elizabeth"
+      performer: "Virginia Craig"
+      person_id: "107839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Albertine"
+      performer: "Taina Elg"
+      person_id: "102938"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Homer Smith"
+      performer: "Al Freeman Jr."
+      person_id: "1579"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Msgr. O'Hara; 1st Policeman"
+      performer: "Richard Graham"
+      person_id: "92770"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juanita"
+      performer: "Patti Karr"
+      person_id: "87352"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senora Gonzalez; Mexican Girl Friend"
+      performer: "Ravah Malmuth"
+      person_id: "pbp-ravahmalmuth"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senora Perez"
+      performer: "Shirley Potter"
+      person_id: "99945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sister Gertrude"
+      performer: "Maggie Task"
+      person_id: "71653"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Juan Archuleta"
+      performer: "Titos Vandis"
+      person_id: "105172"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Senora Chavales; Jewelry Vendor"
+      performer: "Maggie Worth"
+      person_id: "71660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Barkeep"
+      performer: "Marc Allen III"
+      person_id: "pbp-marcalleniii"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Ray Bellaran"
+      person_id: "pbp-raybellaran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Lisa Belleran"
+      person_id: "pbp-lisabelleran"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "2nd Policeman; Judge"
+      performer: "Joe Benjamin"
+      person_id: "pbp-joebenjamin"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Hippie"
+      performer: "Glenn Brooks"
+      person_id: "40951"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teeny Bopper"
+      performer: "Carol Conte"
+      person_id: "14696"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Poker Player; Trucker"
+      performer: "Michael Davis"
+      person_id: "78590"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Indian Waitress"
+      performer: "Maria Di Dia"
+      person_id: "73078"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Mexican Bummer; Poker Player"
+      performer: "Paul Eichel"
+      person_id: "87581"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "College Student"
+      performer: "Harry Endicott"
+      person_id: "43937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Farmer"
+      performer: "Tony Falco"
+      person_id: "pbp-tonyfalco"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mexican Wife"
+      performer: "Tina Faye"
+      person_id: "105126"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White Suit"
+      performer: "Gary Gendell"
+      person_id: "37700"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tourist"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Local"
+      performer: "Suzanne Horn"
+      person_id: "102344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bus Girl"
+      performer: "Sherri Huff"
+      person_id: "pbp-sherrihuff"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense Attorney; Souvenir Salesman"
+      performer: "Ben Laney"
+      person_id: "9239"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "District Attorney; Poker Player; Tourist"
+      performer: "Don Prieur"
+      person_id: "pbp-donprieur"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ranch Hand"
+      performer: "Steven Ross"
+      person_id: "101701"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Guitarist"
+      performer: "Anita Sheer"
+      person_id: "pbp-anitasheer"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Juan Archuleta"
+      performer: "Ted Beniades"
+      person_id: "103176"
+      covers: null
+      start: null
+      end: null
+    - character: "Rosita"
+      performer: "Carol Conte"
+      person_id: "14696"
+      covers: null
+      start: null
+      end: null
+    - character: "Homer Smith"
+      performer: "Clifton Davis"
+      person_id: "19128"
+      covers: null
+      start: null
+      end: null
+    - character: "Juanita"
+      performer: "Tina Faye"
+      person_id: "105126"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Agnes; Sister Elizabeth; Sister Gertrude"
+      performer: "Marian Haraldson"
+      person_id: "73208"
+      covers: null
+      start: null
+      end: null
+    - character: "Sister Albertine"
+      performer: "Shirley Potter"
+      person_id: "99945"
+      covers: null
+      start: null
+      end: null
+    - character: "Mother Maria"
+      performer: "Maggie Task"
+      person_id: "71653"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -112,12 +385,32 @@ people:
       role: "lyricist"
       name: "Sammy Cahn"
       person_id: "98270"
+    - department: "music"
+      role: "Musical Director"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Vocal Arrangements and Direction"
+      name: "Buster Davis"
+      person_id: "13598"
     - department: "direction"
       role: "director"
       name: "Joshua Logan"
       person_id: "60363"
     - department: "direction"
       role: "choreographer"
+      name: "Joyce Trisler"
+      person_id: "60564"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Choreographer"
       name: "Joyce Trisler"
       person_id: "60564"
     - department: "design"
@@ -128,8 +421,38 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
-  producers: []
-  crew: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+  producers:
+    - role: "Producer"
+      name: "Edgar Lansbury"
+      person_id: "26920"
+    - role: "Producer"
+      name: "Max J. Brown"
+      person_id: "pbp-maxjbrown"
+    - role: "Producer"
+      name: "Richard Lewine"
+      person_id: "92920"
+    - role: "Producer"
+      name: "Ralph Nelson"
+      person_id: "91139"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Wade Miller"
+      person_id: "108754"
+    - role: "Stage Manager"
+      name: "Gigi Cascio"
+      person_id: "40430"
   orchestra: []
   replacements: []
 box_office:
@@ -161,13 +484,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -203,6 +523,7 @@ Based on both the 1962 novel and film versions of Lilies of the Field, it tells 
 | --- | --- |
 | Opened | 1970-03-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1970-04-18 |
 | Performances | 25 |
 | Intermissions | 1 |
@@ -218,6 +539,27 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 2nd Policeman; Judge | Joe Benjamin |
+| Bus Girl | Sherri Huff |
+| Child | Lisa Belleran |
+| Child | Ray Bellaran |
+| College Student | Harry Endicott |
+| Defense Attorney; Souvenir Salesman | Ben Laney |
+| District Attorney; Poker Player; Tourist | Don Prieur |
+| Farmer | Tony Falco |
+| Guard; Mexican Bummer; Poker Player | Paul Eichel |
+| Guard; Poker Player; Trucker | Michael Davis |
+| Homer Smith | Al Freeman Jr. |
+| Indian Barkeep | Marc Allen III |
+| Indian Waitress | Maria Di Dia |
+| Juan Archuleta | Titos Vandis |
+| Juanita | Patti Karr |
+| Lady Guitarist | Anita Sheer |
+| Local | Suzanne Horn |
+| Mexican Hippie | Glenn Brooks |
+| Mexican Wife | Tina Faye |
+| Mother Maria | Shirley Booth |
+| Msgr. O'Hara; 1st Policeman | Richard Graham |
 | Performer | Taina Elg |
 | Performer | Carmen Alvarez |
 | Performer | Al Freeman Jr. |
@@ -228,17 +570,44 @@ No pre-Broadway engagement recorded.
 | Performer | Marian Haraldson |
 | Performer | Patti Karr |
 | Performer | Shirley Booth |
+| Ranch Hand | Steven Ross |
+| Rosita | Carmen Alvarez |
+| Senora Chavales; Jewelry Vendor | Maggie Worth |
+| Senora Gonzalez; Mexican Girl Friend | Ravah Malmuth |
+| Senora Perez | Shirley Potter |
+| Sister Agnes | Linda Andrews |
+| Sister Albertine | Taina Elg |
+| Sister Elizabeth | Virginia Craig |
+| Sister Gertrude | Maggie Task |
+| Teeny Bopper | Carol Conte |
+| Tourist | Marian Haraldson |
+| White Suit | Gary Gendell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Homer Smith | Clifton Davis | Understudy/Swing |
+| Juan Archuleta | Ted Beniades | Understudy/Swing |
+| Juanita | Tina Faye | Understudy/Swing |
+| Mother Maria | Maggie Task | Understudy/Swing |
+| Rosita | Carol Conte | Understudy/Swing |
+| Sister Agnes; Sister Elizabeth; Sister Gertrude | Marian Haraldson | Understudy/Swing |
+| Sister Albertine | Shirley Potter | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Larry Wilcox |
+| Musical Director | Milton Rosenstock |
+| Vocal Arrangements and Direction | Buster Davis |
 | composer | Jule Styne |
 | lyricist | Sammy Cahn |
 
@@ -246,6 +615,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Joyce Trisler |
+| Director | Joshua Logan |
 | choreographer | Joyce Trisler |
 | director | Joshua Logan |
 
@@ -253,16 +624,25 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Carrie F Robbins |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| General Press Representative | Max Eisen, Warren Pincus |
+| Producer | Edgar Lansbury, Max J. Brown, Ralph Nelson, Richard Lewine |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Wade Miller |
+| Stage Manager | Gigi Cascio |
 
 ## Orchestra
 
@@ -272,6 +652,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Lilies of the Field" | William E Barrett |
+| Book | Leonard Spigelgass |
+| Dance Arrangements | John Morris |
+| Dance Captain | Maria Di Dia |
+| Lyrics | Sammy Cahn |
+| Music | Jule Styne |
 | bookwriter | Leonard Spigelgass |
 | dance captain | Maria Di Dia |
 | source material (based on novel) | William E Barrett |
@@ -295,16 +681,14 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
-- No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

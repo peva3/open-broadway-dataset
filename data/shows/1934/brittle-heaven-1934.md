@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-11-13"
-  closing: null
+  closing: "1934-12-01"
 counts:
   previews: null
   performances: 23
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1934-11-13"
-      end: null
+      end: "1934-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Captain Edward Bissell Hunt"
+      performer: "Albert Dekker"
+      person_id: "2062"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,16 +129,31 @@ people:
       role: "composer (incidental music)"
       name: "Rudolf Forst"
       person_id: "96775"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Rudolf Forst"
+      person_id: "96775"
     - department: "direction"
       role: "director (staging)"
+      name: "Clarence Derwent"
+      person_id: "18605"
+    - department: "direction"
+      role: "Staging"
       name: "Clarence Derwent"
       person_id: "18605"
     - department: "design"
       role: "scenic designer"
       name: "P Dodd Ackerman"
       person_id: "86450"
+    - department: "design"
+      role: "Scenic Design"
+      name: "P Dodd Ackerman"
+      person_id: "86450"
   producers:
     - role: "producer"
+      name: "Dave Schooler"
+      person_id: "21447"
+    - role: "Producer"
       name: "Dave Schooler"
       person_id: "21447"
   crew: []
@@ -170,7 +192,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -200,12 +221,13 @@ sources:
 | --- | --- |
 | Opened | 1934-11-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-12-01 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -216,6 +238,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Austin Dickinson | Earl McDonald |
+| Captain Edward Bissell Hunt | Albert Dekker |
 | Captain Edward Bissell Hunt | Albert Van Dekker |
 | Emily Dickinson | Dorothy Gish |
 | Gilbert Dickinson | Edward Ryan Jr. |
@@ -234,28 +257,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Rudolf Forst |
 | composer (incidental music) | Rudolf Forst |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Clarence Derwent |
 | director (staging) | Clarence Derwent |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | P Dodd Ackerman |
 | scenic designer | P Dodd Ackerman |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Dave Schooler |
 | producer | Dave Schooler |
 
 ## Stage Crew
@@ -270,6 +301,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From "Emily Dickenson" | Josephine Pollitt |
+| Writer | Frederick Pohl, Vincent York |
 | playwright | Vincent York |
 
 ## Box Office
@@ -290,7 +323,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

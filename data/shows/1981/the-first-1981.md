@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1981-10-19"
   opening: "1981-11-17"
   closing: "1981-12-12"
 counts:
-  previews: null
+  previews: 33
   performances: 37
   intermissions: 1
 runtime_minutes: null
@@ -254,7 +254,192 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "3rd Baseman; Cuban Reporter; Equipment Manager; Fan; Passenger"
+      performer: "Steven Bland"
+      person_id: "101625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cool Minnie"
+      performer: "Clent Bowers"
+      person_id: "18983"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brian Waterhouse; Dodger Coach; Frog"
+      performer: "Bill Buell"
+      person_id: "11058"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooklyn Trainer; Eddie Stanky; Passenger; Pittsburgh Pirate; Reds Fan"
+      performer: "Stephen Crain"
+      person_id: "101232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl at the Bar; Dodger Wife; Girl; Hilda Chester; Passenger"
+      performer: "Kim Criswell"
+      person_id: "63786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bucky; Catcher; Fan; Minister; Redcap"
+      performer: "Michael Edward Stevens"
+      person_id: "78625"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Johnson; Junkyard Jones"
+      performer: "Luther Fontaine"
+      person_id: "70248"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philadelphia Reporter; Sorrentino; Trainer; Umpire"
+      performer: "Paul Forrest"
+      person_id: "87608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Brooklyn Eagle Photographer; Dodger Rookie; Passenger; Pittsburgh Pirate"
+      performer: "Thomas Griffith"
+      person_id: "104496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dodger Coach; Huey; Philadelphia Reporter; Sheriff"
+      performer: "Jack Hallett"
+      person_id: "50301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan; Opal; Passenger"
+      performer: "Janet Hubert"
+      person_id: "52880"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Girl at the Bar; Dodger Wife; Passenger"
+      performer: "Margaret Lamée"
+      person_id: "72509"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fan; Passenger; Ruby"
+      performer: "Boncellia Lewis"
+      person_id: "12372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Passenger; Pee Wee Reese; Soldier"
+      performer: "Bob Morrisey"
+      person_id: "12099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cuban Reporter; Fan; Jo-Jo; Minister; Passenger"
+      performer: "Rodney Saulsberry"
+      person_id: "95319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jimmy Powers; Passenger; Reds Fan"
+      performer: "Sam Stoneburner"
+      person_id: "98210"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Minister; Softball"
+      performer: "Paul Cook'Tartt"
+      person_id: "87524"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "Neal Benari"
+      person_id: "84002"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Eunice; Hilda Chester"
+      performer: "Margaret Lamée"
+      person_id: "72509"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Cool Minnie's Girl; Rachel Isum"
+      performer: "Jacqueline Lowe"
+      person_id: "50969"
+      covers: null
+      start: null
+      end: null
+    - character: "Casey Higgins"
+      performer: "Steven Boockvor"
+      person_id: "101628"
+      covers: null
+      start: null
+      end: null
+    - character: "Clyde Sukeforth"
+      performer: "Bill Buell"
+      person_id: "11058"
+      covers: null
+      start: null
+      end: null
+    - character: "Pee Wee Reese"
+      performer: "Stephen Crain"
+      person_id: "101232"
+      covers: null
+      start: null
+      end: null
+    - character: "Junkyard Jones"
+      performer: "Michael Edward Stevens"
+      person_id: "78625"
+      covers: null
+      start: null
+      end: null
+    - character: "Jackie Robinson"
+      performer: "Rodney Saulsberry"
+      person_id: "95319"
+      covers: null
+      start: null
+      end: null
+    - character: "Noonan"
+      performer: "Sam Stoneburner"
+      person_id: "98210"
+      covers: null
+      start: null
+      end: null
+    - character: "Cool Minnie"
+      performer: "Paul Cook'Tartt"
+      person_id: "87524"
+      covers: null
+      start: null
+      end: null
+    - character: "Branch Rickey"
+      performer: "George D Wallace"
+      person_id: "38568"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -278,6 +463,26 @@ people:
       role: "lyricist"
       name: "Martin Charnin"
       person_id: "75230"
+    - department: "music"
+      role: "Conductor"
+      name: "Joyce Brown"
+      person_id: "60489"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Mark Hummel"
+      person_id: "74669"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Luther Henderson"
+      person_id: "70250"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Joyce Brown"
+      person_id: "60489"
     - department: "direction"
       role: "technical director"
       name: "Arthur Siccardi"
@@ -286,6 +491,18 @@ people:
       role: "director"
       name: "Martin Charnin"
       person_id: "75230"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Alan Johnson"
+      person_id: "1852"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
     - department: "design"
       role: "costume designer"
       name: "Carrie Robbins"
@@ -302,8 +519,39 @@ people:
       role: "lighting designer"
       name: "Marc B Weiss"
       person_id: "71979"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Chapman"
+      person_id: "21613"
+    - department: "design"
+      role: "Costume Design"
+      name: "Carrie F Robbins"
+      person_id: "15102"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Marc B Weiss"
+      person_id: "71979"
+    - department: "design"
+      role: "Sound Design"
+      name: "Louis Shapiro"
+      person_id: "69262"
   producers:
     - role: "associate producer"
+      name: "Roger Luby"
+      person_id: "95416"
+    - role: "Producer"
+      name: "Zev Buffman"
+      person_id: "pbp-zevbuffman"
+    - role: "Producer"
+      name: "Neil Bogart"
+      person_id: "pbp-neilbogart"
+    - role: "Producer"
+      name: "Michael Harvey"
+      person_id: "90531"
+    - role: "Producer"
+      name: "Peter A. Bobley"
+      person_id: "pbp-peterabobley"
+    - role: "Associate Producer"
       name: "Roger Luby"
       person_id: "95416"
   crew:
@@ -314,6 +562,18 @@ people:
       name: "Peter Lawrence"
       person_id: "89290"
     - role: "assistant stage manager"
+      name: "Sarah Whitman"
+      person_id: "98825"
+    - role: "Production Stage Manager"
+      name: "Peter Lawrence"
+      person_id: "89290"
+    - role: "Stage Manager"
+      name: "Jim Woolley"
+      person_id: "55595"
+    - role: "Assistant Stage Manager"
+      name: "David Blackwell"
+      person_id: "21552"
+    - role: "Assistant Stage Manager"
       name: "Sarah Whitman"
       person_id: "98825"
   orchestra:
@@ -352,6 +612,78 @@ people:
     - instrument: "bass"
       performer: "William Stanley"
       person_id: "111529"
+      chair: null
+    - instrument: "Piano"
+      performer: "Mark Hummel"
+      person_id: "74669"
+      chair: null
+    - instrument: "Bass"
+      performer: "William Stanley"
+      person_id: "111529"
+      chair: null
+    - instrument: "Cello"
+      performer: "Anne Callahan"
+      person_id: "5787"
+      chair: null
+    - instrument: "Drums"
+      performer: "Dennis Mackrel"
+      person_id: "23052"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Bernard Grobman"
+      person_id: "9608"
+      chair: null
+    - instrument: "Horn"
+      performer: "Greg Williams"
+      person_id: "41922"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Richard Brown"
+      person_id: "92557"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Keith O'Quinn"
+      person_id: "63007"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Jim Pugh"
+      person_id: "55539"
+      chair: null
+    - instrument: "Trombone"
+      performer: "Garfield Fobbs"
+      person_id: "37603"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Jimmy Owens"
+      person_id: "55689"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Leo Ball"
+      person_id: "pbp-leoball"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "Francis Bonny"
+      person_id: "pbp-francisbonny"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Robert Magnuson"
+      person_id: "pbp-robertmagnuson"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "William Slapin"
+      person_id: "pbp-williamslapin"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Mauricio Smith"
+      person_id: "77258"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Edward Salkin"
+      person_id: "28268"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Frank Santagata"
+      person_id: "35932"
       chair: null
   replacements: []
 box_office:
@@ -428,11 +760,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -469,7 +798,8 @@ The musical premiered on Broadway at the Martin Beck Theatre on November 17, 198
 | Field | Value |
 | --- | --- |
 | Opened | 1981-11-17 |
-| Previewed from | — |
+| Previewed from | 1981-10-19 |
+| Previews | 33 |
 | Closed | 1981-12-12 |
 | Performances | 37 |
 | Intermissions | 1 |
@@ -485,32 +815,49 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| 3rd Baseman; Cuban Reporter; Equipment Manager; Fan; Passenger | Steven Bland |
+| A Girl at the Bar; Dodger Wife; Girl; Hilda Chester; Passenger | Kim Criswell |
+| A Girl at the Bar; Dodger Wife; Passenger | Margaret Lamée |
 | Branch Rickey | David Huddleston |
+| Brian Waterhouse; Dodger Coach; Frog | Bill Buell |
+| Brooklyn Eagle Photographer; Dodger Rookie; Passenger; Pittsburgh Pirate | Thomas Griffith |
+| Brooklyn Trainer; Eddie Stanky; Passenger; Pittsburgh Pirate; Reds Fan | Stephen Crain |
 | Bucky | Michael Edward Stevens |
+| Bucky; Catcher; Fan; Minister; Redcap | Michael Edward Stevens |
 | Casey Higgins | Court Miller |
 | Clyde Sukeforth | Ray Gill |
+| Cool Minnie | Clent Bowers |
 | Cool Minnie Edwards | Clent Bowers |
 | Cuban Reporter | Rodney Saulsberry |
+| Cuban Reporter; Fan; Jo-Jo; Minister; Passenger | Rodney Saulsberry |
 | Dodger Coach | Bill Buell |
+| Dodger Coach; Huey; Philadelphia Reporter; Sheriff | Jack Hallett |
 | Dodger Fan | Stephen Crain |
 | Dodger Fan | Tom Griffith |
+| Dr. Johnson; Junkyard Jones | Luther Fontaine |
 | Equipment Manager | Steven Bland |
 | Eunice | Patricia Drylie |
 | Fan | Boncellia Lewis |
+| Fan; Opal; Passenger | Janet Hubert |
+| Fan; Passenger; Ruby | Boncellia Lewis |
 | Girl | Kim Criswell |
 | Girl at the Bar | Margaret Lamée |
 | Hatrack Harris | D Peter Samuel |
 | Huey/Sheriff | Jack Hallett |
 | Jackie Robinson | David Alan Grier |
+| Jimmy Powers; Passenger; Reds Fan | Sam Stoneburner |
 | Junkyard Jones | Luther Fontaine |
 | Leo Durocher | Trey Wilson |
+| Minister; Softball | Paul Cook'Tartt |
 | Noonan | George D Wallace |
 | Noonan | George Wallace |
 | Passenger | Bob Morrisey |
 | Passenger | Janet Hubert |
 | Passenger | Sam Stoneburner |
+| Passenger; Pee Wee Reese; Soldier | Bob Morrisey |
 | Performer | Jacqueline Lowe |
 | Performer | Neal Ben Ari |
+| Philadelphia Reporter; Sorrentino; Trainer; Umpire | Paul Forrest |
 | Pittsburgh Pirate | Thomas Griffith |
 | Rachel Isum | Lonette McKee |
 | Red Barber | Red Barber |
@@ -522,12 +869,33 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Branch Rickey | George D Wallace | Understudy/Swing |
+| Casey Higgins | Steven Boockvor | Understudy/Swing |
+| Clyde Sukeforth | Bill Buell | Understudy/Swing |
+| Cool Minnie | Paul Cook'Tartt | Understudy/Swing |
+| Jackie Robinson | Rodney Saulsberry | Understudy/Swing |
+| Junkyard Jones | Michael Edward Stevens | Understudy/Swing |
+| Noonan | Sam Stoneburner | Understudy/Swing |
+| Pee Wee Reese | Stephen Crain | Understudy/Swing |
+| Swing | Neal Benari | Understudy/Swing |
+| Swing; Cool Minnie's Girl; Rachel Isum | Jacqueline Lowe | Understudy/Swing |
+| Swing; Eunice; Hilda Chester | Margaret Lamée | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Mark Hummel |
+| Conductor | Joyce Brown |
+| Music Orchestrations | Luther Henderson |
+| Musical Supervisor | Luther Henderson |
+| Vocal Arrangements | Joyce Brown |
 | assistant conductor | Mark Hummel |
 | composer | Bob Brush |
 | lyricist | Martin Charnin |
@@ -538,6 +906,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Alan Johnson |
+| Director | Martin Charnin |
+| Technical Director | Arthur P Siccardi |
 | director | Martin Charnin |
 | technical director | Arthur Siccardi |
 
@@ -545,6 +916,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Carrie F Robbins |
+| Lighting Design | Marc B Weiss |
+| Scenic Design | David Chapman |
+| Sound Design | Louis Shapiro |
 | costume designer | Carrie Robbins |
 | lighting designer | Marc B Weiss |
 | scenic designer | David Chapman |
@@ -554,6 +929,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Associate Producer | Roger Luby |
+| Casting | Simon &amp; Kumin Casting, Inc. |
+| Company Manager | James Mennen |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Producer | Michael Harvey, Neil Bogart, Peter A. Bobley, Zev Buffman |
 | advertising | Ash  LeDonne |
 | associate producer | Roger Luby |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -565,6 +947,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Blackwell, Sarah Whitman |
+| Production Stage Manager | Peter Lawrence |
+| Stage Manager | Jim Woolley |
 | assistant stage manager | Sarah Whitman |
 | production stage manager | Peter Lawrence |
 | stage manager | Jim Woolley |
@@ -573,6 +958,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | William Stanley |
+| Cello | Anne Callahan |
+| Drums | Dennis Mackrel |
+| Guitar | Bernard Grobman |
+| Horn | Greg Williams |
+| Percussion | Richard Brown |
+| Piano | Mark Hummel |
+| Trombone | Garfield Fobbs, Jim Pugh, Keith O'Quinn |
+| Trumpet | Francis Bonny, Jimmy Owens, Leo Ball |
+| Woodwinds | Edward Salkin, Frank Santagata, Mauricio Smith, Robert Magnuson, William Slapin |
 | bass | William Stanley |
 | cello | Anne Callahan |
 | drums | Dennis Mackrel |
@@ -587,6 +982,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Joel Siegel |
+| Consultant | Rachel Robinson |
+| Dance Arrangements | Luther Henderson |
+| Dance Captain | Steven Boockvor |
+| Lyrics | Martin Charnin |
+| Music | Bob Brush |
+| Music Contractor | Martin Grupp, Ted Sommer |
+| Photographer | Martha Swope |
+| Written in collaboration with | Martin Charnin |
 | bookwriter | Joel Siegel |
 | consultant | Rachel Robinson |
 | dance captain | Steven Boockvor |
@@ -620,14 +1024,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

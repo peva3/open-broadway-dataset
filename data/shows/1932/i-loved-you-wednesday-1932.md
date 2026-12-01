@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1932-10-11"
-  closing: null
+  closing: "1932-12-01"
 counts:
   previews: null
   performances: 63
@@ -22,7 +22,7 @@ venues:
     - name: "Sam H. Harris Theatre"
       city: "New York"
       start: "1932-10-11"
-      end: null
+      end: "1932-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Jardinier; Joe"
+      performer: "Edward La Roche"
+      person_id: "28061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Peggy; Renee"
+      performer: "Anna Lubow"
+      person_id: "5610"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Mary Hansen"
+      performer: "Jane Seymour"
+      person_id: "pbp-janeseymour"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,12 +185,23 @@ people:
       role: "director (staging)"
       name: "Worthington Miner"
       person_id: "112130"
+    - department: "direction"
+      role: "Staging"
+      name: "Worthington Miner"
+      person_id: "112130"
     - department: "design"
       role: "scenic designer"
       name: "Raymond Sovey"
       person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Raymond Sovey"
+      person_id: "91802"
   producers:
     - role: "producer"
+      name: "Crosby Gaige"
+      person_id: "20060"
+    - role: "Producer"
       name: "Crosby Gaige"
       person_id: "20060"
   crew: []
@@ -207,7 +239,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -245,12 +276,13 @@ I Loved You Wednesday is a 1933 American pre-Code comedy drama film directed by 
 | --- | --- |
 | Opened | 1932-10-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-12-01 |
 | Performances | 63 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Sam H. Harris Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -262,14 +294,17 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cynthia Williams | Rose Hobart |
 | Dino | Ralph Simone |
+| Dr. Mary Hansen | Jane Seymour |
 | Eddie | Henry Bergman |
 | Eustace | Henry Fonda |
 | Freddy | Robert Henderson |
 | Fritz | Philip Van Zandt |
 | Gene | Ken Harvey |
+| Jardinier; Joe | Edward La Roche |
 | Jennifer | Mary Alice Collins |
 | Joe | Edward La Roche |
 | Nicholas | Guy Hamilton |
+| Peggy; Renee | Anna Lubow |
 | Philip Fletcher | Henry O'Neill |
 | Ralph | Eddie Sexton |
 | Randall Williams | Humphrey Bogart |
@@ -285,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,18 +332,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Worthington Miner |
 | director (staging) | Worthington Miner |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Crosby Gaige |
 | producer | Crosby Gaige |
 
 ## Stage Crew
@@ -319,6 +361,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Molly Ricardel, William Du Bois |
 | playwright | Molly Ricardel |
 
 ## Box Office
@@ -339,7 +382,6 @@ Vicki Meredith, a ballet student in Paris, meets and falls for fellow American a
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

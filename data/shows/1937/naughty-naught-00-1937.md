@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "[Venue Name unknown]"
+    - name: "American Music Hall"
       city: "New York"
       start: "1937-01-23"
       end: "1937-05-30"
@@ -177,6 +177,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gibson Girl"
+      performer: "Anna Crouse"
+      person_id: "pbp-annacrouse"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -197,16 +204,42 @@ people:
       role: "lyricist"
       name: "Ted Fetter"
       person_id: "103202"
+    - department: "music"
+      role: "Musical Director"
+      name: "Howard Johnson"
+      person_id: "47445"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ben Ludlow"
+      person_id: "9247"
     - department: "direction"
       role: "director"
+      name: "Morgan Lewis"
+      person_id: "81801"
+    - department: "direction"
+      role: "Director"
       name: "Morgan Lewis"
       person_id: "81801"
     - department: "design"
       role: "scenic designer"
       name: "Eugene B Dunkel"
       person_id: "32307"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Eugene B Dunkel"
+      person_id: "32307"
+    - department: "design"
+      role: "Costume Design"
+      name: "Eaves Costume Company"
+      person_id: "26502"
   producers:
     - role: "producer"
+      name: "John Krimsky"
+      person_id: "57909"
+    - role: "Producer"
+      name: "Jerrold Krimsky"
+      person_id: "54874"
+    - role: "Producer"
       name: "John Krimsky"
       person_id: "57909"
   crew: []
@@ -266,7 +299,7 @@ sources:
 
 # Naughty Naught '00
 
-*Original musical · opened 23 January 1937 at the [Venue Name unknown], New York*
+*Original musical · opened 23 January 1937 at the American Music Hall, New York*
 
 ## Run
 
@@ -274,11 +307,12 @@ sources:
 | --- | --- |
 | Opened | 1937-01-23 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1937-05-30 |
 | Performances | 128 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | [Venue Name unknown], New York |
+| Broadway theatre | American Music Hall, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -301,6 +335,7 @@ No pre-Broadway engagement recorded.
 | Gibson Girl | Julia Hartwell |
 | Gibson Girl | Lucille Rich |
 | Gibson Girl | Barbara Hunter |
+| Gibson Girl | Anna Crouse |
 | Jack Granville | Leslie Litomy |
 | Jim Pawling | Alan Handley |
 | Joe | Lee Berkman |
@@ -317,10 +352,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Howard Johnson |
+| Orchestrations | Ben Ludlow |
 | composer | Richard Lewine |
 | lyricist | Ted Fetter |
 | musical director | Howard Johnson |
@@ -330,18 +371,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Morgan Lewis |
 | director | Morgan Lewis |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Eaves Costume Company |
+| Scenic Design | Eugene B Dunkel |
 | scenic designer | Eugene B Dunkel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jerrold Krimsky, John Krimsky |
 | producer | John Krimsky |
 
 ## Stage Crew
@@ -356,6 +401,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | John Van+Antwerp |
+| Lyrics | Ted Fetter |
+| Music | Richard Lewine |
 | bookwriter | John Van+Antwerp |
 
 ## Box Office

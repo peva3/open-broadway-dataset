@@ -13,7 +13,7 @@ dates:
   opening: "1969-12-11"
   closing: "1969-12-13"
 counts:
-  previews: null
+  previews: 10
   performances: 4
   intermissions: 0
 runtime_minutes: null
@@ -114,12 +114,22 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "F. X. Ryan; Mick Maloney"
+      performer: "Laurence Hugo"
+      person_id: "65127"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Donal Donnelly"
+      person_id: "24155"
+    - department: "direction"
+      role: "Director"
       name: "Donal Donnelly"
       person_id: "24155"
     - department: "design"
@@ -130,6 +140,18 @@ people:
       role: "lighting designer"
       name: "William Ritman"
       person_id: "111395"
+    - department: "design"
+      role: "Scenic Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Lighting Design"
+      name: "William Ritman"
+      person_id: "111395"
+    - department: "design"
+      role: "Costume Design"
+      name: "Noel Taylor"
+      person_id: "85110"
   producers:
     - role: "producer"
       name: "Morton Gottlieb"
@@ -137,10 +159,22 @@ people:
     - role: "producer (by arrangement with)"
       name: "Olympia Productions"
       person_id: "86055"
+    - role: "Producer"
+      name: "Helen Bonfils"
+      person_id: "45023"
+    - role: "Producer"
+      name: "Morton Gottlieb"
+      person_id: "81933"
   crew:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "William Rooney"
+      person_id: "111412"
   orchestra: []
   replacements: []
 box_office:
@@ -172,12 +206,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -204,6 +236,7 @@ sources:
 | --- | --- |
 | Opened | 1969-12-11 |
 | Previewed from | — |
+| Previews | 10 |
 | Closed | 1969-12-13 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -236,7 +269,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| F. X. Ryan; Mick Maloney | Laurence Hugo | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -246,12 +285,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Donal Donnelly |
 | director | Donal Donnelly |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Noel Taylor |
+| Lighting Design | William Ritman |
+| Scenic Design | William Ritman |
 | costume designer | Noel Taylor |
 | lighting designer | William Ritman |
 
@@ -259,6 +302,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Dorothy Ross, Ruth Cage |
+| Producer | Helen Bonfils, Morton Gottlieb |
 | producer | Morton Gottlieb |
 | producer (by arrangement with) | Olympia Productions |
 
@@ -266,6 +311,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | William Rooney |
 | production stage manager | Warren Crane |
 
 ## Orchestra
@@ -276,6 +323,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by arrangement with | Olympia Productions |
+| Writer | Brian Friel |
 | playwright | Brian Friel |
 
 ## Box Office
@@ -297,7 +346,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -305,7 +353,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

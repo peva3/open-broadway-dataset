@@ -14,8 +14,8 @@ dates:
   opening: "2013-04-18"
   closing: "2013-05-12"
 counts:
-  previews: null
-  performances: 0
+  previews: 15
+  performances: 30
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -192,7 +192,198 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Henry Jekyll/Edward Hyde"
+      performer: "Constantine Maroulis"
+      person_id: "19632"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy Harris"
+      performer: "Deborah Cox"
+      person_id: "22673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Bishop of Basingstoke/Spider"
+      performer: "David Benoit"
+      person_id: "21539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bisset/Minister; Ensemble"
+      performer: "Jerry Christakos"
+      person_id: "54902"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Nellie; Ensemble"
+      performer: "Dana Costello"
+      person_id: "20780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Wendy Fox"
+      person_id: "109692"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord Savage; Ensemble"
+      performer: "Brian Gallagher"
+      person_id: "12855"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Sean Jenness"
+      person_id: "99142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sir Archibald Proops, Q.C.; Ensemble"
+      performer: "Mel Johnson Jr."
+      person_id: "78013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jekyll's Father/Poole; Ensemble"
+      performer: "James Judy"
+      person_id: "51725"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Ashley Loren"
+      person_id: "7483"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Courtney Markowitz"
+      person_id: "19910"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General Lord Glossop; Ensemble"
+      performer: "Aaron Ramey"
+      person_id: "496"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Emmy Raver Lampman"
+      person_id: "30982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lady Beaconsfield; Ensemble"
+      performer: "Blair Ross"
+      person_id: "11698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Doug Storm"
+      person_id: "25613"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon Stride; Ensemble"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing; Bishop/Spider"
+      performer: "Stephen Mitchell Brown"
+      person_id: "pbp-stephenmitchellbrown"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Bishop/Spider"
+      performer: "Rob Richardson"
+      person_id: "93621"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Haley Swindal"
+      person_id: "42968"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Jekyll/Edward Hyde; John Utterson"
+      performer: "Aaron Ramey"
+      person_id: "496"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry Jekyll/Edward Hyde"
+      performer: "Jason Wooten"
+      person_id: "53211"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Harris"
+      performer: "Wendy Fox"
+      person_id: "109692"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucy Harris"
+      performer: "Emmy Raver Lampman"
+      person_id: "30982"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Carew"
+      performer: "Dana Costello"
+      person_id: "20780"
+      covers: null
+      start: null
+      end: null
+    - character: "Emma Carew"
+      performer: "Courtney Markowitz"
+      person_id: "19910"
+      covers: null
+      start: null
+      end: null
+    - character: "John Utterson"
+      performer: "Brian Gallagher"
+      person_id: "12855"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Danvers Carew"
+      performer: "Jerry Christakos"
+      person_id: "54902"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Danvers Carew"
+      performer: "James Judy"
+      person_id: "51725"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -204,10 +395,50 @@ people:
       role: "orchestrator"
       name: "Kim Scharnberg"
       person_id: "63818"
+    - department: "music"
+      role: "Music Director"
+      name: "Steven Landau"
+      person_id: "101672"
+    - department: "music"
+      role: "Conductor"
+      name: "Steven Landau"
+      person_id: "101672"
+    - department: "music"
+      role: "Co-Lyricist for \"Transformation,\" \"Alive,\" \"His Work And Nothing More,\" \"Alive Reprise,\" \"Murder, Murder,\" and \"Once Upon A Dream\""
+      name: "Steve Cuden"
+      person_id: "pbp-stevecuden"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Kim Scharnberg"
+      person_id: "63818"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Jason Howland"
+      person_id: "53134"
     - department: "direction"
       role: "director"
       name: "Jeff Calhoun"
       person_id: "54150"
+    - department: "direction"
+      role: "Director"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Jeff Calhoun"
+      person_id: "54150"
+    - department: "direction"
+      role: "Associate Director/Choreographer"
+      name: "Richard J Hinds"
+      person_id: "92844"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Derek Hersey"
+      person_id: "pbp-derekhersey"
+    - department: "direction"
+      role: "Fight Director"
+      name: "J Allen Suddeth"
+      person_id: "49245"
     - department: "design"
       role: "projection designer"
       name: "Daniel Brodie"
@@ -224,12 +455,151 @@ people:
       role: "scenic & costume designer"
       name: "Tobin Ost"
       person_id: "105186"
+    - department: "design"
+      role: "Electronic Music Designer"
+      name: "Billy Jay Stein"
+      person_id: "11545"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tobin Ost"
+      person_id: "105186"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "Ken Travis"
+      person_id: "63239"
+    - department: "design"
+      role: "Projection Design"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Hair & Wig Design"
+      name: "Charles G LaPointe"
+      person_id: "16325"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Joe Dulude II"
+      person_id: "56306"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Christine Peters"
+      person_id: "17964"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Leslie Malitz"
+      person_id: "pbp-lesliemalitz"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Wilburn Bonnell"
+      person_id: "109849"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ken Wills"
+      person_id: "pbp-kenwills"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Alex Hawthorn"
+      person_id: "2495"
+    - department: "design"
+      role: "Assistant to the Projection Designer"
+      name: "Aleks Gezentsvey"
+      person_id: "pbp-aleksgezentsvey"
   producers:
     - role: "producer"
       name: "Chunsoo Shin"
       person_id: "18242"
-  crew: []
-  orchestra: []
+    - role: "Producer"
+      name: "Nederlander Presentations Inc"
+      person_id: "84078"
+    - role: "Producer"
+      name: "Independent Presenters Network"
+      person_id: "pbp-independentpresentersnetwork"
+    - role: "Producer"
+      name: "Chunsoo Shin"
+      person_id: "18242"
+    - role: "Producer"
+      name: "Luigi Caiola"
+      person_id: "pbp-luigicaiola"
+    - role: "Producer"
+      name: "Stewart F. Lane/Bonnie Comley"
+      person_id: "pbp-stewartflanebonniecomley"
+  crew:
+    - role: "Production Manager"
+      name: "Buck Mason"
+      person_id: "13359"
+    - role: "Production Stage Manager"
+      name: "Eric Sprosty"
+      person_id: "pbp-ericsprosty"
+    - role: "Stage Manager"
+      name: "Tom Jeffords"
+      person_id: "pbp-tomjeffords"
+    - role: "Assistant Stage Manager"
+      name: "Kelly Stillwell"
+      person_id: "63109"
+  orchestra:
+    - instrument: "Keyboard 2"
+      performer: "Steven Landau"
+      person_id: "101672"
+      chair: null
+    - instrument: "Bass"
+      performer: "Chris Lightcap"
+      person_id: "pbp-chrislightcap"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Jennifer Wharton"
+      person_id: "54628"
+      chair: null
+    - instrument: "Cello"
+      performer: "Mairi Dorman Phaneuf"
+      person_id: "71707"
+      chair: null
+    - instrument: "Drums"
+      performer: "Clint de Ganon"
+      person_id: "19149"
+      chair: null
+    - instrument: "Guitar"
+      performer: "Nicholas DiFabbio"
+      person_id: "pbp-nicholasdifabbio"
+      chair: null
+    - instrument: "Horn"
+      performer: "RJ Kelley"
+      person_id: "90790"
+      chair: null
+    - instrument: "Keyboard 1"
+      performer: "Jeff Tanski"
+      person_id: "54235"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Bill Lanham"
+      person_id: "11183"
+      chair: null
+    - instrument: "Viola"
+      performer: "David Blinn"
+      person_id: "21553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Katherine Livolsi-Landau"
+      person_id: "pbp-katherinelivolsilandau"
+      chair: null
+    - instrument: "Violin"
+      performer: "Cenovia Cummins"
+      person_id: "15747"
+      chair: null
+    - instrument: "Violin"
+      performer: "Suzy Perelman"
+      person_id: "102417"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "David Mann"
+      person_id: "22032"
+      chair: null
   replacements: []
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
@@ -289,12 +659,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -331,8 +697,9 @@ Many awarded international productions in various languages (more than 20 countr
 | --- | --- |
 | Opened | 2013-04-18 |
 | Previewed from | 2013-04-05 |
+| Previews | 15 |
 | Closed | 2013-05-12 |
-| Performances | unknown |
+| Performances | 30 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Marquis Theatre, New York |
@@ -346,10 +713,24 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bisset/Minister; Ensemble | Jerry Christakos |
 | Dr. Henry Jekyll | Constantine Maroulis |
 | Emma Carew | Teal Wicks |
+| Ensemble | Wendy Fox |
+| Ensemble | Courtney Markowitz |
+| Ensemble | Doug Storm |
+| Ensemble | Emmy Raver Lampman |
+| Ensemble | Ashley Loren |
+| Ensemble | Sean Jenness |
+| General Lord Glossop; Ensemble | Aaron Ramey |
+| Henry Jekyll/Edward Hyde | Constantine Maroulis |
+| Jekyll's Father/Poole; Ensemble | James Judy |
 | John Utterson | Laird Mackintosh |
+| Lady Beaconsfield; Ensemble | Blair Ross |
+| Lord Savage; Ensemble | Brian Gallagher |
 | Lucy | Deborah Cox |
+| Lucy Harris | Deborah Cox |
+| Nellie; Ensemble | Dana Costello |
 | Performer | Stephen Brown |
 | Performer | Wendy Fox |
 | Performer | Blair Ross |
@@ -367,19 +748,44 @@ No pre-Broadway engagement recorded.
 | Performer | Mel Johnson Jr. |
 | Performer | Rob Richardson |
 | Performer | Sean Jenness |
+| Simon Stride; Ensemble | Jason Wooten |
+| Sir Archibald Proops, Q.C.; Ensemble | Mel Johnson Jr. |
 | Sir Danvers Carew | Richard White |
 | Spider | David Benoit |
+| The Bishop of Basingstoke/Spider | David Benoit |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emma Carew | Courtney Markowitz | Understudy/Swing |
+| Emma Carew | Dana Costello | Understudy/Swing |
+| Henry Jekyll/Edward Hyde | Jason Wooten | Understudy/Swing |
+| Henry Jekyll/Edward Hyde; John Utterson | Aaron Ramey | Understudy/Swing |
+| John Utterson | Brian Gallagher | Understudy/Swing |
+| Lucy Harris | Wendy Fox | Understudy/Swing |
+| Lucy Harris | Emmy Raver Lampman | Understudy/Swing |
+| Sir Danvers Carew | James Judy | Understudy/Swing |
+| Sir Danvers Carew | Jerry Christakos | Understudy/Swing |
+| Swing | Haley Swindal | Understudy/Swing |
+| Swing; Bishop/Spider | Rob Richardson | Understudy/Swing |
+| Swing; Bishop/Spider | Stephen Mitchell Brown | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Co-Lyricist for "Transformation," "Alive," "His Work And Nothing More," "Alive Reprise," "Murder, Murder," and "Once Upon A Dream" | Steve Cuden |
+| Conductor | Steven Landau |
+| Music Director | Steven Landau |
+| Musical Supervisor | Jason Howland |
+| Orchestrations | Kim Scharnberg |
 | music supervisor & arranger | Jason Howland |
 | orchestrator | Kim Scharnberg |
 
@@ -387,12 +793,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Derek Hersey |
+| Associate Director/Choreographer | Richard J Hinds |
+| Choreographer | Jeff Calhoun |
+| Director | Jeff Calhoun |
+| Fight Director | J Allen Suddeth |
 | director | Jeff Calhoun |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Projection Designer | Aleks Gezentsvey |
+| Associate Costume Designer | Leslie Malitz |
+| Associate Lighting Designer | Ken Wills, Wilburn Bonnell |
+| Associate Set Designer | Christine Peters |
+| Associate Sound Designer | Alex Hawthorn |
+| Costume Design | Tobin Ost |
+| Electronic Music Designer | Billy Jay Stein |
+| Hair & Wig Design | Charles G LaPointe |
+| Lighting Design | Jeff Croiter |
+| Make-Up Design | Joe Dulude II |
+| Projection Design | Daniel Brodie |
+| Scenic Design | Tobin Ost |
+| Sound Design | Ken Travis |
 | lighting designer | Jeff Croiter |
 | projection designer | Daniel Brodie |
 | scenic & costume designer | Tobin Ost |
@@ -402,21 +826,61 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Claire Trempe |
+| Casting | Justin Huff, Telsey + Company |
+| Company Manager | Ryan Lympus |
+| General Manager | Matthew W Krawiec, The Charlotte Wilcox Company |
+| General Press Representative | The Hartman Group |
+| Press Representative | Matt Ross, Michael Hartman, Nicole Capatasto, Whitney Holden Gore |
+| Producer | Chunsoo Shin, Independent Presenters Network, Luigi Caiola, Nederlander Presentations Inc, Stewart F. Lane/Bonnie Comley |
 | general manager | Matthew W Krawlec |
 | producer | Chunsoo Shin |
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Stage Manager | Kelly Stillwell |
+| Production Manager | Buck Mason |
+| Production Stage Manager | Eric Sprosty |
+| Stage Manager | Tom Jeffords |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Chris Lightcap |
+| Bass Trombone | Jennifer Wharton |
+| Cello | Mairi Dorman Phaneuf |
+| Drums | Clint de Ganon |
+| Guitar | Nicholas DiFabbio |
+| Horn | RJ Kelley |
+| Keyboard 1 | Jeff Tanski |
+| Keyboard 2 | Steven Landau |
+| Percussion | Bill Lanham |
+| Viola | David Blinn |
+| Violin | Cenovia Cummins, Katherine Livolsi-Landau, Suzy Perelman |
+| Woodwinds | David Mann |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Arrangements | Jason Howland |
+| Book | Leslie Bricusse |
+| Conceived for the stage by | Frank Wildhorn, Steve Cuden |
+| Dance Captain | Haley Swindal |
+| Dialect Coach | Shane Ann Younts |
+| Fight Captain | Rob Richardson |
+| Lyrics | Leslie Bricusse |
+| Music | Frank Wildhorn |
+| Music Coordinator | David Lai |
+| Music Preparation | JoAnn Kane Music Service |
+| Original Broadway Production by | PACE Theatrical Group, Inc. |
+| Production Photographer | Chris Bennion |
+| Production Supervisor | MB Productions |
+| This production originally produced by | La Mirada Theatre for the Performing Arts, McCoy Rigby Entertainment |
 | bookwriter | Leslie Bricusse |
 | conceiver | Frank Wildhorn |
 | source material (based on novella) | Robert Louis Stevenson |
@@ -452,14 +916,9 @@ The majority of the show's story has not changed from production to production, 
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

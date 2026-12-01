@@ -45,8 +45,18 @@ people:
       role: "lighting designer"
       name: "Leo B Meyer"
       person_id: "66033"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Leo B Meyer"
+      person_id: "66033"
   producers:
     - role: "producer"
+      name: "Greer Garson"
+      person_id: "41871"
+    - role: "Producer"
+      name: "Arthur Cantor"
+      person_id: "6901"
+    - role: "Producer"
       name: "Greer Garson"
       person_id: "41871"
   crew:
@@ -56,6 +66,12 @@ people:
     - role: "production manager"
       name: "Keith Waggoner"
       person_id: "63032"
+    - role: "Production Manager"
+      name: "Keith Waggoner"
+      person_id: "63032"
+    - role: "House Manager"
+      name: "Daniel Melnick"
+      person_id: "21007"
   orchestra: []
   replacements: []
 box_office:
@@ -136,6 +152,7 @@ sources:
 | --- | --- |
 | Opened | 1978-10-24 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1978-11-12 |
 | Performances | 18 |
 | Intermissions | 0 |
@@ -159,6 +176,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -171,12 +192,17 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Leo B Meyer |
 | lighting designer | Leo B Meyer |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne, Jon Wilner |
+| Company Manager | Arthur Cantor |
+| Press Representative | C George Willard |
+| Producer | Arthur Cantor, Greer Garson |
 | advertising | Jon Wilner |
 | company manager | Arthur Cantor |
 | press representative | C George Willard |
@@ -186,6 +212,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| House Manager | Daniel Melnick |
+| Production Manager | Keith Waggoner |
 | house manager | Daniel Melnick |
 | production manager | Keith Waggoner |
 

@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kojiro; Lover"
+      performer: "Joseph Cavadore"
+      person_id: "59483"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -140,8 +147,20 @@ people:
       role: "conductor"
       name: "Aldo Franchetti"
       person_id: "2368"
+    - department: "music"
+      role: "Conductor"
+      name: "Aldo Franchetti"
+      person_id: "2368"
     - department: "direction"
       role: "choreographer"
+      name: "Serge Sergieff"
+      person_id: "99291"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Julia Hudak"
+      person_id: "60969"
+    - department: "direction"
+      role: "Choreographer"
       name: "Serge Sergieff"
       person_id: "99291"
     - department: "design"
@@ -152,8 +171,23 @@ people:
       role: "costume designer"
       name: "Tamaki Miura"
       person_id: "102972"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tamaki Miura"
+      person_id: "102972"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Kosai Studios"
+      person_id: "64108"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert R. Van Deventer"
+      person_id: "pbp-robertrvandeventer"
   producers:
     - role: "producer"
+      name: "Florence M. P. Van Kirk"
+      person_id: "34140"
+    - role: "Producer"
       name: "Florence M. P. Van Kirk"
       person_id: "34140"
   crew: []
@@ -221,6 +255,7 @@ sources:
 | --- | --- |
 | Opened | 1927-06-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1927-06-18 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -239,6 +274,7 @@ No pre-Broadway engagement recorded.
 | An Ashigaru | Fausto Bozza |
 | Jiro Vanyemon | Graham Maar |
 | Kojiro | Joseph Cavadore |
+| Kojiro; Lover | Joseph Cavadore |
 | Lover | Jolanda Rinaldi |
 | Namiko-San | Tamaki Miura |
 | Sato | Felice de Gergorio |
@@ -257,10 +293,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Aldo Franchetti |
 | composer | Aldo Franchetti |
 | conductor | Aldo Franchetti |
 
@@ -268,12 +309,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Julia Hudak, Serge Sergieff |
 | choreographer | Serge Sergieff |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert R. Van Deventer, Tamaki Miura |
+| Scenic Design | Kosai Studios |
 | costume designer | Tamaki Miura |
 | scenic designer | Kosai Studios |
 
@@ -281,6 +325,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Florence M. P. Van Kirk |
 | producer | Florence M. P. Van Kirk |
 
 ## Stage Crew
@@ -293,7 +338,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Featured Songs | Edgar Stillman Kelley, Georges Bizet, Johann Strauss Jr., Meyer Helmud, Michilos, Taliaferri, Tamaki Miura |
+| Featuring Songs | Fosse |
+| Japanese Authenticity Personal Supervisor | Sessue Hayakawa |
+| Music | Aldo Franchetti |
+| Translator | Leo Duran |
+| Writer | Aldo Franchetti |
 
 ## Box Office
 

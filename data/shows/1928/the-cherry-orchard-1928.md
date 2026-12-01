@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-03-05"
-  closing: null
+  closing: "1928-03-31"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1928-03-05"
-      end: null
+      end: "1928-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -121,6 +121,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gayev, Leonid Andreyevich"
+      performer: "James Bernard Fagan"
+      person_id: "51217"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -129,34 +136,31 @@ people:
       role: "director"
       name: "James B Fagan"
       person_id: "51172"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "James Bernard Fagan"
+      person_id: "51217"
+  producers:
+    - role: "Producer"
+      name: "James Bernard Fagan"
+      person_id: "51217"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1997-11-02"
-  last_week: "1997-11-09"
-  weeks: 2
-  total_gross: 800000
-  total_attendance: 13000
-  total_performances: 12
-  average_ticket: 61.54
-  average_capacity_pct: 70.7
-  best_week: "1997-11-02"
-  best_week_gross: 400000
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1997-11-02"
-      gross: 400000
-      attendance: 6500
-      capacity_pct: 76.18
-      performances: 5
-    - week: "1997-11-09"
-      gross: 400000
-      attendance: 6500
-      capacity_pct: 65.3
-      performances: 7
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "The Cherry Orchard"
   url: "https://en.wikipedia.org/wiki/The_Cherry_Orchard"
@@ -173,12 +177,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -195,9 +200,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # The Cherry Orchard
@@ -215,12 +217,13 @@ The play revolves around an aristocratic Russian landowner who returns to her fa
 | --- | --- |
 | Opened | 1928-03-05 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-03-31 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -237,6 +240,7 @@ No pre-Broadway engagement recorded.
 | Epikhodov, Semen Panteleevich | A Henderson Storie |
 | Firs | Edward Rigby |
 | Gayev, Leonid Andreyevich | James B Fagan |
+| Gayev, Leonid Andreyevich | James Bernard Fagan |
 | Lopakhin, Ermolai Alekseevich | Edwin Maxwell |
 | Ranevskaya, Lyubov Andreevna | Mary Grey |
 | Sharlotta Ivanovna | Ethel Griffies |
@@ -250,6 +254,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -258,6 +266,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | James Bernard Fagan |
 | director | James B Fagan |
 
 ## Design
@@ -266,7 +275,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | James Bernard Fagan |
 
 ## Stage Crew
 
@@ -278,24 +289,14 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Translation | George Calderon |
+| Writer | Anton Chekhov |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 2 |
-| First report | 1997-11-02 |
-| Last report | 1997-11-09 |
-| Total gross | $800,000 |
-| Paid attendance | 13,000 |
-| Reported performances | 12 |
-| Average ticket | $61.54 |
-| Average capacity | 70.7% |
-| Best week | 1997-11-02 · $400,000 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -317,19 +318,18 @@ At the end of August, Ranevskaya's party is held. Musicians play while the famil
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [The Cherry Orchard](https://en.wikipedia.org/wiki/The_Cherry_Orchard) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

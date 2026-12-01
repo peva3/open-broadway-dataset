@@ -191,6 +191,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "William Postance"
+      person_id: "111330"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Elizabeth Sutherland"
+      person_id: "29768"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Boy; Subaltern"
+      performer: "Gilbert Russell"
+      person_id: "40500"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Boy; German Radio Announcer; Messenger"
+      performer: "Allen Shaw"
+      person_id: "3815"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,12 +227,27 @@ people:
       role: "director (staging)"
       name: "Robert B Sinclair"
       person_id: "93721"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert B Sinclair"
+      person_id: "93721"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Edgar Selwyn"
+      person_id: "26951"
+    - role: "Producer"
       name: "Edgar Selwyn"
       person_id: "26951"
   crew:
@@ -214,8 +257,18 @@ people:
     - role: "assistant stage manager"
       name: "William Postance"
       person_id: "111330"
+    - role: "Stage Manager"
+      name: "Karl Nielsen"
+      person_id: "61921"
+    - role: "Assistant Stage Manager"
+      name: "William Postance"
+      person_id: "111330"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "George Wilson"
+      person_id: "39616"
+      character: "First Boy"
 box_office:
   source: null
   first_week: null
@@ -277,6 +330,7 @@ sources:
 | --- | --- |
 | Opened | 1941-09-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-03 |
 | Performances | 134 |
 | Intermissions | 0 |
@@ -300,6 +354,7 @@ No pre-Broadway engagement recorded.
 | Dr. Lewishohn | Everett Ripley |
 | Ernie Wookey | George Sturgeon |
 | First Boy | Allen Shaw |
+| First Boy; German Radio Announcer; Messenger | Allen Shaw |
 | First Girl | Grace Collins |
 | First-Aid Man | Harry Sothern |
 | Mr. Archibald | Byron Russell |
@@ -309,11 +364,14 @@ No pre-Broadway engagement recorded.
 | Navvie | Milton Blumenthal |
 | Primrose Wookey | Heather Angel |
 | Rory McSwiggin | Horace McNally |
+| Second Boy; Subaltern | Gilbert Russell |
 | Second Girl | Cora Smith |
 | Subaltern | Gilbert Russell |
 | The Curate | Sean Dillon |
 | The Vack Lady | Olive Reeves Smith |
 | Third Boy | John Moore |
+| Unnamed role | William Postance |
+| Unnamed role | Elizabeth Sutherland |
 | Walt Gibbs | Neil Fitzgerald |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -321,6 +379,12 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| First Boy | George Wilson | Replacement Performer |
 
 ## Music
 
@@ -330,18 +394,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert B Sinclair |
 | director (staging) | Robert B Sinclair |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Lewis J Deak |
+| Press Representative | Richard Maney, Ted Goldsmith |
+| Producer | Edgar Selwyn |
 | general manager | Lewis J Deak |
 | press representative | Richard Maney |
 | producer | Edgar Selwyn |
@@ -350,6 +420,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William Postance |
+| Stage Manager | Karl Nielsen |
 | assistant stage manager | William Postance |
 | stage manager | Karl Nielsen |
 
@@ -361,6 +433,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Frederick Hazlitt Brennan |
 | assistant to jo mielziner | George Jenkins |
 | playwright | Frederick Hazlitt Brennan |
 | theatre owner / operator | Plymouth Theatre Corporation |

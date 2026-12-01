@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Winter Garden Theatre (Broadway)"
+    - name: "Winter Garden Theatre"
       city: "New York"
       start: "1957-02-04"
       end: "1957-02-06"
@@ -100,6 +100,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "The Judge"
+      performer: "Beauchamp"
+      person_id: "pbp-beauchamp"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Canina"
+      performer: "Simone Valère"
+      person_id: "100323"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -108,12 +122,28 @@ people:
       role: "composer (incidental music)"
       name: "Georges Auric"
       person_id: "39645"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Georges Auric"
+      person_id: "39645"
     - department: "direction"
       role: "director"
       name: "Jean Louis Barrault"
       person_id: "53829"
+    - department: "direction"
+      role: "Director"
+      name: "Jean Louis Barrault"
+      person_id: "53829"
     - department: "design"
       role: "costume designer"
+      name: "André Barsacq"
+      person_id: "4836"
+    - department: "design"
+      role: "Scenic Design"
+      name: "André Barsacq"
+      person_id: "4836"
+    - department: "design"
+      role: "Costume Design"
       name: "André Barsacq"
       person_id: "4836"
   producers:
@@ -123,10 +153,19 @@ people:
     - role: "producer"
       name: "S Hurok"
       person_id: "97617"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "production stage manager"
       name: "Marvin A Krauss"
       person_id: "75455"
+    - role: "Production Stage Manager"
+      name: "Marvin A Krauss"
+      person_id: "75455"
+    - role: "Stage Manager for Compagnie Renaud - Barrault"
+      name: "Jean Salerno"
+      person_id: "pbp-jeansalerno"
   orchestra: []
   replacements: []
 box_office:
@@ -185,7 +224,7 @@ sources:
 
 # Volpone
 
-*Revival play · opened 04 February 1957 at the Winter Garden Theatre (Broadway), New York*
+*Revival play · opened 04 February 1957 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -197,11 +236,12 @@ Volpone ([volˈpoːne], Italian for "sly fox") is a comedy play by English playw
 | --- | --- |
 | Opened | 1957-02-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-02-06 |
 | Performances | 3 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Winter Garden Theatre (Broadway), New York |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -212,6 +252,7 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Canina | Simone Valère |
 | Chief of Police | Dominique Rozan |
 | Colomba | Natalie Nerval |
 | Corbaccio | Jean Louis Barrault |
@@ -220,6 +261,7 @@ No pre-Broadway engagement recorded.
 | Leone | Jean Juillard |
 | Mosca | Jean Desailly |
 | The Judge | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
+| The Judge | Beauchamp |
 | Volpone | Pierre Bertin |
 | Voltore | Gabriel Cattand |
 
@@ -229,28 +271,42 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Georges Auric |
 | composer (incidental music) | Georges Auric |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Jean Louis Barrault |
 | director | Jean Louis Barrault |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | André Barsacq |
+| Scenic Design | André Barsacq |
 | costume designer | André Barsacq |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| Associate Press Representative | Michael Sweeley |
+| Company Manager | James S Miller |
+| General Manager for Compagnie Renaud - Barrault | C. Leonard |
+| General Press Representative | Martin Feinstein |
+| Producer | S Hurok |
 | advertising | Lawrence Weiner |
 | associate press representative | Michael Sweeley |
 | company manager | James S Miller |
@@ -262,6 +318,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Marvin A Krauss |
+| Stage Manager for Compagnie Renaud - Barrault | Jean Salerno |
 | production stage manager | Marvin A Krauss |
 
 ## Orchestra
@@ -272,6 +330,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Jules Romains, Stefan Zweig |
+| Cover drawing | Raoul Dufy |
+| Produced by Arrangement with | Government of the French Republic |
+| Scenic Consultant | Wolfgang Roth |
+| Tour Manager for Compagnie Renaud - Barrault | Marcel Karsenty |
+| Writer | Ben Jonson |
 | playwright | Ben Jonson |
 | scenic consultant | Wolfgang Roth |
 | theatre owner / operator | The Shubert Organization |

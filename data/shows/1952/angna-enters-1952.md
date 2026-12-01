@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1952-03-01"
-  closing: null
+  closing: "1952-03-08"
 counts:
   previews: null
   performances: 0
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Playhouse"
       city: "New York"
       start: "1952-03-01"
-      end: null
+      end: "1952-03-08"
       note: null
   pre_broadway:
     flagged: false
@@ -72,7 +72,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -100,7 +99,7 @@ sources:
 
 # Angna Enters
 
-*Revival special · opened 01 March 1952 at the ANTA Washington Square Theatre, New York*
+*Revival special · opened 01 March 1952 at the ANTA Playhouse, New York*
 
 ## Summary
 
@@ -112,12 +111,13 @@ Anita "Angna" Enters (April 18, 1897 – February 25, 1989) was an American danc
 | --- | --- |
 | Opened | 1952-03-01 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1952-03-08 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
-| Status | open-ended |
+| Broadway theatre | ANTA Playhouse, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -130,6 +130,10 @@ No cast credits recorded.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -177,7 +181,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

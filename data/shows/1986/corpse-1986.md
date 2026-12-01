@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-12-12"
   opening: "1986-01-05"
   closing: "1986-04-20"
 counts:
-  previews: null
+  previews: 28
   performances: 121
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1986-01-05"
       end: "1986-04-20"
@@ -79,12 +79,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Evelyn Farrant; Rupert Farrant"
+      performer: "Keith Baxter"
+      person_id: "62962"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mrs. McGee"
+      performer: "Paddy Croft"
+      person_id: "86545"
+      covers: null
+      start: null
+      end: null
+    - character: "Hawkins; Major Walter Powell"
+      performer: "Bernard Frawley"
+      person_id: "9597"
+      covers: null
+      start: null
+      end: null
+    - character: "Evelyn Farrant; Rupert Farrant"
+      performer: "Paul Vincent"
+      person_id: "88065"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "John Tillinger"
+      person_id: "58682"
+    - department: "direction"
+      role: "Director"
       name: "John Tillinger"
       person_id: "58682"
     - department: "design"
@@ -99,12 +128,43 @@ people:
       role: "lighting designer"
       name: "Richard Winkler"
       person_id: "93268"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Alan Tagg"
+      person_id: "1944"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lowell Detweiler"
+      person_id: "69691"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Ms. Flanagan's Hair Design"
+      name: "Paul Huntley Productions, Inc."
+      person_id: "pbp-paulhuntleyproductionsinc"
+  producers:
+    - role: "Producer"
+      name: "Martin Markinson"
+      person_id: "pbp-martinmarkinson"
+    - role: "Producer"
+      name: "Gary Leaverton"
+      person_id: "pbp-garyleaverton"
+    - role: "Producer"
+      name: "Robert Fox"
+      person_id: "pbp-robertfox"
   crew:
     - role: "production stage manager"
       name: "Franklin Keysar"
       person_id: "36179"
     - role: "stage manager"
+      name: "R Nelson Barbee"
+      person_id: "90726"
+    - role: "Production Stage Manager"
+      name: "Franklin Keysar"
+      person_id: "36179"
+    - role: "Stage Manager"
       name: "R Nelson Barbee"
       person_id: "90726"
   orchestra: []
@@ -233,11 +293,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -258,19 +315,20 @@ sources:
 
 # Corpse!
 
-*Original play · opened 05 January 1986 at the Hayes Theatre, New York*
+*Original play · opened 05 January 1986 at the Helen Hayes Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1986-01-05 |
-| Previewed from | — |
+| Previewed from | 1985-12-12 |
+| Previews | 28 |
 | Closed | 1986-04-20 |
 | Performances | 121 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -282,6 +340,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Evelyn Farrant | Keith Baxter |
+| Evelyn Farrant; Rupert Farrant | Keith Baxter |
 | Hawkins | Scott Lafeber |
 | Major Walter Powell | Milo O'Shea |
 | Major Walter Powell | Bernard Frawley |
@@ -293,7 +352,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Evelyn Farrant; Rupert Farrant | Paul Vincent | Understudy/Swing |
+| Hawkins; Major Walter Powell | Bernard Frawley | Understudy/Swing |
+| Mrs. McGee | Paddy Croft | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -303,12 +370,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John Tillinger |
 | director | John Tillinger |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lowell Detweiler |
+| Lighting Design | Richard Winkler |
+| Ms. Flanagan's Hair Design | Paul Huntley Productions, Inc. |
+| Scenic Design | Alan Tagg |
 | costume designer | Lowell Detweiler |
 | lighting designer | Richard Winkler |
 | scenic designer | Alan Tagg |
@@ -317,6 +389,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Casting | Myers  Teschner |
+| Company Manager | Marshall B Purdy |
+| General Manager | Brent Peek Productions |
+| General Press Representative | Max Eisen |
+| Producer | Gary Leaverton, Martin Markinson, Robert Fox |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | casting | Myers  Teschner |
 | company manager | Marshall B Purdy |
@@ -327,6 +405,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Franklin Keysar |
+| Stage Manager | R Nelson Barbee |
 | production stage manager | Franklin Keysar |
 | stage manager | R Nelson Barbee |
 
@@ -338,6 +418,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced at the Apollo Theatre in association with | EEE Productions, Michael Medwin |
+| Produced by Robert Fox and Gary Leaverton at | Apollo Theatre |
+| Writer | Gerald Moon |
 | playwright | Gerald Moon |
 | theatre owner / operator | Donald Tick |
 
@@ -372,15 +455,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

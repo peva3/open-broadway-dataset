@@ -212,6 +212,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "muMs da Schemer"
+      person_id: "pbp-mumsdaschemer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer"
+      performer: "Ryan Mekenian"
+      person_id: "97549"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Assistant Director"
+      performer: "David T. Little"
+      person_id: "pbp-davidtlittle"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "David"
+      performer: "Elizabeth Banks"
+      person_id: "29492"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Freestyle"
+      person_id: "pbp-freestyle"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -268,8 +303,80 @@ people:
       role: "director (\"a bus stop play\")"
       name: "Thomas Kail"
       person_id: "104579"
+    - department: "direction"
+      role: "Director"
+      name: "Kwame Kwei Armah"
+      person_id: "64249"
+    - department: "direction"
+      role: "Director"
+      name: "Ari Edelson"
+      person_id: "6511"
+    - department: "direction"
+      role: "Director"
+      name: "Christian Parker"
+      person_id: "17835"
+    - department: "direction"
+      role: "Director"
+      name: "Thomas Kail"
+      person_id: "104579"
+    - department: "direction"
+      role: "Director"
+      name: "Josie Rourke"
+      person_id: "60404"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Ellenstein"
+      person_id: "89128"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "James Dacre"
+      person_id: "pbp-jamesdacre"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Amanda White"
+      person_id: "4209"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Collette Robert"
+      person_id: "19369"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Sherri Barber"
+      person_id: "pbp-sherribarber"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Moira Boag"
+      person_id: "81473"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Diana Basmajian"
+      person_id: "pbp-dianabasmajian"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "David Ruttura"
+      person_id: "22229"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Margaret McCloskey"
+      person_id: "72560"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alli Maxwell"
+      person_id: "pbp-allimaxwell"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "James Stover"
+      person_id: "52184"
+    - department: "direction"
+      role: "Benefit Director"
+      name: "Anna Strout"
+      person_id: "5710"
     - department: "design"
       role: "lighting designer"
+      name: "Josh Bradford"
+      person_id: "60289"
+    - department: "design"
+      role: "Lighting Design"
       name: "Josh Bradford"
       person_id: "60289"
   producers:
@@ -279,11 +386,41 @@ people:
     - role: "associate producer"
       name: "Philip Naudé"
       person_id: "89805"
+    - role: "Producer"
+      name: "The 24 Hour Plays"
+      person_id: "pbp-the24hourplays"
+    - role: "Producer"
+      name: "Working Playground"
+      person_id: "112122"
+    - role: "Producer"
+      name: "The Joyful Heart Foundation"
+      person_id: "pbp-thejoyfulheartfoundation"
+    - role: "Producer"
+      name: "Lindsay Bowen"
+      person_id: "pbp-lindsaybowen"
+    - role: "Producer"
+      name: "Francesca Silvestri"
+      person_id: "34917"
+    - role: "Producer"
+      name: "Kevin Chinoy"
+      person_id: "pbp-kevinchinoy"
+    - role: "Producer"
+      name: "Tina Fallon"
+      person_id: "pbp-tinafallon"
+    - role: "Producer"
+      name: "Kurt Gardner"
+      person_id: "64216"
   crew:
     - role: "stage manager"
       name: "Jennifer Marik"
       person_id: "54568"
     - role: "assistant stage manager"
+      name: "Michael Alifanz"
+      person_id: "78409"
+    - role: "Stage Manager"
+      name: "Jennifer Marik"
+      person_id: "54568"
+    - role: "Assistant Stage Manager"
       name: "Michael Alifanz"
       person_id: "78409"
   orchestra: []
@@ -349,6 +486,7 @@ sources:
 | --- | --- |
 | Opened | 2007-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 2007-10-22 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -367,9 +505,11 @@ No pre-Broadway engagement recorded.
 | Aasif | Aasif Mandvi |
 | Andre | Andre Royo |
 | Andrew | Dan Fogler |
+| Assistant Director | David T. Little |
 | Cammy | Rosie Perez |
 | Craig | Craig Grant |
 | David | David Cross |
+| David | Elizabeth Banks |
 | Diane | Diane Neal |
 | Elizabeth | Elizabeth Banks |
 | Gaby | Gaby Hoffman |
@@ -386,9 +526,12 @@ No pre-Broadway engagement recorded.
 | Mamie | Mamie Gummer |
 | Marsha | Ben Shenkman |
 | Noah | Marlo Thomas |
+| Performer | Ryan Mekenian |
+| Performer | muMs da Schemer |
 | Ramon | Ramon Rodriguez |
 | Singer | Nellie McKay |
 | Terry | Chris Rock |
+| Unnamed role | Freestyle |
 | Zeke | Peter Hermann |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -396,6 +539,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -405,6 +552,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alli Maxwell, Amanda White, Collette Robert, David Ruttura, Diana Basmajian, James Dacre, James Stover, Margaret McCloskey, Moira Boag, Sherri Barber |
+| Benefit Director | Anna Strout |
+| Director | Ari Edelson, Christian Parker, Josie Rourke, Kwame Kwei Armah, Peter Ellenstein, Thomas Kail |
 | assistant director ("a bus stop play") | David Ruttura |
 | assistant director ("dave chappelle is not crazy") | Amanda White |
 | assistant director ("i.p") | Margaret McCloskey |
@@ -423,12 +573,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Josh Bradford |
 | lighting designer | Josh Bradford |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Casting | Karen Kayser Benson |
+| Producer | Francesca Silvestri, Kevin Chinoy, Kurt Gardner, Lindsay Bowen, The 24 Hour Plays, The Joyful Heart Foundation, Tina Fallon, Working Playground |
+| Publicity | Keith Sherman &amp; Associates, Rogers &amp; Cowan, Inc. |
 | associate producer | Philip Naudé |
 | casting consultant | Karen Kayser Benson |
 | producer | Francesca Silvestri |
@@ -438,6 +592,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Michael Alifanz |
+| Stage Manager | Jennifer Marik |
 | assistant stage manager | Michael Alifanz |
 | stage manager | Jennifer Marik |
 
@@ -449,6 +605,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Consultant | Stacey Bosworth |
+| Production Supervisor | Bradford Olson |
+| Writer | David Lindsay Abaire, Eisa Davis, Julia Jordan, Michael Lew, Theresa Rebeck, Warren Leight |
 | playwright | Theresa Rebeck |
 | production consultant | Stacey Bosworth |
 | production supervisor | Bradford Olson |

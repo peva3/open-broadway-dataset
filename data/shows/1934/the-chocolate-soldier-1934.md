@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1934-05-02"
-  closing: null
+  closing: "1934-05-12"
 counts:
   previews: null
   performances: 13
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1934-05-02"
-      end: null
+      end: "1934-05-12"
       note: null
   pre_broadway:
     flagged: false
@@ -310,6 +310,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble"
+      performer: "Frank Clarke"
+      person_id: "35304"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "American Version"
+      performer: "Hugh Stanislaus Stange"
+      person_id: "47739"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Col. Kasimer Popoff"
+      performer: "John Dunsmuir"
+      person_id: "pbp-johndunsmuir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Stephen"
+      performer: "Frank Worden"
+      person_id: "36105"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -322,14 +350,32 @@ people:
       role: "bookwriter/lyricist"
       name: "Stanislaus Stange"
       person_id: "100827"
+    - department: "music"
+      role: "Composer"
+      name: "Oscar Strauss"
+      person_id: "86274"
     - department: "direction"
       role: "director"
       name: "Alonzo Price"
       person_id: "4020"
+    - department: "direction"
+      role: "Staging"
+      name: "Alonzo Price"
+      person_id: "4020"
+    - department: "design"
+      role: "Costume Design"
+      name: "Tams"
+      person_id: "pbp-tams"
   producers:
     - role: "producer"
       name: "Charles Purcell"
       person_id: "16861"
+    - role: "Producer"
+      name: "Charles Purcell"
+      person_id: "16861"
+    - role: "Producer"
+      name: "Donald Brian"
+      person_id: "24180"
   crew: []
   orchestra: []
   replacements: []
@@ -365,7 +411,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -391,7 +436,7 @@ sources:
 
 # The Chocolate Soldier
 
-*Revival musical · opened 02 May 1934 at the St. James Theatre (Broadway), New York*
+*Revival musical · opened 02 May 1934 at the St. James Theatre, New York*
 
 ## Summary
 
@@ -404,12 +449,13 @@ English-language versions were successful on Broadway and in London, beginning i
 | --- | --- |
 | Opened | 1934-05-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1934-05-12 |
 | Performances | 13 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | St. James Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -419,9 +465,11 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| American Version | Hugh Stanislaus Stange |
 | Aurelia Popoff | Olivia Martin |
 | Captain Massakroff | Detmar Poppen |
 | Col. Kasimer Popoff | John Dunsmure |
+| Col. Kasimer Popoff | John Dunsmuir |
 | Ensemble | Suzanne Black |
 | Ensemble | Tamara Charle |
 | Ensemble | Theo Bayles |
@@ -435,6 +483,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Dick Kneely |
 | Ensemble | Ernest Pavano |
 | Ensemble | Frank Clark |
+| Ensemble | Frank Clarke |
 | Ensemble | Frank Manda |
 | Ensemble | Hazel Andrews |
 | Ensemble | Helen Sada |
@@ -453,6 +502,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Clayton |
 | Ensemble | Bernice Hampshire |
 | Ensemble | Sheila Gibbs |
+| Ensemble; Stephen | Frank Worden |
 | Lieutenant Bumerli | Charles Purcell |
 | Louka | Theo Van Tassell |
 | Major Alexius Spiridoff | Parker Steward |
@@ -466,10 +516,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Composer | Oscar Strauss |
 | bookwriter/lyricist | Stanislaus Stange |
 | composer | Carl Weber |
 
@@ -477,16 +532,20 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Alonzo Price |
 | director | Alonzo Price |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Tams |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Purcell, Donald Brian |
 | producer | Charles Purcell |
 
 ## Stage Crew
@@ -501,6 +560,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on "Arms and the Man" by | George Bernard Shaw |
+| Original German libretto ("Dertapfere Soldat") | Leopold Jacobson, Rudolph Bernauer |
 | book revisions | Guy Bolton |
 | bookwriter | Leopold Jacobson |
 | lyrics (additional) | Bernard Hanighen |
@@ -531,7 +592,6 @@ The Colonel is wearing his favourite coat – there is some slapstick as the lad
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

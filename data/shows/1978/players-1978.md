@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1978-08-29"
   opening: "1978-09-06"
   closing: "1978-09-24"
 counts:
-  previews: null
+  previews: 10
   performances: 23
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1978-09-06"
       end: "1978-09-24"
@@ -93,12 +93,41 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ted Parker"
+      performer: "Thomas Carlin"
+      person_id: "104386"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Danny Rowe; Geoff Hayward"
+      performer: "J Gilpin"
+      person_id: "49446"
+      covers: null
+      start: null
+      end: null
+    - character: "Gerry Cooper; Laurie Holden"
+      performer: "Peter Lombard"
+      person_id: "89302"
+      covers: null
+      start: null
+      end: null
+    - character: "Jock Riley; Ted Parker"
+      performer: "Joseph Warren"
+      person_id: "60087"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Blakemore"
+      person_id: "78471"
+    - department: "direction"
+      role: "Director"
       name: "Michael Blakemore"
       person_id: "78471"
     - department: "design"
@@ -109,8 +138,26 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Hayden Griffin"
+      person_id: "44671"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hayden Griffin"
+      person_id: "44671"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
+      name: "Eddie Kulukundis"
+      person_id: "26769"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
       name: "Eddie Kulukundis"
       person_id: "26769"
   crew:
@@ -120,6 +167,12 @@ people:
     - role: "production stage manager"
       name: "Wayne Carson"
       person_id: "109591"
+    - role: "Production Stage Manager"
+      name: "Wayne Carson"
+      person_id: "109591"
+    - role: "Stage Manager"
+      name: "Peter Lombard"
+      person_id: "89302"
   orchestra: []
   replacements: []
 box_office:
@@ -151,12 +204,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -175,19 +225,20 @@ sources:
 
 # Players
 
-*Original production · opened 06 September 1978 at the Lyceum Theatre (Broadway), New York*
+*Original production · opened 06 September 1978 at the Lyceum Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1978-09-06 |
-| Previewed from | — |
+| Previewed from | 1978-08-29 |
+| Previews | 10 |
 | Closed | 1978-09-24 |
 | Performances | 23 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -207,12 +258,21 @@ No pre-Broadway engagement recorded.
 | Laurie Holden | Peter Lombard |
 | Laurie Holden | Rex Robbins |
 | Ted Parker | Thomas A Carlin |
+| Ted Parker | Thomas Carlin |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Danny Rowe; Geoff Hayward | J Gilpin | Understudy/Swing |
+| Gerry Cooper; Laurie Holden | Peter Lombard | Understudy/Swing |
+| Jock Riley; Ted Parker | Joseph Warren | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -222,12 +282,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Blakemore |
 | director | Michael Blakemore |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hayden Griffin |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Hayden Griffin |
 | lighting designer | Martin Aronstein |
 | scenic designer | Hayden Griffin |
 
@@ -235,6 +299,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates, Norman Weiner |
+| Casting | Terry Fay |
+| General Manager | Ralph Roseman |
+| General Press Representative | Bruce Lynn, Jeffrey Richards Associates, Warren Knowlton |
+| Producer | Eddie Kulukundis, The John F. Kennedy Center for the Performing Arts |
 | advertising | Norman Weiner |
 | casting | Terry Fay |
 | general manager | Ralph Roseman |
@@ -245,6 +314,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Wayne Carson |
+| Stage Manager | Peter Lombard |
 | production stage manager | Wayne Carson |
 | stage manager | Peter Lombard |
 
@@ -256,6 +327,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced for the Kennedy Center | Roger L Stevens |
+| Production Supervisor | Charles Vaughan III |
+| Writer | David Williamson |
 | assistant to roger l. stevens | Jean Bankier |
 | playwright | David Williamson |
 | production supervisor | Charles Vaughan III |
@@ -279,8 +353,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -288,7 +360,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

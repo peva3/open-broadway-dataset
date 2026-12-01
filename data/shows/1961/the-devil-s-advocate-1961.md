@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-03-08"
   opening: "1961-03-09"
   closing: "1961-06-17"
 counts:
-  previews: null
+  previews: 1
   performances: 116
   intermissions: 0
 runtime_minutes: null
@@ -163,10 +163,62 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Nina Sanduzzi"
+      performer: "Margaret Aldrich"
+      person_id: "72269"
+      covers: null
+      start: null
+      end: null
+    - character: "The Contessa"
+      performer: "Diane Collins"
+      person_id: "23353"
+      covers: null
+      start: null
+      end: null
+    - character: "Signora Martino"
+      performer: "Lynn Forman"
+      person_id: "70433"
+      covers: null
+      start: null
+      end: null
+    - character: "Il Lupo"
+      performer: "Win Forman"
+      person_id: "111915"
+      covers: null
+      start: null
+      end: null
+    - character: "Eugenio Cardinal Marotta; Monsignor Blaise Meredith"
+      performer: "Ivor Francis"
+      person_id: "49162"
+      covers: null
+      start: null
+      end: null
+    - character: "Paolo Sanduzzi"
+      performer: "Steve Karmen"
+      person_id: "101531"
+      covers: null
+      start: null
+      end: null
+    - character: "Dr. Aldo Meyer"
+      performer: "Fred J Scollay"
+      person_id: "36474"
+      covers: null
+      start: null
+      end: null
+    - character: "Father Anselmo"
+      performer: "Maurice Shrog"
+      person_id: "77226"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
@@ -179,11 +231,33 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "John Harvey"
+      person_id: "57667"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Richard Casler"
+      person_id: "92584"
   producers:
     - role: "producer"
       name: "Dore Schary"
       person_id: "24571"
     - role: "associate producer"
+      name: "Walter Reilly"
+      person_id: "109275"
+    - role: "Producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Associate Producer"
       name: "Walter Reilly"
       person_id: "109275"
   crew:
@@ -194,6 +268,15 @@ people:
       name: "Jean Barrere"
       person_id: "53430"
     - role: "assistant stage manager"
+      name: "Steve Karmen"
+      person_id: "101531"
+    - role: "Production Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Assistant Stage Manager"
       name: "Steve Karmen"
       person_id: "101531"
   orchestra: []
@@ -317,12 +400,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -350,7 +430,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1961-03-09 |
-| Previewed from | — |
+| Previewed from | 1961-03-08 |
+| Previews | 1 |
 | Closed | 1961-06-17 |
 | Performances | 116 |
 | Intermissions | 0 |
@@ -390,7 +471,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Dr. Aldo Meyer | Fred J Scollay | Understudy/Swing |
+| Eugenio Cardinal Marotta; Monsignor Blaise Meredith | Ivor Francis | Understudy/Swing |
+| Father Anselmo | Maurice Shrog | Understudy/Swing |
+| Il Lupo | Win Forman | Understudy/Swing |
+| Nina Sanduzzi | Margaret Aldrich | Understudy/Swing |
+| Paolo Sanduzzi | Steve Karmen | Understudy/Swing |
+| Signora Martino | Lynn Forman | Understudy/Swing |
+| The Contessa | Diane Collins | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -398,12 +492,18 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Dore Schary |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Scenic Design | Richard Casler |
+| Associate Scenic Design | John Harvey |
+| Costume Design | Theoni V Aldredge |
+| Scenic Design | Jo Mielziner |
 | assistant scenic designer | Richard Casler |
 | costume designer | Theoni V Aldredge |
 | scenic designer | Jo Mielziner |
@@ -412,6 +512,12 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Walter Reilly |
+| Casting | Susan Slade |
+| Company Manager | Jesse Long |
+| General Manager | Peter Davis |
+| Press Representative | Anne Woll, Martin Shwartz, Richard Maney |
+| Producer | Dore Schary |
 | associate producer | Walter Reilly |
 | casting | Susan Slade |
 | company manager | Jesse Long |
@@ -423,6 +529,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Steve Karmen |
+| Production Stage Manager | Jean Barrere |
+| Stage Manager | Harry Young |
 | assistant stage manager | Steve Karmen |
 | production stage manager | Jean Barrere |
 | stage manager | Harry Young |
@@ -435,6 +544,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Morris L West |
+| Writer | Dore Schary |
 | assistant to miss aldredge | Domingo Rodriguez |
 | playwright | Dore Schary |
 
@@ -467,15 +578,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

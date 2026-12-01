@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-10-13"
-  closing: null
+  closing: "1930-11-29"
 counts:
   previews: null
   performances: 56
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Imperial Theatre (Broadway)"
+    - name: "Imperial Theatre"
       city: "New York"
       start: "1930-10-13"
-      end: null
+      end: "1930-11-29"
       note: null
   pre_broadway:
     flagged: false
@@ -800,6 +800,27 @@ people:
       start: null
       end: null
       note: null
+    - character: "Page"
+      performer: "Duke McHale"
+      person_id: "pbp-dukemchale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ivanoff"
+      performer: "Douglass R Dumbrille"
+      person_id: "25772"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Jack James"
+      person_id: "pbp-jackjames"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -816,8 +837,20 @@ people:
       role: "lyricist"
       name: "Arthur Wimperis"
       person_id: "7399"
+    - department: "music"
+      role: "Musical Director"
+      name: "Al Goodman"
+      person_id: "1586"
     - department: "direction"
       role: "director"
+      name: "Edward Clarke Lilley"
+      person_id: "27770"
+    - department: "direction"
+      role: "Director"
+      name: "Bobby Connolly"
+      person_id: "12262"
+    - department: "direction"
+      role: "Director"
       name: "Edward Clarke Lilley"
       person_id: "27770"
     - department: "design"
@@ -828,10 +861,24 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "Charles LeMaire"
+      person_id: "16631"
   producers:
     - role: "producer"
       name: "Arthur Swanstrom"
       person_id: "7336"
+    - role: "Producer"
+      name: "Arthur Swanstrom"
+      person_id: "7336"
+    - role: "Producer"
+      name: "Bobby Connolly"
+      person_id: "12262"
   crew: []
   orchestra: []
   replacements: []
@@ -867,7 +914,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -894,7 +940,7 @@ sources:
 
 # Princess Charming
 
-*Original musical · opened 13 October 1930 at the Imperial Theatre (Broadway), New York*
+*Original musical · opened 13 October 1930 at the Imperial Theatre, New York*
 
 ## Summary
 
@@ -912,12 +958,13 @@ Princess Charming (German TV series), a 2021 German reality dating show
 | --- | --- |
 | Opened | 1930-10-13 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-29 |
 | Performances | 56 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Imperial Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Imperial Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -1025,14 +1072,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | Ruth Hayden |
 | Ensemble | Ruth Sproul |
 | Ensemble | Serge Ury |
+| Ensemble | Jack James |
 | Irving Huff | Victor Moore |
 | Ivanoff | Douglass Dumbrille |
+| Ivanoff | Douglass R Dumbrille |
 | Lieutenant of the Elyria | John Kane |
 | Lord Chamberlain to the King | Raoul De Tisne |
 | Lulu | Dorothea James |
 | Marguerite | Wilma Roeloff |
 | Marie | Betty Gallagher |
 | Page | Mchale |
+| Page | Duke McHale |
 | Princess Elaine of Novia | Evelyn Herbert |
 | Second Lieutenant | Ernest McChesney |
 | Veronique | Yvonne Grey |
@@ -1044,10 +1094,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Al Goodman |
 | composer | Arthur Swartz |
 | lyricist | Arthur Wimperis |
 | musical director | Alfred Goodman |
@@ -1056,12 +1111,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Bobby Connolly, Edward Clarke Lilley |
 | director | Edward Clarke Lilley |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Charles LeMaire |
+| Scenic Design | Joseph Urban |
 | costume designer | Charles LeMaire |
 | scenic designer | Joseph Urban |
 
@@ -1069,6 +1127,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Arthur Swanstrom, Bobby Connolly |
 | producer | Arthur Swanstrom |
 
 ## Stage Crew
@@ -1083,6 +1142,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballets | Albertina Rasch |
+| Book | Jack Donahue |
+| Lyrics | Arthur Swanstrom |
+| Military Direction | Harry Holbrook, U.S.M.C. |
+| Music | Albert Sirmay, Arthur Swartz |
+| Source Material | Arthur Wimperis, Franz Martos, Lauri Wylie |
 | bookwriter | Laurie Wylie |
 
 ## Box Office
@@ -1103,7 +1168,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

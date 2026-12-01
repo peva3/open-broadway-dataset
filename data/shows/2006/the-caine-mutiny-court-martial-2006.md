@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2006-04-14"
   opening: "2006-05-07"
   closing: "2006-05-21"
 counts:
-  previews: null
+  previews: 27
   performances: 17
   intermissions: 1
 runtime_minutes: null
@@ -170,7 +170,69 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lt. Com. John Challee"
+      performer: "Tim Daly"
+      person_id: "pbp-timdaly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. J.G. Willis Seward Keith"
+      performer: "Ben Fox"
+      person_id: "9180"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Orderly; Dr. Bird; Dr. Forrest Lundeen"
+      performer: "Brian Russell"
+      person_id: "12942"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Blakely; Captain Randolph Southard"
+      performer: "Michael Quinlan"
+      person_id: "79083"
+      covers: null
+      start: null
+      end: null
+    - character: "Signalman Third Class Junius Urban; Lt. J.G. Willis Seward Keith; Stenographer"
+      performer: "Denis Butkus"
+      person_id: "22934"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Stephen Maryk; Lt. Com. John Challee; Lt. Thomas Keefer"
+      performer: "Robert L Devaney"
+      person_id: "94364"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Com. Philip Francis Queeg; Lt. Com. John Challee"
+      performer: "Peter Bradbury"
+      person_id: "89043"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain Blakely; Captain Randolph Southard; Dr. Forrest Lundeen"
+      performer: "Doug Stender"
+      person_id: "25612"
+      covers: null
+      start: null
+      end: null
+    - character: "Members of the Court; Lt. Thomas Keefer; Stenographer"
+      performer: "Greg McFadden"
+      person_id: "41893"
+      covers: null
+      start: null
+      end: null
+    - character: "Signalman Third Class Junius Urban; Lt. J.G. Willis Seward Keith; Dr. Bird"
+      performer: "Tom Gottlieb"
+      person_id: "105412"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +244,14 @@ people:
       role: "director"
       name: "Jerry Zaks"
       person_id: "55057"
+    - department: "direction"
+      role: "Director"
+      name: "Jerry Zaks"
+      person_id: "55057"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jamibeth Margolis"
+      person_id: "52333"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -210,6 +280,46 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Gallo"
+      person_id: "87618"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Philip S Rosenberg"
+      person_id: "89837"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Viesta"
+      person_id: "58736"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Phillip Peglow"
+      person_id: "89928"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Julie Pittman"
+      person_id: "61231"
   producers:
     - role: "assistant producer"
       name: "Alana Karpoff"
@@ -220,6 +330,33 @@ people:
     - role: "producer (in association with)"
       name: "Roy Furman"
       person_id: "96532"
+    - role: "Assistant Producer"
+      name: "Alana Karpoff"
+      person_id: "1973"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Jerry Frankel"
+      person_id: "54925"
+    - role: "Producer"
+      name: "Debra Black"
+      person_id: "22723"
+    - role: "Producer"
+      name: "Roger Berlind"
+      person_id: "95353"
+    - role: "Producer"
+      name: "Ronald Frankel"
+      person_id: "pbp-ronaldfrankel"
+    - role: "Producer"
+      name: "Terry Schnuck"
+      person_id: "103583"
+    - role: "Producer"
+      name: "Sheldon Stein"
+      person_id: "pbp-sheldonstein"
+    - role: "Producer"
+      name: "Barry Weisbord"
+      person_id: "8607"
   crew:
     - role: "assistant stage manager"
       name: "Lisa Dawn Cave"
@@ -227,6 +364,12 @@ people:
     - role: "production stage manager"
       name: "Steve Beckler"
       person_id: "101480"
+    - role: "Production Stage Manager"
+      name: "Steven Beckler"
+      person_id: "101619"
+    - role: "Stage Manager"
+      name: "Lisa Dawn Cave"
+      person_id: "67973"
   orchestra: []
   replacements: []
 box_office:
@@ -302,11 +445,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -346,7 +486,8 @@ The play covers only the court-martial itself. Like jurors at a trial, the audie
 | Field | Value |
 | --- | --- |
 | Opened | 2006-05-07 |
-| Previewed from | — |
+| Previewed from | 2006-04-14 |
+| Previews | 27 |
 | Closed | 2006-05-21 |
 | Performances | 17 |
 | Intermissions | 1 |
@@ -370,7 +511,9 @@ No pre-Broadway engagement recorded.
 | Lt. (Jr. Grade) Willis Seward Keith | Ben Fox |
 | Lt. Barney Greenwald | David Schwimmer |
 | Lt. Com. John Challee | Timothy Daly |
+| Lt. Com. John Challee | Tim Daly |
 | Lt. Com. Philip Francis Queeg | Željko Ivanek |
+| Lt. J.G. Willis Seward Keith | Ben Fox |
 | Lt. Stephen Maryk | Joe Sikora |
 | Lt. Thomas Keefer | Geoffrey Nauffts |
 | Member of the Court | Brian Russell |
@@ -387,7 +530,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Captain Blakely; Captain Randolph Southard | Michael Quinlan | Understudy/Swing |
+| Captain Blakely; Captain Randolph Southard; Dr. Forrest Lundeen | Doug Stender | Understudy/Swing |
+| Lt. Com. Philip Francis Queeg; Lt. Com. John Challee | Peter Bradbury | Understudy/Swing |
+| Lt. Stephen Maryk; Lt. Com. John Challee; Lt. Thomas Keefer | Robert L Devaney | Understudy/Swing |
+| Members of the Court; Lt. Thomas Keefer; Stenographer | Greg McFadden | Understudy/Swing |
+| Orderly; Dr. Bird; Dr. Forrest Lundeen | Brian Russell | Understudy/Swing |
+| Signalman Third Class Junius Urban; Lt. J.G. Willis Seward Keith; Dr. Bird | Tom Gottlieb | Understudy/Swing |
+| Signalman Third Class Junius Urban; Lt. J.G. Willis Seward Keith; Stenographer | Denis Butkus | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -397,6 +553,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jamibeth Margolis |
+| Director | Jerry Zaks |
 | assistant director | Jamibeth Margolis |
 | director | Jerry Zaks |
 
@@ -404,6 +562,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Thomas M Beall |
+| Assistant Lighting Designer | John Viesta, Philip S Rosenberg |
+| Assistant Set Designer | Eric Renschler |
+| Assistant Sound Designer | Julie Pittman, Phillip Peglow |
+| Costume Design | William Ivey Long |
+| Lighting Design | Paul Gallo |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Dan Moses Schreier |
 | assistant costume designer | Thomas M Beall |
 | assistant lighting designer | John Viesta |
 | assistant scenic designer | Eric Renschler |
@@ -416,6 +582,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Producer | Alana Karpoff |
+| Casting | Amy Schecter, Paul Hardt, Stuart Howard |
+| Company Manager | Bruce Klinger |
+| General Manager | Albert Poland |
+| General Press Representative | Irene Gandy, Jeffrey Richards Associates |
+| Marketing | Brothers and Sisters Marketing, Irene Gandy |
+| Press Representative | Adam Farabee, Alana Karpoff, Eric Sanders |
+| Producer | Barry Weisbord, Debra Black, Jeffrey Richards, Jerry Frankel, Roger Berlind, Ronald Frankel, Sheldon Stein, Terry Schnuck |
 | advertising | Inc. Spotco |
 | assistant producer | Alana Karpoff |
 | associate press representative | Eric Sanders |
@@ -430,6 +605,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Steven Beckler |
+| Stage Manager | Lisa Dawn Cave |
 | assistant stage manager | Lisa Dawn Cave |
 | production stage manager | Steve Beckler |
 
@@ -441,6 +618,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | Herman Wouk |
+| Produced in Association with | Roy Furman |
+| Production Photographer | Scott Landis |
+| Technical Supervision | Neil A Mazzella |
 | playwright | Herman Wouk |
 | production photographer | Scott Landis |
 | technical supervisor | Neil Mazzella |
@@ -483,13 +664,9 @@ The action takes place in The General Court-Martial Room of the Twelfth Naval Di
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

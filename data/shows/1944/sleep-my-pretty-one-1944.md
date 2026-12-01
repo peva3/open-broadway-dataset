@@ -37,12 +37,79 @@ people:
       start: null
       end: null
       note: null
+    - character: "Kathryn (Kitty) Sturdevant"
+      performer: "Norma Chambers"
+      person_id: "85275"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Emily Groat"
+      performer: "Theresa Dale"
+      person_id: "pbp-theresadale"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Edward"
+      performer: "J Colville Dunn"
+      person_id: "49335"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Donald Sturdevant"
+      performer: "Harry Ellerbe"
+      person_id: "43934"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lt. (\"Hank\") Williams"
+      performer: "Don Gibson"
+      person_id: "23970"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mrs. Alicia Sturdevant"
+      performer: "Pauline Lord"
+      person_id: "88273"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Eleanor Coates"
+      performer: "Audrey Ridgewell"
+      person_id: "7642"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Ogden Pomfret"
+      performer: "Ivan Simpson"
+      person_id: "49133"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winifred Agate"
+      performer: "Julie Stevens"
+      person_id: "61243"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -52,6 +119,9 @@ people:
     - role: "producer (in association with)"
       name: "\"ii\" Roger Clark"
       person_id: "95366"
+    - role: "Producer"
+      name: "Richard W Krakauer"
+      person_id: "93230"
   crew: []
   orchestra: []
   replacements: []
@@ -117,6 +187,7 @@ sources:
 | --- | --- |
 | Opened | 1944-11-02 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-11-11 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -132,13 +203,26 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Donald Sturdevant | Harry Ellerbe |
+| Dr. Ogden Pomfret | Ivan Simpson |
+| Edward | J Colville Dunn |
+| Eleanor Coates | Audrey Ridgewell |
+| Emily Groat | Theresa Dale |
+| Kathryn (Kitty) Sturdevant | Norma Chambers |
+| Lt. ("Hank") Williams | Don Gibson |
+| Mrs. Alicia Sturdevant | Pauline Lord |
 | Performer | Pauline Lord |
+| Winifred Agate | Julie Stevens |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -152,12 +236,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Richard W Krakauer |
 | producer | Richard W Krakauer |
 | producer (in association with) | "ii" Roger Clark |
 
@@ -173,6 +259,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced In Association with | Roger Clark |
+| Writer | Charlie Garrett, Oliver H. P. Garrett |
 | playwright | Charlie Garrett |
 
 ## Box Office

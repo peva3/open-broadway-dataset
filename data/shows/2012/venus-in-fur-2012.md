@@ -13,8 +13,8 @@ dates:
   opening: "2012-02-07"
   closing: "2012-02-07"
 counts:
-  previews: null
-  performances: 0
+  previews: 37
+  performances: 191
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -58,7 +58,19 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Thomas"
+      performer: "Mark Alhadeff"
+      person_id: "74560"
+      covers: null
+      start: null
+      end: null
+    - character: "Vanda"
+      performer: "Victoria Mack"
+      person_id: "107297"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -86,6 +98,38 @@ people:
       role: "director"
       name: "Walter Bobbie"
       person_id: "108942"
+    - department: "direction"
+      role: "Director"
+      name: "Walter Bobbie"
+      person_id: "108942"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Lynne Randall"
+      person_id: "70514"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Jerry Patch"
+      person_id: "55004"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "Artistic Director, Classic Stage Company"
+      name: "Brian Kulick"
+      person_id: "pbp-briankulick"
+    - department: "direction"
+      role: "Executive Director, Classic Stage Company"
+      name: "Jessica R Jenen"
+      person_id: "55198"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ross Evans"
+      person_id: "96392"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -106,6 +150,54 @@ people:
       role: "web designer"
       name: "SpotCo+Interactive"
       person_id: "100708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anita Yavich"
+      person_id: "5165"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peter Kaczorowski"
+      person_id: "89260"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Kacie Hultgren"
+      person_id: "61681"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jason Crystal"
+      person_id: "53112"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Nicole Jescinth Smith"
+      person_id: "pbp-nicolejescinthsmith"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Nicole Jescinth Smith"
+      person_id: "pbp-nicolejescinthsmith"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Gina Scherr"
+      person_id: "40603"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "David Thomas"
+      person_id: "pbp-davidthomas"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -122,6 +214,33 @@ people:
     - role: "mtc artistic producer"
       name: "Mandy Greenfield"
       person_id: "71853"
+    - role: "MTC Artistic Line Producer"
+      name: "Lisa McNulty"
+      person_id: "68030"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
+    - role: "MTC Artistic Producer"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - role: "Producer"
+      name: "Jon B Platt"
+      person_id: "59009"
+    - role: "Producer"
+      name: "Scott Landis"
+      person_id: "99011"
+    - role: "Producer"
+      name: "Jessica R Jenen"
+      person_id: "55198"
+    - role: "Producer"
+      name: "Scott M. Delman"
+      person_id: "pbp-scottmdelman"
+    - role: "Producer"
+      name: "Classic Stage Company"
+      person_id: "18746"
   crew:
     - role: "associate production manager"
       name: "Bethany Weinstein"
@@ -135,8 +254,24 @@ people:
     - role: "production stage manager"
       name: "Winnie Y Lok"
       person_id: "112024"
+    - role: "MTC Production Manager"
+      name: "Joshua Helman"
+      person_id: "60357"
+    - role: "MTC Associate Production Manager"
+      name: "Bethany Weinstein Stewert"
+      person_id: "pbp-bethanyweinsteinstewert"
+    - role: "Production Stage Manager"
+      name: "Winnie Y Lok"
+      person_id: "112024"
+    - role: "Stage Manager"
+      name: "Carlos Maisonet"
+      person_id: "14519"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Liv Rooth"
+      person_id: "68116"
+      character: "Vanda"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2011-12-11"
@@ -205,10 +340,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -245,8 +378,9 @@ Venus in Fur is a two-person play by David Ives set in modern New York City. The
 | --- | --- |
 | Opened | 2012-02-07 |
 | Previewed from | 2012-02-07 |
+| Previews | 37 |
 | Closed | 2012-02-07 |
-| Performances | unknown |
+| Performances | 191 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Samuel J. Friedman Theatre, New York |
@@ -269,7 +403,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Thomas | Mark Alhadeff | Understudy/Swing |
+| Vanda | Victoria Mack | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Vanda | Liv Rooth | Replacement Performer |
 
 ## Music
 
@@ -279,6 +422,14 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director, Classic Stage Company | Brian Kulick |
+| Associate Director | Ross Evans |
+| Director | Walter Bobbie |
+| Executive Director, Classic Stage Company | Jessica R Jenen |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Director of Artistic Development | Jerry Patch |
+| MTC Director of Development | Lynne Randall |
+| MTC Director of Marketing | Debra Waxman Pilla |
 | director | Walter Bobbie |
 | fight director | Thomas Schall |
 | mtc director of artistic development | Jerry Patch |
@@ -290,6 +441,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Nicole Jescinth Smith |
+| Assistant Lighting Designer | Gina Scherr |
+| Associate Costume Designer | Nicole Jescinth Smith |
+| Associate Lighting Designer | Gina Scherr |
+| Associate Scenic Designer | Kacie Hultgren |
+| Associate Sound Designer | David Thomas, Jason Crystal |
+| Costume Design | Anita Yavich |
+| Lighting Design | Peter Kaczorowski |
+| Make-Up Design | Angelina Avallone |
+| Scenic Design | John Lee Beatty |
+| Sound Design | ACME Sound Partners |
 | costume designer | Anita Yavich |
 | lighting designer | Peter Kaczorowski |
 | scenic designer | John Lee Beatty |
@@ -300,6 +462,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | James Calleri, Nancy Piccione |
+| Company Manager | Erin Moeller |
+| General Press Representative | Aperture Public Relations |
+| MTC Artistic Line Producer | Lisa McNulty |
+| MTC Artistic Producer | Mandy Greenfield |
+| MTC Associate General Manager | Lindsey Sag |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Florie Seery |
+| Marketing | SpotCo |
+| Press Representative | Aaron Meier, Chris Boneau, Christine Olver, Emily Meagher |
+| Producer | Classic Stage Company, Jessica R Jenen, Jon B Platt, Manhattan+Theatre+Club, Scott Landis, Scott M. Delman |
 | advertising | Inc. Spotco |
 | casting | James Calleri |
 | company manager | Erin Moeller |
@@ -315,6 +489,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Associate Production Manager | Bethany Weinstein Stewert |
+| MTC Production Manager | Joshua Helman |
+| Production Stage Manager | Winnie Y Lok |
+| Stage Manager | Carlos Maisonet |
 | associate production manager | Bethany Weinstein |
 | production manager | Joshua Helman |
 | production stage manager | Winnie Y Lok |
@@ -328,6 +506,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Fight Captain | Winnie Y Lok |
+| Fight Direction | Thomas Schall |
+| General Management | Bespoke Theatricals |
+| Hugh Dancy is appearing with the permission of | Actors' Equity Association |
+| Originally Produced in January 2010 by | Classic Stage Company |
+| Photographer | Joan Marcus |
+| Playwright | David Ives |
+| Produced by Special Arrangement with | Classic Stage Company, Jon B Platt, Scott Landis |
+| Technical Supervision | Hudson Theatrical Associates |
+| Vocal Coach | Deborah Hecht |
 | playwright | David Ives |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -363,13 +551,10 @@ Thomas Novachek is the writer-director of a new play opening in New York City; t
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

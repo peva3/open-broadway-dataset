@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Cort Theatre (Broadway)"
+    - name: "Cort Theatre"
       city: "New York"
       start: "1957-03-13"
       end: "1957-03-16"
@@ -108,6 +108,10 @@ people:
       role: "director"
       name: "Jack Garfein"
       person_id: "50260"
+    - department: "direction"
+      role: "Director"
+      name: "Jack Garfein"
+      person_id: "50260"
     - department: "design"
       role: "costume designer"
       name: "Anna Hill Johnstone"
@@ -120,14 +124,38 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Mordecai Gorelik"
+      person_id: "81777"
+    - department: "design"
+      role: "Costume Design"
+      name: "Anna Hill Johnstone"
+      person_id: "5570"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "Richard Adler"
+      person_id: "92460"
+    - role: "Producer"
       name: "Roger L Stevens"
       person_id: "95407"
   crew:
     - role: "stage manager"
       name: "Irving Buchman"
       person_id: "48726"
+    - role: "Stage Manager"
+      name: "Irving Buchman"
+      person_id: "48726"
+    - role: "Stage Manager"
+      name: "James McGillicuddy"
+      person_id: "51895"
   orchestra: []
   replacements: []
 box_office:
@@ -183,7 +211,7 @@ sources:
 
 # The Sin of Pat Muldoon
 
-*Original play · opened 13 March 1957 at the Cort Theatre (Broadway), New York*
+*Original play · opened 13 March 1957 at the Cort Theatre, New York*
 
 ## Run
 
@@ -191,11 +219,12 @@ sources:
 | --- | --- |
 | Opened | 1957-03-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1957-03-16 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Cort Theatre (Broadway), New York |
+| Broadway theatre | Cort Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -223,6 +252,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,12 +264,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Jack Garfein |
 | director | Jack Garfein |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Anna Hill Johnstone |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Mordecai Gorelik |
 | costume designer | Anna Hill Johnstone |
 | lighting designer | Paul Morrison |
 | scenic designer | Mordecai Gorelik |
@@ -245,6 +282,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Milton Baron |
+| Press Representative | Howard Newman |
+| Producer | Richard Adler, Roger L Stevens |
 | press representative | Howard Newman |
 | producer | Roger L Stevens |
 
@@ -252,6 +292,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Irving Buchman, James McGillicuddy |
 | stage manager | Irving Buchman |
 
 ## Orchestra
@@ -262,6 +303,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John McLiam |
 | playwright | John McLiam |
 
 ## Box Office

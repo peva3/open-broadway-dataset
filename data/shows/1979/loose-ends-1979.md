@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1979-05-25"
   opening: "1979-06-06"
   closing: "1980-01-27"
 counts:
-  previews: null
+  previews: 19
   performances: 270
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1979-06-06"
       end: "1980-01-27"
@@ -107,7 +107,44 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Christine Lahti"
+      person_id: "17936"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Janice; Maraya"
+      performer: "Nancy Dutton"
+      person_id: "83468"
+      covers: null
+      start: null
+      end: null
+    - character: "Lawrence; Phil"
+      performer: "Rand Mitchell"
+      person_id: "91279"
+      covers: null
+      start: null
+      end: null
+    - character: "Susan"
+      performer: "Tania Myren"
+      person_id: "pbp-taniamyren"
+      covers: null
+      start: null
+      end: null
+    - character: "Selina"
+      performer: "Atsumi Sakato"
+      person_id: "pbp-atsumisakato"
+      covers: null
+      start: null
+      end: null
+    - character: "Ben; Doug; Paul"
+      performer: "Fritz Sperberg"
+      person_id: "37212"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -119,6 +156,22 @@ people:
       role: "circle in the square public relations director"
       name: "Merle Debuskey"
       person_id: "78261"
+    - department: "direction"
+      role: "Director"
+      name: "Alan Schneider"
+      person_id: "1926"
+    - department: "direction"
+      role: "Public Relations Director"
+      name: "Merle Debuskey"
+      person_id: "78261"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "lighting designer"
       name: "David F Segal"
@@ -139,6 +192,26 @@ people:
       role: "scenic designer"
       name: "Zack Brown"
       person_id: "112489"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Zack Brown"
+      person_id: "112489"
+    - department: "design"
+      role: "Costume Design"
+      name: "Kristina Watson"
+      person_id: "64178"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David F Segal"
+      person_id: "21718"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Wasula"
+      person_id: "79280"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Susan A White"
+      person_id: "102020"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -146,6 +219,12 @@ people:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
+    - role: "Original Producer"
+      name: "Arena Stage"
+      person_id: "pbp-arenastage"
   crew:
     - role: "stage manager"
       name: "James Bernardi"
@@ -153,6 +232,12 @@ people:
     - role: "production stage manager"
       name: "Randall Brooks"
       person_id: "91286"
+    - role: "Production Stage Manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Stage Manager"
+      name: "James Bernardi"
+      person_id: "51218"
   orchestra: []
   replacements: []
 box_office:
@@ -184,12 +269,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -208,19 +290,20 @@ sources:
 
 # Loose Ends
 
-*Original play · opened 06 June 1979 at the Circle in the Square (Broadway), New York*
+*Original play · opened 06 June 1979 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1979-06-06 |
-| Previewed from | — |
+| Previewed from | 1979-05-25 |
+| Previews | 19 |
 | Closed | 1980-01-27 |
 | Performances | 270 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -242,12 +325,23 @@ No pre-Broadway engagement recorded.
 | Russell | Michael Kell |
 | Selina | Jodi Long |
 | Susan | Roxanne Hart |
+| Unnamed role | Christine Lahti |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ben; Doug; Paul | Fritz Sperberg | Understudy/Swing |
+| Janice; Maraya | Nancy Dutton | Understudy/Swing |
+| Lawrence; Phil | Rand Mitchell | Understudy/Swing |
+| Selina | Atsumi Sakato | Understudy/Swing |
+| Susan | Tania Myren | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -257,6 +351,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Alan Schneider |
+| Managing Director | Paul Libin |
+| Public Relations Director | Merle Debuskey |
 | circle in the square public relations director | Merle Debuskey |
 | director | Alan Schneider |
 
@@ -264,6 +362,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Lighting Design | Susan A White |
+| Costume Design | Kristina Watson |
+| Hair Design | Michael Wasula |
+| Lighting Design | David F Segal |
+| Scenic Design | Zack Brown |
 | assistant lighting designer | Susan A White |
 | costume designer | Kristina Watson |
 | hair designer | Michael Wasula |
@@ -274,6 +377,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | William Conn |
+| General Press Representative | Leo Stern |
+| Original Producer | Arena Stage |
+| Press Representative | Tom Trenkle |
+| Producer | Circle in the Square |
 | circle in the square press representative | Tom Trenkle |
 | company manager | William Conn |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -283,6 +391,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
+| Stage Manager | James Bernardi |
 | production stage manager | Randall Brooks |
 | stage manager | James Bernardi |
 
@@ -294,6 +404,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographs | Cecilia Vettraino |
+| Writer | Michael Weller |
 | playwright | Michael Weller |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -315,8 +427,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -324,7 +434,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

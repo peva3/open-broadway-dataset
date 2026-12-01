@@ -458,6 +458,18 @@ people:
       role: "orchestrator"
       name: "Russell Bennett"
       person_id: "96925"
+    - department: "music"
+      role: "Musical Director"
+      name: "Victor Baravelle"
+      person_id: "107129"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "choreographer"
       name: "Michael Mordkin"
@@ -470,7 +482,29 @@ people:
       role: "director"
       name: "Worthington Miner"
       person_id: "112130"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Theodore Komisarjevsky"
+      person_id: "104156"
+    - department: "direction"
+      role: "Dance Ensemble Choreographer"
+      name: "Michael Mordkin"
+      person_id: "79001"
+    - department: "design"
+      role: "Scenic Designer"
+      name: "Albert R Johnson"
+      person_id: "2202"
+    - department: "design"
+      role: "Costume Designer"
+      name: "Constance Ripley"
+      person_id: "pbp-constanceripley"
+  producers:
+    - role: "Producer"
+      name: "Arch Selwyn"
+      person_id: "6442"
+    - role: "Producer"
+      name: "Harold B. Franklin"
+      person_id: "pbp-haroldbfranklin"
   crew:
     - role: "assistant stage manager"
       name: "George Kirk"
@@ -481,8 +515,45 @@ people:
     - role: "production stage manager"
       name: "Zeke Colvan"
       person_id: "112538"
-  orchestra: []
-  replacements: []
+    - role: "General Stage Manager"
+      name: "Zeke Colvan"
+      person_id: "112538"
+    - role: "Stage Manager"
+      name: "Gerald Phillips"
+      person_id: "39928"
+    - role: "Assistant Stage Manager"
+      name: "George Kirk"
+      person_id: "38970"
+  orchestra:
+    - instrument: "Guitarist"
+      performer: "Hernandez Brothers"
+      person_id: "46884"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Gertrude Berggren"
+      person_id: "40172"
+      character: "Consuela"
+    - role: "Replacement Performer"
+      name: "Ara Gerald"
+      person_id: "6426"
+      character: "Dona Isabella"
+    - role: "Replacement Performer"
+      name: "Beatrice Berens"
+      person_id: "8742"
+      character: "Juanita"
+    - role: "Replacement Performer"
+      name: "Sally Starr"
+      person_id: "97990"
+      character: "Margarita"
+    - role: "Replacement Performer"
+      name: "David Morris"
+      person_id: "22079"
+      character: "Pablo"
+    - role: "Replacement Performer"
+      name: "Margaret Daum"
+      person_id: "72366"
+      character: "Rosalia"
 box_office:
   source: null
   first_week: null
@@ -517,7 +588,6 @@ flags:
 gaps:
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -552,6 +622,7 @@ Revenge with Music is a musical comedy with book and lyrics by Howard Dietz and 
 | --- | --- |
 | Opened | 1934-11-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1935-04-27 |
 | Performances | 158 |
 | Intermissions | 1 |
@@ -634,28 +705,50 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Consuela | Gertrude Berggren | Replacement Performer |
+| Dona Isabella | Ara Gerald | Replacement Performer |
+| Juanita | Beatrice Berens | Replacement Performer |
+| Margarita | Sally Starr | Replacement Performer |
+| Pablo | David Morris | Replacement Performer |
+| Rosalia | Margaret Daum | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Max Meth |
+| Music Orchestrations | Robert Russell Bennett |
+| Musical Director | Victor Baravelle |
 | orchestrator | Russell Bennett |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Dance Ensemble Choreographer | Michael Mordkin |
+| Staging | Theodore Komisarjevsky |
 | choreographer | Michael Mordkin |
 | director | Worthington Miner |
 | director (staging) | Theodore Komisarjevsky |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Designer | Constance Ripley |
+| Scenic Designer | Albert R Johnson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | Ben F Stein |
+| Press Representative | Monte Proser |
+| Producer | Arch Selwyn, Harold B. Franklin |
 | general manager | Ben F Stein |
 | press representative | Monte Proser |
 
@@ -663,18 +756,48 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | George Kirk |
+| General Stage Manager | Zeke Colvan |
+| Stage Manager | Gerald Phillips |
 | assistant stage manager | George Kirk |
 | production stage manager | Zeke Colvan |
 | stage manager | Gerald Phillips |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Guitarist | Hernandez Brothers |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| A variation on the old Spanish folk tale, "El Sombrero de Tres Picos" | Pedro A. de Alarcon |
+| Alonzo | Joseph Macauley |
+| Book | Howard Dietz |
+| Carlos | Georges Metaxa |
+| Constantina | Natalia Danesi |
+| Consuela | Ivy Scott |
+| Dancing Ensemble | Ada Korvin, Andre Charise, Bianca Volland, David Friedkin, Eleanor King, Ernestine Henoch, Frances Reid, Gene Martel, Harry Pick, Herman Weiner, Hyla Roberts, John Dunbar, Marcus Blechman, Marguerite De Anguera, Marion Lawrence, Molly Wood, Paul Mathis, Paula Yasgour, Raoul Fernandez, Tom Long, William Elliott |
+| Dancing Soloist | Frances Farnsworth, Nunez de Polanco, Omero Valencia, Rosita Ortega, Tamara Doriva |
+| Don Emilio | Charles Winninger |
+| Dona Isabella | Ilka Chase |
+| Eduardo | George Kirk |
+| Josefa | Helen Arden |
+| Juanita | Berta Donn |
+| Lyrics | Howard Dietz |
+| Manuelo | Jay Wilson |
+| Margarita | Margaret Lee |
+| Maria | Libby Holman |
+| Miguel Rodriguez | Detmar Poppen |
+| Mule Driver | George Thornton |
+| Music | Arthur Schwartz |
+| Pablo | Rex O'Malley |
+| Rosalia | Beatrice Berens |
+| Salvador | Walter Armin |
+| The Dancer at Manuelo's Tavern | Rosita Ortega |
+| Vocal Ensemble | Beatrice Berens, Charles Scanlon, Cliff Whitcombe, Earle MacVeigh, Eleanor Waldon, Frank Davenport, Geraldine Bork, Gertrude Berggren, Madeline de Souter, Margaret Daum, Rowan Tudor, Sidney Stark |
 | bookwriter | Howard Dietz |
 | source material (based on novel) | Pedro de Alarcon |
 
@@ -698,7 +821,6 @@ No plot summary recorded.
 
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.

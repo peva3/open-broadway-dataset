@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-11-03"
-  closing: null
+  closing: "1931-11-30"
 counts:
   previews: null
   performances: 20
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1931-11-03"
-      end: null
+      end: "1931-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Mrs. Thomas"
+      performer: "Helen Haye"
+      person_id: "pbp-helenhaye"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cyril Greenwood"
+      performer: "J Kerby Hawkes"
+      person_id: "49575"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +129,15 @@ people:
       role: "director (staging)"
       name: "Auriol Lee"
       person_id: "7767"
+    - department: "direction"
+      role: "Staging"
+      name: "Auriol Lee"
+      person_id: "7767"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -154,7 +175,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -181,7 +201,7 @@ sources:
 
 # After All
 
-*Original play · opened 03 November 1931 at the Booth Theatre (Broadway), New York*
+*Original play · opened 03 November 1931 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -193,12 +213,13 @@ After All is a 1929 play by the British writer John Van Druten. After a West End
 | --- | --- |
 | Opened | 1931-11-03 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1931-11-30 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -209,6 +230,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Alice | Lillian Brennard Tonge |
+| Cyril Greenwood | J Kerby Hawkes |
 | Cyril Greenwood | Kerby Hawkes |
 | Doris Melville | Patricia Calvert |
 | Duff Wilson | Humphrey Bogart |
@@ -217,6 +239,7 @@ No pre-Broadway engagement recorded.
 | Mr. Thomas | Walter Kingsford |
 | Mrs. Melville | Minna Phillips |
 | Mrs. Thomas | "i" Helen Haye |
+| Mrs. Thomas | Helen Haye |
 | Phyl | Margaret Perry |
 | Ralph | Edmund George |
 
@@ -226,6 +249,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -234,6 +261,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Auriol Lee |
 | director (staging) | Auriol Lee |
 
 ## Design
@@ -244,6 +272,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -258,6 +287,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Van+Druten |
 | playwright | John Van+Druten |
 
 ## Box Office
@@ -278,7 +308,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

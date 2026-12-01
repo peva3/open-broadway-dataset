@@ -401,6 +401,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Passionate Sadie; Ensemble"
+      performer: "Millie Holmes"
+      person_id: "80011"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hot Pepper Van"
+      performer: "Van Jackson"
+      person_id: "pbp-vanjackson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Captain Jones; Ensemble"
+      performer: "J Lewis Johnson"
+      person_id: "49596"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Big Bill"
+      performer: "Alec Lovejoy"
+      person_id: "2393"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -413,16 +441,43 @@ people:
       role: "musical director"
       name: "Stanley Bennett"
       person_id: "100845"
+    - department: "music"
+      role: "Musical Director"
+      name: "Stanley Bennett"
+      person_id: "100845"
     - department: "direction"
       role: "choreographer"
+      name: "Speedy Smith"
+      person_id: "100665"
+    - department: "direction"
+      role: "Director"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lawrence Deas"
+      person_id: "65281"
+    - department: "direction"
+      role: "Choreography"
       name: "Speedy Smith"
       person_id: "100665"
     - department: "design"
       role: "costume designer"
       name: "Hilda Farnham"
       person_id: "46985"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hilda Farnham"
+      person_id: "46985"
   producers:
     - role: "producer"
+      name: "Cleon Throckmorton"
+      person_id: "19001"
+    - role: "Producer"
       name: "Cleon Throckmorton"
       person_id: "19001"
   crew: []
@@ -490,6 +545,7 @@ sources:
 | --- | --- |
 | Opened | 1930-06-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1930-06-19 |
 | Performances | 16 |
 | Intermissions | 0 |
@@ -507,7 +563,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Ansy | Bertha Roe |
 | Bandana Babe Peppers | Cora La Redd |
+| Big Bill | Alec Lovejoy |
 | Big Bill | Alex Lovejoy |
+| Captain Jones; Ensemble | J Lewis Johnson |
 | Cateye | Jimmy Thomas |
 | Charleston Sam | Sammy Van |
 | Diamond Joe | Chick McKenney |
@@ -537,6 +595,7 @@ No pre-Broadway engagement recorded.
 | Hot Pepper Henry | Henry Davis |
 | Hot Pepper Jimmy | James Davis |
 | Hot Pepper Van | Jovan Jackson |
+| Hot Pepper Van | Van Jackson |
 | Hot Stuff Jackson | Garland Howard |
 | Josepine Peppers | Neeka Shaw |
 | Lil | Lillian Cowan |
@@ -545,6 +604,7 @@ No pre-Broadway engagement recorded.
 | Mary Jane | Alberta Hunter |
 | Mathilda | Mabel Gant |
 | Passionate Sadie | Millie Holmes |
+| Passionate Sadie; Ensemble | Millie Holmes |
 | Percolatin Gertie | Gertie Chambers |
 | Profit Jones | Sam Cross |
 | Rat Row Sadie | Emma Maitland |
@@ -565,10 +625,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Stanley Bennett |
 | composer | J C Johnson |
 | musical director | Stanley Bennett |
 
@@ -576,18 +641,24 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Lawrence Deas |
+| Choreography | Speedy Smith |
+| Director | Cleon Throckmorton |
 | choreographer | Speedy Smith |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hilda Farnham |
+| Scenic Design | Cleon Throckmorton |
 | costume designer | Hilda Farnham |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Cleon Throckmorton |
 | producer | Cleon Throckmorton |
 
 ## Stage Crew
@@ -602,6 +673,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Garland Howard |
+| Lyrics | J C Johnson |
+| Music | J C Johnson |
+| Music and Lyrics of "St. Louis Blues" | W. C. Handy |
 | bookwriter | Garland Howard |
 
 ## Box Office

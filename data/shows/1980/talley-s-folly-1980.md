@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1980-02-07"
   opening: "1980-02-20"
   closing: "1980-11-18"
 counts:
-  previews: null
+  previews: 6
   performances: 286
   intermissions: 0
 runtime_minutes: null
@@ -65,7 +65,39 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Debra Mooney"
+      person_id: "22742"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jordan Charney"
+      person_id: "59248"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Matt Friedman"
+      performer: "Jordan Charney"
+      person_id: "59248"
+      covers: null
+      start: null
+      end: null
+    - character: "Matt Friedman"
+      performer: "Michael Fischetti"
+      person_id: "78661"
+      covers: null
+      start: null
+      end: null
+    - character: "Sally Talley"
+      performer: "Mary Hamill"
+      person_id: "75831"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -77,6 +109,14 @@ people:
       role: "director"
       name: "Marshall W Mason"
       person_id: "75007"
+    - department: "direction"
+      role: "Director"
+      name: "Marshall W Mason"
+      person_id: "75007"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "John Bard Manulis"
+      person_id: "56839"
     - department: "design"
       role: "sound designer"
       name: "Chuck London"
@@ -93,6 +133,22 @@ people:
       role: "scenic designer"
       name: "John Lee Beatty"
       person_id: "57964"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jennifer Von+Mayrhauser"
+      person_id: "54620"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Dennis Parichy"
+      person_id: "23065"
+    - department: "design"
+      role: "Sound Design"
+      name: "Chuck London"
+      person_id: "18221"
   producers:
     - role: "producer (original producer)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -100,6 +156,18 @@ people:
     - role: "producer"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Producer"
+      name: "Nancy Cooperstein"
+      person_id: "pbp-nancycooperstein"
+    - role: "Producer"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Producer"
+      name: "Marc Howard"
+      person_id: "72009"
+    - role: "Original Producer"
+      name: "The Circle Repertory Company"
+      person_id: "pbp-thecirclerepertorycompany"
   crew:
     - role: "production stage manager"
       name: "Fred Reinglas"
@@ -107,6 +175,12 @@ people:
     - role: "assistant stage manager"
       name: "John Weeks"
       person_id: "58802"
+    - role: "Production Stage Manager"
+      name: "Fred Reinglas"
+      person_id: "36607"
+    - role: "Assistant Stage Manager"
+      name: "John F Weeks"
+      person_id: "57427"
   orchestra: []
   replacements: []
 box_office:
@@ -213,11 +287,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -253,7 +324,8 @@ Talley's Folly is a 1980 play by American playwright Lanford Wilson. The play is
 | Field | Value |
 | --- | --- |
 | Opened | 1980-02-20 |
-| Previewed from | — |
+| Previewed from | 1980-02-07 |
+| Previews | 6 |
 | Closed | 1980-11-18 |
 | Performances | 286 |
 | Intermissions | 0 |
@@ -274,12 +346,22 @@ No pre-Broadway engagement recorded.
 | Matt Friedman | Michael Fischetti |
 | Sally Talley | Trish Hawkins |
 | Sally Talley | Mary Hamill |
+| Unnamed role | Debra Mooney |
+| Unnamed role | Jordan Charney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Matt Friedman | Jordan Charney | Understudy/Swing |
+| Matt Friedman | Michael Fischetti | Understudy/Swing |
+| Sally Talley | Mary Hamill | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -289,6 +371,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | John Bard Manulis |
+| Director | Marshall W Mason |
 | assistant director | John Bard Manulis |
 | director | Marshall W Mason |
 
@@ -296,6 +380,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jennifer Von+Mayrhauser |
+| Lighting Design | Dennis Parichy |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Chuck London |
 | costume designer | Jennifer Von+Mayrhauser |
 | lighting designer | Dennis Parichy |
 | scenic designer | John Lee Beatty |
@@ -305,6 +393,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Company Manager | Mark Andrews |
+| General Manager | Gatchell &amp; Neufeld, Ltd. |
+| General Press Representative | Jeffrey Richards Associates |
+| Original Producer | The Circle Repertory Company |
+| Press Representative | Bill Miller, Bryan Montiro, Helen Stern, Joseph M. Santi, Robert Ganshaw, Ted Killmer, Warren Knowlton |
+| Producer | Marc Howard, Nancy Cooperstein, Porter Van Zandt |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | company manager | Mark Andrews |
 | general manager | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -316,6 +411,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | John F Weeks |
+| Production Stage Manager | Fred Reinglas |
 | assistant stage manager | John Weeks |
 | production stage manager | Fred Reinglas |
 
@@ -327,6 +424,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Technical Coordinator | Arthur P Siccardi |
+| Writer | Lanford Wilson |
 | playwright | Lanford Wilson |
 | technical coordinator | Arthur Siccardi |
 | theatre owner / operator | The Messrs Nederlander |
@@ -368,14 +467,12 @@ Having risked the vulnerability of revealing his background, Matt presses Sally 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

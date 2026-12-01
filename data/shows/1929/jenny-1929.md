@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-10-08"
-  closing: null
+  closing: "1930-01-11"
 counts:
   previews: null
   performances: 111
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1929-10-08"
-      end: null
+      end: "1930-01-11"
       note: null
   pre_broadway:
     flagged: false
@@ -108,12 +108,26 @@ people:
       role: "director (staging)"
       name: "Frederick Stanhope"
       person_id: "37057"
+    - department: "direction"
+      role: "Staging"
+      name: "Frederick Stanhope"
+      person_id: "37057"
     - department: "design"
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A. Brady, Jr."
+      person_id: "pbp-williamabradyjr"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew:
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -176,7 +189,7 @@ sources:
 
 # Jenny
 
-*Original play · opened 08 October 1929 at the Booth Theatre (Broadway), New York*
+*Original play · opened 08 October 1929 at the Booth Theatre, New York*
 
 ## Run
 
@@ -184,12 +197,13 @@ sources:
 | --- | --- |
 | Opened | 1929-10-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-01-11 |
 | Performances | 111 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Booth Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -216,6 +230,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -224,18 +242,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frederick Stanhope |
 | director (staging) | Frederick Stanhope |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Jo Mielziner |
 | scenic designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Howard Smith |
+| General Manager | Forrest C Haring |
+| Press Representative | John Peter Toohey |
+| Producer | Dwight Deere Wiman, William A. Brady, Jr. |
 | company manager | Howard Smith |
 | general manager | Forrest C Haring |
 | press representative | John Peter Toohey |
@@ -255,6 +279,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Sheldon, Margaret Ayer Barnes |
 | playwright | Edward Sheldon |
 
 ## Box Office
@@ -275,7 +300,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

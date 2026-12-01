@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-04-22"
   opening: "1989-05-01"
   closing: "1989-09-02"
 counts:
-  previews: null
+  previews: 11
   performances: 144
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "St. James Theatre (Broadway)"
+    - name: "St. James Theatre"
       city: "New York"
       start: "1989-05-01"
       end: "1989-09-02"
@@ -163,7 +163,38 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble"
+      performer: "Amy Mack"
+      person_id: "pbp-amymack"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "The Dean"
+      performer: "Michael Barber"
+      person_id: "78443"
+      covers: null
+      start: null
+      end: null
+    - character: "A Popper"
+      performer: "John Christian"
+      person_id: "57118"
+      covers: null
+      start: null
+      end: null
+    - character: "The Video Assistant; The Videographer"
+      performer: "Mitchell Hamilton"
+      person_id: "81195"
+      covers: null
+      start: null
+      end: null
+    - character: "The Soloist"
+      performer: "Christina Youngman"
+      person_id: "17884"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -173,6 +204,18 @@ people:
       person_id: "11166"
     - department: "direction"
       role: "choreographer"
+      name: "Kimi Okada"
+      person_id: "63871"
+    - department: "direction"
+      role: "Director"
+      name: "Bill Irwin"
+      person_id: "11166"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Bill Irwin"
+      person_id: "11166"
+    - department: "direction"
+      role: "Choreographer"
       name: "Kimi Okada"
       person_id: "63871"
     - department: "design"
@@ -195,11 +238,48 @@ people:
       role: "video designer"
       name: "Video Studios"
       person_id: "107344"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas Stein"
+      person_id: "25750"
+    - department: "design"
+      role: "Costume Design"
+      name: "Rose Pederson"
+      person_id: "96206"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Nancy Schertler"
+      person_id: "83587"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bob Bielecki"
+      person_id: "11935"
   producers:
     - role: "producer"
       name: "Max Weitzenhoffer"
       person_id: "77435"
     - role: "executive producer"
+      name: "Robin Ullman"
+      person_id: "95185"
+    - role: "Producer"
+      name: "James B Freydberg"
+      person_id: "51173"
+    - role: "Producer"
+      name: "Kenneth Feld"
+      person_id: "pbp-kennethfeld"
+    - role: "Producer"
+      name: "Jerry L. Cohen"
+      person_id: "pbp-jerrylcohen"
+    - role: "Producer"
+      name: "Max Weitzenhoffer"
+      person_id: "77435"
+    - role: "Producer"
+      name: "The John F. Kennedy Center for the Performing Arts"
+      person_id: "pbp-thejohnfkennedycenterfortheperformingarts"
+    - role: "Producer"
+      name: "Disney Theatrical Productions"
+      person_id: "23644"
+    - role: "Executive Producer"
       name: "Robin Ullman"
       person_id: "95185"
   crew:
@@ -212,6 +292,15 @@ people:
     - role: "production stage manager"
       name: "Nancy Harrington"
       person_id: "83494"
+    - role: "Production Stage Manager"
+      name: "Nancy Harrington"
+      person_id: "83494"
+    - role: "Stage Manager"
+      name: "Anna Jo Gender"
+      person_id: "5580"
+    - role: "Assistant Stage Manager"
+      name: "Mitchell Hamilton"
+      person_id: "81195"
   orchestra: []
   replacements: []
 box_office:
@@ -418,11 +507,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -445,19 +531,20 @@ sources:
 
 # Largely New York
 
-*Original play · opened 01 May 1989 at the St. James Theatre (Broadway), New York*
+*Original play · opened 01 May 1989 at the St. James Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1989-05-01 |
-| Previewed from | — |
+| Previewed from | 1989-04-22 |
+| Previews | 11 |
 | Closed | 1989-09-02 |
 | Performances | 144 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | St. James Theatre (Broadway), New York |
+| Broadway theatre | St. James Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -481,6 +568,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Michael Barber |
 | Ensemble | Patti Dobrowolski |
 | Ensemble | Raymond Houle |
+| Ensemble | Amy Mack |
 | The Dean | Jeff Gordon |
 | The Post-Modern Hoofer | Bill Irwin |
 | The Soloist | Margaret Eginton |
@@ -492,7 +580,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| A Popper | John Christian | Understudy/Swing |
+| The Dean | Michael Barber | Understudy/Swing |
+| The Soloist | Christina Youngman | Understudy/Swing |
+| The Video Assistant; The Videographer | Mitchell Hamilton | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -502,6 +599,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bill Irwin, Kimi Okada |
+| Director | Bill Irwin |
 | choreographer | Kimi Okada |
 | director | Bill Irwin |
 
@@ -509,6 +608,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Rose Pederson |
+| Lighting Design | Nancy Schertler |
+| Scenic Design | Douglas Stein |
+| Sound Design | Bob Bielecki |
 | costume designer | Rose Pederson |
 | lighting designer | Nancy Schertler |
 | scenic designer | Douglas Stein |
@@ -519,6 +622,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | LeDonne &amp; Wilner |
+| Company Manager | Dana Sherman |
+| Executive Producer | Robin Ullman |
+| General Manager | Fremont Associates |
+| General Press Representative | Fred Nathan &amp; Associates |
+| Press Representative | Marc Thibodeau |
+| Producer | Disney Theatrical Productions, James B Freydberg, Jerry L. Cohen, Kenneth Feld, Max Weitzenhoffer, The John F. Kennedy Center for the Performing Arts |
 | advertising | LeDonne  Wilner |
 | company manager | Dana Sherman |
 | executive producer | Robin Ullman |
@@ -530,6 +640,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Mitchell Hamilton |
+| Production Stage Manager | Nancy Harrington |
+| Stage Manager | Anna Jo Gender |
 | assistant stage manager | Mitchell Hamilton |
 | production stage manager | Nancy Harrington |
 | stage manager | Anna Jo Gender |
@@ -542,6 +655,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dance Captain | Lori Vadino |
+| Developed at | City Center, Seattle Repertory Theatre, The John F. Kennedy Center for the Performing Arts |
+| Featured Songs | Wayne Horvitz |
+| Original Steps and Routines | Leon Chesney, Margaret Eginton, Steve Clemente |
+| Photographer | Bob Marshak, Joan Marcus |
+| Video Design | Dennis Diamond, Video Studios |
+| Writer | Bill Irwin |
 | dance captain | Lori Vadino |
 | playwright | Bill Irwin |
 | production associate | Susan West |
@@ -589,14 +709,12 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

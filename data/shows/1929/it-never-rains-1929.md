@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-11-19"
-  closing: null
+  closing: "1930-04-01"
 counts:
   previews: null
   performances: 185
@@ -22,7 +22,7 @@ venues:
     - name: "Theatre Republic"
       city: "New York"
       start: "1929-11-19"
-      end: null
+      end: "1930-04-01"
       note: null
   pre_broadway:
     flagged: false
@@ -107,6 +107,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Gale; Savannah"
+      performer: "Tululah Westley"
+      person_id: "106313"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -115,8 +122,15 @@ people:
       role: "director"
       name: "Paul Martin"
       person_id: "87816"
+    - department: "direction"
+      role: "Director"
+      name: "Paul Martin"
+      person_id: "87816"
   producers:
     - role: "producer"
+      name: "Hyman Productions"
+      person_id: "47846"
+    - role: "Producer"
       name: "Hyman Productions"
       person_id: "47846"
   crew: []
@@ -155,7 +169,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -185,12 +198,13 @@ sources:
 | --- | --- |
 | Opened | 1929-11-19 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-04-01 |
 | Performances | 185 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Theatre Republic, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -204,6 +218,7 @@ No pre-Broadway engagement recorded.
 | Dane Lawson | Abram Gillette |
 | Dorothy Donavan | Sidney Fox |
 | Gale | Tululah Westley |
+| Gale; Savannah | Tululah Westley |
 | Henry Rogers | Jack Bennett |
 | Jimmy Rogers | Carl J Julius |
 | Mabel Rogers | Ann Dere |
@@ -218,6 +233,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +245,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Paul Martin |
 | director | Paul Martin |
 
 ## Design
@@ -236,6 +256,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hyman Productions |
 | producer | Hyman Productions |
 
 ## Stage Crew
@@ -250,6 +271,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Aurania Rouverol |
 | playwright | Aurania Rouverol |
 
 ## Box Office
@@ -270,7 +292,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

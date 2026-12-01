@@ -885,6 +885,384 @@ people:
       start: null
       end: null
       note: null
+    - character: "Vallon"
+      performer: "Ralph W Chambers"
+      person_id: "91214"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim; Magnolia"
+      performer: "Jan Clayton"
+      person_id: "52384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cap'n Andy"
+      performer: "Ralph Dumke"
+      person_id: "91047"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dahomey Queen; Sal"
+      performer: "Pearl Primus"
+      person_id: "88397"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Jerome Addison"
+      person_id: "54780"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Carmine Alexandria"
+      person_id: "14651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bora; Dancer"
+      performer: "Talley Beatty"
+      person_id: "102963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; English"
+      performer: "Marta Becket"
+      person_id: "75021"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Bender"
+      person_id: "110247"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; French"
+      performer: "Janice Bodenhoff"
+      person_id: "52973"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Indian"
+      performer: "Eleanor Boleyn"
+      person_id: "28985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Man with guitar; Singer"
+      performer: "Thomas Bowman"
+      person_id: "104366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Ethel Brown White"
+      person_id: "31955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Italian"
+      performer: "Vivian Cherry"
+      person_id: "108130"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Cole"
+      person_id: "110403"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Clarice Crawford"
+      person_id: "18681"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Terry Dawson"
+      person_id: "103528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Spanish"
+      performer: "Andrea Downing"
+      person_id: "4575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly; Singer"
+      performer: "Lydia Fredericks"
+      person_id: "70294"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Sam"
+      performer: "La Verne French"
+      person_id: "64457"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Adah Friley"
+      person_id: "745"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "John Garth III"
+      person_id: "57534"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Barker; Singer"
+      performer: "Hayes Gordon"
+      person_id: "90507"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "George H Hall"
+      person_id: "38841"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Bowling H Mansfield"
+      person_id: "12528"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Katie Hall"
+      person_id: "pbp-katiehall"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Eddie Howland"
+      person_id: "26754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Elmira Jones Bey"
+      person_id: "30174"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Strong Woman"
+      performer: "Paula Kaye"
+      person_id: "88141"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Greek"
+      performer: "Audrey Keane"
+      person_id: "7621"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Scotch"
+      performer: "Elana Keller"
+      person_id: "28939"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Robert Kimberly"
+      person_id: "94350"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "James Lapsley"
+      person_id: "51786"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Ora Leak"
+      person_id: "86103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Russian"
+      performer: "Olga Lunick"
+      person_id: "85765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Mala"
+      performer: "Claude Marchant"
+      person_id: "18796"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel; Singer"
+      performer: "Assotta Marshall"
+      person_id: "7513"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Linda Mason"
+      person_id: "67792"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Albert McCary"
+      person_id: "2165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Walter Mosby"
+      person_id: "109213"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Nick Nadeau"
+      person_id: "84694"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Clarence Redd"
+      person_id: "18645"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Fatima"
+      performer: "Jean Reeves"
+      person_id: "53718"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drunk; Singer"
+      performer: "Paul Shiers"
+      person_id: "87982"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Doorman at Trocadero; Singer"
+      performer: "William C Smith"
+      person_id: "110339"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "William Sol"
+      person_id: "111520"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ata; Dancer"
+      performer: "Alma Sutton"
+      person_id: "3977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sally; Singer"
+      performer: "Bettina Thayer"
+      person_id: "10444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "David Trimble"
+      person_id: "22359"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Fannie Turner"
+      person_id: "33423"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "William Weber"
+      person_id: "111691"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer"
+      performer: "Evelyn Wick"
+      person_id: "33037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Francisco Xavier"
+      person_id: "35124"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -917,6 +1295,22 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Edwin McArthur"
+      person_id: "28542"
+    - department: "music"
+      role: "Choral Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Associate Choral Director"
+      name: "Will Vodery"
+      person_id: "110058"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
     - department: "direction"
       role: "director (staging)"
       name: "Hassard Short"
@@ -925,6 +1319,18 @@ people:
       role: "choreographer"
       name: "Helen Tamiris"
       person_id: "45632"
+    - department: "direction"
+      role: "Staging"
+      name: "Hassard Short"
+      person_id: "44615"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Helen Tamiris"
+      person_id: "45632"
+    - department: "direction"
+      role: "General Stage Director"
+      name: "Reginald Hammerstein"
+      person_id: "92043"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
@@ -933,8 +1339,22 @@ people:
       role: "costume designer"
       name: "Lucinda Ballard"
       person_id: "69975"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
   producers:
     - role: "producer"
+      name: "Jerome Kern"
+      person_id: "54814"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - role: "Producer"
       name: "Jerome Kern"
       person_id: "54814"
   crew:
@@ -944,8 +1364,77 @@ people:
     - role: "assistant stage manager"
       name: "William Torpey"
       person_id: "111612"
+    - role: "Stage Manager"
+      name: "William Hammerstein"
+      person_id: "110796"
+    - role: "Assistant Stage Manager"
+      name: "William Torpey"
+      person_id: "111612"
+    - role: "Assistant Stage Manager"
+      name: "Paul Shiers"
+      person_id: "87982"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Frances Schneider"
+      person_id: "pbp-francesschneider"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Gene Ferguson"
+      person_id: "pbp-geneferguson"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Herbert Bennettson"
+      person_id: "pbp-herbertbennettson"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Joan Jackson"
+      person_id: "pbp-joanjackson"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Kenneth Demeaux"
+      person_id: "pbp-kennethdemeaux"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Michael Lee"
+      person_id: "pbp-michaellee"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "William Vaux"
+      person_id: "111638"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Harry Asmus"
+      person_id: "43729"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Lavinia Williams"
+      person_id: "65236"
+      character: "Dancer"
+    - role: "Replacement Performer"
+      name: "Marcia Maier"
+      person_id: "72174"
+      character: "Dancer; Greek"
+    - role: "Replacement Performer"
+      name: "Christina Lind"
+      person_id: "17867"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Earl Redding"
+      person_id: "26424"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Fred Thomas"
+      person_id: "36665"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Grace Varick"
+      person_id: "pbp-gracevarick"
+      character: "Singer"
+    - role: "Replacement Performer"
+      name: "Tivis Wicker"
+      person_id: "pbp-tiviswicker"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -1016,6 +1505,7 @@ The musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show
 | --- | --- |
 | Opened | 1946-01-05 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1947-01-04 |
 | Performances | 418 |
 | Intermissions | 1 |
@@ -1032,8 +1522,12 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ata | Alma Sutton |
+| Ata; Dancer | Alma Sutton |
 | Backwoodsman | Howard Frank |
+| Barker; Singer | Hayes Gordon |
 | Bora | Talley Beatty |
+| Bora; Dancer | Talley Beatty |
+| Cap'n Andy | Ralph Dumke |
 | Captain Andy | Ralph Dumke |
 | Child | Sybil Stocking |
 | Child | Betty Barker |
@@ -1045,14 +1539,21 @@ No pre-Broadway engagement recorded.
 | Child | Eugene Steiner |
 | Child | Miriam Quinn |
 | Child | Roland Gamble |
+| Dahomey Queen; Sal | Pearl Primus |
 | Dancer | Stanley Simmons |
+| Dancer | Stanley Simmons |
+| Dancer | Terry Dawson |
 | Dancer | Betty Jane Geiskopf |
 | Dancer | Vickie Henderson |
 | Dancer | Viola Taylor |
 | Dancer | William Miller |
+| Dancer | William Weber |
 | Dancer | Yvonne Tibor |
 | Dancer | Carol Harriton |
+| Dancer | Eddie Howland |
 | Dancer | Elana Keller |
+| Dancer | Elmira Jones Bey |
+| Dancer | Francisco Xavier |
 | Dancer | Gerard Leavitt |
 | Dancer | Andrea Downing |
 | Dancer | Henry Wessel |
@@ -1060,7 +1561,21 @@ No pre-Broadway engagement recorded.
 | Dancer | Joe Nash |
 | Dancer | La Verne French |
 | Dancer | Marta Becket |
+| Dancer | Nick Nadeau |
+| Dancer | Ora Leak |
 | Dancer | Paula Kaye |
+| Dancer; English | Marta Becket |
+| Dancer; Fatima | Jean Reeves |
+| Dancer; French | Janice Bodenhoff |
+| Dancer; Greek | Audrey Keane |
+| Dancer; Indian | Eleanor Boleyn |
+| Dancer; Italian | Vivian Cherry |
+| Dancer; Mala | Claude Marchant |
+| Dancer; Russian | Olga Lunick |
+| Dancer; Sam | La Verne French |
+| Dancer; Scotch | Elana Keller |
+| Dancer; Spanish | Andrea Downing |
+| Dancer; Strong Woman | Paula Kaye |
 | Dancers (Boys) | "ii" Stanley Simmons |
 | Dancers (Boys) | Terry Dawson |
 | Dancers (Boys) | William Weber |
@@ -1073,9 +1588,13 @@ No pre-Broadway engagement recorded.
 | Dancers (Girls) | Elmira Jones Bey |
 | Dancers (Girls) | Ora Leak |
 | Dolly | Lydia Fredericks |
+| Dolly; Singer | Lydia Fredericks |
+| Doorman at Trocadero; Singer | William C Smith |
 | Drunk | Paul Shiers |
+| Drunk; Singer | Paul Shiers |
 | Ellie | Colette Lyons |
 | Ethel | Assotta Marshall |
+| Ethel; Singer | Assotta Marshall |
 | Fatima | Jean Reeves |
 | Fatima | Jeane Reeves |
 | Frank | Buddy Ebsen |
@@ -1090,10 +1609,12 @@ No pre-Broadway engagement recorded.
 | Joe | Kenneth Spencer |
 | Julie | Carol Bruce |
 | Kim (child) | Alyce Mace |
+| Kim; Magnolia | Jan Clayton |
 | Landlady | Sara Floyd |
 | Lottie | Nancy Kenyon |
 | Magnolia | Jan Clayton |
 | Man with guitar | Thomas Bowman |
+| Man with guitar; Singer | Thomas Bowman |
 | Mother Superior | Iris Manley |
 | Old Lady on the Levee | Frederica Slemons |
 | Old Sport | Willie Torpey |
@@ -1104,25 +1625,47 @@ No pre-Broadway engagement recorded.
 | Rubber Face | Francis X Mahoney |
 | Russian (Congress of Beauties) | Olga Lunick |
 | Sal | Pearl Primus |
+| Sally; Singer | Bettina Thayer |
 | Singer | Tom Bowman |
+| Singer | Walter Mosby |
+| Singer | William Bender |
 | Singer | William C Smith |
+| Singer | William Cole |
 | Singer | William McDaniel |
+| Singer | William Sol |
+| Singer | Bowling H Mansfield |
 | Singer | Agnes Sundgren |
+| Singer | Carmine Alexandria |
 | Singer | Charlotte Junius |
+| Singer | Clarence Redd |
+| Singer | Clarice Crawford |
+| Singer | Albert McCary |
+| Singer | David Trimble |
 | Singer | Edward Chappel |
 | Singer | Erno Czako |
+| Singer | Ethel Brown White |
 | Singer | Eulabel Riley |
+| Singer | Evelyn Wick |
+| Singer | Fannie Turner |
 | Singer | Frances Joslyn |
+| Singer | George H Hall |
 | Singer | Gilbert Adkins |
 | Singer | Grace Brenton |
 | Singer | Hayes Gordon |
 | Singer | Ivory Bass |
+| Singer | James Lapsley |
 | Singer | Jean Jones |
+| Singer | Jerome Addison |
+| Singer | John Garth III |
+| Singer | Linda Mason |
 | Singer | Marion Hairston |
 | Singer | Marion Holaves |
+| Singer | Adah Friley |
 | Singer | Richard Di Silvera |
 | Singer | Robert Bulger |
+| Singer | Robert Kimberly |
 | Singer | Rodester Timmons |
+| Singer | Katie Hall |
 | Singers (Boys) | Thomas Jordan |
 | Singers (Boys) | Walter Mosby |
 | Singers (Boys) | William Bender |
@@ -1152,6 +1695,7 @@ No pre-Broadway engagement recorded.
 | Steve | Robert Allen |
 | The Show Boat Ensemble | Thomas W Gomez |
 | Vallon | Ralph Chambers |
+| Vallon | Ralph W Chambers |
 | Windy | Scott Moore |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -1160,10 +1704,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Child | Frances Schneider | Replacement Performer |
+| Child | Gene Ferguson | Replacement Performer |
+| Child | Herbert Bennettson | Replacement Performer |
+| Child | Joan Jackson | Replacement Performer |
+| Child | Kenneth Demeaux | Replacement Performer |
+| Child | Michael Lee | Replacement Performer |
+| Dancer | William Vaux | Replacement Performer |
+| Dancer | Harry Asmus | Replacement Performer |
+| Dancer | Lavinia Williams | Replacement Performer |
+| Dancer; Greek | Marcia Maier | Replacement Performer |
+| Singer | Christina Lind | Replacement Performer |
+| Singer | Earl Redding | Replacement Performer |
+| Singer | Fred Thomas | Replacement Performer |
+| Singer | Grace Varick | Replacement Performer |
+| Singer | Tivis Wicker | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Choral Director | Will Vodery |
+| Choral Director | Pembroke Davenport |
+| Musical Director | Edwin McArthur |
+| Orchestrator | Robert Russell Bennett |
 | choral director | Pembroke Davenport |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
@@ -1176,6 +1744,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Helen Tamiris |
+| General Stage Director | Reginald Hammerstein |
+| Staging | Hassard Short |
 | choreographer | Helen Tamiris |
 | director (staging) | Hassard Short |
 
@@ -1183,6 +1754,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lucinda Ballard |
+| Scenic Design | Howard Bay |
 | costume designer | Lucinda Ballard |
 | scenic designer | Howard Bay |
 
@@ -1190,6 +1763,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Manager | Robert Milford |
+| General Press Representative | Michel Mok |
+| Press Representative | Mary Ward |
+| Producer | Jerome Kern, Oscar Hammerstein II |
 | advertising | Lawrence Weiner |
 | general manager | Robert Milford |
 | general press representative | Michel Mok |
@@ -1200,6 +1778,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Paul Shiers, William Torpey |
+| Stage Manager | William Hammerstein |
 | assistant stage manager | William Torpey |
 | stage manager | William Hammerstein |
 
@@ -1211,6 +1791,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the Novel | Edna Ferber |
+| Book | Oscar Hammerstein II |
+| Dance Captain | Paula Kaye |
+| Direction of Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Lyrics for "Bill" | P G Wodehouse |
+| Music | Jerome Kern |
+| Music and Lyrics for "After the Ball" | Charles K. Harris |
+| Music and Lyrics for "Goodbye, My Lady Love" | Joseph E Howard |
+| Orchestra Manager | Morris Stonzek |
 | assistant to hassard short | William Strahlman |
 | assistant to helen tamiris | Daniel Nagrin |
 | assistant to howard bay | Steven Tichacek |

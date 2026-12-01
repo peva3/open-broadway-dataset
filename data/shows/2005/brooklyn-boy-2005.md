@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2005-01-13"
   opening: "2005-02-03"
   closing: "2005-03-27"
 counts:
-  previews: null
+  previews: 23
   performances: 62
   intermissions: 1
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Tyler Shaw"
+      performer: "Bill Heck"
+      person_id: "11150"
+      covers: null
+      start: null
+      end: null
+    - character: "Alison"
+      performer: "Liesel Matthews"
+      person_id: "67172"
+      covers: null
+      start: null
+      end: null
+    - character: "Melanie Fine; Nina Weiss"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
+    - character: "Eric Weiss; Ira Zimmer"
+      performer: "Mark Zeisler"
+      person_id: "74849"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -135,6 +159,50 @@ people:
       role: "mtc director of artistic development"
       name: "Paige Evans"
       person_id: "86564"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jeremy Lewit"
+      person_id: "54742"
+    - department: "direction"
+      role: "MTC Technical Director"
+      name: "William Mohney"
+      person_id: "pbp-williammohney"
+    - department: "direction"
+      role: "MTC Director of Casting"
+      name: "Nancy Piccione"
+      person_id: "83565"
+    - department: "direction"
+      role: "MTC Casting Director"
+      name: "David Caparelliotis"
+      person_id: "21599"
+    - department: "direction"
+      role: "MTC Director of Marketing"
+      name: "Debra Waxman Pilla"
+      person_id: "22749"
+    - department: "direction"
+      role: "MTC Director of Development"
+      name: "Jennifer Zaslow"
+      person_id: "54634"
+    - department: "direction"
+      role: "MTC Director of Artistic Development"
+      name: "Paige Evans"
+      person_id: "86564"
+    - department: "direction"
+      role: "MTC Artistic Director"
+      name: "Lynne Meadow"
+      person_id: "70508"
+    - department: "direction"
+      role: "MTC Director of Artistic Operations"
+      name: "Mandy Greenfield"
+      person_id: "71853"
+    - department: "direction"
+      role: "MTC Director of Artistic Production"
+      name: "Michael Bush"
+      person_id: "78508"
     - department: "design"
       role: "lighting designer"
       name: "Chris Parry"
@@ -163,6 +231,30 @@ people:
       role: "assistant costume designer"
       name: "Stacey Galloway"
       person_id: "100740"
+    - department: "design"
+      role: "Sound Design"
+      name: "Michael Roth"
+      person_id: "79129"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jess Goldstein"
+      person_id: "55077"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Chris Parry"
+      person_id: "17754"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Stacey Galloway"
+      person_id: "100740"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "John Demous"
+      person_id: "57259"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Cricket S Myers"
+      person_id: "20033"
   producers:
     - role: "producer (in association with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -173,6 +265,12 @@ people:
     - role: "producer (in association with)"
       name: "South Coast Repertory"
       person_id: "100649"
+    - role: "Producer"
+      name: "Manhattan+Theatre+Club"
+      person_id: "71863"
+    - role: "MTC Executive Producer"
+      name: "Barry Grove"
+      person_id: "8536"
   crew:
     - role: "stage manager"
       name: "Denise Yaney"
@@ -183,6 +281,18 @@ people:
     - role: "mtc production manager"
       name: "Ryan McMahon"
       person_id: "97548"
+    - role: "MTC Production Manager"
+      name: "Ryan McMahon"
+      person_id: "97548"
+    - role: "MTC Associate Production Manager"
+      name: "Bridget Markov"
+      person_id: "12987"
+    - role: "Production Stage Manager"
+      name: "Roy Harris"
+      person_id: "96547"
+    - role: "Stage Manager"
+      name: "Denise Yaney"
+      person_id: "22988"
   orchestra: []
   replacements: []
 box_office:
@@ -268,11 +378,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -308,7 +415,8 @@ Brooklyn Boy is a play by American playwright Donald Margulies. The play premier
 | Field | Value |
 | --- | --- |
 | Opened | 2005-02-03 |
-| Previewed from | — |
+| Previewed from | 2005-01-13 |
+| Previews | 23 |
 | Closed | 2005-03-27 |
 | Performances | 62 |
 | Intermissions | 1 |
@@ -340,7 +448,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alison | Liesel Matthews | Understudy/Swing |
+| Eric Weiss; Ira Zimmer | Mark Zeisler | Understudy/Swing |
+| Melanie Fine; Nina Weiss | Charlotte Maier | Understudy/Swing |
+| Tyler Shaw | Bill Heck | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -350,6 +467,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jeremy Lewit |
+| Director | Daniel Sullivan |
+| MTC Artistic Director | Lynne Meadow |
+| MTC Casting Director | David Caparelliotis |
+| MTC Director of Artistic Development | Paige Evans |
+| MTC Director of Artistic Operations | Mandy Greenfield |
+| MTC Director of Artistic Production | Michael Bush |
+| MTC Director of Casting | Nancy Piccione |
+| MTC Director of Development | Jennifer Zaslow |
+| MTC Director of Marketing | Debra Waxman Pilla |
+| MTC Technical Director | William Mohney |
 | assistant director | Jeremy Lewit |
 | mtc director of artistic development | Paige Evans |
 | mtc director of artistic operations | Mandy Greenfield |
@@ -361,6 +489,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Stacey Galloway |
+| Assistant Lighting Designer | John Demous |
+| Assistant Sound Designer | Cricket S Myers |
+| Costume Design | Jess Goldstein |
+| Lighting Design | Chris Parry |
+| Sound Design | Michael Roth |
 | assistant costume designer | Stacey Galloway |
 | assistant lighting designer | John Demous |
 | assistant sound designer | Cricket S Myers |
@@ -373,6 +507,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Casting | Joanne DeNaut |
+| Company Manager | Denise Cooper |
+| General Press Representative | Aperture Public Relations |
+| MTC Associate General Manager | Seth Shepsle |
+| MTC Executive Producer | Barry Grove |
+| MTC General Manager | Harold Wolpert |
+| Marketing Consultants | TMG - The Marketing Group |
+| Press Representative | Aaron Meier, Chris Boneau, Jim Byk |
+| Producer | Manhattan+Theatre+Club |
 | advertising | Inc. Spotco |
 | casting | Nancy Piccione |
 | company manager | Denise Cooper |
@@ -388,6 +532,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| MTC Associate Production Manager | Bridget Markov |
+| MTC Production Manager | Ryan McMahon |
+| Production Stage Manager | Roy Harris |
+| Stage Manager | Denise Yaney |
 | mtc production manager | Ryan McMahon |
 | production stage manager | Roy Harris |
 | stage manager | Denise Yaney |
@@ -400,6 +548,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Commissioned and Developed by | South Coast Repertory |
+| In Association with | South Coast Repertory |
+| MTC Literary Manager | Emily Shooltz |
+| Original Music | Michael Roth |
+| Photographer | Joan Marcus |
+| Playwright | Donald Margulies |
+| Set Design | Ralph Funicello |
 | playwright | Donald Margulies |
 | production photographer | Joan Marcus |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -436,14 +591,10 @@ His father lies ill in Maimonides Hospital, Jewish Brooklyn's version of the riv
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

@@ -72,12 +72,79 @@ people:
       start: null
       end: null
       note: null
+    - character: "Scapin"
+      performer: "Jared Sakren"
+      person_id: "53071"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Carle; Nerine"
+      performer: "Leah Chandler"
+      person_id: "65488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Zerbinette"
+      performer: "Cynthia Herman"
+      person_id: "20206"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Leandre"
+      performer: "Kevin Kline"
+      person_id: "63655"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hyancinthe"
+      performer: "Patti LuPone"
+      person_id: "87355"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Argante"
+      performer: "David Schramm"
+      person_id: "22256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Octave"
+      performer: "Gerald Shaw"
+      person_id: "39941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Geronte"
+      performer: "David Ogden Stiers"
+      person_id: "22112"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sylvestre"
+      performer: "Sam Tsoutsouvas"
+      person_id: "98221"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Pierre Lefevre"
+      person_id: "90174"
+    - department: "direction"
+      role: "Director"
       name: "Pierre Lefevre"
       person_id: "90174"
     - department: "design"
@@ -88,12 +155,32 @@ people:
       role: "lighting designer"
       name: "Martin Aronstein"
       person_id: "75210"
+    - department: "design"
+      role: "Costume Design"
+      name: "John David Ridge"
+      person_id: "57233"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
   producers:
     - role: "producer"
       name: "John Houseman"
       person_id: "57753"
+    - role: "Producer"
+      name: "City Center Acting Company"
+      person_id: "pbp-citycenteractingcompany"
+    - role: "Producer"
+      name: "John Houseman"
+      person_id: "57753"
+    - role: "Producer"
+      name: "Margot Harley"
+      person_id: "72877"
   crew:
     - role: "production stage manager"
+      name: "Peter B Mumford"
+      person_id: "89005"
+    - role: "Production Stage Manager"
       name: "Peter B Mumford"
       person_id: "89005"
   orchestra: []
@@ -159,6 +246,7 @@ sources:
 | --- | --- |
 | Opened | 1973-12-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1973-12-28 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -174,18 +262,31 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Argante | David Schramm |
+| Carle; Nerine | Leah Chandler |
+| Geronte | David Ogden Stiers |
+| Hyancinthe | Patti LuPone |
+| Leandre | Kevin Kline |
+| Octave | Gerald Shaw |
 | Performer | David Ogden Stiers |
 | Performer | David Schramm |
 | Performer | Jared Sakren |
 | Performer | Kevin Kline |
 | Performer | Patti LuPone |
 | Performer | Sam Tsoutsouvas |
+| Scapin | Jared Sakren |
+| Sylvestre | Sam Tsoutsouvas |
+| Zerbinette | Cynthia Herman |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -195,12 +296,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Pierre Lefevre |
 | director | Pierre Lefevre |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John David Ridge |
+| Lighting Design | Martin Aronstein |
 | costume designer | John David Ridge |
 | lighting designer | Martin Aronstein |
 
@@ -208,6 +312,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Lewis Harmon, Sol Jacobson |
+| Producer | City Center Acting Company, John Houseman, Margot Harley |
 | press representative | Sol Jacobson |
 | producer | John Houseman |
 
@@ -215,6 +321,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Peter B Mumford |
 | production stage manager | Peter B Mumford |
 
 ## Orchestra
@@ -223,7 +330,10 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Lyrics | Sam Tsoutsouvas |
+| Writer | Molière |
 
 ## Box Office
 

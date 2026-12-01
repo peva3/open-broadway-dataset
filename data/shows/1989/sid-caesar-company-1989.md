@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1989-10-27"
   opening: "1989-11-01"
   closing: "1989-11-04"
 counts:
-  previews: null
+  previews: 6
   performances: 5
   intermissions: 0
 runtime_minutes: null
@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Performer"
+      performer: "Luba Mason"
+      person_id: "69721"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,24 @@ people:
       role: "musical director"
       name: "Elliott Finkel"
       person_id: "30072"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliott Finkel"
+      person_id: "30072"
     - department: "direction"
       role: "director"
       name: "Martin Charnin"
       person_id: "75230"
     - department: "direction"
       role: "technical director"
+      name: "Peter Fulbright"
+      person_id: "89162"
+    - department: "direction"
+      role: "Director"
+      name: "Martin Charnin"
+      person_id: "75230"
+    - department: "direction"
+      role: "Technical Director"
       name: "Peter Fulbright"
       person_id: "89162"
     - department: "design"
@@ -114,6 +133,22 @@ people:
       role: "lighting designer"
       name: "Neil Peter Jampolis"
       person_id: "84161"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Neil Peter Jampolis"
+      person_id: "84161"
+    - department: "design"
+      role: "Costume Design"
+      name: "Karen Roston"
+      person_id: "61830"
+    - department: "design"
+      role: "Sound Design"
+      name: "Bruce D Cameron"
+      person_id: "13148"
   producers:
     - role: "producer"
       name: "Harold Thau"
@@ -124,11 +159,32 @@ people:
     - role: "associate producer"
       name: "Robert Courson"
       person_id: "93919"
+    - role: "Producer"
+      name: "Ivan Bloch"
+      person_id: "pbp-ivanbloch"
+    - role: "Producer"
+      name: "Harold Thau"
+      person_id: "43450"
+    - role: "Associate Producer"
+      name: "J. Scott Broder"
+      person_id: "pbp-jscottbroder"
+    - role: "Associate Producer"
+      name: "Sonny Bloch"
+      person_id: "pbp-sonnybloch"
+    - role: "Associate Producer"
+      name: "Robert Courson"
+      person_id: "93919"
   crew:
     - role: "production stage manager"
       name: "Frank Hartenstein"
       person_id: "35543"
     - role: "assistant stage manager"
+      name: "Jonathan Secor"
+      person_id: "59194"
+    - role: "Production Stage Manager"
+      name: "Frank Hartenstein"
+      person_id: "35543"
+    - role: "Assistant Stage Manager"
       name: "Jonathan Secor"
       person_id: "59194"
   orchestra: []
@@ -175,7 +231,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -204,7 +259,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1989-11-01 |
-| Previewed from | — |
+| Previewed from | 1989-10-27 |
+| Previews | 6 |
 | Closed | 1989-11-04 |
 | Performances | 5 |
 | Intermissions | 0 |
@@ -226,6 +282,7 @@ No pre-Broadway engagement recorded.
 | Performer | Laura Turnbull |
 | Performer | Lee Delano |
 | Performer | Linda Hart |
+| Performer | Luba Mason |
 | Performer | Lubitza Gregus |
 | Performer | Peter Shawn |
 
@@ -235,16 +292,23 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Elliott Finkel |
 | musical director | Elliott Finkel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Martin Charnin |
+| Technical Director | Peter Fulbright |
 | director | Martin Charnin |
 | technical director | Peter Fulbright |
 
@@ -252,6 +316,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Karen Roston |
+| Lighting Design | Neil Peter Jampolis |
+| Scenic Design | Neil Peter Jampolis |
+| Sound Design | Bruce D Cameron |
 | costume designer | Karen Roston |
 | lighting designer | Neil Peter Jampolis |
 | sound designer | Bruce Cameron |
@@ -260,6 +328,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Associate Producer | J. Scott Broder, Robert Courson, Sonny Bloch |
+| Casting | Helen Taylor |
+| Company Manager | Marcia Goldberg |
+| General Manager | Darwall von Mayrhauser |
+| Press Representative | Solters / Roskin / Friedman, Inc. |
+| Producer | Harold Thau, Ivan Bloch |
 | advertising | Inc. Serino Coyne |
 | associate producer | Robert Courson |
 | casting | Helen Taylor |
@@ -273,6 +348,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Jonathan Secor |
+| Production Stage Manager | Frank Hartenstein |
 | assistant stage manager | Jonathan Secor |
 | production stage manager | Frank Hartenstein |
 
@@ -284,6 +361,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Featured Songs | Martin Charnin |
+| In Association with | Larry Spellman |
+| Originally Presented at the Village Gate | Art D'Lugoff |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Box Office
@@ -317,7 +397,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

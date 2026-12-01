@@ -13,7 +13,7 @@ dates:
   opening: "1969-02-25"
   closing: "1969-03-29"
 counts:
-  previews: null
+  previews: 19
   performances: 39
   intermissions: 0
 runtime_minutes: null
@@ -177,12 +177,64 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Dr. Werner; Mr. O'Malley; Ringo"
+      performer: "Mitchell Jason"
+      person_id: "81198"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Winters"
+      performer: "Joe Ponazecki"
+      person_id: "56470"
+      covers: null
+      start: null
+      end: null
+    - character: "Linda"
+      performer: "Hattie Winston"
+      person_id: "44657"
+      covers: null
+      start: null
+      end: null
+    - character: "Deek; Hugo; Raul"
+      performer: "Nate Barnett"
+      person_id: "83883"
+      covers: null
+      start: null
+      end: null
+    - character: "Bickham; Fullendorf"
+      performer: "Michael Brandon"
+      person_id: "78488"
+      covers: null
+      start: null
+      end: null
+    - character: "Conrad"
+      performer: "Bob Christian"
+      person_id: "11959"
+      covers: null
+      start: null
+      end: null
+    - character: "Rita"
+      performer: "Laura Figueroa"
+      person_id: "64906"
+      covers: null
+      start: null
+      end: null
+    - character: "Ponti; Prince"
+      performer: "Hector Troy"
+      person_id: "44910"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Schultz"
+      person_id: "79149"
+    - department: "direction"
+      role: "Director"
       name: "Michael Schultz"
       person_id: "79149"
     - department: "design"
@@ -197,6 +249,18 @@ people:
       role: "lighting designer"
       name: "Thomas Skelton"
       person_id: "104756"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Edward Burbridge"
+      person_id: "27734"
+    - department: "design"
+      role: "Costume Design"
+      name: "David Toser"
+      person_id: "22355"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Thomas R Skelton"
+      person_id: "104719"
   producers:
     - role: "producer (in association with)"
       name: "Jay Weston"
@@ -204,11 +268,23 @@ people:
     - role: "producer"
       name: "Philip Rose"
       person_id: "89832"
+    - role: "Producer"
+      name: "Philip Rose"
+      person_id: "89832"
+    - role: "Producer"
+      name: "Huntington Hartford"
+      person_id: "47813"
   crew:
     - role: "production stage manager"
       name: "Leonard Auerbach"
       person_id: "66337"
     - role: "stage manager"
+      name: "Nate Barnett"
+      person_id: "83883"
+    - role: "Production Stage Manager"
+      name: "Leonard Auerbach"
+      person_id: "66337"
+    - role: "Stage Manager"
       name: "Nate Barnett"
       person_id: "83883"
   orchestra: []
@@ -287,11 +363,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -328,6 +402,7 @@ Does a Tiger Wear a Necktie? (1969) was written by American playwright and scree
 | --- | --- |
 | Opened | 1969-02-25 |
 | Previewed from | — |
+| Previews | 19 |
 | Closed | 1969-03-29 |
 | Performances | 39 |
 | Intermissions | 0 |
@@ -369,7 +444,20 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bickham; Fullendorf | Michael Brandon | Understudy/Swing |
+| Conrad | Bob Christian | Understudy/Swing |
+| Deek; Hugo; Raul | Nate Barnett | Understudy/Swing |
+| Dr. Werner; Mr. O'Malley; Ringo | Mitchell Jason | Understudy/Swing |
+| Linda | Hattie Winston | Understudy/Swing |
+| Mr. Winters | Joe Ponazecki | Understudy/Swing |
+| Ponti; Prince | Hector Troy | Understudy/Swing |
+| Rita | Laura Figueroa | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -379,12 +467,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Schultz |
 | director | Michael Schultz |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | David Toser |
+| Lighting Design | Thomas R Skelton |
+| Scenic Design | Edward Burbridge |
 | costume designer | David Toser |
 | lighting designer | Thomas Skelton |
 | scenic designer | Edward Burbridge |
@@ -393,6 +485,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Faith Geer, Merle Debuskey, Violet Welles |
+| Producer | Huntington Hartford, Philip Rose |
 | press representative | Violet Welles |
 | producer | Philip Rose |
 | producer (in association with) | Jay Weston |
@@ -401,6 +495,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Leonard Auerbach |
+| Stage Manager | Nate Barnett |
 | production stage manager | Leonard Auerbach |
 | stage manager | Nate Barnett |
 
@@ -412,6 +508,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Jay Weston |
+| Writer | Don Petersen |
 | playwright | Don Petersen |
 
 ## Box Office
@@ -445,13 +543,12 @@ Aside from the students, there are only four characters in the rehabilitation ce
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

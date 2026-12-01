@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-02-18"
-  closing: null
+  closing: "1937-02-28"
 counts:
   previews: null
   performances: 5
@@ -22,7 +22,7 @@ venues:
     - name: "Vanderbilt Theatre"
       city: "New York"
       start: "1937-02-18"
-      end: null
+      end: "1937-02-28"
       note: null
   pre_broadway:
     flagged: false
@@ -115,90 +115,54 @@ people:
       role: "composer (incidental music)"
       name: "Phyllis Flanigan"
       person_id: "90039"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Phyllis Flanigan"
+      person_id: "90039"
     - department: "direction"
       role: "director (staging)"
       name: "Robert Bell"
       person_id: "93755"
+    - department: "direction"
+      role: "Staging"
+      name: "Robert Bell"
+      person_id: "93755"
+    - department: "direction"
+      role: "Symphonic Quartette Director"
+      name: "Maurice Nitke"
+      person_id: "77205"
     - department: "design"
       role: "scenic designer"
+      name: "Louis Kennel"
+      person_id: "69152"
+    - department: "design"
+      role: "Scenic Design"
       name: "Louis Kennel"
       person_id: "69152"
   producers:
     - role: "producer"
       name: "Barbara Robbins"
       person_id: "8365"
+    - role: "Producer"
+      name: "Barbara Robbins"
+      person_id: "8365"
   crew: []
   orchestra: []
   replacements: []
 box_office:
-  source: "playbill-weekly+corgis-broadway-weekly"
-  first_week: "1997-04-20"
-  last_week: "1997-06-29"
-  weeks: 11
-  total_gross: 1493967
-  total_attendance: 39976
-  total_performances: 72
-  average_ticket: 37.37
-  average_capacity_pct: 92.8
-  best_week: "1997-06-08"
-  best_week_gross: 153100
-  coverage_end: "2026-11-22"
-  weekly:
-    - week: "1997-04-20"
-      gross: 86522
-      attendance: 2371
-      capacity_pct: 79.19
-      performances: 0
-    - week: "1997-04-27"
-      gross: 114749
-      attendance: 3316
-      capacity_pct: 83.07
-      performances: 0
-    - week: "1997-05-04"
-      gross: 123098
-      attendance: 3284
-      capacity_pct: 82.26
-      performances: 8
-    - week: "1997-05-11"
-      gross: 146065
-      attendance: 3814
-      capacity_pct: 95.54
-      performances: 8
-    - week: "1997-05-18"
-      gross: 149466
-      attendance: 3850
-      capacity_pct: 96.44
-      performances: 8
-    - week: "1997-05-25"
-      gross: 151533
-      attendance: 3888
-      capacity_pct: 97.39
-      performances: 8
-    - week: "1997-06-01"
-      gross: 136961
-      attendance: 3880
-      capacity_pct: 97.19
-      performances: 8
-    - week: "1997-06-08"
-      gross: 153100
-      attendance: 3908
-      capacity_pct: 97.9
-      performances: 8
-    - week: "1997-06-15"
-      gross: 151575
-      attendance: 3964
-      capacity_pct: 99.3
-      performances: 8
-    - week: "1997-06-22"
-      gross: 149483
-      attendance: 3992
-      capacity_pct: 100.0
-      performances: 8
-    - week: "1997-06-29"
-      gross: 131415
-      attendance: 3709
-      capacity_pct: 92.91
-      performances: 8
+  source: null
+  first_week: null
+  last_week: null
+  weeks: 0
+  total_gross: null
+  total_attendance: null
+  total_performances: null
+  average_ticket: null
+  average_capacity_pct: null
+  best_week: null
+  best_week_gross: null
+  coverage_end: null
+  weekly: []
 wikipedia:
   title: "London Assurance"
   url: "https://en.wikipedia.org/wiki/London_Assurance"
@@ -215,12 +179,13 @@ adaptations: []
 recordings: []
 flags:
   - "no-understudies"
+  - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
+  - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -237,9 +202,6 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill-weekly+corgis-broadway-weekly"
-    fields:
-      - "box_office"
 ---
 
 # London Assurance
@@ -256,12 +218,13 @@ London Assurance (originally titled Out of Town) is a five-act comedy co-authore
 | --- | --- |
 | Opened | 1937-02-18 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-02-28 |
 | Performances | 5 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Vanderbilt Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -289,28 +252,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Phyllis Flanigan |
 | composer (incidental music) | Phyllis Flanigan |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | Robert Bell |
+| Symphonic Quartette Director | Maurice Nitke |
 | director (staging) | Robert Bell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Louis Kennel |
 | scenic designer | Louis Kennel |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Barbara Robbins |
 | producer | Barbara Robbins |
 
 ## Stage Crew
@@ -325,24 +297,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Lyrics | Ethel Barrymore Colt |
+| Writer | Dion Boucicault |
 | playwright | Dion Boucicault |
 
 ## Box Office
 
-| Field | Value |
-| --- | --- |
-| Reported weeks | 11 |
-| First report | 1997-04-20 |
-| Last report | 1997-06-29 |
-| Total gross | $1,493,967 |
-| Paid attendance | 39,976 |
-| Reported performances | 72 |
-| Average ticket | $37.37 |
-| Average capacity | 92.8% |
-| Best week | 1997-06-08 · $153,100 |
-
-The full weekly series is embedded in `box_office.weekly` in the front matter.
-The weekly source ends on 2026-11-22; later weeks are not recorded.
+No weekly grosses recorded. The weekly table begins in 1990, so earlier productions need trade-paper or newspaper sourcing.
 
 ## Awards
 
@@ -366,19 +327,18 @@ Max prevents the duel and Grace insists on going through with the marriage to Si
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
+- No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`
+Flags: `no-understudies`, `no-box-office`
 
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [London Assurance](https://en.wikipedia.org/wiki/London_Assurance) (CC BY-SA).
-- `playbill-weekly+corgis-broadway-weekly` — weekly Broadway box-office reports.

@@ -164,6 +164,10 @@ people:
       role: "director (staging)"
       name: "Herbert Berghof"
       person_id: "46528"
+    - department: "direction"
+      role: "Staging"
+      name: "Herbert Berghof"
+      person_id: "46528"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -176,10 +180,25 @@ people:
       role: "costume designer"
       name: "Irene Sharaff"
       person_id: "48549"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Irene Sharaff"
+      person_id: "48549"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Hassard Short"
+      person_id: "44615"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Refugee Artists Group"
+      person_id: "pbp-therefugeeartistsgroup"
   crew: []
   orchestra: []
   replacements: []
@@ -245,6 +264,7 @@ sources:
 | --- | --- |
 | Opened | 1939-06-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1939-08-26 |
 | Performances | 79 |
 | Intermissions | 0 |
@@ -285,6 +305,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -293,12 +317,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Herbert Berghof |
 | director (staging) | Herbert Berghof |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Irene Sharaff |
+| Lighting Design | Hassard Short |
+| Scenic Design | Donald Oenslager |
 | costume designer | Irene Sharaff |
 | lighting designer | Hassard Short |
 | scenic designer | Donald Oenslager |
@@ -307,6 +335,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Refugee Artists Group |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Stage Crew
@@ -321,6 +350,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Adaptation of Book | Eva Franklin, Hugo Hauff, John Latouche |
+| Book | David Gregory, Hans Weigel, Jura Soyfer, Lothar Metzl, Peter Hammerschlag, Werner Michel |
+| Featured Songs | Jimmy Berg, Otto Andreas, Walter Drix, Werner Michel |
+| Production Supervisor | Charles Friedman |
 | bookwriter | Hans Weigel |
 | production supervisor | Charles Friedman |
 

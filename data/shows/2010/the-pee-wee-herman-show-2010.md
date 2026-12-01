@@ -13,8 +13,8 @@ dates:
   opening: "2010-11-11"
   closing: "2011-01-02"
 counts:
-  previews: null
-  performances: 0
+  previews: 18
+  performances: 62
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -163,7 +163,81 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Pee-Wee Herman"
+      performer: "Paul Reubens"
+      person_id: "87937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Voice [Chairy, Magic Screen, Ginger, Fish, Flowers]"
+      performer: "Lexy Fridell"
+      person_id: "67091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sergio"
+      performer: "Jesse Garcia"
+      person_id: "55103"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Firefighter; Voice [Conky, Clocky, Fish, Randy, Shamwow]"
+      performer: "Josh Meyers"
+      person_id: "60316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jambi; Voice [Pterri]"
+      performer: "John Paragon"
+      person_id: "58299"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bear; Voice [Mr. Window, Randy, Flowers]"
+      performer: "Drew Powell"
+      person_id: "25830"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "King of Cartoons; Voice [Globey, Mr. Knucklehead, Flowers]"
+      performer: "Lance Roberts"
+      person_id: "64562"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Puppeteer"
+      performer: "Jessica Scott"
+      person_id: "pbp-jessicascott"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Miss Yvonne"
+      performer: "Lexy Fridell"
+      person_id: "67091"
+      covers: null
+      start: null
+      end: null
+    - character: "Bear; Cowboy Curtis; King of Cartoons; Sergio; Voices"
+      performer: "Caesar Samayoa"
+      person_id: "13961"
+      covers: null
+      start: null
+      end: null
+    - character: "Firefighter; Jambi; Mailman Mike"
+      performer: "Drew Powell"
+      person_id: "25830"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -183,6 +257,22 @@ people:
       role: "choreographer"
       name: "Wendy Seyb"
       person_id: "109712"
+    - department: "direction"
+      role: "Director"
+      name: "Alex Timbers"
+      person_id: "2555"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Wendy Seyb"
+      person_id: "109712"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Ian Unterman"
+      person_id: "47965"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jeremy Bloom"
+      person_id: "pbp-jeremybloom"
     - department: "design"
       role: "costume designer"
       name: "Ann Closs Farley"
@@ -231,6 +321,54 @@ people:
       role: "hair and wig designer"
       name: "Ve Neill"
       person_id: "106767"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Korins"
+      person_id: "21926"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Closs Farley"
+      person_id: "5219"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jeff Croiter"
+      person_id: "54159"
+    - department: "design"
+      role: "Sound Design"
+      name: "ML Dogg"
+      person_id: "70879"
+    - department: "design"
+      role: "Projection Design"
+      name: "Jacob Daniel Pinholster"
+      person_id: "50867"
+    - department: "design"
+      role: "Mr. Reubens' Make-Up/Hair/Wig Design"
+      name: "Ve Neill"
+      person_id: "106767"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Rod Lemmond"
+      person_id: "95261"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Grant WS Yeager"
+      person_id: "41834"
+    - department: "design"
+      role: "Associate Projection Designer"
+      name: "Daniel Brodie"
+      person_id: "20870"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Kharen Zeunert"
+      person_id: "63747"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Price Johnston"
+      person_id: "90398"
+    - department: "design"
+      role: "Assistant Projection Designer"
+      name: "Micah Stieglitz"
+      person_id: "pbp-micahstieglitz"
   producers:
     - role: "producer"
       name: "Brian Zeilinger"
@@ -238,6 +376,51 @@ people:
     - role: "associate producer"
       name: "Jared Geller"
       person_id: "53064"
+    - role: "Lead Producer"
+      name: "Scott Sanders"
+      person_id: "99053"
+    - role: "Producer"
+      name: "Allan S. Gordon"
+      person_id: "pbp-allansgordon"
+    - role: "Producer"
+      name: "Adam S. Gordon"
+      person_id: "pbp-adamsgordon"
+    - role: "Producer"
+      name: "Elan McAllister"
+      person_id: "pbp-elanmcallister"
+    - role: "Producer"
+      name: "Roy Miller"
+      person_id: "96585"
+    - role: "Producer"
+      name: "Carol R Fineman"
+      person_id: "14804"
+    - role: "Producer"
+      name: "Zeilinger Productions"
+      person_id: "112536"
+    - role: "Producer"
+      name: "Radio Mouse Entertainment"
+      person_id: "pbp-radiomouseentertainment"
+    - role: "Producer"
+      name: "StylesFour Productions"
+      person_id: "pbp-stylesfourproductions"
+    - role: "Producer"
+      name: "Randy Donaldson"
+      person_id: "91360"
+    - role: "Producer"
+      name: "Timothy Laczynski"
+      person_id: "pbp-timothylaczynski"
+    - role: "Associate Producer"
+      name: "David J Foster"
+      person_id: "21878"
+    - role: "Associate Producer"
+      name: "Jared Geller"
+      person_id: "53064"
+    - role: "Associate Producer"
+      name: "Kelly Bush"
+      person_id: "pbp-kellybush"
+    - role: "Associate Producer"
+      name: "Anne Caruso"
+      person_id: "pbp-annecaruso"
   crew:
     - role: "stage manager"
       name: "James D Latus"
@@ -245,8 +428,18 @@ people:
     - role: "production stage manager"
       name: "Lois L Griffing"
       person_id: "68347"
+    - role: "Production Stage Manager"
+      name: "Lois Griffing"
+      person_id: "68329"
+    - role: "Stage Manager"
+      name: "James Latus"
+      person_id: "51788"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Lute Breuer"
+      person_id: "pbp-lutebreuer"
+      character: "Puppeteer; Puppeteer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2010-10-31"
@@ -326,10 +519,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -358,8 +549,9 @@ sources:
 | --- | --- |
 | Opened | 2010-11-11 |
 | Previewed from | 2010-10-26 |
+| Previews | 18 |
 | Closed | 2011-01-02 |
-| Performances | unknown |
+| Performances | 62 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Stephen Sondheim Theatre, New York |
@@ -374,12 +566,17 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Bear | Drew Powell |
+| Bear; Voice [Mr. Window, Randy, Flowers] | Drew Powell |
 | Cowboy Curtis | Phil LaMarr |
+| Firefighter; Voice [Conky, Clocky, Fish, Randy, Shamwow] | Josh Meyers |
 | Jambi the Genie | John Paragon |
+| Jambi; Voice [Pterri] | John Paragon |
 | King of Cartoons | Lance Roberts |
+| King of Cartoons; Voice [Globey, Mr. Knucklehead, Flowers] | Lance Roberts |
 | Mailman Mike | John Moody |
 | Miss Yvonne | Lynne Marie Stewart |
 | Pee-wee Herman | Paul Reubens |
+| Pee-Wee Herman | Paul Reubens |
 | Puppeteer | Chris de+Ville |
 | Puppeteer | Eric Novak |
 | Puppeteer | Amanda Villalobos |
@@ -388,16 +585,29 @@ No pre-Broadway engagement recorded.
 | Puppeteer | Matt Leabo |
 | Puppeteer | Adam Pagdon |
 | Puppeteer | Oliver Dalzell |
+| Puppeteer | Jessica Scott |
+| Sergio | Jesse Garcia |
 | Sergio the Handyman | Jesse Garcia |
 | Voice | Ceasar Samayoa |
 | Voice | Josh Meyers |
 | Voice | Lexy Fridell |
+| Voice [Chairy, Magic Screen, Ginger, Fish, Flowers] | Lexy Fridell |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bear; Cowboy Curtis; King of Cartoons; Sergio; Voices | Caesar Samayoa | Understudy/Swing |
+| Firefighter; Jambi; Mailman Mike | Drew Powell | Understudy/Swing |
+| Miss Yvonne | Lexy Fridell | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Puppeteer; Puppeteer | Lute Breuer | Replacement Performer |
 
 ## Music
 
@@ -409,6 +619,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jeremy Bloom |
+| Associate Director | Ian Unterman |
+| Choreographer | Wendy Seyb |
+| Director | Alex Timbers |
 | associate director | Ian Unterman |
 | choreographer | Wendy Seyb |
 | director | Alex Timbers |
@@ -417,6 +631,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Kharen Zeunert |
+| Assistant Projection Designer | Micah Stieglitz, Price Johnston |
+| Associate Lighting Designer | Grant WS Yeager |
+| Associate Projection Designer | Daniel Brodie |
+| Associate Scenic Designer | Rod Lemmond |
+| Costume Design | Ann Closs Farley |
+| Lighting Design | Jeff Croiter |
+| Mr. Reubens' Make-Up/Hair/Wig Design | Ve Neill |
+| Projection Design | Jacob Daniel Pinholster |
+| Scenic Design | David Korins |
+| Sound Design | ML Dogg |
 | assistant costume designer | Kharen Zeunert |
 | assistant projection designer | Price Johnston |
 | associate lighting designer | Grant Yaeger |
@@ -434,6 +659,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Associate Producer | Anne Caruso, David J Foster, Jared Geller, Kelly Bush |
+| Company Manager | Doug Gaeta |
+| General Manager | RichardsCliman Inc |
+| General Press Representative | ID, The Hartman Group |
+| Lead Producer | Scott Sanders |
+| Marketing/Promotions | TEAM Services |
+| NY Casting | Carrie Gardner |
+| Press Representative | Michael Hartman, Michelle Bergmann, Tom D'Ambrosio |
+| Producer | Adam S. Gordon, Allan S. Gordon, Carol R Fineman, Elan McAllister, Radio Mouse Entertainment, Randy Donaldson, Roy Miller, StylesFour Productions, Timothy Laczynski, Zeilinger Productions |
 | advertising | Inc. Spotco |
 | associate producer | Jared Geller |
 | casting (ny) | Carrie Gardner C.S.A. |
@@ -448,6 +683,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Lois Griffing |
+| Stage Manager | James Latus |
 | production stage manager | Lois L Griffing |
 | stage manager | James D Latus |
 
@@ -459,6 +696,17 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Material | John Paragon |
+| Cartoon and Film Consultant | Prudence Fenton |
+| Creator and Conceiver | Paul Reubens |
+| Design Consultant | Jimmy Cuomo |
+| Key Art | Mixed Business |
+| Music | Jay Cotton |
+| Playwright | Bill Steinkellner, Paul Reubens |
+| Puppet Captain | Adam Pagdon |
+| Puppet Company | Chiodo Bros. Productions, Inc. |
+| Puppetry | Basil Twist |
+| Technical Supervisor | Larry Morley, Sam Ellis |
 | cartoon & film consultant | Prudence Fenton |
 | conceiver | Paul Reubens |
 | design consultant | Jimmy Cuomo |
@@ -500,14 +748,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-wikipedia-match`
+Flags: `no-wikipedia-match`
 
 ## Sources
 

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1985-09-21"
   opening: "1985-10-10"
   closing: "1985-12-15"
 counts:
-  previews: null
+  previews: 22
   performances: 77
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1985-10-10"
       end: "1985-12-15"
@@ -191,7 +191,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Figaro"
+      performer: "Dennis Bailey"
+      person_id: "22998"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Almaviva"
+      performer: "Robertson Carricart"
+      person_id: "95109"
+      covers: null
+      start: null
+      end: null
+    - character: "Cherubino; Fanchette"
+      performer: "Francine Forbes"
+      person_id: "34944"
+      covers: null
+      start: null
+      end: null
+    - character: "Gripe-Soleil"
+      performer: "David Giella"
+      person_id: "21768"
+      covers: null
+      start: null
+      end: null
+    - character: "Countess"
+      performer: "Paula Redinger"
+      person_id: "88170"
+      covers: null
+      start: null
+      end: null
+    - character: "Marceline"
+      performer: "Connie Roderick"
+      person_id: "19468"
+      covers: null
+      start: null
+      end: null
+    - character: "Antonio; Bazile; Dr. Bartholo"
+      performer: "Luke Sickle"
+      person_id: "70171"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -203,6 +245,14 @@ people:
       role: "composer (incidental music)"
       name: "Richard Peaslee"
       person_id: "93038"
+    - department: "music"
+      role: "Musical Director"
+      name: "Donald York"
+      person_id: "24412"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Richard Peaslee"
+      person_id: "93038"
     - department: "direction"
       role: "director"
       name: "Andrei Serban"
@@ -211,6 +261,22 @@ people:
       role: "assistant director"
       name: "Charles Otte"
       person_id: "16810"
+    - department: "direction"
+      role: "Director"
+      name: "Andrei Serban"
+      person_id: "4630"
+    - department: "direction"
+      role: "Skate Choreography"
+      name: "Debbie Merrill"
+      person_id: "22636"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Charles Otte"
+      person_id: "16810"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
     - department: "design"
       role: "scenic designer"
       name: "Beni Montresor"
@@ -219,14 +285,36 @@ people:
       role: "wig designer"
       name: "Paul Huntley"
       person_id: "87708"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Costume Design"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Beni Montresor"
+      person_id: "9367"
+    - department: "design"
+      role: "Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
       name: "Michael F Ritchie"
       person_id: "78646"
+    - role: "Production Stage Manager"
+      name: "Michael Ritchie"
+      person_id: "79112"
   orchestra: []
   replacements: []
 box_office:
@@ -342,11 +430,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -373,7 +458,7 @@ sources:
 
 # The Marriage of Figaro
 
-*Original play · opened 10 October 1985 at the Circle in the Square (Broadway), New York*
+*Original play · opened 10 October 1985 at the Circle in the Square Theatre, New York*
 
 ## Summary
 
@@ -386,12 +471,13 @@ The Marriage was written as a sequel to The Barber. In his preface to the play, 
 | Field | Value |
 | --- | --- |
 | Opened | 1985-10-10 |
-| Previewed from | — |
+| Previewed from | 1985-09-21 |
+| Previews | 22 |
 | Closed | 1985-12-15 |
 | Performances | 77 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -430,12 +516,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Antonio; Bazile; Dr. Bartholo | Luke Sickle | Understudy/Swing |
+| Cherubino; Fanchette | Francine Forbes | Understudy/Swing |
+| Count Almaviva | Robertson Carricart | Understudy/Swing |
+| Countess | Paula Redinger | Understudy/Swing |
+| Figaro | Dennis Bailey | Understudy/Swing |
+| Gripe-Soleil | David Giella | Understudy/Swing |
+| Marceline | Connie Roderick | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Richard Peaslee |
+| Musical Director | Donald York |
 | composer (incidental music) | Richard Peaslee |
 | musical director | Donald York |
 
@@ -443,6 +543,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Assistant Director | Charles Otte |
+| Director | Andrei Serban |
+| Skate Choreography | Debbie Merrill |
 | assistant director | Charles Otte |
 | director | Andrei Serban |
 
@@ -450,6 +554,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Beni Montresor |
+| Lighting Design | Beni Montresor |
+| Scenic Design | Beni Montresor |
+| Wig Design | Paul Huntley |
 | scenic designer | Beni Montresor |
 | wig designer | Paul Huntley |
 
@@ -457,6 +565,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | The Golden Group |
+| Casting | Hughes / Moss Casting |
+| Circle in the Square Press Representative | William Schelble |
+| Circle in the Square Senior Press Agent | Merle Debuskey |
+| Company Manager | William Conn |
+| Producer | Circle in the Square |
 | advertising | The Golden Group |
 | casting | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | circle in the square press representative | William Schelble |
@@ -468,6 +582,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Michael Ritchie |
 | production stage manager | Michael F Ritchie |
 
 ## Orchestra
@@ -478,6 +593,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptor | Richard Nelson |
+| Translator | Richard Nelson |
+| Writer | Pierre Augustin Beaumarchais |
 | playwright | Pierre Augustin Beaumarchais |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -519,13 +637,9 @@ The play is set at the castle of Aguas Frescas, three leagues from Seville.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

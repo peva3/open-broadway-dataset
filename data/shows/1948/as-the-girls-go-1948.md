@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1948-11-13"
+      end: "1950-01-14"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1948-11-13"
-        end: "1950-01-14"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -548,7 +548,341 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Lucille Thompson Wellington"
+      performer: "Irene Rich"
+      person_id: "48538"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jeanette Aquilina"
+      person_id: "53857"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secret Service Woman; Show Girl"
+      performer: "Truly Barbara"
+      person_id: "106267"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Daughters of the Boston Tea Party\""
+      performer: "Lois Bolton"
+      person_id: "68301"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "White House Visitor"
+      performer: "John Brophy"
+      person_id: "56974"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kenny Wellington"
+      performer: "Bill Callahan"
+      person_id: "11066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Carmina Cansino"
+      person_id: "14650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Charles Chartier"
+      person_id: "16073"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Babs Claire"
+      person_id: "8046"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Peter Conlow"
+      person_id: "89075"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Blinky Joe"
+      performer: "Dick Dana"
+      person_id: "23454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "James Elsegood"
+      person_id: "51479"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Yvette Fairhill"
+      person_id: "112372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Christina Frerichs"
+      person_id: "17860"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Pearl Hacker"
+      person_id: "88375"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Pauline Hahn"
+      person_id: "88261"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Diane; Show Girl"
+      performer: "Mildred Hughes"
+      person_id: "79783"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Swenson"
+      performer: "Cavada Humphrey"
+      person_id: "15536"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Patty Ann Jackson"
+      person_id: "87382"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Frances Krell"
+      person_id: "34708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Member of \"Daughters of the Boston Tea Party\""
+      performer: "Marjorie Leach"
+      person_id: "74430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Floyd Robinson; President of Potomac College; Singing Ensemble"
+      performer: "Douglas Luther"
+      person_id: "25705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Jonathan Marlowe"
+      person_id: "59167"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Norma Marlowe"
+      person_id: "85316"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Abbe Marshall"
+      person_id: "517"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "George Morris"
+      person_id: "39154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Toni Parker"
+      person_id: "105807"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Daphne; Show Girl"
+      performer: "Dorothea Pinto"
+      person_id: "24819"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Photographer"
+      performer: "William Reedy"
+      person_id: "111372"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Bobby Roberts"
+      person_id: "12329"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Ross Miller; Singing Ensemble"
+      performer: "Jack Russell"
+      person_id: "50622"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Eugene Schwab"
+      person_id: "32442"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Guard; Singing Ensemble"
+      performer: "Jack Sheehan"
+      person_id: "50651"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Photographer"
+      performer: "Kenneth Spaulding"
+      person_id: "63454"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Singing Ensemble"
+      performer: "Curt Stafford"
+      person_id: "20120"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Child"
+      performer: "Eugene Steiner"
+      person_id: "32451"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Jo Sullivan"
+      person_id: "55782"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary; Show Girl"
+      performer: "Ruth Thomas"
+      person_id: "97445"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy Robinson"
+      performer: "Betty Jane Watson"
+      person_id: "10660"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Darlene; Show Girl"
+      performer: "Rosemary Williamson"
+      person_id: "96314"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Mickey Wellington"
+      performer: "Marlene Cameron"
+      person_id: "74875"
+      covers: null
+      start: null
+      end: null
+    - character: "Kathy Robinson"
+      performer: "Carmina Cansino"
+      person_id: "14650"
+      covers: null
+      start: null
+      end: null
+    - character: "Barber"
+      performer: "Dick Dana"
+      person_id: "23454"
+      covers: null
+      start: null
+      end: null
+    - character: "Lucille Thompson Wellington"
+      performer: "Claire Louise Evans"
+      person_id: "18378"
+      covers: null
+      start: null
+      end: null
+    - character: "Kathy Robinson"
+      performer: "Ellen McCown"
+      person_id: "29974"
+      covers: null
+      start: null
+      end: null
+    - character: "Blinky Joe"
+      performer: "Jack Russell"
+      person_id: "50622"
+      covers: null
+      start: null
+      end: null
+    - character: "Tommy Wellington"
+      performer: "Clifford Sales"
+      person_id: "19110"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Swenson"
+      performer: "Diane Sinclair"
+      person_id: "23410"
+      covers: null
+      start: null
+      end: null
+    - character: "Kenny Wellington"
+      performer: "Kenneth Spaulding"
+      person_id: "63454"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -568,6 +902,14 @@ people:
       role: "orchestrator"
       name: "Ted Royal"
       person_id: "103270"
+    - department: "music"
+      role: "Conductor"
+      name: "Max Meth"
+      person_id: "77372"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Ted Royal"
+      person_id: "103270"
     - department: "direction"
       role: "choreographer"
       name: "Hermes Pan"
@@ -576,12 +918,31 @@ people:
       role: "director (staging)"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "direction"
+      role: "Vocal Director"
+      name: "Hugh Martin"
+      person_id: "47705"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hermes Pan"
+      person_id: "46870"
     - department: "design"
       role: "costume designer"
       name: "Oleg Cassini"
       person_id: "85710"
+    - department: "design"
+      role: "Costume Design"
+      name: "Oleg Cassini"
+      person_id: "85710"
   producers:
     - role: "producer"
+      name: "Michael Todd"
+      person_id: "79229"
+    - role: "Producer"
       name: "Michael Todd"
       person_id: "79229"
   crew:
@@ -597,8 +958,52 @@ people:
     - role: "assistant stage manager"
       name: "Freddie Nay"
       person_id: "36758"
+    - role: "Production Manager"
+      name: "Frank Hall"
+      person_id: "35527"
+    - role: "Prodiction Stage Manager"
+      name: "David Jones"
+      person_id: "21893"
+    - role: "Associate Stage Manager"
+      name: "Frank Coletti"
+      person_id: "35308"
+    - role: "Assistant Stage Manager"
+      name: "Fred Nay"
+      person_id: "36568"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Richard Case"
+      person_id: "92582"
+      character: "Child"
+    - role: "Replacement Performer"
+      name: "Virginia Harriot"
+      person_id: "107895"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Raymond Johnson"
+      person_id: "91737"
+      character: "Dancing Ensemble"
+    - role: "Replacement Performer"
+      name: "Fran Warren"
+      person_id: "34501"
+      character: "Kathy Robinson"
+    - role: "Replacement Performer"
+      name: "George Morris"
+      person_id: "39154"
+      character: "Secret Service Man"
+    - role: "Replacement Performer"
+      name: "June Kirby"
+      person_id: "61448"
+      character: "Show Girl"
+    - role: "Replacement Performer"
+      name: "Beverly Purvin"
+      person_id: "10956"
+      character: "Singing Ensemble"
+    - role: "Replacement Performer"
+      name: "Larry Laurence"
+      person_id: "64739"
+      character: "Singing Ensemble"
 box_office:
   source: null
   first_week: null
@@ -643,18 +1048,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -675,7 +1075,7 @@ sources:
 
 # As the Girls Go
 
-*Original musical · opened 13 November 1948 at the Winter Garden Theatre, London*
+*Original musical · opened 13 November 1948 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -688,46 +1088,76 @@ After an out-of-town tryout at the Opera House in Boston in October 1948, the or
 | --- | --- |
 | Opened | 1948-11-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1950-01-14 |
 | Performances | 414 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1948-11-13 | 1950-01-14 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Barber | Hobart Cavanaugh |
+| Blinky Joe | Dick Dana |
+| Butler; Singing Ensemble | Curt Stafford |
 | Child | Clifford Sales |
+| Child | Eugene Steiner |
+| Child | Jonathan Marlowe |
 | Child | Marlene Cameron |
+| Child | Norma Marlowe |
+| Child | Pauline Hahn |
+| Dancing Ensemble | Toni Parker |
+| Dancing Ensemble | Yvette Fairhill |
+| Dancing Ensemble | Bobby Roberts |
+| Dancing Ensemble | Carmina Cansino |
+| Dancing Ensemble | Charles Chartier |
+| Dancing Ensemble | Christina Frerichs |
 | Dancing Ensemble | Diane Sinclair |
+| Dancing Ensemble | Eugene Schwab |
+| Dancing Ensemble | Frances Krell |
 | Dancing Ensemble | Ila McAvoy |
 | Dancing Ensemble | James Brock |
+| Dancing Ensemble | James Elsegood |
+| Dancing Ensemble | Jeanette Aquilina |
 | Dancing Ensemble | Jessie Elliott |
 | Dancing Ensemble | Joseph Schenck |
 | Dancing Ensemble | Joyce Reedy |
 | Dancing Ensemble | Larry Villani |
 | Dancing Ensemble | Arline Castle |
 | Dancing Ensemble | Margaret Jean Klein |
+| Dancing Ensemble | Babs Claire |
 | Dancing Ensemble | Norma Thornton |
 | Dancing Ensemble | Pat Marlowe |
+| Dancing Ensemble | Patty Ann Jackson |
+| Dancing Ensemble | Peter Conlow |
+| Dancing Ensemble; Photographer | William Reedy |
+| Dancing Ensemble; Photographer | Kenneth Spaulding |
+| Daphne; Show Girl | Dorothea Pinto |
 | Darlene | Rosemary Williamson |
+| Darlene; Show Girl | Rosemary Williamson |
+| Diane; Show Girl | Mildred Hughes |
+| Floyd Robinson; President of Potomac College; Singing Ensemble | Douglas Luther |
 | Guard | Jack Russell |
 | Guard | John Sheehan |
+| Guard; Ross Miller; Singing Ensemble | Jack Russell |
+| Guard; Singing Ensemble | Jack Sheehan |
+| Kathy Robinson | Betty Jane Watson |
 | Kathy Robinson | Ellen McCown |
+| Kenny Wellington | Bill Callahan |
+| Lucille Thompson Wellington | Irene Rich |
 | Member of "Daughters of the Boston Tea Party" | Claire Grenville |
 | Member of "Daughters of the Boston Tea Party" | Claire Louise Evans |
+| Member of "Daughters of the Boston Tea Party" | Lois Bolton |
+| Member of "Daughters of the Boston Tea Party" | Marjorie Leach |
 | Mickey Wellington | Betty Lou Barto |
+| Miss Swenson | Cavada Humphrey |
 | Performer | Toni Parker |
 | Performer | Betty Jane Watson |
 | Performer | Bill Callahan |
@@ -766,6 +1196,8 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Premiere Danseuse | Kathryn Lee |
 | Secret Service Man | Gregg Sherwood |
 | Secret Service Woman | June Kirby |
+| Secret Service Woman; Show Girl | Truly Barbara |
+| Secretary; Show Girl | Ruth Thomas |
 | Show Girl | Truly Barbara |
 | Show Girl | Mickey Miller |
 | Show Girl | Pat Gaston |
@@ -775,23 +1207,53 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Singing Ensemble | Dean Campbell |
 | Singing Ensemble | Douglas Luther |
 | Singing Ensemble | Ellen McCowan |
+| Singing Ensemble | George Morris |
+| Singing Ensemble | Abbe Marshall |
+| Singing Ensemble | Jo Sullivan |
 | Singing Ensemble | John Gray |
 | Singing Ensemble | Judy Sinclair |
 | Singing Ensemble | Lydia Fredericks |
 | Singing Ensemble | Barbara Davis |
+| Singing Ensemble | Pearl Hacker |
 | Tommy Wellington | Donny Harris |
 | Waldo Wellington | Bobby Clark |
+| White House Visitor | John Brophy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barber | Dick Dana | Understudy/Swing |
+| Blinky Joe | Jack Russell | Understudy/Swing |
+| Kathy Robinson | Carmina Cansino | Understudy/Swing |
+| Kathy Robinson | Ellen McCown | Understudy/Swing |
+| Kenny Wellington | Kenneth Spaulding | Understudy/Swing |
+| Lucille Thompson Wellington | Claire Louise Evans | Understudy/Swing |
+| Mickey Wellington | Marlene Cameron | Understudy/Swing |
+| Miss Swenson | Diane Sinclair | Understudy/Swing |
+| Tommy Wellington | Clifford Sales | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Child | Richard Case | Replacement Performer |
+| Dancing Ensemble | Virginia Harriot | Replacement Performer |
+| Dancing Ensemble | Raymond Johnson | Replacement Performer |
+| Kathy Robinson | Fran Warren | Replacement Performer |
+| Secret Service Man | George Morris | Replacement Performer |
+| Show Girl | June Kirby | Replacement Performer |
+| Singing Ensemble | Beverly Purvin | Replacement Performer |
+| Singing Ensemble | Larry Laurence | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Max Meth |
+| Orchestrations | Ted Royal |
 | conductor | Max Meth |
 | lyricist | Harold Adamson |
 | musical director | Hugh Martin |
@@ -801,6 +1263,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hermes Pan |
+| Staging | Howard Bay |
+| Vocal Director | Hugh Martin |
 | choreographer | Hermes Pan |
 | director (staging) | Howard Bay |
 
@@ -808,12 +1273,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Oleg Cassini |
 | costume designer | Oleg Cassini |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner |
+| General Manager | Ben F Stein |
+| General Press Representative | Bill Doll |
+| Press Representative | Byron Bentley, Dick Williams, Michael O'Shea |
+| Producer | Michael Todd |
 | advertising | Lawrence Weiner |
 | general manager | Ben F Stein |
 | general press representative | Bill Doll |
@@ -824,6 +1295,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Fred Nay |
+| Associate Stage Manager | Frank Coletti |
+| Prodiction Stage Manager | David Jones |
+| Production Manager | Frank Hall |
 | assistant stage manager | Freddie Nay |
 | associate stage manager | Frank Coletti |
 | production manager | Frank Hall |
@@ -837,6 +1312,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | William Roos |
+| Design Assistant to Mr. Bay | Horace Armistead |
+| Lyrics | Harold Adamson |
+| Music | Jimmy McHugh |
+| Music Arrangements | Hugh Martin |
+| Music Contractor | Jack Saunders |
+| Production Design | Howard Bay |
 | bookwriter | William Roos |
 | music contractor | Jack Saunders |
 | theatre owner / operator | The Shubert Organization |
@@ -866,15 +1348,12 @@ In 1953 (four years ahead), a woman (Lucille Thompson Wellington) is elected Pre
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

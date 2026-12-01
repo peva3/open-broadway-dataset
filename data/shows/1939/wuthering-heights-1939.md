@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1939-04-27"
-  closing: null
+  closing: "1939-05-06"
 counts:
   previews: null
   performances: 12
@@ -22,7 +22,7 @@ venues:
     - name: "Longacre Theatre"
       city: "New York"
       start: "1939-04-27"
-      end: null
+      end: "1939-05-06"
       note: null
   pre_broadway:
     flagged: false
@@ -87,8 +87,22 @@ people:
       role: "director (staging)"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "direction"
+      role: "Staging"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Harry Young"
+      person_id: "44530"
+    - role: "Producer"
+      name: "Robert Henderson"
+      person_id: "94239"
+    - role: "Producer"
       name: "Harry Young"
       person_id: "44530"
   crew: []
@@ -126,7 +140,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -167,12 +180,13 @@ In 2007, Wuthering Heights was selected for preservation in the United States Na
 | --- | --- |
 | Opened | 1939-04-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1939-05-06 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Longacre Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -196,6 +210,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -204,16 +222,20 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Stewart Chaney |
 | director (staging) | Stewart Chaney |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Scenic Design | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Harry Young, Robert Henderson |
 | producer | Harry Young |
 
 ## Stage Crew
@@ -228,6 +250,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| From the Novel by | Emily Brontë |
+| Writer | Randolph Carter |
 | playwright | Randolph Carter |
 
 ## Box Office
@@ -253,7 +277,6 @@ As Ellen finishes her story, Dr. Kenneth arrives and tells Ellen and Lockwood th
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1974-03-01"
   opening: "1974-04-20"
   closing: "1974-05-05"
 counts:
-  previews: null
+  previews: 52
   performances: 20
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Circle in the Square (Broadway)"
+    - name: "Circle in the Square Theatre"
       city: "New York"
       start: "1974-04-20"
       end: "1974-05-05"
@@ -79,6 +79,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Messenger"
+      performer: "Josh Mostel"
+      person_id: "60318"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -87,6 +94,18 @@ people:
       role: "director"
       name: "Gerald Freedman"
       person_id: "39870"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Freedman"
+      person_id: "39870"
+    - department: "direction"
+      role: "Artistic Director"
+      name: "Theodore Mann"
+      person_id: "104166"
+    - department: "direction"
+      role: "Managing Director"
+      name: "Paul Libin"
+      person_id: "87782"
     - department: "design"
       role: "scenic designer"
       name: "Douglas W Schmidt"
@@ -103,12 +122,34 @@ people:
       role: "costume designer"
       name: "Theoni V Aldredge"
       person_id: "104224"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Douglas W Schmidt"
+      person_id: "25760"
+    - department: "design"
+      role: "Costume Design"
+      name: "Theoni V Aldredge"
+      person_id: "104224"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Martin Aronstein"
+      person_id: "75210"
+    - department: "design"
+      role: "Hair Design"
+      name: "Roberto Fernandez"
+      person_id: "95099"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Circle in the Square"
+      person_id: "pbp-circleinthesquare"
   crew:
     - role: "production stage manager"
+      name: "Randall Brooks"
+      person_id: "91286"
+    - role: "Production Stage Manager"
       name: "Randall Brooks"
       person_id: "91286"
   orchestra: []
@@ -146,7 +187,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -166,19 +206,20 @@ sources:
 
 # An American Millionaire
 
-*Original play · opened 20 April 1974 at the Circle in the Square (Broadway), New York*
+*Original play · opened 20 April 1974 at the Circle in the Square Theatre, New York*
 
 ## Run
 
 | Field | Value |
 | --- | --- |
 | Opened | 1974-04-20 |
-| Previewed from | — |
+| Previewed from | 1974-03-01 |
+| Previews | 52 |
 | Closed | 1974-05-05 |
 | Performances | 20 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Circle in the Square (Broadway), New York |
+| Broadway theatre | Circle in the Square Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -193,6 +234,7 @@ No pre-Broadway engagement recorded.
 | Debbie Schwab | Linda Eskenas |
 | Jake Jackson | Joseph Bova |
 | Jennifer Schwab | Lee Lawson |
+| Messenger | Josh Mostel |
 | Messenger | Joshua Mostel |
 | Nathaniel Schwab | Paul Sorvino |
 | Professer Bobby Rudetsky | Austin Pendleton |
@@ -203,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -211,12 +257,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Artistic Director | Theodore Mann |
+| Director | Gerald Freedman |
+| Managing Director | Paul Libin |
 | director | Gerald Freedman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Theoni V Aldredge |
+| Hair Design | Roberto Fernandez |
+| Lighting Design | Martin Aronstein |
+| Scenic Design | Douglas W Schmidt |
 | costume designer | Theoni V Aldredge |
 | hair designer | Roberto Fernandez |
 | lighting designer | Martin Aronstein |
@@ -226,6 +279,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Don Josephson, The Blaine Thompson Agency |
+| Company Manager | William Conn |
+| General Press Representative | Merle Debuskey |
+| Press Representative | Susan L Schulman |
+| Producer | Circle in the Square |
 | advertising | Blaine Thompson |
 | company manager | William Conn |
 | general press representative | Merle Debuskey |
@@ -236,6 +294,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Randall Brooks |
 | production stage manager | Randall Brooks |
 
 ## Orchestra
@@ -246,6 +305,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Associate | EJ Oshins |
+| Writer | Murray Schisgal |
 | assistant to mr. freedman | Bolen High |
 | assistant to mr. schmidt | John Beatty |
 | associate to mr. aronstein | Lawrence Metzler |
@@ -272,7 +333,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

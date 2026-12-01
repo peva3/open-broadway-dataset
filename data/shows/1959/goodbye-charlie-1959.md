@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1959-12-16"
       end: "1960-03-19"
@@ -87,6 +87,10 @@ people:
       role: "director"
       name: "George Axelrod"
       person_id: "38314"
+    - department: "direction"
+      role: "Director"
+      name: "George Axelrod"
+      person_id: "38314"
     - department: "design"
       role: "scenic designer"
       name: "Oliver Smith"
@@ -95,8 +99,19 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -104,6 +119,12 @@ people:
       name: "David Gray Jr."
       person_id: "21791"
     - role: "stage manager"
+      name: "Frank Roberts"
+      person_id: "35903"
+    - role: "Production Stage Manager"
+      name: "David Gray Jr."
+      person_id: "21791"
+    - role: "Stage Manager"
       name: "Frank Roberts"
       person_id: "35903"
   orchestra: []
@@ -182,7 +203,7 @@ sources:
 
 # Goodbye Charlie
 
-*Original play · opened 16 December 1959 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 16 December 1959 at the Lyceum Theatre, New York*
 
 ## Summary
 
@@ -194,11 +215,12 @@ Goodbye Charlie is a 1959 play written by George Axelrod. It opened on Broadway 
 | --- | --- |
 | Opened | 1959-12-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-03-19 |
 | Performances | 109 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -223,6 +245,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -231,12 +257,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Axelrod |
 | director | George Axelrod |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | lighting designer | Peggy Clark |
 | scenic designer | Oliver Smith |
 
@@ -244,6 +273,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Michael Goldreyer |
+| General Manager | Herman Bernstein |
+| Press Representative | Abner D Klipstein |
+| Producer | Leland Hayward |
 | company manager | Michael Goldreyer |
 | general manager | Herman Bernstein |
 | press representative | Abner D Klipstein |
@@ -253,6 +286,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | David Gray Jr. |
+| Stage Manager | Frank Roberts |
 | production stage manager | David Gray Jr. |
 | stage manager | Frank Roberts |
 
@@ -264,6 +299,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Miss Bacall's second act dress | Scaasi |
+| Writer | George Axelrod |
 | playwright | George Axelrod |
 | theatre owner / operator | The Shubert Organization |
 

@@ -121,12 +121,68 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Phyllis Wynn"
+      person_id: "90124"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Guy Spaull"
+      person_id: "42378"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barbara Stanton"
+      person_id: "8395"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Turner"
+      person_id: "39508"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Geoffrey Colwyn-Stuart; George Dillon"
+      performer: "William H Bassett"
+      person_id: "110723"
+      covers: null
+      start: null
+      end: null
+    - character: "Ruth Gray"
+      performer: "Virginia Robinson"
+      person_id: "108008"
+      covers: null
+      start: null
+      end: null
+    - character: "Josie Elliot; Norah Elliot"
+      performer: "Barbara Stanton"
+      person_id: "8395"
+      covers: null
+      start: null
+      end: null
+    - character: "Barney Evans; Percy Elliot"
+      performer: "Walter Thomson"
+      person_id: "109332"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "William Gaskill"
+      person_id: "110665"
+    - department: "direction"
+      role: "Staging"
       name: "William Gaskill"
       person_id: "110665"
     - department: "design"
@@ -141,6 +197,18 @@ people:
       role: "scenic designer"
       name: "Stephen Doncaster"
       person_id: "101247"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stephen Doncaster"
+      person_id: "101247"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -148,12 +216,45 @@ people:
     - role: "producer"
       name: "David Merrick"
       person_id: "22057"
+    - role: "Producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - role: "Producer"
+      name: "Norman Twain"
+      person_id: "85512"
+    - role: "Producer"
+      name: "Bernard Miller"
+      person_id: "9653"
   crew:
     - role: "stage manager"
       name: "Leonard Patrick"
       person_id: "66432"
+    - role: "Production Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
+      name: "Cameron MacCardell"
+      person_id: "14046"
+    - role: "Assistant Stage Manager"
+      name: "William H Bassett"
+      person_id: "110723"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "William Swetland"
+      person_id: "111562"
+      character: "Barney Evans; Percy Elliot"
+    - role: "Replacement Performer"
+      name: "Virginia Robinson"
+      person_id: "108008"
+      character: "Josie Elliot; Norah Elliot"
+    - role: "Replacement Performer"
+      name: "William H Bassett"
+      person_id: "110723"
+      character: "Mr. Webb"
 box_office:
   source: null
   first_week: null
@@ -183,11 +284,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -223,6 +322,7 @@ Epitaph for George Dillon is an early John Osborne play, one of two he wrote in 
 | --- | --- |
 | Opened | 1958-11-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-11-22 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -251,12 +351,29 @@ No pre-Broadway engagement recorded.
 | Percy Elliot | Frank Finlay |
 | Ruth Gray | Virginia Robinson |
 | Ruth Gray | Eileen Herlie |
+| Unnamed role | George Turner |
+| Unnamed role | Guy Spaull |
+| Unnamed role | Barbara Stanton |
+| Unnamed role | Phyllis Wynn |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barney Evans; Percy Elliot | Walter Thomson | Understudy/Swing |
+| Geoffrey Colwyn-Stuart; George Dillon | William H Bassett | Understudy/Swing |
+| Josie Elliot; Norah Elliot | Barbara Stanton | Understudy/Swing |
+| Ruth Gray | Virginia Robinson | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Barney Evans; Percy Elliot | William Swetland | Replacement Performer |
+| Josie Elliot; Norah Elliot | Virginia Robinson | Replacement Performer |
+| Mr. Webb | William H Bassett | Replacement Performer |
 
 ## Music
 
@@ -266,12 +383,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | William Gaskill |
 | director (staging) | William Gaskill |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Stephen Doncaster |
 | costume designer | Helene Pons |
 | lighting designer | Ralph Alswang |
 | scenic designer | Stephen Doncaster |
@@ -280,6 +401,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Press Representative | Robert Ganshaw |
+| Company Manager | Harold Kusell |
+| General Manager | Jack Schlissel, Roy A Somlyo |
+| Press Representative | Ben Kornzweig, David Powers, Harvey B Sabinson, Karl N Bernstein, Robert E Feinberg |
+| Producer | Bernard Miller, David Merrick, Joshua Logan, Norman Twain |
 | company manager | Harold Kusell |
 | general manager | Jack Schlissel |
 | press representative | Harvey B Sabinson |
@@ -290,6 +416,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | William H Bassett |
+| Production Stage Manager | Leonard Patrick |
+| Stage Manager | Cameron MacCardell |
 | stage manager | Leonard Patrick |
 
 ## Orchestra
@@ -300,6 +429,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced by Arrangement with | The English Stage Company |
+| Writer | Anthony Creighton, John Osborne |
 | playwright | John Osborne |
 
 ## Box Office
@@ -321,7 +452,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -329,7 +459,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

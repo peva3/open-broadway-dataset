@@ -191,6 +191,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Horace MacNamara"
+      performer: "Clifford Dunstan"
+      person_id: "19072"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Everett Garner"
+      performer: "Albert Henderson"
+      person_id: "2107"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lash Castro"
+      performer: "Brian Keith"
+      person_id: "pbp-briankeith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Booger Lowry"
+      performer: "Charles P Thompson"
+      person_id: "16819"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -203,12 +231,33 @@ people:
       role: "lighting designer"
       name: "Ralph Alswang"
       person_id: "90994"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jocelyn"
+      person_id: "pbp-jocelyn"
   producers:
     - role: "producer"
       name: "Malcolm L Pearson"
       person_id: "71769"
+    - role: "Producer"
+      name: "Courtney Burr"
+      person_id: "19901"
+    - role: "Producer"
+      name: "Malcolm L Pearson"
+      person_id: "71769"
   crew:
     - role: "stage manager"
+      name: "Charles Durand"
+      person_id: "16204"
+    - role: "Stage Manager"
       name: "Charles Durand"
       person_id: "16204"
   orchestra: []
@@ -274,6 +323,7 @@ sources:
 | --- | --- |
 | Opened | 1951-09-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-09-22 |
 | Performances | 4 |
 | Intermissions | 0 |
@@ -290,18 +340,22 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Blaine Rambo | Tommy Allen |
+| Booger Lowry | Charles P Thompson |
 | Booger Lowry | Charles Thompson |
 | Cecil Wulliver | Gene Darfler |
 | Clovis Garrett | Texas Jim Robertson |
 | Dad Offutt | Earl Jay Gilbert |
 | Delbert Moon | Charles Windell |
 | Eddie Todd | Richard Carlyle |
+| Everett Garner | Albert Henderson |
 | Gale Rambo | Margaret Hill |
 | Ginger Hornick | Mary Carver |
 | Harry Crummitt | Donald McClelland |
 | Horace MacNamara | Cliff Dunstan |
+| Horace MacNamara | Clifford Dunstan |
 | Joe Varro | Jim Moreno |
 | Lash Castro | Robert Keith Jr. |
+| Lash Castro | Brian Keith |
 | Lottie Vogel | Edna Preston |
 | Lyman Stack | Alan Jay Schnapier |
 | Mr.Ogilbie | Donald Bain |
@@ -319,6 +373,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -331,6 +389,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Jocelyn |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Ralph Alswang |
 
@@ -338,12 +399,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Courtney Burr, Malcolm L Pearson |
 | producer | Malcolm L Pearson |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Stage Manager | Charles Durand |
 | stage manager | Charles Durand |
 
 ## Orchestra
@@ -354,6 +417,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Kenyon Nicholson |
 | playwright | Kenyon Nicholson |
 
 ## Box Office

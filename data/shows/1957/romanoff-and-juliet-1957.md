@@ -129,8 +129,16 @@ people:
       role: "composer (incidental music)"
       name: "Harold Rome"
       person_id: "43412"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Harold J Rome"
+      person_id: "43326"
     - department: "direction"
       role: "director (staging)"
+      name: "George S Kaufman"
+      person_id: "39348"
+    - department: "direction"
+      role: "Staging"
       name: "George S Kaufman"
       person_id: "39348"
     - department: "design"
@@ -141,11 +149,22 @@ people:
       role: "costume designer"
       name: "Helene Pons"
       person_id: "45824"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jean Denis Malclés"
+      person_id: "53822"
+    - department: "design"
+      role: "Costume Design"
+      name: "Helene Pons"
+      person_id: "45824"
   producers:
     - role: "assistant to the producer"
       name: "David M Pelham"
       person_id: "22018"
     - role: "producer"
+      name: "David Merrick"
+      person_id: "22057"
+    - role: "Producer"
       name: "David Merrick"
       person_id: "22057"
   crew:
@@ -155,8 +174,41 @@ people:
     - role: "stage manager"
       name: "Wood Romoff"
       person_id: "112099"
+    - role: "Production Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "Wood Romoff"
+      person_id: "112099"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Christine Thomas"
+      person_id: "17980"
+      character: "Beulah Moulsworth"
+    - role: "Replacement Performer"
+      name: "George Tyne"
+      person_id: "39510"
+      character: "First Soldier"
+    - role: "Replacement Performer"
+      name: "David White"
+      person_id: "22418"
+      character: "Hooper Moulsworth"
+    - role: "Replacement Performer"
+      name: "Michael Tolan"
+      person_id: "79233"
+      character: "Igor Romanoff"
+    - role: "Replacement Performer"
+      name: "Tamzen Allan"
+      person_id: "pbp-tamzenallan"
+      character: "Jr. Captain Marfa Zlotochienko"
+    - role: "Replacement Performer"
+      name: "Tom Poston"
+      person_id: "105568"
+      character: "The General"
 box_office:
   source: null
   first_week: null
@@ -261,6 +313,7 @@ Ustinov was nominated for Tony Awards for Best Play and Best Actor in Play. In 1
 | --- | --- |
 | Opened | 1957-10-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-09-13 |
 | Performances | 389 |
 | Intermissions | 0 |
@@ -296,22 +349,37 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Beulah Moulsworth | Christine Thomas | Replacement Performer |
+| First Soldier | George Tyne | Replacement Performer |
+| Hooper Moulsworth | David White | Replacement Performer |
+| Igor Romanoff | Michael Tolan | Replacement Performer |
+| Jr. Captain Marfa Zlotochienko | Tamzen Allan | Replacement Performer |
+| The General | Tom Poston | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Harold J Rome |
 | composer (incidental music) | Harold Rome |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | George S Kaufman |
 | director (staging) | George S Kaufman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Helene Pons |
+| Scenic Design | Jean Denis Malclés |
 | costume designer | Helene Pons |
 | scenic designer | Denis Malclés |
 
@@ -319,6 +387,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Paul Groll, Sam Font, Vince McKnight |
+| General Manager | Jack Schlissel |
+| General Press Representative | Bob Ullman, Harvey B Sabinson, Samuel Friedman, Shirley Herz |
+| Press Representative | Bernard Simon, David Powers, Frank Goodman |
+| Producer | David Merrick |
 | assistant to the producer | David M Pelham |
 | company manager | Vince McKnight |
 | general manager | Jack Schlissel |
@@ -330,6 +403,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Olney |
+| Stage Manager | Ben Janney, Wood Romoff |
 | production stage manager | Joseph Olney |
 | stage manager | Wood Romoff |
 
@@ -341,6 +416,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ballads by | Anthony Hopkins, Peter Ustinov |
+| Settings and Lighting Supervisor | Howard Bay |
+| Writer | Peter Ustinov |
 | playwright | Peter Ustinov |
 | theatre owner / operator | The Shubert Organization |
 

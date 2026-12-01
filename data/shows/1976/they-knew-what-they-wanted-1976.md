@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1976-01-16"
   opening: "1976-01-27"
   closing: "1976-03-06"
 counts:
-  previews: null
+  previews: 7
   performances: 23
   intermissions: 0
 runtime_minutes: null
@@ -107,7 +107,31 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Amy"
+      performer: "Linda Carlson"
+      person_id: "67726"
+      covers: null
+      start: null
+      end: null
+    - character: "Joe"
+      performer: "Joel Colodner"
+      person_id: "56567"
+      covers: null
+      start: null
+      end: null
+    - character: "Father McKee; The Doctor"
+      performer: "Pierre Epstein"
+      person_id: "90168"
+      covers: null
+      start: null
+      end: null
+    - character: "Tony"
+      performer: "Clarence Felder"
+      person_id: "18610"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -115,6 +139,18 @@ people:
       role: "director"
       name: "Stephen Porter"
       person_id: "101373"
+    - department: "direction"
+      role: "Director"
+      name: "Stephen Porter"
+      person_id: "101373"
+    - department: "direction"
+      role: "Phoenix Theatre Executive Director"
+      name: "Marilyn S Miller"
+      person_id: "73876"
+    - department: "direction"
+      role: "Phoenix Theatre Producing Director"
+      name: "Daniel Freudenberger"
+      person_id: "20925"
     - department: "design"
       role: "costume designer"
       name: "Albert Wolsky"
@@ -127,10 +163,29 @@ people:
       role: "scenic designer"
       name: "James Tilton"
       person_id: "52223"
+    - department: "design"
+      role: "Scenic Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Lighting Design"
+      name: "James Tilton"
+      person_id: "52223"
+    - department: "design"
+      role: "Costume Design"
+      name: "Albert Wolsky"
+      person_id: "2293"
+    - department: "design"
+      role: "Hair Design"
+      name: "J Roy Helland"
+      person_id: "49744"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Phoenix Theatre"
+      person_id: "103864"
   crew:
     - role: "stage manager"
       name: "Jonathan Penzner"
@@ -138,6 +193,15 @@ people:
     - role: "production manager"
       name: "Robert Beard"
       person_id: "93751"
+    - role: "Production Manager"
+      name: "Robert Beard"
+      person_id: "93751"
+    - role: "Stage Manager"
+      name: "Jonathan Penzner"
+      person_id: "59176"
+    - role: "Stage Manager"
+      name: "Peter DeNicola"
+      person_id: "89106"
   orchestra: []
   replacements: []
 box_office:
@@ -199,11 +263,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -240,7 +301,8 @@ They Knew What They Wanted is a 1924 play written by Sidney Howard. The play pre
 | Field | Value |
 | --- | --- |
 | Opened | 1976-01-27 |
-| Previewed from | — |
+| Previewed from | 1976-01-16 |
+| Previews | 7 |
 | Closed | 1976-03-06 |
 | Performances | 23 |
 | Intermissions | 0 |
@@ -272,7 +334,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amy | Linda Carlson | Understudy/Swing |
+| Father McKee; The Doctor | Pierre Epstein | Understudy/Swing |
+| Joe | Joel Colodner | Understudy/Swing |
+| Tony | Clarence Felder | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -282,12 +353,19 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Stephen Porter |
+| Phoenix Theatre Executive Director | Marilyn S Miller |
+| Phoenix Theatre Producing Director | Daniel Freudenberger |
 | director | Stephen Porter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Albert Wolsky |
+| Hair Design | J Roy Helland |
+| Lighting Design | James Tilton |
+| Scenic Design | James Tilton |
 | costume designer | Albert Wolsky |
 | hair designer | J Roy Helland |
 | scenic designer | James Tilton |
@@ -296,6 +374,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ash  LeDonne |
+| Casting | Bonnie Golub |
+| General Manager | Marilyn S Miller |
+| Press Representative | Gifford / Wallace, Inc. |
+| Producer | The Phoenix Theatre |
 | advertising | Ash  LeDonne |
 | casting | Bonnie Golub |
 | general manager | Marilyn S Miller |
@@ -306,6 +389,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Robert Beard |
+| Stage Manager | Jonathan Penzner, Peter DeNicola |
 | production manager | Robert Beard |
 | stage manager | Jonathan Penzner |
 
@@ -317,6 +402,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Photographer | Van Williams |
+| Writer | Sidney Howard |
 | playwright | Sidney Howard |
 | production photographer | Van Williams |
 
@@ -345,15 +432,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

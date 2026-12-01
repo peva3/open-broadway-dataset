@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-10-27"
-  closing: null
+  closing: "1927-12-01"
 counts:
   previews: null
   performances: 60
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1927-10-27"
-      end: null
+      end: "1927-12-01"
       note: null
   pre_broadway:
     flagged: false
@@ -219,7 +219,34 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Roderigo"
+      performer: "Edward E Rose"
+      person_id: "27835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the Court, Guard, Page, etc."
+      performer: "Zaphir"
+      person_id: "pbp-zaphir"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lord of the Court, Guard, Page, etc."
+      performer: "Zola"
+      person_id: "pbp-zola"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Isabela"
+      performer: "Frances Starr"
+      person_id: "34830"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -227,8 +254,15 @@ people:
       role: "director"
       name: "Mabel Brownell"
       person_id: "70936"
+    - department: "direction"
+      role: "Director"
+      name: "Mabel Brownell"
+      person_id: "70936"
   producers:
     - role: "producer"
+      name: "Chamberlain Brown"
+      person_id: "15789"
+    - role: "Producer"
       name: "Chamberlain Brown"
       person_id: "15789"
   crew: []
@@ -263,13 +297,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No stage crew recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -297,12 +328,13 @@ sources:
 | --- | --- |
 | Opened | 1927-10-27 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-12-01 |
 | Performances | 60 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -337,6 +369,9 @@ No pre-Broadway engagement recorded.
 | Lord of the Court, Guard, Page, etc. | James Lansing |
 | Lord of the Court, Guard, Page, etc. | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | Lord of the Court, Guard, Page, etc. | Raymond Jones |
+| Lord of the Court, Guard, Page, etc. | Zaphir |
+| Lord of the Court, Guard, Page, etc. | Zola |
+| Roderigo | Edward E Rose |
 | Roderigo | Edward Rose |
 | Talavera | Eugene Powers |
 
@@ -344,7 +379,13 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Isabela | Frances Starr | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -354,6 +395,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Mabel Brownell |
 | director | Mabel Brownell |
 
 ## Design
@@ -364,6 +406,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Chamberlain Brown |
 | producer | Chamberlain Brown |
 
 ## Stage Crew
@@ -378,6 +421,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Lawton Campbell |
 | playwright | Lawton Campbell |
 
 ## Box Office
@@ -398,9 +442,7 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No stage crew recorded.
 - No weekly grosses, ticket prices or attendance recorded.
@@ -409,7 +451,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

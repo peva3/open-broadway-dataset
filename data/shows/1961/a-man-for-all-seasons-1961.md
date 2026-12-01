@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1961-11-21"
   opening: "1961-11-22"
   closing: "1963-06-01"
 counts:
-  previews: null
+  previews: 1
   performances: 637
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1961-11-22"
       end: "1963-06-01"
@@ -156,12 +156,74 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "William Roderick"
+      person_id: "pbp-williamroderick"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Emlyn Williams"
+      person_id: "30817"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Thomas Gomez"
+      person_id: "104488"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "The Woman"
+      performer: "Sarah Burton"
+      person_id: "98696"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Attendant to Signor Chapuys; King Henry VIII; The Duke of Norfolk"
+      performer: "Philip Bosco"
+      person_id: "89670"
+      covers: null
+      start: null
+      end: null
+    - character: "Richard Rich; William Roper"
+      performer: "John Colenback"
+      person_id: "57147"
+      covers: null
+      start: null
+      end: null
+    - character: "Cardinal Wolsey; The Common Man"
+      performer: "Howard Fischer"
+      person_id: "47406"
+      covers: null
+      start: null
+      end: null
+    - character: "Catherine Anger; Margaret More"
+      performer: "Lesley Hunt"
+      person_id: "66623"
+      covers: null
+      start: null
+      end: null
+    - character: "Sir Thomas More; Thomas Cranmer"
+      performer: "Len Wayland"
+      person_id: "65935"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Noel Willman"
+      person_id: "85116"
+    - department: "direction"
+      role: "Director"
       name: "Noel Willman"
       person_id: "85116"
     - department: "design"
@@ -172,6 +234,18 @@ people:
       role: "lighting designer"
       name: "Paul Morrison"
       person_id: "87854"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer (by arrangement with)"
       name: "Ltd. H.m. Tennent"
@@ -179,6 +253,12 @@ people:
     - role: "producer"
       name: "Robert Whitehead"
       person_id: "94992"
+    - role: "Producer"
+      name: "Robert Whitehead"
+      person_id: "94992"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
   crew:
     - role: "production stage manager"
       name: "Frederic de Wilde"
@@ -189,8 +269,68 @@ people:
     - role: "assistant stage manager"
       name: "Lesley Hunt"
       person_id: "66623"
+    - role: "Production Stage Manager"
+      name: "Frederic de Wilde"
+      person_id: "36846"
+    - role: "Stage Manager"
+      name: "Howard Fischer"
+      person_id: "47406"
+    - role: "Assistant Stage Manager"
+      name: "Lesley Hunt"
+      person_id: "66623"
+    - role: "Assistant Stage Manager"
+      name: "Hilary Beckett"
+      person_id: "46950"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sarah Burton"
+      person_id: "98696"
+      character: "Alice More"
+    - role: "Replacement Performer"
+      name: "David Ford"
+      person_id: "21736"
+      character: "Attendant to Signor Chapuys; King Henry VIII; The Duke of Norfolk"
+    - role: "Replacement Performer"
+      name: "Thayer David"
+      person_id: "103655"
+      character: "Cardinal Wolsey"
+    - role: "Replacement Performer"
+      name: "Roger C Carmel"
+      person_id: "95360"
+      character: "Cardinal Wolsey"
+    - role: "Replacement Performer"
+      name: "Hilary Beckett"
+      person_id: "46950"
+      character: "Catherine Anger; Margaret More"
+    - role: "Replacement Performer"
+      name: "Douglass Watson"
+      person_id: "25774"
+      character: "King Henry VIII"
+    - role: "Replacement Performer"
+      name: "Michael Lewis"
+      person_id: "78898"
+      character: "King Henry VIII"
+    - role: "Replacement Performer"
+      name: "Faye Dunaway"
+      person_id: "33548"
+      character: "Margaret More"
+    - role: "Replacement Performer"
+      name: "William Bogert"
+      person_id: "110270"
+      character: "Richard Rich"
+    - role: "Replacement Performer"
+      name: "Alexander Reed"
+      person_id: "2687"
+      character: "Sir Thomas More; Thomas Cranmer"
+    - role: "Replacement Performer"
+      name: "William Callan"
+      person_id: "110349"
+      character: "Thomas Cranmer; Signor Chapuys; Thomas Cromwell"
+    - role: "Replacement Performer"
+      name: "Laurence Luckinbill"
+      person_id: "65130"
+      character: "William Roper"
 box_office:
   source: null
   first_week: null
@@ -280,11 +420,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -310,7 +447,7 @@ sources:
 
 # A Man for All Seasons
 
-*Original play · opened 22 November 1961 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 22 November 1961 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -324,12 +461,13 @@ The play portrays More as a man of principle, envied by rivals such as Thomas Cr
 | Field | Value |
 | --- | --- |
 | Opened | 1961-11-22 |
-| Previewed from | — |
+| Previewed from | 1961-11-21 |
+| Previews | 1 |
 | Closed | 1963-06-01 |
 | Performances | 637 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -355,15 +493,42 @@ No pre-Broadway engagement recorded.
 | The Common Man | George Rose |
 | The Common Man | Howard Fischer |
 | The Duke of Norfolk | Albert Dekker |
+| The Woman | Sarah Burton |
 | Thomas Cranmer | Lester Rawlins |
 | Thomas Cromwell | Leo McKern |
+| Unnamed role | Thomas Gomez |
+| Unnamed role | Emlyn Williams |
+| Unnamed role | William Roderick |
 | William Roper | Peter Brandon |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Attendant to Signor Chapuys; King Henry VIII; The Duke of Norfolk | Philip Bosco | Understudy/Swing |
+| Cardinal Wolsey; The Common Man | Howard Fischer | Understudy/Swing |
+| Catherine Anger; Margaret More | Lesley Hunt | Understudy/Swing |
+| Richard Rich; William Roper | John Colenback | Understudy/Swing |
+| Sir Thomas More; Thomas Cranmer | Len Wayland | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alice More | Sarah Burton | Replacement Performer |
+| Attendant to Signor Chapuys; King Henry VIII; The Duke of Norfolk | David Ford | Replacement Performer |
+| Cardinal Wolsey | Thayer David | Replacement Performer |
+| Cardinal Wolsey | Roger C Carmel | Replacement Performer |
+| Catherine Anger; Margaret More | Hilary Beckett | Replacement Performer |
+| King Henry VIII | Douglass Watson | Replacement Performer |
+| King Henry VIII | Michael Lewis | Replacement Performer |
+| Margaret More | Faye Dunaway | Replacement Performer |
+| Richard Rich | William Bogert | Replacement Performer |
+| Sir Thomas More; Thomas Cranmer | Alexander Reed | Replacement Performer |
+| Thomas Cranmer; Signor Chapuys; Thomas Cromwell | William Callan | Replacement Performer |
+| William Roper | Laurence Luckinbill | Replacement Performer |
 
 ## Music
 
@@ -373,12 +538,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Noel Willman |
 | director | Noel Willman |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Motley |
 | lighting designer | Paul Morrison |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -386,6 +555,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Lawrence Weiner And Associates |
+| Casting | Terry Fay |
+| General Manager | Oscar E Olesen |
+| Press Representative | Barry Hyams |
+| Producer | Robert Whitehead, Roger L Stevens |
 | advertising | Lawrence Weiner And Associates |
 | casting | Terry Fay |
 | general manager | Oscar Olesen |
@@ -397,6 +571,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Hilary Beckett, Lesley Hunt |
+| Production Stage Manager | Frederic de Wilde |
+| Stage Manager | Howard Fischer |
 | assistant stage manager | Lesley Hunt |
 | production stage manager | Frederic de Wilde |
 | stage manager | Howard Fischer |
@@ -409,6 +586,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Presenter | The American National Theatre and Academy |
+| Produced by Arrangement with | H.M. Tennent, Ltd. |
+| Writer | Robert Bolt |
 | presenter | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -439,15 +619,13 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

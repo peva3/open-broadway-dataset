@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1983-05-27"
   opening: "1983-06-19"
   closing: "1983-06-19"
 counts:
-  previews: null
+  previews: 22
   performances: 1
   intermissions: 0
 runtime_minutes: null
@@ -93,6 +93,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Unnamed role"
+      performer: "Elliott Gould"
+      person_id: "30074"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -101,6 +108,10 @@ people:
       role: "director"
       name: "David Black"
       person_id: "21550"
+    - department: "direction"
+      role: "Director"
+      name: "David Black"
+      person_id: "21551"
     - department: "design"
       role: "assistant costume designer"
       name: "Gail Brassard"
@@ -117,6 +128,26 @@ people:
       role: "sound designer"
       name: "T Richard Fitzgerald"
       person_id: "102831"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Falabella"
+      person_id: "57430"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Gleason"
+      person_id: "57561"
+    - department: "design"
+      role: "Sound Design"
+      name: "T Richard Fitzgerald"
+      person_id: "102831"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Gail Brassard"
+      person_id: "37509"
   producers:
     - role: "producer"
       name: "James Conley"
@@ -124,11 +155,23 @@ people:
     - role: "associate producer"
       name: "Paul Levine"
       person_id: "87780"
+    - role: "Producer"
+      name: "James Conley"
+      person_id: "51350"
+    - role: "Associate Producer"
+      name: "Paul Levine"
+      person_id: "87780"
   crew:
     - role: "production stage manager"
       name: "Frank Marino"
       person_id: "35723"
     - role: "stage manager"
+      name: "John Actman"
+      person_id: "56735"
+    - role: "Production Stage Manager"
+      name: "Frank Marino"
+      person_id: "35723"
+    - role: "Stage Manager"
       name: "John Actman"
       person_id: "56735"
   orchestra: []
@@ -166,7 +209,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -193,7 +235,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1983-06-19 |
-| Previewed from | — |
+| Previewed from | 1983-05-27 |
+| Previews | 22 |
 | Closed | 1983-06-19 |
 | Performances | 1 |
 | Intermissions | 0 |
@@ -218,12 +261,17 @@ No pre-Broadway engagement recorded.
 | Les Hammond | Robert Trumbull |
 | Louie Di Falco | Laurence Guardino |
 | Nick Caruso | Lloyd Battista |
+| Unnamed role | Elliott Gould |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -233,12 +281,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | David Black |
 | director | David Black |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Gail Brassard |
+| Costume Design | John Falabella |
+| Lighting Design | John Gleason |
+| Scenic Design | John Falabella |
+| Sound Design | T Richard Fitzgerald |
 | assistant costume designer | Gail Brassard |
 | lighting designer | John Gleason |
 | scenic designer | John Falabella |
@@ -248,6 +302,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino, Coyne &amp; Nappi |
+| Associate Producer | Paul Levine |
+| Casting | Laura Gleason |
+| General Manager | Theatre Now, Inc. |
+| General Press Representative | Burnham Callaghan Associates |
+| Producer | James Conley |
 | advertising | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | associate producer | Paul Levine |
 | casting | Laura Gleason |
@@ -259,6 +319,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Frank Marino |
+| Stage Manager | John Actman |
 | production stage manager | Frank Marino |
 | stage manager | John Actman |
 
@@ -270,6 +332,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| First Produced | The American Theatre of Actors |
+| Photographer | Carol Rosegg |
+| Production Property Person | Laura Koch |
+| Production Supervisor | Jeremiah J Harris |
+| Writer | Howard Reifsnyder |
 | playwright | Howard Reifsnyder |
 | production photographer | Carol Rosegg |
 | production supervisor | Jeremiah Harris |
@@ -293,7 +360,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

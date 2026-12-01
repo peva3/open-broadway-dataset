@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1965-12-01"
   opening: "1965-12-10"
   closing: "1965-12-11"
 counts:
-  previews: null
+  previews: 11
   performances: 3
   intermissions: 1
 runtime_minutes: null
@@ -296,7 +296,112 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Townsperson"
+      performer: "Loyce Baker"
+      person_id: "69705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Vito Durante"
+      person_id: "108100"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Lois Grandi"
+      person_id: "68328"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Bobbi Lange"
+      person_id: "12199"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Barbara Miller"
+      person_id: "8325"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Bella Shalom"
+      person_id: "9051"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Myrna Strom"
+      person_id: "83151"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Townsperson"
+      performer: "Trudy Wallace"
+      person_id: "106259"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Arch Forrester; Gabby Forrester; Pack Forrester"
+      performer: "Vito Durante"
+      person_id: "108100"
+      covers: null
+      start: null
+      end: null
+    - character: "Fodder-Wing; Jody Baxter"
+      performer: "Bryant Fraser"
+      person_id: "13324"
+      covers: null
+      start: null
+      end: null
+    - character: "Eulalie"
+      performer: "Lois Grandi"
+      person_id: "68328"
+      covers: null
+      start: null
+      end: null
+    - character: "Ma Forrester"
+      performer: "Barbara Miller"
+      person_id: "8325"
+      covers: null
+      start: null
+      end: null
+    - character: "Ora Baxter"
+      performer: "Lizabeth Pritchett"
+      person_id: "68162"
+      covers: null
+      start: null
+      end: null
+    - character: "Arch Forrester; Buck Forrester; Doc Wilson; Oliver Hutto"
+      performer: "David Sabin"
+      person_id: "22242"
+      covers: null
+      start: null
+      end: null
+    - character: "Twink"
+      performer: "Mimi B Wallace"
+      person_id: "80165"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -320,6 +425,22 @@ people:
       role: "composer"
       name: "Michael Leonard"
       person_id: "78892"
+    - department: "music"
+      role: "Musical Director"
+      name: "Julian Stein"
+      person_id: "61109"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Larry Wilcox"
+      person_id: "64826"
+    - department: "music"
+      role: "Dance Music"
+      name: "David Baker"
+      person_id: "21516"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Julian Stein"
+      person_id: "61109"
     - department: "direction"
       role: "director"
       name: "Lloyd Richards"
@@ -328,6 +449,18 @@ people:
       role: "choreographer"
       name: "Ralph Beaumont"
       person_id: "90999"
+    - department: "direction"
+      role: "Director"
+      name: "Lloyd Richards"
+      person_id: "68260"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ralph Beaumont"
+      person_id: "90999"
+    - department: "direction"
+      role: "Managing Director of Alvin Theatre"
+      name: "Lester Osterman Jr."
+      person_id: "66858"
     - department: "design"
       role: "make-up designer"
       name: "Dorman Allison"
@@ -340,6 +473,26 @@ people:
       role: "lighting designer"
       name: "Jules Fisher"
       person_id: "60857"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ed Wittstein"
+      person_id: "26647"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Hair Design"
+      name: "Dorman Allison"
+      person_id: "24782"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Dorman Allison"
+      person_id: "24782"
   producers:
     - role: "assistant to the producer"
       name: "Alfa Betty Olsen"
@@ -348,6 +501,12 @@ people:
       name: "Lore Noto"
       person_id: "68530"
     - role: "associate producer"
+      name: "Michael Balistreri"
+      person_id: "78439"
+    - role: "Producer"
+      name: "Lore Noto"
+      person_id: "68530"
+    - role: "Associate Producer"
       name: "Michael Balistreri"
       person_id: "78439"
   crew:
@@ -360,6 +519,15 @@ people:
     - role: "production stage manager"
       name: "Mortimer Halpern"
       person_id: "81912"
+    - role: "Production Stage Manager"
+      name: "Mortimer V Halpern"
+      person_id: "81921"
+    - role: "Stage Manager"
+      name: "Edward Julien"
+      person_id: "28029"
+    - role: "Assistant Stage Manager"
+      name: "Frank Bouley"
+      person_id: "35236"
   orchestra: []
   replacements: []
 box_office:
@@ -391,12 +559,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -422,7 +587,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1965-12-10 |
-| Previewed from | — |
+| Previewed from | 1965-12-01 |
+| Previews | 11 |
 | Closed | 1965-12-11 |
 | Performances | 3 |
 | Intermissions | 1 |
@@ -467,12 +633,21 @@ No pre-Broadway engagement recorded.
 | Pack Forrester | Roy Barry |
 | Preacher | Frank Bouley |
 | Townsperson | Ted Sprague |
+| Townsperson | Trudy Wallace |
+| Townsperson | Vito Durante |
+| Townsperson | Bobbi Lange |
 | Townsperson | Harrison Fisher |
 | Townsperson | Herbert Sanders |
 | Townsperson | Anthony Endon |
+| Townsperson | Lois Grandi |
+| Townsperson | Loyce Baker |
 | Townsperson | Lynette Bennett |
 | Townsperson | Martin Ross |
+| Townsperson | Mimi B Wallace |
 | Townsperson | Mimi Wallace |
+| Townsperson | Myrna Strom |
+| Townsperson | Barbara Miller |
+| Townsperson | Bella Shalom |
 | Townsperson | Ruth Lawrence |
 | Townsperson | Scott Hunter |
 | Twink | Carmen Alvarez |
@@ -481,12 +656,28 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Arch Forrester; Buck Forrester; Doc Wilson; Oliver Hutto | David Sabin | Understudy/Swing |
+| Arch Forrester; Gabby Forrester; Pack Forrester | Vito Durante | Understudy/Swing |
+| Eulalie | Lois Grandi | Understudy/Swing |
+| Fodder-Wing; Jody Baxter | Bryant Fraser | Understudy/Swing |
+| Ma Forrester | Barbara Miller | Understudy/Swing |
+| Ora Baxter | Lizabeth Pritchett | Understudy/Swing |
+| Twink | Mimi B Wallace | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music | David Baker |
+| Music Orchestrations | Larry Wilcox |
+| Musical Director | Julian Stein |
+| Vocal Arrangements | Julian Stein |
 | composer | Michael Leonard |
 | dance music | David Baker |
 | lyricist | Herbert Martin |
@@ -497,6 +688,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ralph Beaumont |
+| Director | Lloyd Richards |
+| Managing Director of Alvin Theatre | Lester Osterman Jr. |
 | choreographer | Ralph Beaumont |
 | director | Lloyd Richards |
 
@@ -504,6 +698,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ed Wittstein |
+| Hair Design | Dorman Allison |
+| Lighting Design | Jules Fisher |
+| Make-Up Design | Dorman Allison |
+| Scenic Design | Ed Wittstein |
 | lighting designer | Jules Fisher |
 | make-up designer | Dorman Allison |
 | scenic designer | Ed Wittstein |
@@ -512,6 +711,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Associate Producer | Michael Balistreri |
+| Company Manager | Morton Zolotow |
+| General Manager | Norman Maibaum |
+| General Manager of Alvin Theatre | Richard Horner |
+| General Press Representative | Harvey B Sabinson, Lee Solters |
+| Press Representative | David Powers |
+| Producer | Lore Noto |
 | advertising | Ingram Ash |
 | assistant to the producer | Alfa Betty Olsen |
 | associate producer | Michael Balistreri |
@@ -525,6 +732,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Bouley |
+| Production Stage Manager | Mortimer V Halpern |
+| Stage Manager | Edward Julien |
 | assistant stage manager | Frank Bouley |
 | production stage manager | Mortimer Halpern |
 | stage manager | Edward Julien |
@@ -537,6 +747,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Animal Trainer | Dawn Animal Agency, Inc. |
+| Based on the novel | Marjorie Kinnan Rawlings |
+| Book | Herbert Martin, Lore Noto |
+| Lyrics | Herbert Martin |
+| Music | Michael Leonard |
+| Score Published | Edwin H. Morris &amp; Co. |
 | bookwriter | Lore Noto |
 | source material (based on novel) | Marjorie Kinnan Rawlings |
 | theatre owner | Herman Bernstein |
@@ -559,8 +775,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -568,7 +782,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

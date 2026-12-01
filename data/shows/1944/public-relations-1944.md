@@ -128,6 +128,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sophie Sawyer"
+      performer: "Suzanne Jackson"
+      person_id: "102348"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -136,12 +143,23 @@ people:
       role: "director"
       name: "Edward Childs Carpenter"
       person_id: "27763"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Childs Carpenter"
+      person_id: "27763"
     - department: "design"
       role: "scenic designer"
       name: "Stewart Chaney"
       person_id: "101745"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
   producers:
     - role: "producer"
+      name: "Robert Blake"
+      person_id: "93778"
+    - role: "Producer"
       name: "Robert Blake"
       person_id: "93778"
   crew: []
@@ -209,6 +227,7 @@ sources:
 | --- | --- |
 | Opened | 1944-04-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-04-29 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -237,6 +256,7 @@ No pre-Broadway engagement recorded.
 | Mr. Bartlett | James Russo |
 | Nancy Mason | Frances Henderson |
 | Sophie Sawyer | Susanne Jackson |
+| Sophie Sawyer | Suzanne Jackson |
 | Wallace Maxwell | Philip Merivale |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -244,6 +264,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -253,18 +277,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Childs Carpenter |
 | director | Edward Childs Carpenter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Stewart Chaney |
 | scenic designer | Stewart Chaney |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Robert Blake |
 | producer | Robert Blake |
 
 ## Stage Crew
@@ -279,6 +306,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dale Eunson |
 | playwright | Dale Eunson |
 
 ## Box Office

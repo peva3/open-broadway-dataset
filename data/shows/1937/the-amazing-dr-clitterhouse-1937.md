@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1937-03-02"
-  closing: null
+  closing: "1937-05-08"
 counts:
   previews: null
   performances: 80
@@ -19,10 +19,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1937-03-02"
-      end: null
+      end: "1937-05-08"
       note: null
   pre_broadway:
     flagged: false
@@ -114,6 +114,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "\"Badger\" Lee"
+      performer: "Victor R Beecroft"
+      person_id: "107221"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. Clitterhouse, M.R.C.P."
+      performer: "Cedric Hardwicke"
+      person_id: "100346"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -122,8 +136,16 @@ people:
       role: "director (staging)"
       name: "Lewis Allen"
       person_id: "66985"
+    - department: "direction"
+      role: "Staging"
+      name: "Lewis Allen"
+      person_id: "66985"
     - department: "design"
       role: "scenic designer"
+      name: "Raymond Sovey"
+      person_id: "91802"
+    - department: "design"
+      role: "Scenic Design"
       name: "Raymond Sovey"
       person_id: "91802"
   producers:
@@ -133,6 +155,9 @@ people:
     - role: "producer (in association with)"
       name: "Warner Brothers"
       person_id: "109459"
+    - role: "Producer"
+      name: "Gilbert Miller"
+      person_id: "40491"
   crew: []
   orchestra: []
   replacements: []
@@ -168,7 +193,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -194,7 +218,7 @@ sources:
 
 # The Amazing Dr. Clitterhouse
 
-*Unknown · opened 02 March 1937 at the Hudson Theatre (Broadway), New York*
+*Unknown · opened 02 March 1937 at the Hudson Theatre, New York*
 
 ## Summary
 
@@ -206,12 +230,13 @@ The Amazing Dr. Clitterhouse is a 1938 American crime film directed by Anatole L
 | --- | --- |
 | Opened | 1937-03-02 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1937-05-08 |
 | Performances | 80 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Hudson Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -222,6 +247,7 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | "Badger" Lee | Victor Beecroft |
+| "Badger" Lee | Victor R Beecroft |
 | "Oakie" | Alexander Field |
 | "Pal" Green | Ernest Jay |
 | "Tug" Wilson | Ross Chetwynd |
@@ -229,6 +255,7 @@ No pre-Broadway engagement recorded.
 | Chief Inspector Charles | Edward Fielding |
 | Constable | Ralph Sumpter |
 | Daisy | Muriel Hutchison |
+| Dr. Clitterhouse, M.R.C.P. | Cedric Hardwicke |
 | Dr. Clitterhouse, M.R.C.P. | Cedric Hardwicke |
 | Nurse Ann | Helen Trenholme |
 | Sergeant Bates | Stephen Fox |
@@ -240,6 +267,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -248,18 +279,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lewis Allen |
 | director (staging) | Lewis Allen |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Raymond Sovey |
 | scenic designer | Raymond Sovey |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Gilbert Miller |
 | producer | Gilbert Miller |
 | producer (in association with) | Warner Brothers |
 
@@ -275,6 +309,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in Association with | Warner Brothers Theatre Ventures |
+| Writer | Barre Lyndon |
 | playwright | Barre Lyndon |
 
 ## Box Office
@@ -299,7 +335,6 @@ The doctor is ultimately caught by his friend, Inspector Lane, and placed on tri
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

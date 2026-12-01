@@ -394,7 +394,337 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Helen; Jezebela; Performer of \"Street Scenes\"; Singer of \"Just Like a Man\"; Singer/Dancer of \"Roll Along, Sadie\"; Singer/Dancer of \"Turn Me Loose on Broadway\"; Sybill; That One"
+      performer: "Bette Davis"
+      person_id: "10413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stanley; Dudley Dawson; Melvin; Strombolini"
+      performer: "David Burns"
+      person_id: "21575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer in \"Roundabout\"; Girl; The Stripper"
+      performer: "Nora Kaye"
+      person_id: "85195"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Introducer of \"Opening - Theatre is a Lady\"; Performer of \"Street Scenes\"; Peter (\"Going to the Studio\"); Peter (\"Purple Rose\"); Reggie; Singer of \"A Man's Home\"; Singer/Dancer of \"Roll Along, Sadie\""
+      performer: "Hiram Sherman"
+      person_id: "47087"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer in \"It Just Occurred to Me\"; Dancing Ensemble; Pupil"
+      performer: "Florence Baum"
+      person_id: "33932"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Jeanna Belkin"
+      person_id: "53923"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience member; Dancer in \"Roundabout\"; Dancing Ensemble; She"
+      performer: "Eleanor Boleyn"
+      person_id: "28985"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Camera Man"
+      performer: "Maurice Brenner"
+      person_id: "77106"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Announcer"
+      performer: "Perry Bruskin"
+      person_id: "88929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Boy; Singer/Dancer of \"Opening - Theatre is a Lady\"; The Drummer"
+      performer: "Bill Callahan"
+      person_id: "11066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cicero; Voice"
+      performer: "Bill Crach"
+      person_id: "11091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience member; Hilary; Singing Ensemble"
+      performer: "Clifford Fearl"
+      person_id: "19076"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer of \"Haunted Hot Spot\"; Singer of \"Roundabout\""
+      performer: "Ellen Hanley"
+      person_id: "29940"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer in \"Roundabout\"; Dancer in \"It Just Occurred to Me\"; Dancing Ensemble; Pupil"
+      performer: "Barbara Heath"
+      person_id: "8249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience Member; Singer of \"Clear Blue Sky\"; Singing Ensemble; Voice"
+      performer: "Susan Hight"
+      person_id: "pbp-susanhight"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience member; Dancing Ensemble"
+      performer: "Dorothy Hill"
+      person_id: "25143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer in \"Roundabout\"; Dancing Ensemble"
+      performer: "William Inglis"
+      person_id: "110896"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "J.C.; Musician; Producer; Terrance; Voice"
+      performer: "George S Irving"
+      person_id: "39347"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer of \"Clear Blue Sky\"; Esther"
+      performer: "Maria Karnilova"
+      person_id: "73099"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer of \"Clear Blue Sky\"; Singer of \"It Just Occurred to Me\""
+      performer: "Peter Kelley"
+      person_id: "89265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Lenore Korman"
+      person_id: "66010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer in \"Roundabout\"; Dancer in \"It Just Occurred to Me\"; Dancing Ensemble; Singer/Dancer of \"Roll Along, Sadie\""
+      performer: "Ralph Linn"
+      person_id: "91110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience member; Secretary; Singing Ensemble"
+      performer: "Tina Louise"
+      person_id: "105134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teen Ace"
+      performer: "Henry Mallory"
+      person_id: "46260"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble"
+      performer: "Julie Marlowe"
+      person_id: "61216"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble in \"Turn Me Loose on Broadway\"; Native; Singer/Dancer of \"Roll Along, Sadie\"; The Pianist"
+      performer: "Buzz Miller"
+      person_id: "13616"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer in \"It Just Occurred to Me\"; Dancing Ensemble; Nina"
+      performer: "Helen Murielle"
+      person_id: "45476"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience member; Hortense; Mrs. Wilkins; Singing Ensemble"
+      performer: "May Muth"
+      person_id: "77741"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler (\"And a Little Child\"); Butler (\"Purple Rose\"); Singing Ensemble"
+      performer: "Franklin Neil"
+      person_id: "36187"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble; Audience member; Usher; Virgil"
+      performer: "Robert Neukum"
+      person_id: "94589"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer in \"Roundabout\"; Dancer in \"It Just Occurred to Me\"; Dancer of \"Clear Blue Sky\"; Dancing Ensemble; Singer/Dancer of \"Turn Me Loose on Broadway\""
+      performer: "Robert Pagent"
+      person_id: "94634"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Harassed Gentleman; Thomaso"
+      performer: "Stanley Prager"
+      person_id: "100933"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience member; Maid (\"Purple Rose\"); Singing Ensemble"
+      performer: "Basha Regis"
+      person_id: "8652"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ginger; Singer of \"It Just Occurred to Me\"; Singing Ensemble; Voice"
+      performer: "Deborah Remsen"
+      person_id: "22707"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience member; Horatio; Porter"
+      performer: "Earl Renard"
+      person_id: "26425"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer in \"It Just Occurred to Me\"; Dancing Ensemble; Ensemble in \"Turn Me Loose on Broadway\""
+      performer: "Job Sanders"
+      person_id: "56155"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teen Ace"
+      performer: "Gilbert Shipley"
+      person_id: "40504"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Teen Ace"
+      performer: "Norman Shobey"
+      person_id: "85495"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancing Ensemble; Ensemble in \"Turn Me Loose on Broadway\"; Professor"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Audience member; Singing Ensemble"
+      performer: "Teddy Tavenner"
+      person_id: "103358"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer of \"The Voice of Inexperience\""
+      performer: "Oliver Wakefield"
+      person_id: "86001"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singing Ensemble"
+      performer: "Doris Wolin"
+      person_id: "24772"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Singer of \"Clear Blue Sky\"; Singer of \"It Just Occurred to Me\""
+      performer: "Art Carroll"
+      person_id: "6781"
+      covers: null
+      start: null
+      end: null
+    - character: "Singer of \"Roundabout\"; Singer of \"Haunted Hot Spot\""
+      performer: "Susan Hight"
+      person_id: "pbp-susanhight"
+      covers: null
+      start: null
+      end: null
+    - character: "Introducer of \"Opening - Theatre is a Lady\"; Performer of \"Street Scenes\"; Peter (\"Going to the Studio\"); Peter (\"Purple Rose\"); Reggie"
+      performer: "George S Irving"
+      person_id: "39347"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen; Jezebela; Performer of \"Street Scenes\"; Singer/Dancer of \"Roll Along, Sadie\"; Singer/Dancer of \"Turn Me Loose on Broadway\"; Sybill; That One"
+      performer: "May Muth"
+      person_id: "77741"
+      covers: null
+      start: null
+      end: null
+    - character: "Dudley Dawson; Melvin; Stanley; Strombolini"
+      performer: "Stanley Prager"
+      person_id: "100933"
+      covers: null
+      start: null
+      end: null
+    - character: "Audience member; Singer of \"Clear Blue Sky\"; Voice"
+      performer: "Teddy Tavenner"
+      person_id: "103358"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -418,6 +748,30 @@ people:
       role: "composer (additional)"
       name: "Sheldon Harnick"
       person_id: "99680"
+    - department: "music"
+      role: "Conductor"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Don Walker"
+      person_id: "24133"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Clare Grundman"
+      person_id: "18568"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Philip J Lang"
+      person_id: "89751"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Milton Rosenstock"
+      person_id: "80129"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Milton Rosenstock"
+      person_id: "80129"
     - department: "direction"
       role: "choreographer"
       name: "Jerome Robbins"
@@ -430,10 +784,43 @@ people:
       role: "publicity director"
       name: "Samuel J Friedman"
       person_id: "98353"
+    - department: "direction"
+      role: "Staging of Dances and Musical Numbers"
+      name: "Jerome Robbins"
+      person_id: "54836"
+    - department: "direction"
+      role: "Sketch Director"
+      name: "Jules Dassin"
+      person_id: "60849"
+    - department: "direction"
+      role: "Publicity Director"
+      name: "Samuel J Friedman"
+      person_id: "98353"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Ralph Alswang"
+      person_id: "90994"
+    - department: "design"
+      role: "Costume Design"
+      name: "Miles White"
+      person_id: "79944"
   producers:
     - role: "associate producer"
       name: "Clifford Hayman"
       person_id: "19081"
+    - role: "Associate Producer"
+      name: "Clifford Hayman"
+      person_id: "19081"
+    - role: "Producer"
+      name: "James Russo"
+      person_id: "52109"
+    - role: "Producer"
+      name: "Michael Ellis"
+      person_id: "78632"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
@@ -444,8 +831,32 @@ people:
     - role: "stage manager"
       name: "Perry Bruskin"
       person_id: "88929"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Assistant Stage Manager"
+      name: "Howard Graham"
+      person_id: "47418"
+    - role: "Assistant Stage Manager"
+      name: "May Muth"
+      person_id: "77741"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Doris Wolin"
+      person_id: "24772"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Peter Kelley"
+      person_id: "89265"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Clifford Fearl"
+      person_id: "19076"
+      character: "Porter"
 box_office:
   source: null
   first_week: null
@@ -490,11 +901,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -535,6 +944,7 @@ From there the show moved to Pittsburgh, where it was met with less enthusiasm, 
 | --- | --- |
 | Opened | 1952-12-15 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1953-03-08 |
 | Performances | 90 |
 | Intermissions | 1 |
@@ -550,19 +960,51 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Announcer | Perry Bruskin |
 | Audience member | Clifford Fearl |
 | Audience member | Dorothy Hill |
 | Audience member | Basha Regis |
+| Audience member; Dancer in "Roundabout"; Dancing Ensemble; She | Eleanor Boleyn |
+| Audience member; Dancing Ensemble | Dorothy Hill |
+| Audience member; Hilary; Singing Ensemble | Clifford Fearl |
+| Audience member; Horatio; Porter | Earl Renard |
+| Audience member; Hortense; Mrs. Wilkins; Singing Ensemble | May Muth |
+| Audience member; Maid ("Purple Rose"); Singing Ensemble | Basha Regis |
+| Audience member; Secretary; Singing Ensemble | Tina Louise |
+| Audience Member; Singer of "Clear Blue Sky"; Singing Ensemble; Voice | Susan Hight |
+| Audience member; Singing Ensemble | Teddy Tavenner |
+| Boy; Singer/Dancer of "Opening - Theatre is a Lady"; The Drummer | Bill Callahan |
+| Butler ("And a Little Child"); Butler ("Purple Rose"); Singing Ensemble | Franklin Neil |
+| Camera Man | Maurice Brenner |
+| Cicero; Voice | Bill Crach |
 | Dancer in "It Just Occured to Me" | Barbara Heath |
+| Dancer in "It Just Occurred to Me"; Dancing Ensemble; Ensemble in "Turn Me Loose on Broadway" | Job Sanders |
+| Dancer in "It Just Occurred to Me"; Dancing Ensemble; Nina | Helen Murielle |
+| Dancer in "It Just Occurred to Me"; Dancing Ensemble; Pupil | Florence Baum |
 | Dancer in "Roundabout" | Robert Pagent |
+| Dancer in "Roundabout"; Dancer in "It Just Occurred to Me"; Dancer of "Clear Blue Sky"; Dancing Ensemble; Singer/Dancer of "Turn Me Loose on Broadway" | Robert Pagent |
+| Dancer in "Roundabout"; Dancer in "It Just Occurred to Me"; Dancing Ensemble; Pupil | Barbara Heath |
+| Dancer in "Roundabout"; Dancer in "It Just Occurred to Me"; Dancing Ensemble; Singer/Dancer of "Roll Along, Sadie" | Ralph Linn |
+| Dancer in "Roundabout"; Dancing Ensemble | William Inglis |
+| Dancer in "Roundabout"; Girl; The Stripper | Nora Kaye |
 | Dancer of "Clear Blue Sky" | Maria Karnilova |
+| Dancer of "Clear Blue Sky"; Esther | Maria Karnilova |
 | Dancing Ensemble | Florence Baum |
 | Dancing Ensemble | Helen Murielle |
+| Dancing Ensemble | Jeanna Belkin |
 | Dancing Ensemble | John Kelly |
+| Dancing Ensemble | Julie Marlowe |
 | Dancing Ensemble | Ralph Linn |
+| Dancing Ensemble; Ensemble in "Turn Me Loose on Broadway"; Professor | Stanley Simmons |
 | Ensemble in "Turn Me Loose on Broadway" | Stanley Simmons |
 | Ensemble in "Turn Me Loose on Broadway" | Job Sanders |
+| Ensemble in "Turn Me Loose on Broadway"; Native; Singer/Dancer of "Roll Along, Sadie"; The Pianist | Buzz Miller |
+| Ginger; Singer of "It Just Occurred to Me"; Singing Ensemble; Voice | Deborah Remsen |
+| Harassed Gentleman; Thomaso | Stanley Prager |
+| Helen; Jezebela; Performer of "Street Scenes"; Singer of "Just Like a Man"; Singer/Dancer of "Roll Along, Sadie"; Singer/Dancer of "Turn Me Loose on Broadway"; Sybill; That One | Bette Davis |
 | Horatio | Earl Renard |
+| Introducer of "Opening - Theatre is a Lady"; Performer of "Street Scenes"; Peter ("Going to the Studio"); Peter ("Purple Rose"); Reggie; Singer of "A Man's Home"; Singer/Dancer of "Roll Along, Sadie" | Hiram Sherman |
+| J.C.; Musician; Producer; Terrance; Voice | George S Irving |
 | Leader of the Teen Aces | Robert Orton |
 | Melvin | David Burns |
 | Performer | Stanley Prager |
@@ -588,17 +1030,27 @@ No pre-Broadway engagement recorded.
 | Performer | Perry Bruskin |
 | Performer | Peter Kelley |
 | Performer of "Street Scenes" | Bette Davis |
+| Performer of "The Voice of Inexperience" | Oliver Wakefield |
 | Peter ("Purple Rose") | Hiram Sherman |
 | Producer | George S Irving |
 | Rollo | Michael Mann |
 | She | Eleanor Boleyn |
+| Singer of "Clear Blue Sky"; Singer of "It Just Occurred to Me" | Peter Kelley |
 | Singer of "Haunted Hot Spot" | Ellen Hanley |
+| Singer of "Haunted Hot Spot"; Singer of "Roundabout" | Ellen Hanley |
 | Singing Ensemble | Tina Louise |
 | Singing Ensemble | William Krach |
+| Singing Ensemble | Doris Wolin |
+| Singing Ensemble | Lenore Korman |
 | Singing Ensemble | Art Carroll |
 | Singing Ensemble | May Muth |
+| Singing Ensemble; Audience member; Usher; Virgil | Robert Neukum |
+| Stanley; Dudley Dawson; Melvin; Strombolini | David Burns |
 | Teen Ace | Francis Edwards |
+| Teen Ace | Gilbert Shipley |
+| Teen Ace | Henry Mallory |
 | Teen Ace | Armstead Shobey |
+| Teen Ace | Norman Shobey |
 | The Pianist | Buzz Miller |
 | Usher | Robert Neukum |
 | Voice | Bill Crach |
@@ -607,12 +1059,32 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Audience member; Singer of "Clear Blue Sky"; Voice | Teddy Tavenner | Understudy/Swing |
+| Dudley Dawson; Melvin; Stanley; Strombolini | Stanley Prager | Understudy/Swing |
+| Helen; Jezebela; Performer of "Street Scenes"; Singer/Dancer of "Roll Along, Sadie"; Singer/Dancer of "Turn Me Loose on Broadway"; Sybill; That One | May Muth | Understudy/Swing |
+| Introducer of "Opening - Theatre is a Lady"; Performer of "Street Scenes"; Peter ("Going to the Studio"); Peter ("Purple Rose"); Reggie | George S Irving | Understudy/Swing |
+| Singer of "Clear Blue Sky"; Singer of "It Just Occurred to Me" | Art Carroll | Understudy/Swing |
+| Singer of "Roundabout"; Singer of "Haunted Hot Spot" | Susan Hight | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Performer | Doris Wolin | Replacement Performer |
+| Performer | Peter Kelley | Replacement Performer |
+| Porter | Clifford Fearl | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Milton Rosenstock |
+| Music Orchestrator | Clare Grundman, Don Walker |
+| Musical Supervisor | Milton Rosenstock |
+| Orchestrator | Philip J Lang |
+| Vocal Arrangements | Milton Rosenstock |
 | composer | Genevieve Pitot |
 | composer (additional) | Sheldon Harnick |
 | conductor | Milton Rosenstock |
@@ -623,18 +1095,30 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Publicity Director | Samuel J Friedman |
+| Sketch Director | Jules Dassin |
+| Staging of Dances and Musical Numbers | Jerome Robbins |
 | choreographer | Jerome Robbins |
 | director (sketches director) | Jules Dassin |
 | publicity director | Samuel J Friedman |
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Miles White |
+| Lighting Design | Ralph Alswang |
+| Scenic Design | Ralph Alswang |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Clifford Hayman |
+| Casting | Viola Rubber |
+| General Manager | Clifford Hayman |
+| Press | Lenny Traube |
+| Producer | James Russo, Michael Ellis |
 | associate producer | Clifford Hayman |
 | casting | Viola Rubber |
 
@@ -642,6 +1126,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Howard Graham, May Muth |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Perry Bruskin |
 | assistant stage manager | May Muth |
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
@@ -654,6 +1141,18 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| "The Voice of Inexperience" | Oliver Wakefield |
+| Additional Lyrics | Sammy Cahn |
+| Additional Sketch | George Foster, Mort Green, Nat Hiken, William Friedberg |
+| Additional Sketches | Arnold B Horwitt, Lee Rogow |
+| Ballet Music | David Baker, Genevieve Pitot |
+| Featured Songs | Sheldon Harnick |
+| Lyrics | Ogden Nash |
+| Music | Vernon Duke |
+| Orchestra Contractor | Philip Palmer |
+| Production Supervisor | John Murray Anderson |
+| Scenario for "Roundabout" | Horton Foote, Jerome Robbins |
+| Sketches | Charles Sherman, Peter DeVries |
 | assistant to mr. robbins | June Graham |
 | assistant to mr. white | Elinor Robbins |
 | orchestra contractor | Phil Palmer |
@@ -687,14 +1186,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

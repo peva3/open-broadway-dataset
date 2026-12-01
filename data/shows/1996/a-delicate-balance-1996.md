@@ -9,11 +9,11 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-03-28"
   opening: "1996-04-21"
   closing: "1996-09-29"
 counts:
-  previews: null
+  previews: 27
   performances: 185
   intermissions: 0
 runtime_minutes: null
@@ -100,7 +100,45 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Julia"
+      performer: "Marybeth Hurt"
+      person_id: "76384"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rosemary Murphy"
+      person_id: "96296"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Claire; Edna"
+      performer: "Barbara Andres"
+      person_id: "8110"
+      covers: null
+      start: null
+      end: null
+    - character: "Harry; Tobias"
+      performer: "William Cain"
+      person_id: "110345"
+      covers: null
+      start: null
+      end: null
+    - character: "Agnes; Edna"
+      performer: "Patricia Kilgarriff"
+      person_id: "87027"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia"
+      performer: "Charlotte Maier"
+      person_id: "17345"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -120,6 +158,34 @@ people:
       role: "lct director of marketing"
       name: "Thomas Cott"
       person_id: "104409"
+    - department: "direction"
+      role: "Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "LCT Associate Director"
+      name: "Gerald Gutierrez"
+      person_id: "39886"
+    - department: "direction"
+      role: "LCT Associate Director"
+      name: "Nicholas Hytner"
+      person_id: "84579"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Philip Shneidman"
+      person_id: "pbp-philipshneidman"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Thomas Cott"
+      person_id: "104409"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "assistant to lighting designer"
       name: "Alexandra Pontone"
@@ -164,10 +230,72 @@ people:
       role: "assistant scenic designer"
       name: "Shelley Barclay"
       person_id: "99706"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Lee Beatty"
+      person_id: "57964"
+    - department: "design"
+      role: "Costume Design"
+      name: "Jane Greenwood"
+      person_id: "52592"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Aural Fixation"
+      person_id: "7757"
+    - department: "design"
+      role: "Ms. Stritch's hair"
+      name: "Vincent Roppatte"
+      person_id: "107463"
+    - department: "design"
+      role: "Ms. Stritch's Make-Up Design"
+      name: "Vincent Roppatte"
+      person_id: "107463"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Shelley Barclay"
+      person_id: "99706"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Eric Renschler"
+      person_id: "31232"
+    - department: "design"
+      role: "Assistant Scenic Design"
+      name: "Michael Schweikhardt"
+      person_id: "79151"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "MaryAnn D Smith"
+      person_id: "76366"
+    - department: "design"
+      role: "Assistant to Costume Designer"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Assistant Lighting Design"
+      name: "Rita Kogler"
+      person_id: "93495"
+    - department: "design"
+      role: "Assistant to Lighting Designer"
+      name: "Alexandra Pontone"
+      person_id: "2762"
+    - department: "design"
+      role: "Assistant to the Sound Designer"
+      name: "David M Schulman"
+      person_id: "22019"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
   crew:
     - role: "lct production manager"
       name: "Jeff Hamlin"
@@ -178,8 +306,21 @@ people:
     - role: "assistant stage manager"
       name: "Richard Hester"
       person_id: "92816"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Michael Brunner"
+      person_id: "78496"
+    - role: "Assistant Stage Manager"
+      name: "Richard Hester"
+      person_id: "92816"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Jane Cronin"
+      person_id: "52525"
+      character: "Claire; Edna"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-03-31"
@@ -448,11 +589,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -492,7 +630,8 @@ The uneasy existence of upper-middle-class suburbanites Agnes and Tobias and the
 | Field | Value |
 | --- | --- |
 | Opened | 1996-04-21 |
-| Previewed from | — |
+| Previewed from | 1996-03-28 |
+| Previews | 27 |
 | Closed | 1996-09-29 |
 | Performances | 185 |
 | Intermissions | 0 |
@@ -516,14 +655,27 @@ No pre-Broadway engagement recorded.
 | Harry | John Carter |
 | Julia | Charlotte Maier |
 | Julia | Mary Beth Hurt |
+| Julia | Marybeth Hurt |
 | Tobias | William Cain |
 | Tobias | George Grizzard |
+| Unnamed role | Rosemary Murphy |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Agnes; Edna | Patricia Kilgarriff | Understudy/Swing |
+| Claire; Edna | Barbara Andres | Understudy/Swing |
+| Harry; Tobias | William Cain | Understudy/Swing |
+| Julia | Charlotte Maier | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Claire; Edna | Jane Cronin | Replacement Performer |
 
 ## Music
 
@@ -533,6 +685,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Philip Shneidman |
+| Director | Gerald Gutierrez |
+| LCT Artistic Director | Andre Bishop |
+| LCT Associate Director | Gerald Gutierrez, Nicholas Hytner |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Thomas Cott |
 | assistant to the director | Philip Schneidman |
 | director | Gerald Gutierrez |
 | lct director of development | Hattie K Jutagir |
@@ -542,6 +700,18 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | MaryAnn D Smith |
+| Assistant Lighting Design | Rita Kogler |
+| Assistant Scenic Design | Eric Renschler, Michael Schweikhardt, Shelley Barclay |
+| Assistant to Costume Designer | Angelina Avallone |
+| Assistant to Lighting Designer | Alexandra Pontone |
+| Assistant to the Sound Designer | David M Schulman |
+| Costume Design | Jane Greenwood |
+| Lighting Design | Pat Collins |
+| Ms. Stritch's Make-Up Design | Vincent Roppatte |
+| Ms. Stritch's hair | Vincent Roppatte |
+| Scenic Design | John Lee Beatty |
+| Sound Design | Aural Fixation |
 | assistant costume designer | MaryAnn D Smith |
 | assistant lighting designer | Rita Kogler |
 | assistant scenic designer | Shelley Barclay |
@@ -558,6 +728,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Assistant Company Manager | Mala Yee Mosher |
+| Associate General Manager | Patrick Herold |
+| Company Manager | Edward J Nelson, Florie Seery |
+| LCT Casting | Daniel Swee |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Steven C Callahan |
+| LCT General Press Agent | Merle Debuskey |
+| Press | Philip Rinaldi |
+| Producer | Lincoln Center Theater |
 | assistant company manager | Mala Yee |
 | company manager | Florie Seery |
 | lct casting | Daniel Swee |
@@ -570,6 +750,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Richard Hester |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Michael Brunner |
 | assistant stage manager | Richard Hester |
 | lct production manager | Jeff Hamlin |
 | stage manager | Michael Brunner |
@@ -582,6 +765,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| LCT Dramaturg | Anne Cattaneo |
+| Photographer | Joan Marcus |
+| Writer | Edward Albee |
 | playwright | Edward Albee |
 | production assistant | Shelley Bernstein |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -629,14 +815,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

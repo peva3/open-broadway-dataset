@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-10-14"
-  closing: null
+  closing: "1936-10-31"
 counts:
   previews: null
   performances: 13
@@ -22,7 +22,7 @@ venues:
     - name: "44th Street Theatre"
       city: "New York"
       start: "1936-10-14"
-      end: null
+      end: "1936-10-31"
       note: null
   pre_broadway:
     flagged: false
@@ -310,12 +310,58 @@ people:
       start: null
       end: null
       note: null
+    - character: "Euterpe"
+      performer: "Ann Freshman"
+      person_id: "5270"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hippolytos"
+      performer: "Thomas Neal"
+      person_id: "104676"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pylades"
+      performer: "Edmond O'Brien"
+      person_id: "89518"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orestes, as a child"
+      performer: "Howard Sherman"
+      person_id: "pbp-howardsherman"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Orestes' Attendant; Ensemble"
+      performer: "Robert Stewart"
+      person_id: "94849"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "Arthur L Sachs"
+      person_id: "7124"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director (staging)"
+      name: "Frederic McConnell"
+      person_id: "36818"
+    - department: "direction"
+      role: "Staging"
       name: "Frederic McConnell"
       person_id: "36818"
     - department: "design"
@@ -326,8 +372,19 @@ people:
       role: "scenic designer"
       name: "Jo Mielziner"
       person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "James Reynolds"
+      person_id: "52087"
   producers:
     - role: "producer"
+      name: "Delos Chappell"
+      person_id: "22894"
+    - role: "Producer"
       name: "Delos Chappell"
       person_id: "22894"
   crew: []
@@ -366,7 +423,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -396,12 +452,13 @@ sources:
 | --- | --- |
 | Opened | 1936-10-14 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-10-31 |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 44th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -428,14 +485,17 @@ No pre-Broadway engagement recorded.
 | Ensemble | James Larmore |
 | Ensemble | John Grimshaw |
 | Ensemble | Louis Varca |
+| Ensemble | Arthur L Sachs |
 | Ensemble | Arthur Sachs |
 | Ensemble | Melvin Parks |
 | Ensemble | Michael Sage |
 | Ensemble | Ben Edwards |
 | Ensemble | Richard Burdette |
 | Euterpe | Ann Freschmann |
+| Euterpe | Ann Freshman |
 | Fria | Eileen Burns |
 | Hero | Helen Walpole |
+| Hippolytos | Thomas Neal |
 | Hippolytos | Tom Neal |
 | Iphegeneia | Olive Deering |
 | Kalchas | Harry Irvine |
@@ -445,8 +505,11 @@ No pre-Broadway engagement recorded.
 | Nerissa | Carla Ogle |
 | Orestes | Eric Wollencott |
 | Orestes' Attendant | Robert Stewart |
+| Orestes' Attendant; Ensemble | Robert Stewart |
+| Orestes, as a child | Howard Sherman |
 | Phaon | Cornel Wilde |
 | Polymnia | Maria Ouspenskaya |
+| Pylades | Edmond O'Brien |
 | Pylades | Edmond O'Brien |
 | Sharadha | Clara Mahr |
 | Thetis | Barbara Adams |
@@ -458,6 +521,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -466,12 +533,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frederic McConnell |
 | director (staging) | Frederic McConnell |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | James Reynolds |
+| Scenic Design | Jo Mielziner |
 | costume designer | James Reynolds |
 | scenic designer | Jo Mielziner |
 
@@ -479,6 +549,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Delos Chappell |
 | producer | Delos Chappell |
 
 ## Stage Crew
@@ -493,6 +564,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert Turney |
 | playwright | Robert Turney |
 
 ## Box Office
@@ -513,7 +585,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

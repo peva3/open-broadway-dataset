@@ -394,6 +394,90 @@ people:
       start: null
       end: null
       note: null
+    - character: "Ensemble; First Reporter"
+      performer: "Dennis Dengate"
+      person_id: "23026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aide to President; Ensemble"
+      performer: "Lee Edwards"
+      person_id: "65606"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bellhop; Ensemble"
+      performer: "Frank Finn"
+      person_id: "35452"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Inspector Gogarty; Mr. Pottinger"
+      performer: "Don Fiser"
+      person_id: "23962"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Second Reporter"
+      performer: "Larry Gilbert"
+      person_id: "64704"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Photographer; Ensemble"
+      performer: "John Harrold"
+      person_id: "57665"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Solo Dancer"
+      performer: "Barbara Heath"
+      person_id: "8249"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "A Waiter; Ensemble; Man in Overalls"
+      performer: "Paul Mario"
+      person_id: "87812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tom Avery"
+      performer: "Jay Martin"
+      person_id: "53319"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Third Reporter"
+      performer: "Joseph Monte"
+      person_id: "59866"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Ensemble"
+      performer: "John Oliver"
+      person_id: "58268"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Earl; Ensemble; Policeman McGillicuddy"
+      performer: "Brian O'Mara"
+      person_id: "12924"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -406,8 +490,24 @@ people:
       role: "conductor"
       name: "Robert Stolz"
       person_id: "94853"
+    - department: "music"
+      role: "Conductor"
+      name: "Robert Stolz"
+      person_id: "94853"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "George Lessner"
+      person_id: "39033"
     - department: "direction"
       role: "choreographer"
+      name: "George Balanchine"
+      person_id: "38332"
+    - department: "direction"
+      role: "Staging"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - department: "direction"
+      role: "Choreographer"
       name: "George Balanchine"
       person_id: "38332"
     - department: "design"
@@ -418,8 +518,19 @@ people:
       role: "costume designer"
       name: "Walter Florrell"
       person_id: "109059"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stewart Chaney"
+      person_id: "101745"
+    - department: "design"
+      role: "Costume Design"
+      name: "Walter Florrell"
+      person_id: "109059"
   producers:
     - role: "producer"
+      name: "Felix Brentano"
+      person_id: "33602"
+    - role: "Producer"
       name: "Felix Brentano"
       person_id: "33602"
   crew: []
@@ -487,6 +598,7 @@ sources:
 | --- | --- |
 | Opened | 1945-09-06 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-09-15 |
 | Performances | 12 |
 | Intermissions | 1 |
@@ -502,9 +614,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| A Photographer; Ensemble | John Harrold |
+| A Waiter; Ensemble; Man in Overalls | Paul Mario |
 | Aide to President | Lee Edwards |
+| Aide to President; Ensemble | Lee Edwards |
+| Bellhop; Ensemble | Frank Finn |
 | Brook Whitney | Virginia MacWatters |
 | Butler | John Oliver |
+| Butler; Ensemble | John Oliver |
 | Corps de Ballet | Stephen Billings |
 | Corps de Ballet | Sylvia de Penso |
 | Corps de Ballet | Terry Towne |
@@ -520,6 +637,7 @@ No pre-Broadway engagement recorded.
 | Corps de Ballet | Mary Grey |
 | Corps de Ballet | Paul Olson |
 | Dapper Dan Pepper | Ralph Dumke |
+| Earl; Ensemble; Policeman McGillicuddy | Brian O'Mara |
 | Elmo Tilt | Edward J Lambert |
 | Ensemble | Dennis Dengate |
 | Ensemble | Doris Elliot |
@@ -536,6 +654,10 @@ No pre-Broadway engagement recorded.
 | Ensemble | Nancy Baskerville |
 | Ensemble | Olga Pavlova |
 | Ensemble | Philip Harrison |
+| Ensemble; First Reporter | Dennis Dengate |
+| Ensemble; Inspector Gogarty; Mr. Pottinger | Don Fiser |
+| Ensemble; Second Reporter | Larry Gilbert |
+| Ensemble; Third Reporter | Joseph Monte |
 | Hetty Stauss | Ruth Matteson |
 | Inspector Gogarty | Don Fiser |
 | Johann Strauss | George Rigaud |
@@ -553,6 +675,8 @@ No pre-Broadway engagement recorded.
 | Solo Dancer | Harold Lang |
 | Solo Dancer | Margit DeKova |
 | Solo Dancer | Babs Heath |
+| Solo Dancer | Barbara Heath |
+| Tom Avery | Jay Martin |
 | Tom Avery | Jay Martin |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -561,10 +685,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Robert Stolz |
+| Music Orchestrator | George Lessner |
 | conductor | Robert Stolz |
 | orchestrator | George Lessner |
 
@@ -572,12 +702,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | George Balanchine |
+| Staging | Felix Brentano |
 | choreographer | George Balanchine |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Walter Florrell |
+| Scenic Design | Stewart Chaney |
 | costume designer | Walter Florrell |
 | scenic designer | Stewart Chaney |
 
@@ -585,6 +719,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Felix Brentano |
 | producer | Felix Brentano |
 
 ## Stage Crew
@@ -599,6 +734,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Leonard Louis Levinson |
+| Hotel Manager | Lee Edwards |
+| Lyrics | Robert Sour |
+| Music | Robert Stolz |
+| Source Material | Alfred Grunwald, Geza Herczeg |
 | bookwriter | Leonard Levinson |
 
 ## Box Office

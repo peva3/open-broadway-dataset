@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-09-08"
-  closing: null
+  closing: "1930-11-01"
 counts:
   previews: null
   performances: 72
@@ -22,7 +22,7 @@ venues:
     - name: "Biltmore Theatre"
       city: "New York"
       start: "1930-09-08"
-      end: null
+      end: "1930-11-01"
       note: null
   pre_broadway:
     flagged: false
@@ -163,6 +163,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Solly"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cinia"
+      performer: "Elizabeth Taylor"
+      person_id: "29774"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +185,18 @@ people:
       role: "director (staging)"
       name: "Howard Lindsay"
       person_id: "47471"
+    - department: "direction"
+      role: "Staging"
+      name: "Howard Lindsay"
+      person_id: "47471"
   producers:
     - role: "producer"
+      name: "M J Nicholas"
+      person_id: "70691"
+    - role: "Producer"
+      name: "Edward A Blatt"
+      person_id: "27635"
+    - role: "Producer"
       name: "M J Nicholas"
       person_id: "70691"
   crew: []
@@ -211,7 +235,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -241,12 +264,13 @@ sources:
 | --- | --- |
 | Opened | 1930-09-08 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-11-01 |
 | Performances | 72 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Biltmore Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -260,6 +284,7 @@ No pre-Broadway engagement recorded.
 | Alice | Mabel Grainger |
 | Bee | Sylvia Field |
 | Block | Harry Wilson |
+| Cinia | Elizabeth Taylor |
 | Cinia | "iii" Elizabeth Taylor |
 | Curly | Pat O'Brien |
 | Doggie | Donald MacDonald |
@@ -275,12 +300,17 @@ No pre-Broadway engagement recorded.
 | Policeman | Clyde Franklin |
 | Punk | Percy Kilbride |
 | Red Grace | Ruth Conley |
+| Solly | Sam Levene |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -290,6 +320,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Howard Lindsay |
 | director (staging) | Howard Lindsay |
 
 ## Design
@@ -300,6 +331,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Edward A Blatt, M J Nicholas |
 | producer | M J Nicholas |
 
 ## Stage Crew
@@ -314,6 +346,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Eva Kay Flint, Martha Madison |
 | playwright | Martha Madison |
 
 ## Box Office
@@ -334,7 +367,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

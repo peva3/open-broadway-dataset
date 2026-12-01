@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-05-21"
-  closing: null
+  closing: "1929-06-01"
 counts:
   previews: null
   performances: 440
@@ -22,7 +22,7 @@ venues:
     - name: "Playhouse Theatre"
       city: "New York"
       start: "1928-05-21"
-      end: null
+      end: "1929-06-01"
       note: null
   pre_broadway:
     flagged: false
@@ -177,6 +177,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Sertorius; Thotmes"
+      performer: "Lionel Hogarth"
+      person_id: "67912"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cato; Second Guard"
+      performer: "Ben Lackland"
+      person_id: "9238"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tibullus; Maherbal"
+      performer: "Alfred Webster"
+      person_id: "3074"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Guard"
+      performer: "Walter Kinsella"
+      person_id: "109156"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -189,8 +217,18 @@ people:
       role: "director (staging)"
       name: "Lester Lonergan"
       person_id: "66844"
+    - department: "direction"
+      role: "Staging"
+      name: "Lester Lonergan"
+      person_id: "66844"
   producers:
     - role: "producer"
+      name: "Dwight Deere Wiman"
+      person_id: "25974"
+    - role: "Producer"
+      name: "William A Brady"
+      person_id: "110147"
+    - role: "Producer"
       name: "Dwight Deere Wiman"
       person_id: "25974"
   crew: []
@@ -228,7 +266,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -268,12 +305,13 @@ After a four month tour, the play was revived for another month on Broadway. It 
 | --- | --- |
 | Opened | 1928-05-21 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-06-01 |
 | Performances | 440 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Playhouse Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -287,6 +325,7 @@ No pre-Broadway engagement recorded.
 | Bala | Gert Pouncy |
 | Carthalo | George Tobias |
 | Cato | Ben Lackland |
+| Cato; Second Guard | Ben Lackland |
 | Corporal | Lewis Martin |
 | Drusus | William R Randall |
 | Fabia | Jessie Ralph |
@@ -301,8 +340,11 @@ No pre-Broadway engagement recorded.
 | Meta | Joyce Carey |
 | Scipio | Charles Brokaw |
 | Sergeant | John T McNulty |
+| Sertorius; Thotmes | Lionel Hogarth |
 | Third Guard | Walter A Kinsella |
+| Third Guard | Walter Kinsella |
 | Thotmes | Lionel Hogarth |
+| Tibullus; Maherbal | Alfred Webster |
 | Varius | Fairfax Burgher |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -310,6 +352,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -321,6 +367,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Lester Lonergan |
 | director (staging) | Lester Lonergan |
 
 ## Design
@@ -331,6 +378,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Dwight Deere Wiman, William A Brady |
 | producer | Dwight Deere Wiman |
 
 ## Stage Crew
@@ -345,6 +393,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Robert E Sherwood |
 | theatre owner / operator | Inc. Brady Enterprises |
 
 ## Box Office
@@ -367,7 +416,6 @@ Act III (Same as Act II, the next morning.) Hasdrubal, Mago, Maharbal, and Carth
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

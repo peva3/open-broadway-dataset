@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2004-06-22"
   opening: "2004-07-22"
   closing: "2004-10-10"
 counts:
@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Vivian Beaumont Theatre"
+    - name: "Vivian Beaumont Theater"
       city: "New York"
       start: "2004-07-22"
       end: "2004-10-10"
@@ -226,7 +226,199 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Ensemble; Greek Chorus/Frog/Dionysian"
+      performer: "Ryan L Ball"
+      person_id: "97540"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Chris Kattan"
+      person_id: "pbp-chriskattan"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charon/Aeakos"
+      performer: "John Byner"
+      person_id: "57007"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; Handmaiden Charisma; One of Pluto's Hellraisers"
+      performer: "Bryn Dowling"
+      person_id: "13338"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; Shavian"
+      performer: "Rebecca Eichenberger"
+      person_id: "91861"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; One of Pluto's Hellraisers; One of Three Graces; Shavian"
+      performer: "Meg Gillentine"
+      person_id: "77941"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; Virilla, the Amazon"
+      performer: "Pia Glenn"
+      person_id: "90134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; Shavian"
+      performer: "Tyler Hanes"
+      person_id: "106344"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; One of Pluto's Hellraisers; Shavian"
+      performer: "Francesca Harper"
+      person_id: "34908"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian"
+      performer: "Rod Harrelson"
+      person_id: "95256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; One of Pluto's Hellraisers; One of Three Graces"
+      performer: "Jessica Howard"
+      person_id: "55169"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; One of Pluto's Hellraisers; One of Three Graces"
+      performer: "Naomi Kakuk"
+      person_id: "83673"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian"
+      performer: "Kenway Hon Wai+K+Kua"
+      person_id: "63532"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fire Belly Bouncing Frog; Greek Chorus/Frog/Dionysian"
+      performer: "Luke Longacre"
+      person_id: "70166"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; Shavian"
+      performer: "David Lowenstein"
+      person_id: "22010"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ariadne; Greek Chorus/Frog/Dionysian"
+      performer: "Kathy Voytko"
+      person_id: "62738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian"
+      performer: "Steve Wilson"
+      person_id: "101609"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Greek Chorus/Frog/Dionysian; Shavian"
+      performer: "Jay Brian Winnick"
+      person_id: "53250"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Swing"
+      performer: "James Brown III"
+      person_id: "51260"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; George Bernard Shaw; Pluto; William Shakespeare"
+      performer: "Eric Michael Gillett"
+      person_id: "31208"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Dionysos; Pluto; Xanthias"
+      performer: "Timothy Gulan"
+      person_id: "105060"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing"
+      performer: "Joanne Manning"
+      person_id: "56135"
+      covers: null
+      start: null
+      end: null
+    - character: "Swing; Ariadne; Handmaiden Charisma"
+      performer: "Mia Price"
+      person_id: "78383"
+      covers: null
+      start: null
+      end: null
+    - character: "Charon / Aekos; Dionysos; Xanthias"
+      performer: "Jay Brian Winnick"
+      person_id: "53250"
+      covers: null
+      start: null
+      end: null
+    - character: "Herakles"
+      performer: "Ryan L Ball"
+      person_id: "97540"
+      covers: null
+      start: null
+      end: null
+    - character: "George Bernard Shaw; Herakles; William Shakespeare"
+      performer: "Steve Wilson"
+      person_id: "101609"
+      covers: null
+      start: null
+      end: null
+    - character: "Charon / Aekos"
+      performer: "David Lowenstein"
+      person_id: "22010"
+      covers: null
+      start: null
+      end: null
+    - character: "Ariadne; Handmaiden Charisma; Virilla, the Amazon"
+      performer: "Meg Gillentine"
+      person_id: "77941"
+      covers: null
+      start: null
+      end: null
+    - character: "Virilla, the Amazon"
+      performer: "Francesca Harper"
+      person_id: "34908"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -258,6 +450,30 @@ people:
       role: "lyricist (additional)"
       name: "William Shakespeare"
       person_id: "111483"
+    - department: "music"
+      role: "Musical Director"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Conductor"
+      name: "Paul Gemignani"
+      person_id: "87628"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Annbritt duChateau"
+      person_id: "5767"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Thad Wheeler"
+      person_id: "103634"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Jonathan Tunick"
+      person_id: "59210"
     - department: "direction"
       role: "lct director of marketing"
       name: "Andrew Flatt"
@@ -278,6 +494,38 @@ people:
       role: "associate choreographer"
       name: "Tara Young"
       person_id: "103093"
+    - department: "direction"
+      role: "Director"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Susan Stroman"
+      person_id: "102201"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Tara Young"
+      person_id: "103093"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Scott Bishop"
+      person_id: "98936"
+    - department: "direction"
+      role: "LCT Director of Marketing"
+      name: "Andrew Flatt"
+      person_id: "4698"
+    - department: "direction"
+      role: "LCT Director of Development"
+      name: "Hattie K Jutagir"
+      person_id: "44641"
+    - department: "direction"
+      role: "LCT Artistic Director"
+      name: "Andre Bishop"
+      person_id: "4519"
     - department: "design"
       role: "assistant sound designer"
       name: "Anthony Smolenski"
@@ -330,6 +578,42 @@ people:
       role: "costume designer"
       name: "William Ivey Long"
       person_id: "110901"
+    - department: "design"
+      role: "Costume Design"
+      name: "William Ivey Long"
+      person_id: "110901"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Kenneth Posner"
+      person_id: "63422"
+    - department: "design"
+      role: "Sound Design"
+      name: "Scott Lehrer"
+      person_id: "99012"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Melissa Silver"
+      person_id: "78117"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Ben Stanton"
+      person_id: "9304"
+    - department: "design"
+      role: "Assistant Set Designer"
+      name: "Robert John Andrusko"
+      person_id: "94313"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Thomas M Beall"
+      person_id: "104618"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Tony Smolenski IV"
+      person_id: "105969"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -338,6 +622,15 @@ people:
       name: "Bob Boyett"
       person_id: "11941"
     - role: "lct musical theatre associate producer"
+      name: "Ira Weitzman"
+      person_id: "48377"
+    - role: "Producer"
+      name: "Lincoln Center Theater"
+      person_id: "pbp-lincolncentertheater"
+    - role: "LCT Executive Producer"
+      name: "Bernard Gersten"
+      person_id: "9601"
+    - role: "LCT Musical Theater Associate Producer"
       name: "Ira Weitzman"
       person_id: "48377"
   crew:
@@ -350,6 +643,18 @@ people:
     - role: "stage manager"
       name: "Thom Widmann"
       person_id: "104316"
+    - role: "LCT Production Manager"
+      name: "Jeff Hamlin"
+      person_id: "54180"
+    - role: "Stage Manager"
+      name: "Thom Widmann"
+      person_id: "104316"
+    - role: "Assistant Stage Manager"
+      name: "Scott Taylor Rollison"
+      person_id: "99072"
+    - role: "Assistant Stage Manager"
+      name: "Sarah Marie Elliott"
+      person_id: "pbp-sarahmarieelliott"
   orchestra:
     - instrument: "bass trombone"
       performer: "Dean Plank"
@@ -414,6 +719,74 @@ people:
     - instrument: "first bassoon"
       performer: "Tom Sefcovic"
       person_id: "105607"
+      chair: null
+    - instrument: "Piano"
+      performer: "Annbritt duChateau"
+      person_id: "5767"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Thad Wheeler"
+      person_id: "103634"
+      chair: null
+    - instrument: "Bass"
+      performer: "John Beal"
+      person_id: "56869"
+      chair: null
+    - instrument: "Bass Trombone"
+      performer: "Dean Plank"
+      person_id: "22588"
+      chair: null
+    - instrument: "Cello"
+      performer: "Deborah Sepe"
+      person_id: "22711"
+      chair: null
+    - instrument: "Drums and Percussion"
+      performer: "Paul Pizzuti"
+      person_id: "87914"
+      chair: null
+    - instrument: "First Bassoon"
+      performer: "Thomas Sefcovic"
+      person_id: "104750"
+      chair: null
+    - instrument: "First Clarinet"
+      performer: "Les Scott"
+      person_id: "66611"
+      chair: null
+    - instrument: "First Trombone"
+      performer: "Dick Clark"
+      person_id: "23449"
+      chair: null
+    - instrument: "First Trumpet"
+      performer: "Dominic Derasse"
+      person_id: "23873"
+      chair: null
+    - instrument: "Harp"
+      performer: "Jennifer Hoult"
+      person_id: "54543"
+      chair: null
+    - instrument: "Second Bassoon"
+      performer: "Gili Sharett"
+      person_id: "40546"
+      chair: null
+    - instrument: "Second Clarinet"
+      performer: "Eric Weidman"
+      person_id: "31282"
+      chair: null
+    - instrument: "Second Trombone"
+      performer: "Mike Boschen"
+      person_id: "79572"
+      chair: null
+    - instrument: "Second Trumpet"
+      performer: "Phil Granger"
+      person_id: "89578"
+      chair: null
+    - instrument: "Viola"
+      performer: "Richard Brice"
+      person_id: "92553"
+      chair: null
+    - instrument: "Violin"
+      performer: "Mineko Yajima"
+      person_id: "80233"
       chair: null
   replacements: []
 box_office:
@@ -524,11 +897,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
   - "No Tony Award nominations or wins recorded for this production."
@@ -552,7 +923,7 @@ sources:
 
 # The Frogs
 
-*Original musical · opened 22 July 2004 at the Vivian Beaumont Theatre, New York*
+*Original musical · opened 22 July 2004 at the Vivian Beaumont Theater, New York*
 
 ## Summary
 
@@ -564,12 +935,13 @@ The musical was originally performed in Yale University's gymnasium's swimming p
 | Field | Value |
 | --- | --- |
 | Opened | 2004-07-22 |
-| Previewed from | — |
+| Previewed from | 2004-06-22 |
+| Previews | unknown |
 | Closed | 2004-10-10 |
 | Performances | 92 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Vivian Beaumont Theatre, New York |
+| Broadway theatre | Vivian Beaumont Theater, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -581,7 +953,9 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | Ariadne | Kathy Voytko |
+| Ariadne; Greek Chorus/Frog/Dionysian | Kathy Voytko |
 | Charon / Aekos | John Byner |
+| Charon/Aeakos | John Byner |
 | Dionysos | Nathan Lane |
 | Ensemble | Steve Wilson |
 | Ensemble | Tyler Hanes |
@@ -589,9 +963,24 @@ No pre-Broadway engagement recorded.
 | Ensemble | Jay Brian Winnick |
 | Ensemble | Kenway Hon Wai+K+Kua |
 | Ensemble | Rod Harrelson |
+| Ensemble; Greek Chorus/Frog/Dionysian | Ryan L Ball |
 | Fire Belly Bouncing Frog | Luke Longacre |
 | Fire Belly Bouncing Frog | Ryan L Ball |
+| Fire Belly Bouncing Frog; Greek Chorus/Frog/Dionysian | Luke Longacre |
 | George Bernard Shaw | Daniel Davis |
+| Greek Chorus/Frog/Dionysian | Steve Wilson |
+| Greek Chorus/Frog/Dionysian | Kenway Hon Wai+K+Kua |
+| Greek Chorus/Frog/Dionysian | Rod Harrelson |
+| Greek Chorus/Frog/Dionysian; Handmaiden Charisma; One of Pluto's Hellraisers | Bryn Dowling |
+| Greek Chorus/Frog/Dionysian; One of Pluto's Hellraisers; One of Three Graces | Jessica Howard |
+| Greek Chorus/Frog/Dionysian; One of Pluto's Hellraisers; One of Three Graces | Naomi Kakuk |
+| Greek Chorus/Frog/Dionysian; One of Pluto's Hellraisers; One of Three Graces; Shavian | Meg Gillentine |
+| Greek Chorus/Frog/Dionysian; One of Pluto's Hellraisers; Shavian | Francesca Harper |
+| Greek Chorus/Frog/Dionysian; Shavian | Tyler Hanes |
+| Greek Chorus/Frog/Dionysian; Shavian | David Lowenstein |
+| Greek Chorus/Frog/Dionysian; Shavian | Jay Brian Winnick |
+| Greek Chorus/Frog/Dionysian; Shavian | Rebecca Eichenberger |
+| Greek Chorus/Frog/Dionysian; Virilla, the Amazon | Pia Glenn |
 | Handmaiden Charisma | Bryn Dowling |
 | Herakles | Burke Moses |
 | One of Pluto's Hellraisers | Jessica Howard |
@@ -605,6 +994,7 @@ No pre-Broadway engagement recorded.
 | Shavian | Francesca Harper |
 | Shavian | Meg Gillentine |
 | Shavian | Rebecca Eichenberger |
+| Unnamed role | Chris Kattan |
 | Virilla | Pia C Glenn |
 | William Shakespeare | Michael Siberry |
 | Xanthias | Roger Bart |
@@ -613,12 +1003,34 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ariadne; Handmaiden Charisma; Virilla, the Amazon | Meg Gillentine | Understudy/Swing |
+| Charon / Aekos | David Lowenstein | Understudy/Swing |
+| Charon / Aekos; Dionysos; Xanthias | Jay Brian Winnick | Understudy/Swing |
+| George Bernard Shaw; Herakles; William Shakespeare | Steve Wilson | Understudy/Swing |
+| Herakles | Ryan L Ball | Understudy/Swing |
+| Swing | James Brown III | Understudy/Swing |
+| Swing | Joanne Manning | Understudy/Swing |
+| Swing; Ariadne; Handmaiden Charisma | Mia Price | Understudy/Swing |
+| Swing; Dionysos; Pluto; Xanthias | Timothy Gulan | Understudy/Swing |
+| Swing; George Bernard Shaw; Pluto; William Shakespeare | Eric Michael Gillett | Understudy/Swing |
+| Virilla, the Amazon | Francesca Harper | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Thad Wheeler |
+| Associate Conductor | Annbritt duChateau |
+| Associate Musical Director | Annbritt duChateau |
+| Conductor | Paul Gemignani |
+| Music Orchestrations | Jonathan Tunick |
+| Musical Director | Paul Gemignani |
 | associate conductor | Annbritt duChateau |
 | composer (additional) | Michael Feingold |
 | dance music arranger | Glen Kelly |
@@ -631,6 +1043,14 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Scott Bishop |
+| Associate Choreographer | Tara Young |
+| Associate Director | Tara Young |
+| Choreographer | Susan Stroman |
+| Director | Susan Stroman |
+| LCT Artistic Director | Andre Bishop |
+| LCT Director of Development | Hattie K Jutagir |
+| LCT Director of Marketing | Andrew Flatt |
 | assistant director | Scott Bishop |
 | associate choreographer | Tara Young |
 | choreographer | Susan Stroman |
@@ -641,6 +1061,15 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Thomas M Beall |
+| Assistant Set Designer | Robert John Andrusko |
+| Assistant Sound Designer | Tony Smolenski IV |
+| Associate Lighting Designer | Ben Stanton |
+| Costume Design | William Ivey Long |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Kenneth Posner |
+| Make-Up Design | Melissa Silver |
+| Sound Design | Scott Lehrer |
 | assistant costume designer | Tom Beall |
 | assistant scenic designer | Robert John Andrusko |
 | assistant sound designer | Anthony Smolenski |
@@ -659,6 +1088,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | Josh Lowenthal |
+| Casting | The TRC Company |
+| Company Manager | Matthew Markoff |
+| LCT Assistant General Manager | Melanie Weinraub |
+| LCT Executive Producer | Bernard Gersten |
+| LCT General Manager | Adam Siegel |
+| LCT General Press Agent | Philip Rinaldi |
+| LCT Musical Theater Associate Producer | Ira Weitzman |
+| Producer | Lincoln Center Theater |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Josh Lowenthal |
 | casting | Tara Rubin Casting |
@@ -673,6 +1112,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Sarah Marie Elliott, Scott Taylor Rollison |
+| LCT Production Manager | Jeff Hamlin |
+| Stage Manager | Thom Widmann |
 | assistant stage manager | Scott Taylor Rollison |
 | lct production manager | Jeff Hamlin |
 | stage manager | Thom Widmann |
@@ -681,6 +1123,23 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | John Beal |
+| Bass Trombone | Dean Plank |
+| Cello | Deborah Sepe |
+| Drums and Percussion | Paul Pizzuti |
+| First Bassoon | Thomas Sefcovic |
+| First Clarinet | Les Scott |
+| First Trombone | Dick Clark |
+| First Trumpet | Dominic Derasse |
+| Harp | Jennifer Hoult |
+| Percussion | Thad Wheeler |
+| Piano | Annbritt duChateau |
+| Second Bassoon | Gili Sharett |
+| Second Clarinet | Eric Weidman |
+| Second Trombone | Mike Boschen |
+| Second Trumpet | Phil Granger |
+| Viola | Richard Brice |
+| Violin | Mineko Yajima |
 | bass | John Beal |
 | bass trombone | Dean Plank |
 | cello | Deborah Sepe |
@@ -702,6 +1161,27 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| "The Frogs" even more freely adapted by | Nathan Lane |
+| "The Frogs" freely adapted by | Burt Shevelove |
+| A comedy written in 405 b.c. by | Aristophanes |
+| Aerial Design | Antigravity, Inc. |
+| Assistant to Kenneth Posner | Paul Hackenmueller |
+| Concertmistress | Marilyn Reynolds |
+| Dance Arrangements | Glen Kelly |
+| Dance Captain | James Brown III, Joanne Manning |
+| Dialect Coach | Stephen Gabis |
+| In Association with | Bob Boyett |
+| LCT Dramaturg | Anne Cattaneo |
+| Lyrics | Stephen Sondheim |
+| Lyrics for "Fear No More" from "Cymbeline" | William Shakespeare |
+| Music | Stephen Sondheim |
+| Music Copying | Emily Grishman Music Preparation |
+| Photographer | Paul Kolnik |
+| Production Staff | Lincoln Center for the Performing Arts, Peter Jay Sharp |
+| Puppet Design | Martin P Robinson |
+| Set Design | Giles Cadle |
+| Special Effects | Gregory Meeh |
+| Special Effects Associate | Patrick Boyd |
 | aerial design | Inc. Antigravity |
 | assistant to kenneth posner | Paul Hackenmueller |
 | assistant to william ivey long | Donald Sanders |
@@ -756,13 +1236,10 @@ Dionysos tells Pluto of his plan to bring Shaw back to earth, and Pluto reveals 
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

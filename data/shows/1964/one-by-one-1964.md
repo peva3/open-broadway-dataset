@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-11-23"
   opening: "1964-12-01"
   closing: "1964-12-05"
 counts:
-  previews: null
+  previews: 8
   performances: 7
   intermissions: 0
 runtime_minutes: null
@@ -79,10 +79,87 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Paul Keyes"
+      performer: "Jack Heller"
+      person_id: "50326"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kathy Lacey"
+      performer: "Sharon Laughlin"
+      person_id: "99531"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jason Sample"
+      performer: "Donald Madden"
+      person_id: "24315"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank Sample"
+      performer: "Richard McMurray"
+      person_id: "92977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Justy Lacey"
+      performer: "Michaele Myers"
+      person_id: "79321"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grace Sample"
+      performer: "Margot Stevenson"
+      person_id: "72895"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charles Lacey"
+      performer: "Donald Woods"
+      person_id: "24410"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jason Sample; Paul Keyes"
+      performer: "Richard Rust"
+      person_id: "pbp-richardrust"
+      covers: null
+      start: null
+      end: null
+    - character: "Grace Sample"
+      performer: "Nancy Sheridan"
+      person_id: "83589"
+      covers: null
+      start: null
+      end: null
+    - character: "Justy Lacey; Kathy Lacey"
+      performer: "Sandy Smith"
+      person_id: "98559"
+      covers: null
+      start: null
+      end: null
+    - character: "Charles Lacey; Frank Sample"
+      performer: "Harry Young"
+      person_id: "44530"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
+    - department: "direction"
+      role: "Director"
+      name: "Dore Schary"
+      person_id: "24571"
     - department: "design"
       role: "scenic designer"
       name: "Donald Oenslager"
@@ -91,10 +168,28 @@ people:
       role: "costume designer"
       name: "Florence Klotz"
       person_id: "34110"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer"
       name: "Dore Schary"
       person_id: "24571"
+    - role: "Producer"
+      name: "Dore Schary"
+      person_id: "24571"
+    - role: "Producer"
+      name: "Walter A Hyman"
+      person_id: "108905"
   crew:
     - role: "stage manager"
       name: "Harry Young"
@@ -102,6 +197,12 @@ people:
     - role: "production stage manager"
       name: "Jeb Schary"
       person_id: "54119"
+    - role: "Production Stage Manager"
+      name: "Jeb Schary"
+      person_id: "54119"
+    - role: "Stage Manager"
+      name: "Harry Young"
+      person_id: "44530"
   orchestra: []
   replacements: []
 box_office:
@@ -133,12 +234,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -164,7 +262,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-12-01 |
-| Previewed from | — |
+| Previewed from | 1964-11-23 |
+| Previews | 8 |
 | Closed | 1964-12-05 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -180,6 +279,13 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Charles Lacey | Donald Woods |
+| Frank Sample | Richard McMurray |
+| Grace Sample | Margot Stevenson |
+| Jason Sample | Donald Madden |
+| Justy Lacey | Michaele Myers |
+| Kathy Lacey | Sharon Laughlin |
+| Paul Keyes | Jack Heller |
 | Performer | Donald Madden |
 | Performer | Donald Woods |
 | Performer | Jack Heller |
@@ -192,7 +298,16 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charles Lacey; Frank Sample | Harry Young | Understudy/Swing |
+| Grace Sample | Nancy Sheridan | Understudy/Swing |
+| Jason Sample; Paul Keyes | Richard Rust | Understudy/Swing |
+| Justy Lacey; Kathy Lacey | Sandy Smith | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -200,12 +315,17 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Dore Schary |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Florence Klotz |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Florence Klotz |
 | scenic designer | Donald Oenslager |
 
@@ -213,6 +333,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Irvin Dorfman, Nat N Dorfman |
+| Producer | Dore Schary, Walter A Hyman |
 | press representative | Irvin Dorfman |
 | producer | Dore Schary |
 
@@ -220,6 +342,8 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Jeb Schary |
+| Stage Manager | Harry Young |
 | production stage manager | Jeb Schary |
 | stage manager | Harry Young |
 
@@ -231,6 +355,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Dore Schary |
 | playwright | Dore Schary |
 
 ## Box Office
@@ -251,8 +376,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -260,7 +383,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -13,7 +13,7 @@ dates:
   opening: "1960-10-08"
   closing: "1961-07-01"
 counts:
-  previews: null
+  previews: 5
   performances: 306
   intermissions: 1
 runtime_minutes: null
@@ -52,6 +52,10 @@ people:
       role: "composer (incidental music)"
       name: "William Goldenberg"
       person_id: "110690"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Billy Goldenberg"
+      person_id: "11523"
     - department: "direction"
       role: "director"
       name: "Arthur Penn"
@@ -60,6 +64,10 @@ people:
       role: "assistant to the director"
       name: "Gene Lasko"
       person_id: "37974"
+    - department: "direction"
+      role: "Director"
+      name: "Arthur Penn"
+      person_id: "7233"
     - department: "design"
       role: "costume designer"
       name: "Hazel Roy"
@@ -68,6 +76,14 @@ people:
       role: "scenic designer"
       name: "Marvin Reiss"
       person_id: "75486"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Marvin Reiss"
+      person_id: "75486"
+    - department: "design"
+      role: "Costume Design"
+      name: "Hazel Roy"
+      person_id: "44804"
   producers:
     - role: "producer"
       name: "Alexander H Cohen"
@@ -78,6 +94,15 @@ people:
     - role: "associate producer"
       name: "Peter S Katz"
       person_id: "89407"
+    - role: "Producer"
+      name: "Alexander H Cohen"
+      person_id: "2633"
+    - role: "Associate Producer"
+      name: "Peter S Katz"
+      person_id: "89407"
+    - role: "Original Producer"
+      name: "Nine O'Clock Theatre"
+      person_id: "84997"
   crew:
     - role: "stage manager"
       name: "Harvey Medlinsky"
@@ -85,6 +110,12 @@ people:
     - role: "production stage manager"
       name: "Joseph Brownstone"
       person_id: "59445"
+    - role: "Production Stage Manager"
+      name: "Joseph Brownstone"
+      person_id: "59445"
+    - role: "Stage Manager"
+      name: "Harvey Medlinsky"
+      person_id: "44587"
   orchestra:
     - instrument: "woodwinds"
       performer: "Howard Rittner"
@@ -97,6 +128,22 @@ people:
     - instrument: "string bass"
       performer: "Marvin Topolsky"
       person_id: "75492"
+      chair: null
+    - instrument: "Percussion"
+      performer: "Jules Greenberg"
+      person_id: "60863"
+      chair: null
+    - instrument: "Piano"
+      performer: "Billy Goldenberg"
+      person_id: "11523"
+      chair: null
+    - instrument: "String Bass"
+      performer: "Marvin Topolsky"
+      person_id: "75492"
+      chair: null
+    - instrument: "Woodwinds"
+      performer: "Howard Rittner"
+      person_id: "47521"
       chair: null
   replacements: []
 box_office:
@@ -169,6 +216,7 @@ It peaked at 10 on the Billboard 200 and won the Grammy Award in 1962 for Best C
 | --- | --- |
 | Opened | 1960-10-08 |
 | Previewed from | — |
+| Previews | 5 |
 | Closed | 1961-07-01 |
 | Performances | 306 |
 | Intermissions | 1 |
@@ -193,16 +241,22 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Billy Goldenberg |
 | composer (incidental music) | William Goldenberg |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Director | Arthur Penn |
 | assistant to the director | Gene Lasko |
 | director | Arthur Penn |
 
@@ -210,6 +264,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Hazel Roy |
+| Scenic Design | Marvin Reiss |
 | costume designer | Hazel Roy |
 | scenic designer | Marvin Reiss |
 
@@ -217,6 +273,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Peter S Katz |
+| General Manager | Roy A Somlyo |
+| Original Producer | Nine O'Clock Theatre |
+| Press Representative | Harvey B Sabinson |
+| Producer | Alexander H Cohen |
 | associate producer | Peter S Katz |
 | general manager | Roy A Somlyo |
 | press representative | Harvey B Sabinson |
@@ -227,6 +288,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Brownstone |
+| Stage Manager | Harvey Medlinsky |
 | production stage manager | Joseph Brownstone |
 | stage manager | Harvey Medlinsky |
 
@@ -234,6 +297,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Percussion | Jules Greenberg |
+| Piano | Billy Goldenberg |
+| String Bass | Marvin Topolsky |
+| Woodwinds | Howard Rittner |
 | percussion | Jules Greenberg |
 | string bass | Marvin Topolsky |
 | woodwinds | Howard Rittner |
@@ -242,6 +309,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Supervisor Copyist | Mathilde Pincus |
+| Writer | Elaine May, Mike Nichols |
 | playwright | Mike Nichols |
 | theatre owner / operator | The Shubert Organization |
 

@@ -14,7 +14,7 @@ dates:
   closing: "1952-11-08"
 counts:
   previews: null
-  performances: 0
+  performances: 55
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -38,6 +38,9 @@ people:
     - role: "producer"
       name: "Inc. Columbia Artist Theatricals"
       person_id: "19391"
+    - role: "Producer"
+      name: "The Columbia Concerts Corporation"
+      person_id: "pbp-thecolumbiaconcertscorporation"
   crew: []
   orchestra: []
   replacements: []
@@ -105,8 +108,9 @@ sources:
 | --- | --- |
 | Opened | 1952-10-27 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-11-08 |
-| Performances | unknown |
+| Performances | 55 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Fulton Theatre, New York |
@@ -124,6 +128,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -140,6 +148,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | The Columbia Concerts Corporation |
 | producer | Inc. Columbia Artist Theatricals |
 
 ## Stage Crew

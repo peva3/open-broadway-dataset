@@ -13,8 +13,8 @@ dates:
   opening: "2016-04-21"
   closing: "2016-06-05"
 counts:
-  previews: null
-  performances: 0
+  previews: 27
+  performances: 54
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -170,7 +170,110 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Svetlana; Mrs. Bateman; Mrs. Wolfe"
+      performer: "Alice Ripley"
+      person_id: "3444"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Sabrina; Video Store Clerk"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hardbody Waitress; Hardbody Trainer; Christine"
+      performer: "Holly James"
+      person_id: "47153"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Al; Detective Donald Kimball"
+      performer: "Keith Randolph Smith"
+      person_id: "63014"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Timothy Price"
+      performer: "Theo Stockman"
+      person_id: "104089"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "ATM; Craig McDermott; Tom Cruise"
+      performer: "Alex Michael Stoll"
+      person_id: "2522"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courtney Lawrence"
+      performer: "Morgan Weed Whitley"
+      person_id: "pbp-morganweedwhitley"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Patrick Bateman; Paul Owen"
+      performer: "Dave Thomas Brown"
+      person_id: "21455"
+      covers: null
+      start: null
+      end: null
+    - character: "Patrick Bateman; Timothy Price; Paul Owen; Al; Detective Kimball"
+      performer: "Alex Michael Stoll"
+      person_id: "2522"
+      covers: null
+      start: null
+      end: null
+    - character: "Svetlana; Mrs. Bateman; Mrs. Wolfe; Evelyn Williams; Courtney Lawrence"
+      performer: "Ericka Hunter Yang"
+      person_id: "pbp-erickahunteryang"
+      covers: null
+      start: null
+      end: null
+    - character: "Victoria; Video Store Clerk; Sabrina; Hardbody Waitress; Hardbody Trainer; Christine; Vanden"
+      performer: "Sydney Morton"
+      person_id: "102561"
+      covers: null
+      start: null
+      end: null
+    - character: "Victoria; Video Store Clerk; Sabrina; Hardbody Waitress; Hardbody Trainer; Christine"
+      performer: "Neka Zang"
+      person_id: "84185"
+      covers: null
+      start: null
+      end: null
+    - character: "ATM; Craig McDermott; Tom Cruise; Timothy Price; David Van Patten; Luis Carruthers; Sean Bateman"
+      performer: "Brandon Kalm"
+      person_id: "12659"
+      covers: null
+      start: null
+      end: null
+    - character: "ATM; Craig McDermott; Tom Cruise; David Van Patten; Luis Carruthers; Sean Bateman; Al; Detective Kimball"
+      performer: "Anthony Sagaria"
+      person_id: "6257"
+      covers: null
+      start: null
+      end: null
+    - character: "Jean"
+      performer: "Krystina Alabado"
+      person_id: "64199"
+      covers: null
+      start: null
+      end: null
+    - character: "Evelyn Williams; Courtney Lawrence"
+      performer: "Anna Eilinsfeld"
+      person_id: "5538"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -182,6 +285,30 @@ people:
       role: "music director"
       name: "Jason Hart"
       person_id: "53127"
+    - department: "music"
+      role: "Music Director"
+      name: "Jason Hart"
+      person_id: "53127"
+    - department: "music"
+      role: "Conductor"
+      name: "Jason Hart"
+      person_id: "53127"
+    - department: "music"
+      role: "Associate Musical Director"
+      name: "Charlie Rosen"
+      person_id: "17233"
+    - department: "music"
+      role: "Music Supervisor"
+      name: "David Shrubsole"
+      person_id: "22285"
+    - department: "music"
+      role: "Orchestrator"
+      name: "Duncan Sheik"
+      person_id: "25938"
+    - department: "music"
+      role: "Vocal Arranger"
+      name: "David Shrubsole"
+      person_id: "22285"
     - department: "direction"
       role: "producer (producing director, center theatre group)"
       name: "Douglas C Baker"
@@ -202,6 +329,26 @@ people:
       role: "producer (managing director, center theatre group)"
       name: "Stephen D Rountree"
       person_id: "101236"
+    - department: "direction"
+      role: "Director"
+      name: "Rupert Goold"
+      person_id: "96875"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Lynne Page"
+      person_id: "70512"
+    - department: "direction"
+      role: "Associate Director"
+      name: "Whitney Mosery"
+      person_id: "109806"
+    - department: "direction"
+      role: "Associate Choreographer"
+      name: "Rebecca Howell"
+      person_id: "pbp-rebeccahowell"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "Katie Spelman"
+      person_id: "pbp-katiespelman"
     - department: "design"
       role: "sound designer"
       name: "Dan Moses Schreier"
@@ -222,6 +369,70 @@ people:
       role: "costume designer"
       name: "Katrina Lindsay"
       person_id: "62786"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Es Devlin"
+      person_id: "31696"
+    - department: "design"
+      role: "Costume Design"
+      name: "Katrina Lindsay"
+      person_id: "62786"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Justin Townsend"
+      person_id: "61605"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Hair, Wigs & Make-up"
+      name: "Campbell Young Associates"
+      person_id: "14111"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Jason Ardizzone-West"
+      person_id: "pbp-jasonardizzonewest"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tricia Barsamian"
+      person_id: "106162"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Joel Shier"
+      person_id: "56614"
+    - department: "design"
+      role: "Associate Video Designer & Animator"
+      name: "Austin Switser"
+      person_id: "7802"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Joshua Reid"
+      person_id: "60369"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "A Ram Kim"
+      person_id: "98"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Grace Laubacher"
+      person_id: "pbp-gracelaubacher"
+    - department: "design"
+      role: "Assistant Scenic Designer"
+      name: "Rachel Nemec"
+      person_id: "90860"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Becky Lasky"
+      person_id: "pbp-beckylasky"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Brooke Cohen"
+      person_id: "pbp-brookecohen"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Sarah Johnston"
+      person_id: "98747"
   producers:
     - role: "executive producer"
       name: "Allan Williams"
@@ -235,7 +446,91 @@ people:
     - role: "producer"
       name: "Will Trice"
       person_id: "110056"
-  crew: []
+    - role: "Producer"
+      name: "Act 4 Entertainment"
+      person_id: "pbp-act4entertainment"
+    - role: "Producer"
+      name: "Jeffrey Richards"
+      person_id: "54338"
+    - role: "Producer"
+      name: "Will Trice"
+      person_id: "110056"
+    - role: "Producer"
+      name: "Rebecca Gold"
+      person_id: "91869"
+    - role: "Producer"
+      name: "Greenleaf Productions"
+      person_id: "pbp-greenleafproductions"
+    - role: "Producer"
+      name: "John Frost"
+      person_id: "pbp-johnfrost"
+    - role: "Producer"
+      name: "Trevor Fetter"
+      person_id: "pbp-trevorfetter"
+    - role: "Producer"
+      name: "Joanna Carson"
+      person_id: "pbp-joannacarson"
+    - role: "Producer"
+      name: "Gordon Meli Partners"
+      person_id: "pbp-gordonmelipartners"
+    - role: "Producer"
+      name: "Clip Service/A.C. Orange International"
+      person_id: "pbp-clipserviceacorangeinternational"
+    - role: "Producer"
+      name: "Nora Ariffin"
+      person_id: "pbp-noraariffin"
+    - role: "Producer"
+      name: "JAM Theatricals"
+      person_id: "50021"
+    - role: "Producer"
+      name: "The Almeida Theatre"
+      person_id: "pbp-thealmeidatheatre"
+    - role: "Producer"
+      name: "Center Theatre Group"
+      person_id: "pbp-centertheatregroup"
+    - role: "Producer"
+      name: "Steve &amp; Paula Reynolds"
+      person_id: "pbp-steveamppaulareynolds"
+    - role: "Producer"
+      name: "J. Todd Harris"
+      person_id: "pbp-jtoddharris"
+    - role: "Producer"
+      name: "The Shubert Organization"
+      person_id: "103908"
+    - role: "Executive Producer"
+      name: "Foresight Theatrical"
+      person_id: "34423"
+    - role: "Executive Producer"
+      name: "Allan Williams"
+      person_id: "3730"
+    - role: "Associate Producer"
+      name: "Carlos Arana"
+      person_id: "pbp-carlosarana"
+    - role: "Associate Producer"
+      name: "Jimmy &amp; Sara Hendricks Batcheller"
+      person_id: "pbp-jimmyampsarahendricksbatcheller"
+    - role: "Associate Producer"
+      name: "CTM Productions"
+      person_id: "pbp-ctmproductions"
+    - role: "Associate Producer"
+      name: "Stella La Rue"
+      person_id: "pbp-stellalarue"
+    - role: "Associate Producer"
+      name: "Nate Bolotin"
+      person_id: "pbp-natebolotin"
+    - role: "Associate Producer"
+      name: "James Forbes Sheehan"
+      person_id: "51522"
+  crew:
+    - role: "Production Stage Manager"
+      name: "Arthur Gaffin"
+      person_id: "7008"
+    - role: "Stage Manager"
+      name: "Lee Micklin"
+      person_id: "65673"
+    - role: "Stage Manager"
+      name: "Jeff Siebert"
+      person_id: "54224"
   orchestra:
     - instrument: "producer (chairman, the shubert organization)"
       performer: "Philip J Smith"
@@ -245,7 +540,35 @@ people:
       performer: "Robert E Wankel"
       person_id: "94036"
       chair: null
-  replacements: []
+    - instrument: "Keyboard & Guitar II"
+      performer: "Charlie Rosen"
+      person_id: "17233"
+      chair: null
+    - instrument: "Drums"
+      performer: "Marques Walls"
+      person_id: "pbp-marqueswalls"
+      chair: null
+    - instrument: "Acoustic & Electric Guitars"
+      performer: "Thad C. DeBrock"
+      person_id: "pbp-thadcdebrock"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Jason Hart"
+      person_id: "53127"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Sydney Morton"
+      person_id: "102561"
+      character: "Club Singer"
+    - role: "Replacement Performer"
+      name: "Krystina Alabado"
+      person_id: "64199"
+      character: "Club Singer"
+    - role: "Replacement Performer"
+      name: "Neka Zang"
+      person_id: "84185"
+      character: "Svetlana; Mrs. Bateman; Mrs. Wolfe"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2016-03-27"
@@ -359,11 +682,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
-  - "No stage crew recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -402,8 +722,9 @@ The musical received its world premiere at London's Almeida Theatre in 2013, dir
 | --- | --- |
 | Opened | 2016-04-21 |
 | Previewed from | 2016-03-24 |
+| Previews | 27 |
 | Closed | 2016-06-05 |
-| Performances | unknown |
+| Performances | 54 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Gerald Schoenfeld Theatre, New York |
@@ -417,12 +738,16 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Al; Detective Donald Kimball | Keith Randolph Smith |
+| ATM; Craig McDermott; Tom Cruise | Alex Michael Stoll |
 | Christine | Holly James |
 | Courtney Lawrence | Morgan Weed |
+| Courtney Lawrence | Morgan Weed Whitley |
 | Craig McDermott | Alex Michael Stoll |
 | David Van Patten | Dave Thomas Brown |
 | Detective Kimball | Keith Randolph Smith |
 | Evelyn Williams | Helene Yorke |
+| Hardbody Waitress; Hardbody Trainer; Christine | Holly James |
 | Jean | Jennifer Damiano |
 | Luis Carruthers | Brandon Kalm |
 | Luis Carruthers | Jordan Dean |
@@ -430,9 +755,12 @@ No pre-Broadway engagement recorded.
 | Patrick Bateman | Benjamin Walker |
 | Paul Owen | Drew Moerlein |
 | Sabrina | Ericka Hunter |
+| Sabrina; Video Store Clerk | Ericka Hunter Yang |
 | Sean Bateman | Jason Hite |
 | Sean Bateman | Anthony Sagaria |
+| Svetlana; Mrs. Bateman; Mrs. Wolfe | Alice Ripley |
 | Tim Price | Theo Stockman |
+| Timothy Price | Theo Stockman |
 | Vanden | Krystina Alabado |
 | Victoria | Sydney Morton |
 | Victoria | Anna Eilinsfeld |
@@ -442,12 +770,36 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| ATM; Craig McDermott; Tom Cruise; David Van Patten; Luis Carruthers; Sean Bateman; Al; Detective Kimball | Anthony Sagaria | Understudy/Swing |
+| ATM; Craig McDermott; Tom Cruise; Timothy Price; David Van Patten; Luis Carruthers; Sean Bateman | Brandon Kalm | Understudy/Swing |
+| Evelyn Williams; Courtney Lawrence | Anna Eilinsfeld | Understudy/Swing |
+| Jean | Krystina Alabado | Understudy/Swing |
+| Patrick Bateman; Paul Owen | Dave Thomas Brown | Understudy/Swing |
+| Patrick Bateman; Timothy Price; Paul Owen; Al; Detective Kimball | Alex Michael Stoll | Understudy/Swing |
+| Svetlana; Mrs. Bateman; Mrs. Wolfe; Evelyn Williams; Courtney Lawrence | Ericka Hunter Yang | Understudy/Swing |
+| Victoria; Video Store Clerk; Sabrina; Hardbody Waitress; Hardbody Trainer; Christine | Neka Zang | Understudy/Swing |
+| Victoria; Video Store Clerk; Sabrina; Hardbody Waitress; Hardbody Trainer; Christine; Vanden | Sydney Morton | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Club Singer | Sydney Morton | Replacement Performer |
+| Club Singer | Krystina Alabado | Replacement Performer |
+| Svetlana; Mrs. Bateman; Mrs. Wolfe | Neka Zang | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Musical Director | Charlie Rosen |
+| Conductor | Jason Hart |
+| Music Director | Jason Hart |
+| Music Supervisor | David Shrubsole |
+| Orchestrator | Duncan Sheik |
+| Vocal Arranger | David Shrubsole |
 | music director | Jason Hart |
 | music supervisor and vocal arranger | David Shrubsole |
 
@@ -455,6 +807,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | Katie Spelman |
+| Associate Choreographer | Rebecca Howell |
+| Associate Director | Whitney Mosery |
+| Choreographer | Lynne Page |
+| Director | Rupert Goold |
 | choreographer | Lynne Page |
 | director | Rupert Goold |
 | producer (artistic director, center theatre group) | Michael Ritchie |
@@ -465,6 +822,19 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Becky Lasky, Brooke Cohen |
+| Assistant Lighting Designer | Sarah Johnston |
+| Assistant Scenic Designer | A Ram Kim, Grace Laubacher, Rachel Nemec |
+| Associate Costume Designer | Tricia Barsamian |
+| Associate Lighting Designer | Joel Shier |
+| Associate Scenic Designer | Jason Ardizzone-West |
+| Associate Sound Designer | Joshua Reid |
+| Associate Video Designer & Animator | Austin Switser |
+| Costume Design | Katrina Lindsay |
+| Hair, Wigs & Make-up | Campbell Young Associates |
+| Lighting Design | Justin Townsend |
+| Scenic Design | Es Devlin |
+| Sound Design | Dan Moses Schreier |
 | costume designer | Katrina Lindsay |
 | lighting designer | Justin Townsend |
 | scenic designer | Es Devlin |
@@ -475,6 +845,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | AKA |
+| Assistant Company Manager | Amy Gahm |
+| Associate Producer | CTM Productions, Carlos Arana, James Forbes Sheehan, Jimmy &amp; Sara Hendricks Batcheller, Nate Bolotin, Stella La Rue |
+| Casting | Craig Burns, Telsey + Company |
+| Company Manager | Daniel Hoyos |
+| Digital Marketing | Situation Interactive |
+| Executive Producer | Allan Williams, Foresight Theatrical |
+| General Press Representative | Jeffrey Richards Associates |
+| Marketing | Type A Marketing |
+| Press Representative | Alana Karpoff, Bill Coyle, Hayley Hall, Irene Gandy, Rachael Singer |
+| Producer | Act 4 Entertainment, Center Theatre Group, Clip Service/A.C. Orange International, Gordon Meli Partners, Greenleaf Productions, J. Todd Harris, JAM Theatricals, Jeffrey Richards, Joanna Carson, John Frost, Nora Ariffin, Rebecca Gold, Steve &amp; Paula Reynolds, The Almeida Theatre, The Shubert Organization, Trevor Fetter, Will Trice |
 | associate producer | James Forbes Sheehan |
 | casting | Telsey + Company |
 | executive producer | Allan Williams |
@@ -484,12 +865,19 @@ No understudies, standbys or swings recorded.
 
 ## Stage Crew
 
-No stage crew credits recorded.
+| Role | Person |
+| --- | --- |
+| Production Stage Manager | Arthur Gaffin |
+| Stage Manager | Jeff Siebert, Lee Micklin |
 
 ## Orchestra
 
 | Role | Person |
 | --- | --- |
+| Acoustic & Electric Guitars | Thad C. DeBrock |
+| Drums | Marques Walls |
+| Keyboard & Guitar II | Charlie Rosen |
+| Keyboards | Jason Hart |
 | producer (chairman, the shubert organization) | Philip J Smith |
 | producer (president, the shubert organization) | Robert E Wankel |
 
@@ -497,6 +885,20 @@ No stage crew credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Ableton Programmer | David Shrubsole |
+| Based on the novel by | Bret Easton Ellis |
+| Book | Roberto Aguirre Sacasa |
+| Copyist | Benjamin Rauhala |
+| Dance Captain | Holly James |
+| Drum Programmer | Jim Abbott |
+| Lyrics | Duncan Sheik |
+| Music | Duncan Sheik |
+| Music Coordinator | John Miller |
+| Produced in cooperation with | Edward R Pressman |
+| Production Photographer | Jeremy Daniel |
+| Special Effects Consultant | Jeremy Chernick |
+| Technical Supervisor | Hudson Theatrical Associates |
+| Video Design | Finn Ross |
 | bookwriter | Roberto Aguirre Sacasa |
 | music and lyrics | Duncan Sheik |
 
@@ -545,12 +947,8 @@ Patrick takes Owen's body to an apartment he owns anonymously and dissolves it i
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
-- No stage crew recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

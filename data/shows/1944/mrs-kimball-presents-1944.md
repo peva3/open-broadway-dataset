@@ -86,6 +86,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "J. G. McGuire"
+      performer: "Jesse White"
+      person_id: "55135"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -94,12 +101,26 @@ people:
       role: "director"
       name: "Alonzo Price"
       person_id: "4020"
+    - department: "direction"
+      role: "Director"
+      name: "Alonzo Price"
+      person_id: "4020"
     - department: "design"
       role: "scenic designer"
       name: "Cirker  Robbins"
       person_id: "18277"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Cirker &amp; Robbins"
+      person_id: "pbp-cirkeramprobbins"
   producers:
     - role: "producer"
+      name: "Ted Gerken"
+      person_id: "103208"
+    - role: "Producer"
+      name: "Joe Chandler"
+      person_id: "pbp-joechandler"
+    - role: "Producer"
       name: "Ted Gerken"
       person_id: "103208"
   crew: []
@@ -167,6 +188,7 @@ sources:
 | --- | --- |
 | Opened | 1944-02-29 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1944-03-04 |
 | Performances | 7 |
 | Intermissions | 0 |
@@ -188,6 +210,7 @@ No pre-Broadway engagement recorded.
 | Cynthia Lane | Elizabeth Inglise |
 | Dick Hastings | Michael Ames |
 | Harold L. Burton | Arthur Margetson |
+| J. G. McGuire | Jesse White |
 | J. G. McGuire | "ii" Jesse White |
 | Jim | Hall Shelton |
 
@@ -197,6 +220,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,18 +232,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alonzo Price |
 | director | Alonzo Price |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Cirker &amp; Robbins |
 | scenic designer | Cirker  Robbins |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Joe Chandler, Ted Gerken |
 | producer | Ted Gerken |
 
 ## Stage Crew
@@ -231,6 +261,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Alonzo Price |
 | playwright | Alonzo Price |
 
 ## Box Office

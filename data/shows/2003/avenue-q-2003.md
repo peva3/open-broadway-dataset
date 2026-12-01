@@ -10,12 +10,12 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2003-07-11"
   opening: "2003-07-31"
   closing: "2009-09-13"
 counts:
   previews: null
-  performances: 0
+  performances: 2534
   intermissions: 1
 runtime_minutes: null
 venues:
@@ -122,7 +122,246 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Bear; Mrs. T; Other Characters"
+      performer: "Jennifer Barnhart"
+      person_id: "54502"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carey Anderson"
+      person_id: "pbp-careyanderson"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Heather Brorsen"
+      person_id: "pbp-heatherbrorsen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Matt Schreiber"
+      person_id: "76626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "David Benoit"
+      person_id: "21539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Aymee Garcia"
+      person_id: "7876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christian Anderson"
+      person_id: "17804"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rob McClure"
+      person_id: "93611"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Kelli Sawyer"
+      person_id: "pbp-kellisawyer"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mary Faber"
+      person_id: "75754"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Anika Larsen"
+      person_id: "5066"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Carla Renata"
+      person_id: "pbp-carlarenata"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Haneefah Wood"
+      person_id: "43037"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Rashidra Scott"
+      person_id: "91437"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Danielle K. Thomas"
+      person_id: "pbp-daniellekthomas"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kate Monster; Lucy the Slut; Other Characters"
+      performer: "Stephanie D'Abruzzo"
+      person_id: "101129"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Christy Carlson Romano"
+      person_id: "18185"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sarah Stiles"
+      person_id: "98812"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Evan Harrington"
+      person_id: "32708"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Nick Kohn"
+      person_id: "pbp-nickkohn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Sanders"
+      person_id: "5409"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Minglie Chen"
+      person_id: "pbp-mingliechen"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Sala Iwamatsu"
+      person_id: "97839"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ann Harada"
+      person_id: "5286"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bad Idea Bear #1; Nicky; Other Characters; Trekkie Monster"
+      performer: "Rick Lyon"
+      person_id: "93337"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Princeton; Rod"
+      performer: "John Tartaglia"
+      person_id: "58667"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Seth Rettberg"
+      person_id: "pbp-sethrettberg"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Howie Michael Smith"
+      person_id: "pbp-howiemichaelsmith"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Barrett Foa"
+      person_id: "8490"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Kate Monster; Lucy the Slut"
+      performer: "Jennifer Barnhart"
+      person_id: "54502"
+      covers: null
+      start: null
+      end: null
+    - character: "Bear; Nicky; Princeton; Rod; Trekkie Monster"
+      performer: "Jodi Eichelberger"
+      person_id: "56186"
+      covers: null
+      start: null
+      end: null
+    - character: "Gary Coleman"
+      performer: "Carmen Ruby Floyd"
+      person_id: "14643"
+      covers: null
+      start: null
+      end: null
+    - character: "Bear; Kate Monster; Lucy the Slut; Mrs. T"
+      performer: "Aymee Garcia"
+      person_id: "7876"
+      covers: null
+      start: null
+      end: null
+    - character: "Bear; Brian; Nicky; Princeton; Rod; Trekkie Monster"
+      performer: "Peter Linz"
+      person_id: "89300"
+      covers: null
+      start: null
+      end: null
+    - character: "Christmas Eve"
+      performer: "Erin Quill"
+      person_id: "31389"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -142,6 +381,46 @@ people:
       role: "musical supervisor"
       name: "Stephen Oremus"
       person_id: "101358"
+    - department: "music"
+      role: "Musical Director"
+      name: "Gary Adler"
+      person_id: "37668"
+    - department: "music"
+      role: "Conductor"
+      name: "Gary Adler"
+      person_id: "37668"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Mark Hartman"
+      person_id: "74657"
+    - department: "music"
+      role: "Conductor"
+      name: "Michael Patrick Walker"
+      person_id: "79052"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Randy Cohen"
+      person_id: "91355"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Dorothy Martin"
+      person_id: "25269"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Paul Masse"
+      person_id: "87818"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Stephen Oremus"
+      person_id: "101358"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Gary Adler"
+      person_id: "37668"
     - department: "direction"
       role: "director"
       name: "Jason Moore"
@@ -154,6 +433,18 @@ people:
       role: "choreographer"
       name: "Ken Roberson"
       person_id: "63223"
+    - department: "direction"
+      role: "Director"
+      name: "Jason Moore"
+      person_id: "53166"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ken Roberson"
+      person_id: "63223"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Jen Bender"
+      person_id: "54391"
     - department: "design"
       role: "sound designer"
       name: "ACME Sound Partners"
@@ -198,6 +489,46 @@ people:
       role: "associate scenic designer"
       name: "Todd Potter"
       person_id: "105247"
+    - department: "design"
+      role: "Puppet Conceiver/Designer"
+      name: "Rick Lyon"
+      person_id: "93337"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mirena Rada"
+      person_id: "80366"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howell Binkley"
+      person_id: "47577"
+    - department: "design"
+      role: "Sound Design"
+      name: "ACME Sound Partners"
+      person_id: "444"
+    - department: "design"
+      role: "Associate Set Designer"
+      name: "Todd Potter"
+      person_id: "105247"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Elizabeth Bourgeois"
+      person_id: "29503"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Douglas Cox"
+      person_id: "25653"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Charles Foster"
+      person_id: "16295"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Frances Aronson"
+      person_id: "34536"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Ryan O'Gara"
+      person_id: "97551"
   producers:
     - role: "associate producer"
       name: "Morton Swinsky"
@@ -205,6 +536,27 @@ people:
     - role: "producer"
       name: "Vineyard Theatre"
       person_id: "107502"
+    - role: "Producer"
+      name: "Kevin McCollum"
+      person_id: "63678"
+    - role: "Producer"
+      name: "Robyn Goodman"
+      person_id: "pbp-robyngoodman"
+    - role: "Producer"
+      name: "Jeffrey Seller"
+      person_id: "54348"
+    - role: "Producer"
+      name: "Vineyard Theatre"
+      person_id: "107502"
+    - role: "Producer"
+      name: "The New Group"
+      person_id: "103854"
+    - role: "Associate Producer"
+      name: "Sonny Everett"
+      person_id: "pbp-sonnyeverett"
+    - role: "Associate Producer"
+      name: "Walter Grossman"
+      person_id: "pbp-waltergrossman"
   crew:
     - role: "assistant stage manager"
       name: "Aymee Garcia"
@@ -215,6 +567,30 @@ people:
     - role: "production stage manager"
       name: "Robert Witherow"
       person_id: "95008"
+    - role: "Production Stage Manager"
+      name: "Evan Ensign"
+      person_id: "32703"
+    - role: "Stage Manager"
+      name: "Christine M Daly"
+      person_id: "17942"
+    - role: "Assistant Stage Manager"
+      name: "Aymee Garcia"
+      person_id: "7876"
+    - role: "Production Stage Manager"
+      name: "Robert Witherow"
+      person_id: "95008"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Assistant Stage Manager"
+      name: "Amber White"
+      person_id: "pbp-amberwhite"
+    - role: "Assistant Stage Manager"
+      name: "Sharon Wheatley"
+      person_id: "99558"
+    - role: "Assistant Stage Manager"
+      name: "Matt Schreiber"
+      person_id: "76626"
   orchestra:
     - instrument: "guitars"
       performer: "Brian Koonin"
@@ -236,7 +612,139 @@ people:
       performer: "Patience Higgins"
       person_id: "86895"
       chair: null
-  replacements: []
+    - instrument: "Keyboard"
+      performer: "Gary Adler"
+      person_id: "37668"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Mark Hartman"
+      person_id: "74657"
+      chair: null
+    - instrument: "Bass"
+      performer: "Maryann McSweeney"
+      person_id: "76376"
+      chair: null
+    - instrument: "Drums"
+      performer: "Michael Croiter"
+      person_id: "78559"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Brian Koonin"
+      person_id: "12891"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Patience Higgins"
+      person_id: "86895"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Michael Patrick Walker"
+      person_id: "79052"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Randy Cohen"
+      person_id: "91355"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Dorothy Martin"
+      person_id: "25269"
+      chair: null
+    - instrument: "Keyboard"
+      performer: "Paul Masse"
+      person_id: "87818"
+      chair: null
+    - instrument: "Guitars"
+      performer: "Brien Brannigan"
+      person_id: "12995"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Jimmy Cozier"
+      person_id: "55649"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Becca Ayers"
+      person_id: "8961"
+      character: "Bear; Kate Monster; Lucy the Slut; Mrs. T"
+    - role: "Replacement Performer"
+      name: "Darryl Winslow"
+      person_id: "pbp-darrylwinslow"
+      character: "Brian"
+    - role: "Replacement Performer"
+      name: "Ann Sanders"
+      person_id: "5409"
+      character: "Christmas Eve"
+    - role: "Replacement Performer"
+      name: "Angela Ai"
+      person_id: "pbp-angelaai"
+      character: "Christmas Eve"
+    - role: "Replacement Performer"
+      name: "Benjamin Schrader"
+      person_id: "9442"
+      character: "Ensemble; Bear; Brian; Nicky; Other Characters; Princeton; Rod; Trekkie Monster"
+    - role: "Replacement Performer"
+      name: "Seth Rettberg"
+      person_id: "pbp-sethrettberg"
+      character: "Ensemble; Bear; Brian; Nicky; Other Characters; Trekkie Monster"
+    - role: "Replacement Performer"
+      name: "Barrett Foa"
+      person_id: "8490"
+      character: "Ensemble; Bear; Nicky; Princeton; Rod; Trekkie Monster"
+    - role: "Replacement Performer"
+      name: "Howie Michael Smith"
+      person_id: "pbp-howiemichaelsmith"
+      character: "Ensemble; Bear; Nicky; Princeton; Rod; Trekkie Monster"
+    - role: "Replacement Performer"
+      name: "Jonathan Root"
+      person_id: "pbp-jonathanroot"
+      character: "Ensemble; Other Characters; Brian; Princeton; Rod; Bear; Nicky; Trekkie Monster"
+    - role: "Replacement Performer"
+      name: "Steven Booth"
+      person_id: "101629"
+      character: "Ensemble; Princeton; Rod; Brian; Nicky; Trekkie Monster; Bear"
+    - role: "Replacement Performer"
+      name: "Leo Daignault"
+      person_id: "pbp-leodaignault"
+      character: "Ensemble; Swing; Bear; Brian; Nicky; Trekkie Monster"
+    - role: "Replacement Performer"
+      name: "Carmen Ruby Floyd"
+      person_id: "14643"
+      character: "Ensemble; Swing; Other Characters; Bear; Mrs. T"
+    - role: "Replacement Performer"
+      name: "Chandra Wilson"
+      person_id: "15807"
+      character: "Gary Coleman"
+    - role: "Replacement Performer"
+      name: "Minglie Chen"
+      person_id: "pbp-mingliechen"
+      character: "Swing; Bear; Christmas Eve; Mrs. T"
+    - role: "Replacement Performer"
+      name: "Sharon Wheatley"
+      person_id: "99558"
+      character: "Swing; Bear; Kate Monster; Lucy the Slut; Mrs. T"
+    - role: "Replacement Performer"
+      name: "Hazel Anne Raymundo"
+      person_id: "44705"
+      character: "Swing; Christmas Eve"
+    - role: "Replacement Performer"
+      name: "Aymee Garcia"
+      person_id: "7876"
+      character: "Swing; Christmas Eve"
+    - role: "Replacement Performer"
+      name: "Sala Iwamatsu"
+      person_id: "97839"
+      character: "Swing; Christmas Eve; Bear; Mrs. T"
+    - role: "Replacement Performer"
+      name: "Danielle K. Thomas"
+      person_id: "pbp-daniellekthomas"
+      character: "Swing; Gary Coleman"
+    - role: "Replacement Performer"
+      name: "Jasmin Walker"
+      person_id: "pbp-jasminwalker"
+      character: "Swing; Gary Coleman; Bear; Mrs. T.; Other Characters"
+    - role: "Replacement Performer"
+      name: "Matt Schreiber"
+      person_id: "76626"
+      character: "Swing; Other Characters; Bear; Nicky; Trekkie Monster; Brian"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "2003-07-13"
@@ -1970,11 +2478,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
 sources:
@@ -2013,9 +2519,10 @@ The principal cast includes four puppeteers and three human actors. The puppet c
 | Field | Value |
 | --- | --- |
 | Opened | 2003-07-31 |
-| Previewed from | — |
+| Previewed from | 2003-07-11 |
+| Previews | unknown |
 | Closed | 2009-09-13 |
-| Performances | unknown |
+| Performances | 2,534 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | John Golden Theatre, New York |
@@ -2029,7 +2536,9 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Bad Idea Bear #1; Nicky; Other Characters; Trekkie Monster | Rick Lyon |
 | Bear | Rick Lyon |
+| Bear; Mrs. T; Other Characters | Jennifer Barnhart |
 | Brian | Jordan Gelber |
 | Christmas Eve | Erin Quill |
 | Christmas Eve | Ann Harada |
@@ -2038,21 +2547,87 @@ No pre-Broadway engagement recorded.
 | Gary Coleman | Carmen Ruby Floyd |
 | Gary Coleman | Natalie Venetia Belcon |
 | Kate Monster | Aymee Garcia |
+| Kate Monster; Lucy the Slut; Other Characters | Stephanie D'Abruzzo |
 | Mrs. T | Jennifer Barnhart |
 | Other Characters | Stephanie D'Abruzzo |
 | Princeton | John Tartaglia |
+| Princeton; Rod | John Tartaglia |
 | Trekkie Monster | Matt Schreiber |
+| Unnamed role | Christian Anderson |
+| Unnamed role | Christy Carlson Romano |
+| Unnamed role | David Benoit |
+| Unnamed role | Evan Harrington |
+| Unnamed role | Haneefah Wood |
+| Unnamed role | Anika Larsen |
+| Unnamed role | Ann Harada |
+| Unnamed role | Ann Sanders |
+| Unnamed role | Mary Faber |
+| Unnamed role | Matt Schreiber |
+| Unnamed role | Aymee Garcia |
+| Unnamed role | Barrett Foa |
+| Unnamed role | Rashidra Scott |
+| Unnamed role | Rob McClure |
+| Unnamed role | Sala Iwamatsu |
+| Unnamed role | Sarah Stiles |
+| Unnamed role | Carey Anderson |
+| Unnamed role | Carla Renata |
+| Unnamed role | Danielle K. Thomas |
+| Unnamed role | Heather Brorsen |
+| Unnamed role | Howie Michael Smith |
+| Unnamed role | Kelli Sawyer |
+| Unnamed role | Minglie Chen |
+| Unnamed role | Nick Kohn |
+| Unnamed role | Seth Rettberg |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bear; Brian; Nicky; Princeton; Rod; Trekkie Monster | Peter Linz | Understudy/Swing |
+| Bear; Kate Monster; Lucy the Slut; Mrs. T | Aymee Garcia | Understudy/Swing |
+| Bear; Nicky; Princeton; Rod; Trekkie Monster | Jodi Eichelberger | Understudy/Swing |
+| Christmas Eve | Erin Quill | Understudy/Swing |
+| Gary Coleman | Carmen Ruby Floyd | Understudy/Swing |
+| Kate Monster; Lucy the Slut | Jennifer Barnhart | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bear; Kate Monster; Lucy the Slut; Mrs. T | Becca Ayers | Replacement Performer |
+| Brian | Darryl Winslow | Replacement Performer |
+| Christmas Eve | Ann Sanders | Replacement Performer |
+| Christmas Eve | Angela Ai | Replacement Performer |
+| Ensemble; Bear; Brian; Nicky; Other Characters; Princeton; Rod; Trekkie Monster | Benjamin Schrader | Replacement Performer |
+| Ensemble; Bear; Brian; Nicky; Other Characters; Trekkie Monster | Seth Rettberg | Replacement Performer |
+| Ensemble; Bear; Nicky; Princeton; Rod; Trekkie Monster | Barrett Foa | Replacement Performer |
+| Ensemble; Bear; Nicky; Princeton; Rod; Trekkie Monster | Howie Michael Smith | Replacement Performer |
+| Ensemble; Other Characters; Brian; Princeton; Rod; Bear; Nicky; Trekkie Monster | Jonathan Root | Replacement Performer |
+| Ensemble; Princeton; Rod; Brian; Nicky; Trekkie Monster; Bear | Steven Booth | Replacement Performer |
+| Ensemble; Swing; Bear; Brian; Nicky; Trekkie Monster | Leo Daignault | Replacement Performer |
+| Ensemble; Swing; Other Characters; Bear; Mrs. T | Carmen Ruby Floyd | Replacement Performer |
+| Gary Coleman | Chandra Wilson | Replacement Performer |
+| Swing; Bear; Christmas Eve; Mrs. T | Minglie Chen | Replacement Performer |
+| Swing; Bear; Kate Monster; Lucy the Slut; Mrs. T | Sharon Wheatley | Replacement Performer |
+| Swing; Christmas Eve | Hazel Anne Raymundo | Replacement Performer |
+| Swing; Christmas Eve | Aymee Garcia | Replacement Performer |
+| Swing; Christmas Eve; Bear; Mrs. T | Sala Iwamatsu | Replacement Performer |
+| Swing; Gary Coleman | Danielle K. Thomas | Replacement Performer |
+| Swing; Gary Coleman; Bear; Mrs. T.; Other Characters | Jasmin Walker | Replacement Performer |
+| Swing; Other Characters; Bear; Nicky; Trekkie Monster; Brian | Matt Schreiber | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Dorothy Martin, Mark Hartman, Paul Masse, Randy Cohen |
+| Conductor | Gary Adler, Michael Patrick Walker |
+| Incidental Music | Gary Adler |
+| Music Orchestrations | Stephen Oremus |
+| Musical Director | Gary Adler |
+| Musical Supervisor | Stephen Oremus |
 | composer (incidental music) | Gary Adler |
 | lyricist | Jeff Marx |
 | musical supervisor | Stephen Oremus |
@@ -2062,6 +2637,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Jen Bender |
+| Choreographer | Ken Roberson |
+| Director | Jason Moore |
 | assistant director | Jen Bender |
 | choreographer | Ken Roberson |
 | director | Jason Moore |
@@ -2070,6 +2648,13 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Elizabeth Bourgeois |
+| Assistant Lighting Designer | Charles Foster, Douglas Cox, Ryan O'Gara |
+| Associate Set Designer | Todd Potter |
+| Costume Design | Mirena Rada |
+| Lighting Design | Frances Aronson, Howell Binkley |
+| Puppet Conceiver/Designer | Rick Lyon |
+| Sound Design | ACME Sound Partners |
 | animation designer | Robert Lopez |
 | assistant costume designer | Elizabeth Bourgeois |
 | assistant lighting designer | Charles Foster |
@@ -2086,6 +2671,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Assistant Company Manager | Andy Jones, Nick Lugo |
+| Associate Producer | Sonny Everett, Walter Grossman |
+| Casting | Cindy Tolan |
+| Company Manager | Mary K Witte, Nick Lugo |
+| General Manager | John S Corker |
+| General Press Representative | Sam+Rudy+Media+Relations |
+| Marketing | TMG - The Marketing Group |
+| Press Representative | Robert Lasko, Sam Rudy |
+| Producer | Jeffrey Seller, Kevin McCollum, Robyn Goodman, The New Group, Vineyard Theatre |
 | advertising | Inc. Spotco |
 | assistant company manager | Nick Lugo |
 | associate producer | Morton Swinsky |
@@ -2100,6 +2695,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Amber White, Aymee Garcia, Matt Schreiber, Sharon Wheatley |
+| Production Stage Manager | Beverly Jenkins, Evan Ensign, Robert Witherow |
+| Stage Manager | Christine M Daly |
 | assistant stage manager | Aymee Garcia |
 | production stage manager | Robert Witherow |
 | stage manager | Christine M Daly |
@@ -2108,6 +2706,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Bass | Maryann McSweeney |
+| Drums | Michael Croiter |
+| Guitars | Brian Koonin, Brien Brannigan |
+| Keyboard | Dorothy Martin, Gary Adler, Mark Hartman, Michael Patrick Walker, Paul Masse, Randy Cohen |
+| Reeds | Jimmy Cozier, Patience Higgins |
 | bass | Maryann McSweeney |
 | drums | Michael Croiter |
 | guitars | Brian Koonin |
@@ -2118,6 +2721,22 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Animation Design | Robert Lopez |
+| Based on an Original Concept by | Jeff Marx, Robert Lopez |
+| Book | Jeff Whitty |
+| Dance Captain | Aymee Garcia, Christine M Daly, Seth Rettberg, Sharon Wheatley |
+| Lyrics | Jeff Marx, Robert Lopez |
+| Music | Jeff Marx, Robert Lopez |
+| Music Arrangements | Stephen Oremus |
+| Music Copying | Alex Lacamoire, Emily Grishman |
+| Musical Coordinator | Michael Keller |
+| Photographer | Carol Rosegg, Nicholas Reuchel |
+| Set Design | Anna Louizos |
+| Sound and Video Design Effects | Brett Jarvis |
+| Supported by a residency and public staged reading at the 2002 O'Neill Music Theatre Conference at | The Eugene O'Neill Memorial Theatre Center |
+| Synthesizer Program Consultant | Andrew Barrett |
+| Technical Supervisor | Brian Lynch, Theatretech, Inc. |
+| Web Design | Situation Interactive |
 | book | Jeff Whitty |
 | bookwriter | Jeff Whitty |
 | music copyist | Alex Lacamoire |
@@ -2169,12 +2788,9 @@ The show is set on a Sesame Street-like "outer-outer borough" of New York City.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

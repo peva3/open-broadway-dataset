@@ -8,11 +8,11 @@ aliases:
 show_type: "opera"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-05-04"
-  closing: null
+  closing: "1936-05-31"
 counts:
   previews: null
   performances: 8
@@ -20,10 +20,10 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1936-05-04"
-      end: null
+      end: "1936-05-31"
       note: null
   pre_broadway:
     flagged: false
@@ -108,6 +108,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Private Willis"
+      performer: "Herbert Waterous"
+      person_id: "82734"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -116,8 +123,15 @@ people:
       role: "director (staging)"
       name: "Frank Moulan"
       person_id: "35793"
+    - department: "direction"
+      role: "Staging"
+      name: "Frank Moulan"
+      person_id: "35793"
   producers:
     - role: "producer"
+      name: "SM Chartock"
+      person_id: "97708"
+    - role: "Producer"
       name: "SM Chartock"
       person_id: "97708"
   crew: []
@@ -156,7 +170,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -178,7 +191,7 @@ sources:
 
 # Iolanthe
 
-*Opera · opened 04 May 1936 at the Majestic Theatre (Broadway), New York*
+*Opera · opened 04 May 1936 at the Majestic Theatre, New York*
 
 ## Run
 
@@ -186,12 +199,13 @@ sources:
 | --- | --- |
 | Opened | 1936-05-04 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-05-31 |
 | Performances | 8 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
-| Status | open-ended |
+| Broadway theatre | Majestic Theatre, New York |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -209,6 +223,7 @@ No pre-Broadway engagement recorded.
 | Lord Tolloler | Roy Cropper |
 | Phyllis | Vivian Hart |
 | Private Willis | Herbert Waterous |
+| Private Willis | Herbert Waterous |
 | Queen of the Fairies | Vera Ross |
 | Strephon | John Eaton |
 | The Lord Chancellor | William Danforth |
@@ -219,6 +234,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -227,6 +246,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Frank Moulan |
 | director (staging) | Frank Moulan |
 
 ## Design
@@ -237,6 +257,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | SM Chartock |
 | producer | SM Chartock |
 
 ## Stage Crew
@@ -251,6 +272,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Sir Arthur Sullivan |
+| Writer | W S Gilbert |
 | librettist | W S Gilbert |
 | libretto | William S Gilbert |
 
@@ -272,7 +295,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -178,6 +178,10 @@ people:
       role: "director"
       name: "Garson Kanin"
       person_id: "37660"
+    - department: "direction"
+      role: "Director"
+      name: "Garson Kanin"
+      person_id: "37660"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -186,10 +190,28 @@ people:
       role: "scenic designer"
       name: "Donald Oenslager"
       person_id: "24343"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Donald Oenslager"
+      person_id: "24343"
+    - department: "design"
+      role: "Costume Design"
+      name: "Mainbocher"
+      person_id: "pbp-mainbocher"
   producers:
     - role: "producer"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Producer"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Producer"
+      name: "William Fields"
+      person_id: "110608"
   crew: []
   orchestra: []
   replacements: []
@@ -255,6 +277,7 @@ sources:
 | --- | --- |
 | Opened | 1948-10-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1948-10-23 |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -297,6 +320,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -305,12 +332,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Garson Kanin |
 | director | Garson Kanin |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Mainbocher |
+| Lighting Design | Donald Oenslager |
+| Scenic Design | Donald Oenslager |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | scenic designer | Donald Oenslager |
 
@@ -318,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Victor Samrock, William Fields |
 | producer | Victor Samrock |
 
 ## Stage Crew
@@ -332,6 +364,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Ruth Gordon |
 | playwright | Ruth Gordon |
 
 ## Box Office

@@ -87,10 +87,20 @@ people:
       role: "scenic designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer"
       name: "Jean Dalrymple"
       person_id: "53503"
+    - role: "Producer"
+      name: "Jean Dalrymple"
+      person_id: "53503"
+    - role: "Producer"
+      name: "Marc Connelly"
+      person_id: "71990"
   crew: []
   orchestra: []
   replacements: []
@@ -156,6 +166,7 @@ sources:
 | --- | --- |
 | Opened | 1945-02-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1945-05-19 |
 | Performances | 117 |
 | Intermissions | 0 |
@@ -185,6 +196,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -197,12 +212,14 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Motley |
 | scenic designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Jean Dalrymple, Marc Connelly |
 | producer | Jean Dalrymple |
 
 ## Stage Crew
@@ -217,6 +234,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Playwright | William McCleery |
 | playwright | William McCleery |
 
 ## Box Office

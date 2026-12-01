@@ -7,11 +7,11 @@ aliases: []
 show_type: "special"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1942-12-26"
-  closing: null
+  closing: "1942-12-31"
 counts:
   previews: null
   performances: 0
@@ -22,7 +22,7 @@ venues:
     - name: "Belasco Theatre"
       city: "New York"
       start: "1942-12-26"
-      end: null
+      end: "1942-12-31"
       note: null
   pre_broadway:
     flagged: false
@@ -46,6 +46,14 @@ people:
       role: "choreographer"
       name: "Ted Shawn"
       person_id: "103278"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Ted Shawn"
+      person_id: "103278"
+    - department: "direction"
+      role: "Director"
+      name: "Saul Lancourt"
+      person_id: "98868"
   producers:
     - role: "producer (in association with)"
       name: "Gilbert Josephson"
@@ -53,6 +61,9 @@ people:
     - role: "producer"
       name: "Programs Inc"
       person_id: "61538"
+    - role: "Producer"
+      name: "Junior Programs Inc."
+      person_id: "pbp-juniorprogramsinc"
   crew: []
   orchestra: []
   replacements: []
@@ -90,7 +101,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No cast credits recorded."
   - "No understudies, standbys or swings recorded."
@@ -121,12 +131,13 @@ sources:
 | --- | --- |
 | Opened | 1942-12-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1942-12-31 |
 | Performances | unknown |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Belasco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -140,6 +151,10 @@ No cast credits recorded.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
@@ -150,6 +165,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Ted Shawn |
+| Director | Saul Lancourt |
 | choreographer | Ted Shawn |
 | director | Saul Lancourt |
 
@@ -161,6 +178,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Junior Programs Inc. |
 | producer | Programs Inc |
 | producer (in association with) | Gilbert Josephson |
 
@@ -176,6 +194,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Music | Elie Siegmaster |
+| Produced in Association With | Gilbert Josephson |
+| Writer | Saul Lancourt |
 | playwright | Saul Lancourt |
 
 ## Box Office
@@ -196,7 +217,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No cast credits recorded.
 - No understudies, standbys or swings recorded.

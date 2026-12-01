@@ -188,6 +188,7 @@ The musical was first produced on Broadway in 1953 and won the Tony Award for be
 | --- | --- |
 | Opened | 1965-06-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 47 |
 | Intermissions | 1 |
@@ -217,6 +218,10 @@ Roles are alphabetical; the source does not preserve billing order.
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 

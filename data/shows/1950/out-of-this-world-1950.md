@@ -332,7 +332,76 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Art O'Malley"
+      performer: "William Eythe"
+      person_id: "110575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jupiter"
+      performer: "George Gaynes"
+      person_id: "38775"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer"
+      performer: "Stanley Simmons"
+      person_id: "100957"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Jupiter"
+      performer: "Joe Hill"
+      person_id: "56346"
+      covers: null
+      start: null
+      end: null
+    - character: "Vulcania"
+      performer: "BJ Keating"
+      person_id: "8002"
+      covers: null
+      start: null
+      end: null
+    - character: "Art O'Malley; Waiter"
+      performer: "John Mayo"
+      person_id: "58085"
+      covers: null
+      start: null
+      end: null
+    - character: "Mercury; Niki Skolianos"
+      performer: "Frank Milton"
+      person_id: "35778"
+      covers: null
+      start: null
+      end: null
+    - character: "Strephon"
+      performer: "David Nillo"
+      person_id: "22103"
+      covers: null
+      start: null
+      end: null
+    - character: "Juno"
+      performer: "Peggy Rea"
+      person_id: "88670"
+      covers: null
+      start: null
+      end: null
+    - character: "Chloe"
+      performer: "Gisella Svetlik"
+      person_id: "40676"
+      covers: null
+      start: null
+      end: null
+    - character: "Helen"
+      performer: "Barbara Weaver"
+      person_id: "8415"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -348,6 +417,22 @@ people:
       role: "composer (incidental music)"
       name: "Trude Rittman"
       person_id: "106238"
+    - department: "music"
+      role: "Musical Director"
+      name: "Pembroke Davenport"
+      person_id: "88741"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Trude Rittman"
+      person_id: "106238"
+    - department: "music"
+      role: "Dance Music Arrangements"
+      name: "Genevieve Pitot"
+      person_id: "38123"
     - department: "direction"
       role: "director (staging)"
       name: "Agnes De Mille"
@@ -364,7 +449,33 @@ people:
       role: "director (additional)"
       name: "George Abbott"
       person_id: "38274"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Agnes de+Mille"
+      person_id: "1397"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Hanya Holm"
+      person_id: "43141"
+    - department: "direction"
+      role: "Technical Director"
+      name: "Charles Elson"
+      person_id: "16252"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+  producers:
+    - role: "Producer"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - role: "Producer"
+      name: "Arnold Saint Subber"
+      person_id: "6740"
   crew:
     - role: "assistant stage manager"
       name: "Frank Milton"
@@ -375,6 +486,15 @@ people:
     - role: "production stage manager"
       name: "Ward Bishop"
       person_id: "109429"
+    - role: "Production Stage Manager"
+      name: "Ward Bishop"
+      person_id: "109429"
+    - role: "Stage Manager"
+      name: "John Mayo"
+      person_id: "58085"
+    - role: "Assistant Stage Manager"
+      name: "Frank Milton"
+      person_id: "35778"
   orchestra: []
   replacements: []
 box_office:
@@ -406,12 +526,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -438,6 +556,7 @@ sources:
 | --- | --- |
 | Opened | 1950-12-21 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1951-05-05 |
 | Performances | 157 |
 | Intermissions | 1 |
@@ -453,8 +572,10 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Art O'Malley | William Eythe |
 | Art O'Malley | William Eythe |
 | Chloe | Barbara Ashley |
+| Dancer | Stanley Simmons |
 | Dancer | Stanley Simmons |
 | Dancer | "ii" Stanley Simmons |
 | Dancer | Virginia Bosler |
@@ -472,6 +593,7 @@ No pre-Broadway engagement recorded.
 | Dancer | Paul Lyday |
 | Helen | Priscilla Gillette |
 | Juno | Charlotte Greenwood |
+| Jupiter | George Gaynes |
 | Jupiter | George Jongeyans |
 | Mercury | William Redfield |
 | Night | Janet Collins |
@@ -501,12 +623,29 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Art O'Malley; Waiter | John Mayo | Understudy/Swing |
+| Chloe | Gisella Svetlik | Understudy/Swing |
+| Helen | Barbara Weaver | Understudy/Swing |
+| Juno | Peggy Rea | Understudy/Swing |
+| Jupiter | Joe Hill | Understudy/Swing |
+| Mercury; Niki Skolianos | Frank Milton | Understudy/Swing |
+| Strephon | David Nillo | Understudy/Swing |
+| Vulcania | BJ Keating | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Dance Music Arrangements | Genevieve Pitot |
+| Incidental Music | Trude Rittman |
+| Music Orchestrator | Robert Russell Bennett |
+| Musical Director | Pembroke Davenport |
 | composer (incidental music) | Trude Rittman |
 | dance music arranger | Genevieve Pitot |
 | lyricist | Cole Porter |
@@ -515,6 +654,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Hanya Holm |
+| Staging | Agnes de+Mille |
+| Technical Director | Charles Elson |
 | director | Agnes de+Mille |
 | director (additional) | George Abbott |
 | director (staging) | Agnes De Mille |
@@ -522,12 +664,18 @@ No understudies, standbys or swings recorded.
 
 ## Design
 
-No design credits recorded.
+| Role | Person |
+| --- | --- |
+| Costume Design | Lemuel Ayers |
+| Scenic Design | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| General Manager | C Edwin Knill |
+| Press Representative | Dorothy Ross, George Ross |
+| Producer | Arnold Saint Subber, Lemuel Ayers |
 | general manager | C Edwin Knill |
 | press representative | George Ross |
 
@@ -535,6 +683,9 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Frank Milton |
+| Production Stage Manager | Ward Bishop |
+| Stage Manager | John Mayo |
 | assistant stage manager | Frank Milton |
 | production stage manager | Ward Bishop |
 | stage manager | John Mayo |
@@ -547,6 +698,12 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Additional Direction | George Abbott |
+| Ballet Captain | Glen Tetley |
+| Book | Dwight Taylor, Reginald Lawrence |
+| Lyrics | Cole Porter |
+| Music | Cole Porter |
+| Music Contractor | Morris Stonzek |
 | assistant to miss de mille | Dania Krupska |
 | assistant to miss holm | Ray Harrison |
 | assistant to mr. ayers (costumes) | Frank Thompson |
@@ -574,7 +731,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -582,7 +738,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

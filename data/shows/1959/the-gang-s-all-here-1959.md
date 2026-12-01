@@ -156,12 +156,37 @@ people:
       start: null
       end: null
       note: null
+    - character: "Bruce Bellingham"
+      performer: "Arthur Hill"
+      person_id: "7063"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Judge Corriglione"
+      performer: "Victor Kilian"
+      person_id: "107189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Walter Rafferty"
+      performer: "EG Marshall"
+      person_id: "26277"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "George Roy Hill"
+      person_id: "39335"
+    - department: "direction"
+      role: "Director"
       name: "George Roy Hill"
       person_id: "39335"
     - department: "design"
@@ -172,6 +197,18 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
   producers:
     - role: "producer"
       name: "Kermit Bloomgarden"
@@ -179,6 +216,9 @@ people:
     - role: "producer (in association with)"
       name: "Sylvia Drulie"
       person_id: "102641"
+    - role: "Producer"
+      name: "Kermit Bloomgarden"
+      person_id: "63551"
   crew:
     - role: "stage manager"
       name: "Clifford Cothren"
@@ -186,6 +226,15 @@ people:
     - role: "production stage manager"
       name: "Kermit Kegley"
       person_id: "63554"
+    - role: "Production Stage Manager"
+      name: "Kermit Kegley"
+      person_id: "63554"
+    - role: "Stage Manager"
+      name: "Clifford Cothren"
+      person_id: "19065"
+    - role: "Stage Manager"
+      name: "Clay Hall"
+      person_id: "18900"
   orchestra: []
   replacements: []
 box_office:
@@ -249,6 +298,7 @@ sources:
 | --- | --- |
 | Opened | 1959-10-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-01-23 |
 | Performances | 132 |
 | Intermissions | 0 |
@@ -267,6 +317,7 @@ No pre-Broadway engagement recorded.
 | Alex Maley | Bert Wheeler |
 | Arthur Anderson | Bram Nossen |
 | Bruce Bellingham | Arthur Hill |
+| Bruce Bellingham | Arthur Hill |
 | Charles Webster | Paul McGrath |
 | Cobb | Edwin Cooper |
 | Doc Kirkaby | Fred Stewart |
@@ -275,6 +326,7 @@ No pre-Broadway engagement recorded.
 | Higgy | Howard Smith |
 | John Boyd | Clay Hall |
 | Joshua Loomis | Bernard Lenrow |
+| Judge Corriglione | Victor Kilian |
 | Judge Corriglione | Victor Killian |
 | Laverne | Yvette Vickers |
 | Maid | Anne Shropshire |
@@ -282,12 +334,17 @@ No pre-Broadway engagement recorded.
 | Renee | Alberta MacDonald |
 | Tad | Bill Zuckert |
 | Walter Rafferty | E G Marshall |
+| Walter Rafferty | EG Marshall |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
 No understudies, standbys or swings recorded.
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -297,12 +354,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | George Roy Hill |
 | director | George Roy Hill |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Patricia Zipprodt |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Patricia Zipprodt |
 | lighting designer | Jo Mielziner |
 
@@ -310,6 +371,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Max Allentuck |
+| General Press Representative | Arthur Cantor, Violet Welles |
+| Producer | Kermit Bloomgarden |
 | general press representative | Arthur Cantor |
 | producer | Kermit Bloomgarden |
 | producer (in association with) | Sylvia Drulie |
@@ -318,6 +382,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Kermit Kegley |
+| Stage Manager | Clay Hall, Clifford Cothren |
 | production stage manager | Kermit Kegley |
 | stage manager | Clifford Cothren |
 
@@ -329,6 +395,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Produced in association with | Sylvia Drulie |
+| Writer | Jerome Lawrence, Robert E Lee |
 | playwright | Robert E Lee |
 
 ## Box Office

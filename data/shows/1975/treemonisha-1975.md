@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-15"
   opening: "1975-10-21"
   closing: "1975-12-14"
 counts:
-  previews: null
+  previews: 6
   performances: 64
   intermissions: 1
 runtime_minutes: null
@@ -408,12 +408,83 @@ people:
       start: null
       end: null
       note: null
+    - character: "Treemonisha"
+      performer: "Carmen Balthrop"
+      person_id: "14603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Remus"
+      performer: "Curtis Rayam"
+      person_id: "20143"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Simon"
+      performer: "Raymond Bazemore"
+      person_id: "91670"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Lucy"
+      performer: "Cora Johnson"
+      person_id: "19683"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Treemonisha Dancer"
+      performer: "Louis Johnson"
+      person_id: "69140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Parson Alltalk"
+      performer: "Edward Pierson"
+      person_id: "28209"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Cephus; Treemonisha Chorus"
+      performer: "Dwight Ransom"
+      person_id: "25984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Monisha; Treemonisha Chorus"
+      performer: "Lorna Myers"
+      person_id: "68695"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Treemonisha Chorus"
+      performer: "Barbara L Young"
+      person_id: "8280"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
   creative:
     - department: "music"
       role: "conductor"
+      name: "Gunther Schuller"
+      person_id: "42167"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Gunther Schuller"
+      person_id: "42167"
+    - department: "music"
+      role: "Musical Supervisor"
       name: "Gunther Schuller"
       person_id: "42167"
     - department: "direction"
@@ -424,12 +495,36 @@ people:
       role: "choreographer"
       name: "Louis Johnson"
       person_id: "69140"
+    - department: "direction"
+      role: "Director"
+      name: "Frank Corsaro"
+      person_id: "35331"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Louis Johnson"
+      person_id: "69140"
+    - department: "direction"
+      role: "Assistant Choreographer"
+      name: "James Thurston"
+      person_id: "52220"
     - department: "design"
       role: "costume designer"
       name: "Franco Colavecchia"
       person_id: "35129"
     - department: "design"
       role: "lighting designer"
+      name: "Nananne Porcher"
+      person_id: "83394"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Franco Colavecchia"
+      person_id: "35129"
+    - department: "design"
+      role: "Costume Design"
+      name: "Franco Colavecchia"
+      person_id: "35129"
+    - department: "design"
+      role: "Lighting Design"
       name: "Nananne Porcher"
       person_id: "83394"
   producers:
@@ -442,6 +537,18 @@ people:
     - role: "producer"
       name: "James M Nederlander"
       person_id: "51839"
+    - role: "Producer"
+      name: "Adela Holzer"
+      person_id: "875"
+    - role: "Producer"
+      name: "James M Nederlander"
+      person_id: "51839"
+    - role: "Producer"
+      name: "Victor Lurie"
+      person_id: "pbp-victorlurie"
+    - role: "Original Producer"
+      name: "The Houston Grand Opera"
+      person_id: "pbp-thehoustongrandopera"
   crew:
     - role: "production stage manager"
       name: "Ben Janney"
@@ -450,6 +557,18 @@ people:
       name: "Clinton Davis"
       person_id: "19157"
     - role: "assistant stage manager"
+      name: "David Drisin"
+      person_id: "21682"
+    - role: "Production Stage Manager"
+      name: "Ben Janney"
+      person_id: "9220"
+    - role: "Stage Manager"
+      name: "Elizabeth Caldwell"
+      person_id: "29513"
+    - role: "Stage Manager"
+      name: "Clinton Turner Davis"
+      person_id: "19177"
+    - role: "Assistant Stage Manager"
       name: "David Drisin"
       person_id: "21682"
   orchestra: []
@@ -501,7 +620,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
@@ -541,7 +659,8 @@ The opera celebrates African-American music and culture while stressing that edu
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-21 |
-| Previewed from | — |
+| Previewed from | 1975-10-15 |
+| Previews | 6 |
 | Closed | 1975-12-14 |
 | Performances | 64 |
 | Intermissions | 1 |
@@ -559,15 +678,22 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Andy | Kenneth Hicks |
 | Cephus | Dwight Ransom |
+| Cephus; Treemonisha Chorus | Dwight Ransom |
+| Lucy | Cora Johnson |
 | Luddud | Dorceal Duckens |
 | Monisha | Betty Allen |
 | Monisha | Lorna Myers |
+| Monisha; Treemonisha Chorus | Lorna Myers |
 | Ned | Willard White |
+| Parson Alltalk | Edward Pierson |
 | Performer | Carmen Balthrop |
 | Performer | Cora Johnson |
 | Performer | Curtis Rayam |
 | Performer | Edward Pierson |
 | Performer | Raymond Bazemore |
+| Remus | Curtis Rayam |
+| Simon | Raymond Bazemore |
+| Treemonisha | Carmen Balthrop |
 | Treemonisha | Kathleen Battle |
 | Treemonisha Chorus | Steven Cole |
 | Treemonisha Chorus | Vera Moore |
@@ -586,6 +712,7 @@ No pre-Broadway engagement recorded.
 | Treemonisha Chorus | Marion Moore |
 | Treemonisha Chorus | Melvin Jordan |
 | Treemonisha Chorus | Barbara Christopher |
+| Treemonisha Chorus | Barbara L Young |
 | Treemonisha Chorus | Barbara Young |
 | Treemonisha Chorus | Patricia McDermott |
 | Treemonisha Chorus | Patricia Pates |
@@ -603,6 +730,7 @@ No pre-Broadway engagement recorded.
 | Treemonisha Dancer | Julia Lema |
 | Treemonisha Dancer | Karen Burke |
 | Treemonisha Dancer | Katherine Singleton |
+| Treemonisha Dancer | Louis Johnson |
 | Treemonisha Dancer | Mabel Robinson |
 | Treemonisha Dancer | Martial Roumain |
 | Treemonisha Dancer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -618,16 +746,25 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Music Orchestrations | Gunther Schuller |
+| Musical Supervisor | Gunther Schuller |
 | conductor | Gunther Schuller |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Assistant Choreographer | James Thurston |
+| Choreographer | Louis Johnson |
+| Director | Frank Corsaro |
 | choreographer | Louis Johnson |
 | director | Frank Corsaro |
 
@@ -635,6 +772,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Franco Colavecchia |
+| Lighting Design | Nananne Porcher |
+| Scenic Design | Franco Colavecchia |
 | costume designer | Franco Colavecchia |
 | lighting designer | Nananne Porcher |
 
@@ -642,6 +782,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | John Scott |
+| General Manager | Nelle Nugent |
+| General Press Representative | Marilynn LeVine, Michael Alpert |
+| Original Producer | The Houston Grand Opera |
+| Press Representative | Joshua Ellis |
+| Producer | Adela Holzer, James M Nederlander, Victor Lurie |
 | company manager | John Scott |
 | general manager | Nelle Nugent |
 | general press representative | Marilynn LeVine |
@@ -654,6 +800,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | David Drisin |
+| Production Stage Manager | Ben Janney |
+| Stage Manager | Clinton Turner Davis, Elizabeth Caldwell |
 | assistant stage manager | David Drisin |
 | production stage manager | Ben Janney |
 | stage manager | Clinton Davis |
@@ -666,6 +815,19 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Louis | Charles Augins |
+| Chorus Contractor | Earl Baker |
+| Conception | Frank Corsaro |
+| Conducted | Gunther Schuller |
+| Creative Consultant | Vera Brodsky Lawrence |
+| Dance Captain | James Thurston |
+| Libretto | Scott Joplin |
+| Master of Properties | Barry-Robert Molitch |
+| Music | Scott Joplin |
+| Music Publisher | Chappell &amp; Co. Inc. |
+| Orchestra Contractor | Charles Russo |
+| Produced by Arrangement with | Dramatic Publishing Company |
+| Production Associate | Marian Kinsella |
 | assistant to mr. louis | Charles Augins |
 | dance captain | James Thurston |
 | libretto/music | Scott Joplin |
@@ -698,7 +860,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.

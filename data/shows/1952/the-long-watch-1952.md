@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Lyceum Theatre (Broadway)"
+    - name: "Lyceum Theatre"
       city: "New York"
       start: "1952-03-20"
       end: "1952-03-29"
@@ -143,16 +143,38 @@ people:
       role: "director (staging)"
       name: "John Larson"
       person_id: "57950"
+    - department: "direction"
+      role: "Staging"
+      name: "John Larson"
+      person_id: "57950"
     - department: "design"
       role: "scenic designer"
       name: "John Blankenchip"
       person_id: "56916"
+    - department: "design"
+      role: "Scenic Design"
+      name: "John Blankenchip"
+      person_id: "89524"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Blankenchip"
+      person_id: "89524"
+    - department: "design"
+      role: "Lighting Design"
+      name: "John Blankenchip"
+      person_id: "89524"
   producers:
     - role: "producer"
       name: "Anthony Brady Farrell"
       person_id: "6133"
+    - role: "Producer"
+      name: "Charles Coburn"
+      person_id: "82667"
   crew:
     - role: "general stage manager"
+      name: "Alden Aldrich"
+      person_id: "2355"
+    - role: "General Stage Manager"
       name: "Alden Aldrich"
       person_id: "2355"
   orchestra: []
@@ -210,7 +232,7 @@ sources:
 
 # The Long Watch
 
-*Original play · opened 20 March 1952 at the Lyceum Theatre (Broadway), New York*
+*Original play · opened 20 March 1952 at the Lyceum Theatre, New York*
 
 ## Run
 
@@ -218,11 +240,12 @@ sources:
 | --- | --- |
 | Opened | 1952-03-20 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1952-03-29 |
 | Performances | 12 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Lyceum Theatre (Broadway), New York |
+| Broadway theatre | Lyceum Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -255,6 +278,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -263,24 +290,30 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | John Larson |
 | director (staging) | John Larson |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Blankenchip |
+| Lighting Design | John Blankenchip |
+| Scenic Design | John Blankenchip |
 | scenic designer | John Blankenchip |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Charles Coburn |
 | producer | Anthony Brady Farrell |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| General Stage Manager | Alden Aldrich |
 | general stage manager | Alden Aldrich |
 
 ## Orchestra
@@ -291,6 +324,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Harvey Haislip |
 | playwright | Harvey Haislip |
 
 ## Box Office

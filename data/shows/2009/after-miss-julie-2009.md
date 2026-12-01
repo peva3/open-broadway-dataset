@@ -13,8 +13,8 @@ dates:
   opening: "2009-10-22"
   closing: "2009-12-06"
 counts:
-  previews: null
-  performances: 0
+  previews: 40
+  performances: 53
   intermissions: 0
 runtime_minutes: null
 venues:
@@ -86,7 +86,33 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "John"
+      performer: "Jonny Lee Miller"
+      person_id: "59237"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Additional Voice"
+      performer: "Paul O’Brien"
+      person_id: "87892"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "John"
+      performer: "Ryan McCarthy"
+      person_id: "97546"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine; Miss Julie"
+      performer: "Lisa Velten Smith"
+      person_id: "68062"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -110,6 +136,50 @@ people:
       role: "fight director"
       name: "Thomas Schall"
       person_id: "104739"
+    - department: "direction"
+      role: "Director"
+      name: "Mark Brokaw"
+      person_id: "74594"
+    - department: "direction"
+      role: "Assistant Director"
+      name: "Alec Strum"
+      person_id: "2399"
+    - department: "direction"
+      role: "Fight Director"
+      name: "Thomas Schall"
+      person_id: "104739"
+    - department: "direction"
+      role: "Roundabout Director of Casting"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Artistic Development"
+      name: "Jim Carnahan"
+      person_id: "55454"
+    - department: "direction"
+      role: "Roundabout Director of Marketing & Sales Promotion"
+      name: "David B Steffen"
+      person_id: "21512"
+    - department: "direction"
+      role: "Roundabout Artistic Director"
+      name: "Todd Haimes"
+      person_id: "105230"
+    - department: "direction"
+      role: "Roundabout Managing Director"
+      name: "Harold Wolpert"
+      person_id: "43485"
+    - department: "direction"
+      role: "Roundabout Executive Director"
+      name: "Julia C Levy"
+      person_id: "60922"
+    - department: "direction"
+      role: "Roundabout Associate Artistic Director"
+      name: "Scott Ellis"
+      person_id: "98960"
+    - department: "direction"
+      role: "Roundabout Founding Director"
+      name: "Gene Feist"
+      person_id: "37932"
     - department: "design"
       role: "scenic designer"
       name: "Allen Moyer"
@@ -154,6 +224,46 @@ people:
       role: "associate scenic designer"
       name: "Warren Karp"
       person_id: "109519"
+    - department: "design"
+      role: "Sound Design"
+      name: "David Van+Tieghem"
+      person_id: "22374"
+    - department: "design"
+      role: "Costume Design"
+      name: "Michael Krass"
+      person_id: "78863"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Mark McCullough"
+      person_id: "74723"
+    - department: "design"
+      role: "Hair and Wig Design"
+      name: "Paul Huntley"
+      person_id: "87708"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Angelina Avallone"
+      person_id: "5008"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Warren Karp"
+      person_id: "109519"
+    - department: "design"
+      role: "Associate Costume Designer"
+      name: "Tracy Christensen"
+      person_id: "106065"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "Driscoll Otto"
+      person_id: "25845"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Jill Bc Du Boff"
+      person_id: "55367"
+    - department: "design"
+      role: "Assistant Sound Designer"
+      name: "Sam Doerr"
+      person_id: "98071"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -164,6 +274,9 @@ people:
     - role: "producer (world stage premier)"
       name: "The Donmar Warehouse"
       person_id: "103741"
+    - role: "Producer"
+      name: "Roundabout Theatre Company"
+      person_id: "96436"
   crew:
     - role: "production manager"
       name: "Aurora Productions"
@@ -174,6 +287,12 @@ people:
     - role: "production stage manager"
       name: "James FitzSimmons"
       person_id: "51515"
+    - role: "Production Stage Manager"
+      name: "James FitzSimmons"
+      person_id: "51515"
+    - role: "Stage Manager"
+      name: "Bryce McDonald"
+      person_id: "13334"
   orchestra: []
   replacements: []
 box_office:
@@ -264,10 +383,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -305,8 +422,9 @@ After Miss Julie is a 1995 play by Patrick Marber which relocates August Strindb
 | --- | --- |
 | Opened | 2009-10-22 |
 | Previewed from | 2009-09-18 |
+| Previews | 40 |
 | Closed | 2009-12-06 |
-| Performances | unknown |
+| Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | American Airlines Theatre, New York |
@@ -322,10 +440,12 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Additional Voice | Daniel Stewart |
 | Additional Voice | Paul O'Brien |
+| Additional Voice | Paul O’Brien |
 | Additional Voice | Sandra Shipley |
 | Christine | Lisa Velten Smith |
 | Christine | Marin Ireland |
 | John | Johnny Lee Miller |
+| John | Jonny Lee Miller |
 | John | Ryan McCarthy |
 | Miss Julie | Sienna Miller |
 
@@ -333,7 +453,14 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Christine; Miss Julie | Lisa Velten Smith | Understudy/Swing |
+| John | Ryan McCarthy | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -343,6 +470,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Director | Alec Strum |
+| Director | Mark Brokaw |
+| Fight Director | Thomas Schall |
+| Roundabout Artistic Director | Todd Haimes |
+| Roundabout Associate Artistic Director | Scott Ellis |
+| Roundabout Director of Artistic Development | Jim Carnahan |
+| Roundabout Director of Casting | Jim Carnahan |
+| Roundabout Director of Marketing & Sales Promotion | David B Steffen |
+| Roundabout Executive Director | Julia C Levy |
+| Roundabout Founding Director | Gene Feist |
+| Roundabout Managing Director | Harold Wolpert |
 | assistant director | Alec Strum |
 | director | Mark Brokaw |
 | fight director | Thomas Schall |
@@ -353,6 +491,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Sound Designer | Sam Doerr |
+| Associate Costume Designer | Tracy Christensen |
+| Associate Lighting Designer | Driscoll Otto |
+| Associate Scenic Designer | Warren Karp |
+| Associate Sound Designer | Jill Bc Du Boff |
+| Costume Design | Michael Krass |
+| Hair and Wig Design | Paul Huntley |
+| Lighting Design | Mark McCullough |
+| Make-Up Design | Angelina Avallone |
+| Sound Design | David Van+Tieghem |
 | assistant sound designer | Sam Doerr |
 | associate costume designer | Tracy Christensen |
 | associate lighting designer | Driscoll Otto |
@@ -369,6 +517,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | SpotCo |
+| Company Manager | Carly DiFulvio Allen |
+| General Manager | Rebecca Habel |
+| General Press Representative | Aperture Public Relations |
+| Interactive Marketing | Situation Interactive |
+| Press Representative | Adrian Bryan Brown, Amy Kass, Emily Meagher, Jessica Johnson, Matt Polk |
+| Producer | Roundabout Theatre Company |
 | advertising | Inc. Spotco |
 | casting | Jim Carnahan C.S.A. |
 | company manager | Carly DiFulvio |
@@ -383,6 +538,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | James FitzSimmons |
+| Stage Manager | Bryce McDonald |
 | production manager | Aurora Productions |
 | production stage manager | James FitzSimmons |
 | stage manager | Bryce McDonald |
@@ -395,6 +552,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Author of <i>Miss Julie</i> | August Strindberg |
+| Dialect Coach | Deborah Hecht |
+| Original Music | David Van+Tieghem |
+| Photographer | Joan Marcus |
+| Playwright | Patrick Marber |
+| Produced in Association with | Ostar Productions, Sonia Friedman Productions |
+| Production Management | Aurora Productions |
+| Production Prop Coordinator | Peter Sarafin |
+| Set Design | Allen Moyer |
+| World Stage Premiere Presented at | The Donmar Warehouse |
 | dialect coach | Deborah Hecht |
 | playwright | Patrick Marber |
 | production photographer | Joan Marcus |
@@ -431,14 +598,11 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

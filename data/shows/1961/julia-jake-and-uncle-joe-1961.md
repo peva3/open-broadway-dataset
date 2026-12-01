@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1961-01-28"
       end: "1961-01-28"
@@ -163,6 +163,34 @@ people:
       start: null
       end: null
       note: null
+    - character: "Dickinson Wadsworth"
+      performer: "Alexander Clark Jr."
+      person_id: "2598"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dr. von Meinholz; Major Kolnikov"
+      performer: "Herbert Jones"
+      person_id: "46641"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine Sergeant"
+      performer: "Kelly McCormick"
+      person_id: "63096"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Major Kolnikov"
+      performer: "Michael Sivy"
+      person_id: "79185"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -171,8 +199,24 @@ people:
       role: "director"
       name: "Richard Whorf"
       person_id: "93261"
+    - department: "direction"
+      role: "Director"
+      name: "Richard Whorf"
+      person_id: "93261"
     - department: "design"
       role: "lighting designer"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Costume Design"
+      name: "Frederick Fox"
+      person_id: "36919"
+    - department: "design"
+      role: "Lighting Design"
       name: "Frederick Fox"
       person_id: "36919"
   producers:
@@ -182,10 +226,22 @@ people:
     - role: "producer (in association with)"
       name: "Sherman S Krellberg"
       person_id: "99798"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "John Shubert"
+      person_id: "58555"
   crew:
     - role: "production stage manager"
       name: "Joseph Olney"
       person_id: "59894"
+    - role: "Production Stage Manager"
+      name: "Joseph Olney"
+      person_id: "59894"
+    - role: "Stage Manager"
+      name: "Kelly McCormick"
+      person_id: "63096"
   orchestra: []
   replacements: []
 box_office:
@@ -241,7 +297,7 @@ sources:
 
 # Julia, Jake and Uncle Joe
 
-*Original play · opened 28 January 1961 at the Booth Theatre (Broadway), New York*
+*Original play · opened 28 January 1961 at the Booth Theatre, New York*
 
 ## Run
 
@@ -249,11 +305,12 @@ sources:
 | --- | --- |
 | Opened | 1961-01-28 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1961-01-28 |
 | Performances | 1 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -269,13 +326,17 @@ No pre-Broadway engagement recorded.
 | Boris | Joseph Leon |
 | Constantin | Miles Baker |
 | Dickinson Wadsworth | Alexander Clark |
+| Dickinson Wadsworth | Alexander Clark Jr. |
 | Dr. von Meinholz | Herbert Jones |
+| Dr. von Meinholz; Major Kolnikov | Herbert Jones |
 | Elena | Ludmilla Tchor |
 | General Lopakhin | Tony Cichoke |
 | Gregor | FS Fisher |
 | Jake Ryan | Myles Eason |
 | Julia Ryan | Claudette Colbert |
 | Knox | John Garner |
+| Major Kolnikov | Michael Sivy |
+| Marine Sergeant | Kelly McCormick |
 | Natalya Stepanova | Laryssa Lauret |
 | Oliver Pendergast | Grant Gordon |
 | Professor Rasenik | Maurice Brenner |
@@ -290,6 +351,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -298,18 +363,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Richard Whorf |
 | director | Richard Whorf |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Frederick Fox |
+| Lighting Design | Frederick Fox |
+| Scenic Design | Frederick Fox |
 | lighting designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Reginald Denenholz, Walter Alford, William Fields |
+| Producer | John Shubert, Roger L Stevens |
 | press representative | William Fields |
 | producer | Roger L Stevens |
 | producer (in association with) | Sherman S Krellberg |
@@ -318,6 +389,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Joseph Olney |
+| Stage Manager | Kelly McCormick |
 | production stage manager | Joseph Olney |
 
 ## Orchestra
@@ -328,6 +401,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on <i>Over at Uncle Joe's</i> | Oriana Atkinson |
+| Produced in Association with | Sherman S Krellberg |
+| Writer | Howard Teichmann |
 | playwright | Howard Teichmann |
 
 ## Box Office

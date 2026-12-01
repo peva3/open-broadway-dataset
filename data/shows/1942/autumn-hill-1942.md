@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1942-04-13"
       end: "1942-04-18"
@@ -94,12 +94,27 @@ people:
       role: "director"
       name: "Ronald T Hammond"
       person_id: "95817"
+    - department: "direction"
+      role: "Director"
+      name: "Ronald T Hammond"
+      person_id: "95817"
     - department: "design"
       role: "scenic designer"
       name: "Lemuel Ayers"
       person_id: "65915"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lemuel Ayers"
+      person_id: "65915"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Feder"
+      person_id: "pbp-feder"
   producers:
     - role: "producer"
+      name: "Max Liebman"
+      person_id: "77361"
+    - role: "Producer"
       name: "Max Liebman"
       person_id: "77361"
   crew: []
@@ -159,7 +174,7 @@ sources:
 
 # Autumn Hill
 
-*Original play · opened 13 April 1942 at the Booth Theatre (Broadway), New York*
+*Original play · opened 13 April 1942 at the Booth Theatre, New York*
 
 ## Run
 
@@ -167,11 +182,12 @@ sources:
 | --- | --- |
 | Opened | 1942-04-13 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-04-18 |
 | Performances | 8 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -197,6 +213,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -205,18 +225,22 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Ronald T Hammond |
 | director | Ronald T Hammond |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Feder |
+| Scenic Design | Lemuel Ayers |
 | scenic designer | Lemuel Ayers |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Liebman |
 | producer | Max Liebman |
 
 ## Stage Crew
@@ -231,6 +255,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | John Harris, Norman Mitchell |
 | playwright | Norman Mitchell |
 
 ## Box Office

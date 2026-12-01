@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1962-11-15"
   opening: "1962-11-17"
   closing: "1963-06-27"
 counts:
@@ -18,15 +18,15 @@ counts:
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Lunt-Fontanne Theatre"
+      city: "New York"
+      start: "1962-11-17"
+      end: "1963-06-27"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Erlanger Theatre"
-        city: "Philadelphia"
-        start: "1962-11-17"
-        end: "1963-06-27"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -289,7 +289,189 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Fred Poitrine; Mr. Pinchley; Noble Eggleston; Noble Junior; Otto Schnitzler; Prince Cherney; Val du Val"
+      performer: "Sid Caesar"
+      person_id: "100023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Poitrine, Today"
+      performer: "Nancy Andrews"
+      person_id: "83413"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Baby; Belle"
+      performer: "Virginia Martin"
+      person_id: "107955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Butler; Singer"
+      performer: "John Anania"
+      person_id: "56773"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Preacher; Singer"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Nurse"
+      performer: "Margery Beddow"
+      person_id: "72765"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kleeg; Singer"
+      performer: "Burt Bier"
+      person_id: "13539"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ms. Kepplewhite; Singer"
+      performer: "Gretchen Cryer"
+      person_id: "42062"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Defense Lawyer; German Soldier; Pinchley Junior; Production Assistant; Yulnick"
+      performer: "Mickey Deems"
+      person_id: "79480"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Courier; Dancer"
+      performer: "Eddie Gasper"
+      person_id: "26738"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Secretary; Singer"
+      performer: "Marcia Gilford"
+      person_id: "72149"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Steward"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bentley; Singer"
+      performer: "Harris Hawkins"
+      person_id: "43650"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Singer; Victor"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ramona; Singer"
+      performer: "Else Olufsen"
+      person_id: "30288"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "General; Singer"
+      performer: "Michael Quinn"
+      person_id: "pbp-michaelquinn"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bruce; Dancer"
+      performer: "James Senn"
+      person_id: "52142"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; George Musgrove, as a boy"
+      performer: "John Sharpe"
+      person_id: "58541"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dancer; Newsboy"
+      performer: "Michael Smuin"
+      person_id: "79189"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Red Cross Nurse; Singer"
+      performer: "Sandra Stahl"
+      person_id: "98514"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Amos Pinchley; Fred Poitrine; Noble Eggleston; Noble Junior; Otto Schnitzler; Prince Cherney; Val du Val"
+      performer: "Mickey Deems"
+      person_id: "79480"
+      covers: null
+      start: null
+      end: null
+    - character: "Miss Poitrine, Today; Momma; Mrs. Eggleston"
+      performer: "Evelyn Page"
+      person_id: "32971"
+      covers: null
+      start: null
+      end: null
+    - character: "Patrick Dennis"
+      performer: "Ken Ayers"
+      person_id: "63134"
+      covers: null
+      start: null
+      end: null
+    - character: "Defense Lawyer; German Soldier; Pinchley Junior; Production Assistant; Yulnick"
+      performer: "Burt Bier"
+      person_id: "13539"
+      covers: null
+      start: null
+      end: null
+    - character: "George Musgrove"
+      performer: "David Gold"
+      person_id: "pbp-davidgold"
+      covers: null
+      start: null
+      end: null
+    - character: "Benny Buchsbaum; Bernie Buchsbaum"
+      performer: "Marc Jordan"
+      person_id: "72013"
+      covers: null
+      start: null
+      end: null
+    - character: "Baby Belle"
+      performer: "Sandra Stahl"
+      person_id: "98514"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -321,8 +503,36 @@ people:
       role: "orchestrator"
       name: "Ralph Burns"
       person_id: "91023"
+    - department: "music"
+      role: "Musical Director"
+      name: "Charles Sanford"
+      person_id: "16946"
+    - department: "music"
+      role: "Assistant Conductor"
+      name: "Joseph Cali"
+      person_id: "59462"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Ralph Burns"
+      person_id: "91023"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "H Clay Warnick"
+      person_id: "42547"
     - department: "direction"
       role: "director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Director"
+      name: "Cy Feuer"
+      person_id: "20160"
+    - department: "direction"
+      role: "Director"
+      name: "Bob Fosse"
+      person_id: "11992"
+    - department: "direction"
+      role: "Choreographer"
       name: "Bob Fosse"
       person_id: "11992"
     - department: "design"
@@ -337,10 +547,29 @@ people:
       role: "scenic designer"
       name: "Robert Randolph"
       person_id: "94704"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Robert Randolph"
+      person_id: "94704"
+    - department: "design"
+      role: "Costume Design"
+      name: "Robert Fletcher"
+      person_id: "94108"
+    - department: "design"
+      role: "Hair Design"
+      name: "D Rusty Bonaccorso"
+      person_id: "20367"
   producers:
     - role: "producer"
       name: "Ernest Martin"
       person_id: "31542"
+    - role: "Producer"
+      name: "Feuer &amp; Martin"
+      person_id: "pbp-feuerampmartin"
   crew:
     - role: "production stage manager"
       name: "Phil Friedman"
@@ -351,8 +580,25 @@ people:
     - role: "stage manager"
       name: "William Dodds"
       person_id: "110504"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "William Dodds"
+      person_id: "110504"
+    - role: "Assistant Stage Manager"
+      name: "Robert Merriman"
+      person_id: "94536"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Barbara Beck"
+      person_id: "8130"
+      character: "Ms. Kepplewhite"
+    - role: "Replacement Performer"
+      name: "Carolyn Kemp"
+      person_id: "15027"
+      character: "Singer"
 box_office:
   source: null
   first_week: null
@@ -532,18 +778,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -564,7 +805,7 @@ sources:
 
 # Little Me
 
-*Original musical · opened 17 November 1962 at the Erlanger Theatre, Philadelphia*
+*Original musical · opened 17 November 1962 at the Lunt-Fontanne Theatre, New York*
 
 ## Summary
 
@@ -575,34 +816,36 @@ Little Me is a musical written by Neil Simon, with music by Cy Coleman and lyric
 | Field | Value |
 | --- | --- |
 | Opened | 1962-11-17 |
-| Previewed from | — |
+| Previewed from | 1962-11-15 |
+| Previews | unknown |
 | Closed | 1963-06-27 |
 | Performances | 257 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Lunt-Fontanne Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Erlanger Theatre | Philadelphia | 1962-11-17 | 1963-06-27 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
 | Character | Performer |
 | --- | --- |
 | Baby Belle | Virginia Martin |
+| Baby; Belle | Virginia Martin |
 | Belle (today) | Nancy Andrews |
 | Benny Buchsbaum | Mort Marshall |
 | Bentley | Harris Hawkins |
+| Bentley; Singer | Harris Hawkins |
 | Bernie Buchsbaum | Joey Faye |
 | Bruce | James Senn |
+| Bruce; Dancer | James Senn |
 | Butler | John Anania |
+| Butler; Singer | John Anania |
 | Courier | Eddie Gasper |
+| Courier; Dancer | Eddie Gasper |
 | Dancer | Dounia Rathbone |
 | Dancer | Gene Gavin |
 | Dancer | James Kirby |
@@ -613,23 +856,38 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | Dancer | Odette Phillips |
 | Dancer | Reby Howells |
 | Dancer | Renata Vaselle |
+| Dancer; George Musgrove, as a boy | John Sharpe |
+| Dancer; Newsboy | Michael Smuin |
+| Dancer; Nurse | Margery Beddow |
+| Dancer; Steward | David Gold |
+| Defense Lawyer; German Soldier; Pinchley Junior; Production Assistant; Yulnick | Mickey Deems |
+| Fred Poitrine; Mr. Pinchley; Noble Eggleston; Noble Junior; Otto Schnitzler; Prince Cherney; Val du Val | Sid Caesar |
+| General; Singer | Michael Quinn |
 | George Musgrove | Swen Swenson |
 | George Musgrove, as a boy | John Sharpe |
 | German Soldier | Mickey Deems |
+| Kleeg; Singer | Burt Bier |
+| Miss Poitrine, Today | Nancy Andrews |
 | Momma | Adnia Rice |
 | Mr. Pinchley | Sid Caesar |
 | Mrs. Eggleston | Evelyn Page |
 | Mrs. Eggleston | Nancy Cushman |
 | Ms. Kepplewhite | Gretchen Cryer |
+| Ms. Kepplewhite; Singer | Gretchen Cryer |
 | Nurse | Margery Beddow |
 | Patrick Dennis | Peter Turgeon |
+| Preacher; Singer | Ken Ayers |
 | Ramona | Else Olufsen |
+| Ramona; Singer | Else Olufsen |
+| Red Cross Nurse; Singer | Sandra Stahl |
 | Secretary | Marcia Gilford |
+| Secretary; Singer | Marcia Gilford |
 | Singer | Burt Bier |
 | Singer | Ken Ayers |
 | Singer | Lory Stark |
 | Singer | "ii" Michael Quinn |
 | Singer | Sandra Stahl |
+| Singer; Victor | Marc Jordan |
 | Steward | David Goldstein |
 | Victor | Marc Jordan |
 
@@ -637,12 +895,31 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Amos Pinchley; Fred Poitrine; Noble Eggleston; Noble Junior; Otto Schnitzler; Prince Cherney; Val du Val | Mickey Deems | Understudy/Swing |
+| Baby Belle | Sandra Stahl | Understudy/Swing |
+| Benny Buchsbaum; Bernie Buchsbaum | Marc Jordan | Understudy/Swing |
+| Defense Lawyer; German Soldier; Pinchley Junior; Production Assistant; Yulnick | Burt Bier | Understudy/Swing |
+| George Musgrove | David Gold | Understudy/Swing |
+| Miss Poitrine, Today; Momma; Mrs. Eggleston | Evelyn Page | Understudy/Swing |
+| Patrick Dennis | Ken Ayers | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Ms. Kepplewhite | Barbara Beck | Replacement Performer |
+| Singer | Carolyn Kemp | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Assistant Conductor | Joseph Cali |
+| Music Orchestrations | Ralph Burns |
+| Musical Director | Charles Sanford |
+| Vocal Arrangements | H Clay Warnick |
 | assistant conductor | Joseph Cali |
 | composer | Cy Coleman |
 | dance music arranger | Fred Werner |
@@ -655,12 +932,18 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Bob Fosse |
+| Director | Bob Fosse, Cy Feuer |
 | director | Bob Fosse |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Robert Fletcher |
+| Hair Design | D Rusty Bonaccorso |
+| Lighting Design | Robert Randolph |
+| Scenic Design | Robert Randolph |
 | costume designer | Robert Fletcher |
 | hair designer | D Rusty Bonaccorso |
 | scenic designer | Robert Randolph |
@@ -669,6 +952,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Marshall Young |
+| Press Representative | Merle Debuskey, Seymour Krawitz |
+| Producer | Feuer &amp; Martin |
 | company manager | Arthur Glicksman |
 | press representative | Seymour Krawitz |
 | producer | Ernest Martin |
@@ -677,6 +963,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Robert Merriman |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | William Dodds |
 | assistant stage manager | Robert Merriman |
 | production stage manager | Phil Friedman |
 | stage manager | William Dodds |
@@ -689,6 +978,13 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on a novel by | Patrick Dennis |
+| Book | Neil Simon |
+| Dance Arrangements | Fred Werner |
+| Head Music Copyist | Emile Charlap |
+| Lyrics | Carolyn Leigh |
+| Music | Cy Coleman |
+| Orchestra Personnel Manager | Henry Topper |
 | bookwriter | Neil Simon |
 | orchestra personnel manager | Henry Topper |
 | source material (based on novel) | Patrick Dennis |
@@ -736,16 +1032,13 @@ Five …
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
+- Preview start is known but the number of previews is not recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

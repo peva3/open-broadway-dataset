@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Majestic Theatre (Broadway)"
+    - name: "Majestic Theatre"
       city: "New York"
       start: "1949-04-07"
       end: "1954-01-16"
@@ -352,7 +352,258 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Unnamed role"
+      performer: "Cloris Leachman"
+      person_id: "19193"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Martha Wright"
+      person_id: "75188"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Roger Rico"
+      person_id: "pbp-rogerrico"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Britton"
+      person_id: "38424"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Ray Middleton"
+      person_id: "99438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Diosa Costello"
+      person_id: "23637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Musa Williams"
+      person_id: "83086"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Odette Myrtil"
+      person_id: "85672"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Irma Sandre"
+      person_id: "pbp-irmasandre"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Dort Clark"
+      person_id: "25519"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jack Weston"
+      person_id: "50744"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Albert Popwell"
+      person_id: "2198"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Gene Saks"
+      person_id: "38031"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Betty Early"
+      person_id: "pbp-bettyearly"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Dwyer"
+      person_id: "11110"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "William McGraw"
+      person_id: "111150"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Radio Operator Bob McCaffrey"
+      performer: "William Biff McGuire"
+      person_id: "110256"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Steve Holland"
+      person_id: "pbp-steveholland"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bill Thunhurst"
+      person_id: "pbp-billthunhurst"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Merle Muskal"
+      person_id: "pbp-merlemuskal"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Billie Worth"
+      person_id: "11441"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Mimi Kelly"
+      person_id: "80179"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome [Alternate]"
+      performer: "Michael De Leon"
+      person_id: "78592"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jerome [Alternate]"
+      performer: "Noel De Leon"
+      person_id: "85091"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Don Fellows"
+      person_id: "23958"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Webb Tilton"
+      person_id: "109635"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Marine Corporal Hamilton Steeves"
+      performer: "Jim Hawthorne"
+      person_id: "55487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Marcel, Henry's Assistant"
+      performer: "Richard Loo"
+      person_id: "92929"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensign Sue Yaeger"
+      performer: "Patricia Northrop"
+      person_id: "87073"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Ensign Nellie Forbush"
+      performer: "Sandra Deel"
+      person_id: "98474"
+      covers: null
+      start: null
+      end: null
+    - character: "Emile de Becque"
+      performer: "Dickinson Eastham"
+      person_id: "23555"
+      covers: null
+      start: null
+      end: null
+    - character: "Bloody Mary"
+      performer: "Musa Williams"
+      person_id: "83086"
+      covers: null
+      start: null
+      end: null
+    - character: "Luther Billis"
+      performer: "Henry Slate"
+      person_id: "46389"
+      covers: null
+      start: null
+      end: null
+    - character: "Lt. Joseph Cable, U.S.M.C."
+      performer: "Alan Gilbert"
+      person_id: "1823"
+      covers: null
+      start: null
+      end: null
+    - character: "Captain George Brackett, U.S.N."
+      performer: "Thomas Gleason"
+      person_id: "104485"
+      covers: null
+      start: null
+      end: null
+    - character: "Cmdr. William Harbison, U.S.N."
+      performer: "Henry Michel"
+      person_id: "46280"
+      covers: null
+      start: null
+      end: null
+    - character: "Henry"
+      performer: "Richard Loo"
+      person_id: "92929"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -372,14 +623,60 @@ people:
       role: "orchestrator"
       name: "Robert Russell Bennett"
       person_id: "94763"
+    - department: "music"
+      role: "Musical Director"
+      name: "Salvatore Dell'Isola"
+      person_id: "98017"
+    - department: "music"
+      role: "Musical Director"
+      name: "I Frank Nowicki"
+      person_id: "47865"
+    - department: "music"
+      role: "Orchestrations"
+      name: "Robert Russell Bennett"
+      person_id: "94763"
+    - department: "direction"
+      role: "Director"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Musical Staging"
+      name: "Joshua Logan"
+      person_id: "60363"
+    - department: "direction"
+      role: "Casting Director"
+      name: "John Fearnley"
+      person_id: "57436"
+    - department: "direction"
+      role: "Assistant Casting Director"
+      name: "Shirley Rich"
+      person_id: "99948"
     - department: "design"
       role: "costume designer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
   producers:
     - role: "producer (in association with)"
       name: "Joshua Logan"
       person_id: "60363"
+    - role: "Producer"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - role: "Producer"
+      name: "Richard Rodgers"
+      person_id: "93093"
   crew:
     - role: "assistant stage manager"
       name: "Beau Tilden"
@@ -387,8 +684,228 @@ people:
     - role: "stage manager"
       name: "\"ii\" Nick Mayo"
       person_id: "84691"
+    - role: "General Stage Manager"
+      name: "Charles Atkin"
+      person_id: "99413"
+    - role: "Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Assistant Stage Manager"
+      name: "Beau Tilden"
+      person_id: "8943"
+    - role: "General Stage Manager"
+      name: "Jean Barrere"
+      person_id: "53430"
+    - role: "Stage Manager"
+      name: "Philip Mathias"
+      person_id: "89789"
+    - role: "Stage Manager"
+      name: "Nick Mayo"
+      person_id: "84690"
+    - role: "Assistant Stage Manager"
+      name: "James Hammerstein"
+      person_id: "51616"
+    - role: "Assistant Stage Manager"
+      name: "Eddie Rissien"
+      person_id: "pbp-eddierissien"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Webb Tilton"
+      person_id: "109635"
+      character: "Emile de Becque"
+    - role: "Replacement Performer"
+      name: "Henry Michel"
+      person_id: "46280"
+      character: "Emile de Becque"
+    - role: "Replacement Performer"
+      name: "Donald Covert"
+      person_id: "24212"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Don Leslie"
+      person_id: "pbp-donleslie"
+      character: "Ensemble"
+    - role: "Replacement Performer"
+      name: "Dorothy Maruki"
+      person_id: "pbp-dorothymaruki"
+      character: "Ensemble; Liat"
+    - role: "Replacement Performer"
+      name: "William McGraw"
+      person_id: "111150"
+      character: "Ensemble; Seaman Tom O'Brien; Lt. Buzz Adams"
+    - role: "Replacement Performer"
+      name: "Virginia Martin"
+      person_id: "107955"
+      character: "Ensign Bessie Noonan"
+    - role: "Replacement Performer"
+      name: "Helen Clayton"
+      person_id: "45083"
+      character: "Ensign Connie Walewska"
+    - role: "Replacement Performer"
+      name: "Karen Lewis"
+      person_id: "pbp-karenlewis"
+      character: "Ensign Connie Walewska"
+    - role: "Replacement Performer"
+      name: "Betty Gillett"
+      person_id: "pbp-bettygillett"
+      character: "Ensign Cora MacRae"
+    - role: "Replacement Performer"
+      name: "Leigh Allen"
+      person_id: "65798"
+      character: "Ensign Lisa Minelli"
+    - role: "Replacement Performer"
+      name: "Pat Finch"
+      person_id: "86792"
+      character: "Ensign Lisa Minelli"
+    - role: "Replacement Performer"
+      name: "Billie Worth"
+      person_id: "11441"
+      character: "Ensign Nellie Forbush"
+    - role: "Replacement Performer"
+      name: "Cloris Leachman"
+      person_id: "19193"
+      character: "Ensign Nellie Forbush"
+    - role: "Replacement Performer"
+      name: "Mimi Kelly"
+      person_id: "80179"
+      character: "Ensign Nellie Forbush"
+    - role: "Replacement Performer"
+      name: "Betty Early"
+      person_id: "pbp-bettyearly"
+      character: "Ensign Nellie Forbush"
+    - role: "Replacement Performer"
+      name: "Joan Kavanagh"
+      person_id: "55942"
+      character: "Ensign Pamela Whitmore"
+    - role: "Replacement Performer"
+      name: "Mardi Bayne"
+      person_id: "72247"
+      character: "Ensign Pamela Whitmore"
+    - role: "Replacement Performer"
+      name: "Betty O'Neil"
+      person_id: "10760"
+      character: "Ensign Sue Yaeger"
+    - role: "Replacement Performer"
+      name: "Christina Lind"
+      person_id: "17867"
+      character: "Ensign Sue Yaeger"
+    - role: "Replacement Performer"
+      name: "Roberta MacDonald"
+      person_id: "95069"
+      character: "Ensign Sue Yaeger"
+    - role: "Replacement Performer"
+      name: "Shirley Jones"
+      person_id: "99921"
+      character: "Ensign Sue Yaeger"
+    - role: "Replacement Performer"
+      name: "Melle Matthews"
+      person_id: "pbp-mellematthews"
+      character: "Ensign Sue Yaeger"
+    - role: "Replacement Performer"
+      name: "Thomas Griffin"
+      person_id: "104495"
+      character: "Jerome"
+    - role: "Replacement Performer"
+      name: "Jose Perez"
+      person_id: "59318"
+      character: "Jerome"
+    - role: "Replacement Performer"
+      name: "Robert Cortazal"
+      person_id: "93915"
+      character: "Jerome"
+    - role: "Replacement Performer"
+      name: "Fabian Acosta"
+      person_id: "pbp-fabianacosta"
+      character: "Jerome"
+    - role: "Replacement Performer"
+      name: "George Armand"
+      person_id: "pbp-georgearmand"
+      character: "Jerome"
+    - role: "Replacement Performer"
+      name: "George Finn"
+      person_id: "pbp-georgefinn"
+      character: "Jerome"
+    - role: "Replacement Performer"
+      name: "Betty Gillette"
+      person_id: "10609"
+      character: "Lt. Genevieve Marshall"
+    - role: "Replacement Performer"
+      name: "Dorothy Richards"
+      person_id: "25356"
+      character: "Lt. Genevieve Marshall"
+    - role: "Replacement Performer"
+      name: "Patricia Marand"
+      person_id: "87041"
+      character: "Lt. Genevieve Marshall"
+    - role: "Replacement Performer"
+      name: "Bill Thunhurst"
+      person_id: "pbp-billthunhurst"
+      character: "Lt. Joseph Cable, U.S.M.C."
+    - role: "Replacement Performer"
+      name: "Dort Clark"
+      person_id: "25519"
+      character: "Luther Billis"
+    - role: "Replacement Performer"
+      name: "Jack Weston"
+      person_id: "50744"
+      character: "Luther Billis"
+    - role: "Replacement Performer"
+      name: "Robert Rippy"
+      person_id: "94737"
+      character: "Marine Corporal Hamilton Steeves"
+    - role: "Replacement Performer"
+      name: "Bunny Warner"
+      person_id: "13477"
+      character: "Ngana"
+    - role: "Replacement Performer"
+      name: "Cristanta Cornejo"
+      person_id: "20048"
+      character: "Ngana"
+    - role: "Replacement Performer"
+      name: "Dolores Decin"
+      person_id: "pbp-doloresdecin"
+      character: "Ngana"
+    - role: "Replacement Performer"
+      name: "Maria Suarez"
+      person_id: "pbp-mariasuarez"
+      character: "Ngana"
+    - role: "Replacement Performer"
+      name: "Rosalie Davella"
+      person_id: "pbp-rosaliedavella"
+      character: "Ngana"
+    - role: "Replacement Performer"
+      name: "Gene Smith"
+      person_id: "38038"
+      character: "Professor"
+    - role: "Replacement Performer"
+      name: "Arthur Hammond"
+      person_id: "7049"
+      character: "Pvt. Victor Moulton; Radio Operator Bob McCaffrey; Yeoman Herbert Quale"
+    - role: "Replacement Performer"
+      name: "William Diehl"
+      person_id: "110498"
+      character: "Seaman Gustl Schulz; Lt. Joseph Cable, U.S.M.C."
+    - role: "Replacement Performer"
+      name: "Eugene Smith"
+      person_id: "32450"
+      character: "Seaman Thomas Hassinger"
+    - role: "Replacement Performer"
+      name: "Steve Roland"
+      person_id: "101579"
+      character: "Seaman Tom O'Brien"
+    - role: "Replacement Performer"
+      name: "Peter Kelley"
+      person_id: "89265"
+      character: "Seaman Tom O'Brien"
+    - role: "Replacement Performer"
+      name: "Peter Smith"
+      person_id: "pbp-petersmith"
+      character: "Seaman Tom O'Brien"
+    - role: "Replacement Performer"
+      name: "Steve Holland"
+      person_id: "pbp-steveholland"
+      character: "Stewpot"
 box_office:
   source: null
   first_week: null
@@ -576,11 +1093,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
@@ -605,7 +1120,7 @@ sources:
 
 # South Pacific
 
-*Original musical · opened 07 April 1949 at the Majestic Theatre (Broadway), New York*
+*Original musical · opened 07 April 1949 at the Majestic Theatre, New York*
 
 ## Summary
 
@@ -618,11 +1133,12 @@ The plot centers on an American nurse stationed on a South Pacific island during
 | --- | --- |
 | Opened | 1949-04-07 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1954-01-16 |
 | Performances | 1,925 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Majestic Theatre (Broadway), New York |
+| Broadway theatre | Majestic Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -644,6 +1160,7 @@ No pre-Broadway engagement recorded.
 | Ensemble | Alex Nicol |
 | Ensemble | Eugene Smith |
 | Ensemble | Mary Ann Reeve |
+| Ensemble; Marcel, Henry's Assistant | Richard Loo |
 | Ensign Bessie Noonan | Helena Schurgot |
 | Ensign Connie Walewska | Mardi Bayne |
 | Ensign Cora MacRae | Bernice Saunders |
@@ -654,9 +1171,12 @@ No pre-Broadway engagement recorded.
 | Ensign Nellie Forbush | Mary Martin |
 | Ensign Pamela Whitmore | Evelyn Colby |
 | Ensign Sue Yaeger | Pat Northrop |
+| Ensign Sue Yaeger | Patricia Northrop |
 | Henry | Richard Silvera |
 | Jerome | Michael De Leon |
 | Jerome | Noel De Leon |
+| Jerome [Alternate] | Michael De Leon |
+| Jerome [Alternate] | Noel De Leon |
 | Liat | Betta St John |
 | Lt. Buzz Adams | William McGraw |
 | Lt. Buzz Adams | Don Fellows |
@@ -664,11 +1184,13 @@ No pre-Broadway engagement recorded.
 | Lt. Joseph Cable, U.S.M.C. | William Tabbert |
 | Luther Billis | Myron McCormick |
 | Marcel | Richard Loo |
+| Marine Corporal Hamilton Steeves | Jim Hawthorne |
 | Ngana | Barbara Luna |
 | Petty Officer Hamilton Steves | Jim Hawthorne |
 | Professor | Fred Sadoff |
 | Professor | Gene Smith |
 | Radio Operator Bob McCaffrey | Biff McGuire |
+| Radio Operator Bob McCaffrey | William Biff McGuire |
 | Radio Operator Bob McCaffrey | Arthur Hammond |
 | Seabee Morton Wise | Henry Michel |
 | Seabee Richard West | Dickinson Eastham |
@@ -677,6 +1199,29 @@ No pre-Broadway engagement recorded.
 | Seaman Tom O'Brien | Bill Dwyer |
 | Sgt. Kenneth Johnson | Thomas Gleason |
 | Stewpot | Henry Slate |
+| Unnamed role | Webb Tilton |
+| Unnamed role | Bill Dwyer |
+| Unnamed role | William McGraw |
+| Unnamed role | Billie Worth |
+| Unnamed role | Cloris Leachman |
+| Unnamed role | Albert Popwell |
+| Unnamed role | Diosa Costello |
+| Unnamed role | Don Fellows |
+| Unnamed role | Dort Clark |
+| Unnamed role | Gene Saks |
+| Unnamed role | George Britton |
+| Unnamed role | Jack Weston |
+| Unnamed role | Martha Wright |
+| Unnamed role | Mimi Kelly |
+| Unnamed role | Musa Williams |
+| Unnamed role | Odette Myrtil |
+| Unnamed role | Ray Middleton |
+| Unnamed role | Betty Early |
+| Unnamed role | Bill Thunhurst |
+| Unnamed role | Irma Sandre |
+| Unnamed role | Merle Muskal |
+| Unnamed role | Roger Rico |
+| Unnamed role | Steve Holland |
 | Yeoman Herbert Quale | Alan Gilbert |
 | Yeoman Herbert Quale | Alan Gilbert |
 
@@ -684,12 +1229,77 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bloody Mary | Musa Williams | Understudy/Swing |
+| Captain George Brackett, U.S.N. | Thomas Gleason | Understudy/Swing |
+| Cmdr. William Harbison, U.S.N. | Henry Michel | Understudy/Swing |
+| Emile de Becque | Dickinson Eastham | Understudy/Swing |
+| Ensign Nellie Forbush | Sandra Deel | Understudy/Swing |
+| Henry | Richard Loo | Understudy/Swing |
+| Lt. Joseph Cable, U.S.M.C. | Alan Gilbert | Understudy/Swing |
+| Luther Billis | Henry Slate | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Emile de Becque | Webb Tilton | Replacement Performer |
+| Emile de Becque | Henry Michel | Replacement Performer |
+| Ensemble | Donald Covert | Replacement Performer |
+| Ensemble | Don Leslie | Replacement Performer |
+| Ensemble; Liat | Dorothy Maruki | Replacement Performer |
+| Ensemble; Seaman Tom O'Brien; Lt. Buzz Adams | William McGraw | Replacement Performer |
+| Ensign Bessie Noonan | Virginia Martin | Replacement Performer |
+| Ensign Connie Walewska | Helen Clayton | Replacement Performer |
+| Ensign Connie Walewska | Karen Lewis | Replacement Performer |
+| Ensign Cora MacRae | Betty Gillett | Replacement Performer |
+| Ensign Lisa Minelli | Leigh Allen | Replacement Performer |
+| Ensign Lisa Minelli | Pat Finch | Replacement Performer |
+| Ensign Nellie Forbush | Billie Worth | Replacement Performer |
+| Ensign Nellie Forbush | Cloris Leachman | Replacement Performer |
+| Ensign Nellie Forbush | Mimi Kelly | Replacement Performer |
+| Ensign Nellie Forbush | Betty Early | Replacement Performer |
+| Ensign Pamela Whitmore | Joan Kavanagh | Replacement Performer |
+| Ensign Pamela Whitmore | Mardi Bayne | Replacement Performer |
+| Ensign Sue Yaeger | Betty O'Neil | Replacement Performer |
+| Ensign Sue Yaeger | Christina Lind | Replacement Performer |
+| Ensign Sue Yaeger | Roberta MacDonald | Replacement Performer |
+| Ensign Sue Yaeger | Shirley Jones | Replacement Performer |
+| Ensign Sue Yaeger | Melle Matthews | Replacement Performer |
+| Jerome | Thomas Griffin | Replacement Performer |
+| Jerome | Jose Perez | Replacement Performer |
+| Jerome | Robert Cortazal | Replacement Performer |
+| Jerome | Fabian Acosta | Replacement Performer |
+| Jerome | George Armand | Replacement Performer |
+| Jerome | George Finn | Replacement Performer |
+| Lt. Genevieve Marshall | Betty Gillette | Replacement Performer |
+| Lt. Genevieve Marshall | Dorothy Richards | Replacement Performer |
+| Lt. Genevieve Marshall | Patricia Marand | Replacement Performer |
+| Lt. Joseph Cable, U.S.M.C. | Bill Thunhurst | Replacement Performer |
+| Luther Billis | Dort Clark | Replacement Performer |
+| Luther Billis | Jack Weston | Replacement Performer |
+| Marine Corporal Hamilton Steeves | Robert Rippy | Replacement Performer |
+| Ngana | Bunny Warner | Replacement Performer |
+| Ngana | Cristanta Cornejo | Replacement Performer |
+| Ngana | Dolores Decin | Replacement Performer |
+| Ngana | Maria Suarez | Replacement Performer |
+| Ngana | Rosalie Davella | Replacement Performer |
+| Professor | Gene Smith | Replacement Performer |
+| Pvt. Victor Moulton; Radio Operator Bob McCaffrey; Yeoman Herbert Quale | Arthur Hammond | Replacement Performer |
+| Seaman Gustl Schulz; Lt. Joseph Cable, U.S.M.C. | William Diehl | Replacement Performer |
+| Seaman Thomas Hassinger | Eugene Smith | Replacement Performer |
+| Seaman Tom O'Brien | Steve Roland | Replacement Performer |
+| Seaman Tom O'Brien | Peter Kelley | Replacement Performer |
+| Seaman Tom O'Brien | Peter Smith | Replacement Performer |
+| Stewpot | Steve Holland | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | I Frank Nowicki, Salvatore Dell'Isola |
+| Orchestrations | Robert Russell Bennett |
 | composer | Richard Rodgers |
 | lyricist | Oscar Hammerstein II |
 | musical director | I Frank Nowicki |
@@ -697,18 +1307,32 @@ No understudies, standbys or swings recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Assistant Casting Director | Shirley Rich |
+| Casting Director | John Fearnley |
+| Director | Joshua Logan |
+| Musical Staging | Joshua Logan |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Advertising Representative | Lawrence Weiner |
+| Company Manager | Maurice Winters, Rube Bernstein |
+| General Manager | Morris Jacobs |
+| General Press Representative | Michel Mok |
+| Press Representative | Helen Hoerle, John L Toohey, Peggy Phillips |
+| Producer | Oscar Hammerstein II, Richard Rodgers |
 | advertising | Lawrence Weiner |
 | casting | John Fearnley |
 | company manager | Maurice Winters |
@@ -721,6 +1345,9 @@ No direction and choreography credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Beau Tilden, Eddie Rissien, James Hammerstein |
+| General Stage Manager | Charles Atkin, Jean Barrere |
+| Stage Manager | Jean Barrere, Nick Mayo, Philip Mathias |
 | assistant stage manager | Beau Tilden |
 | stage manager | "ii" Nick Mayo |
 
@@ -732,6 +1359,15 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Logan | James Awe |
+| Assistant to Mr. Mielziner | Furth Ullman, John Harvey |
+| Assistant to Mr. Rodgers | Margot Hopkins, Trude Rittman |
+| Based on "Tales of the South Pacific" | James A Michener |
+| Book | Joshua Logan, Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Music | Richard Rodgers |
+| Orchestra Personnel Manager | Sol Gusikoff |
+| Produced in Association with | Joshua Logan, Leland Hayward |
 | assistant to mr. logan | James Awe |
 | assistant to mr. mielziner | Furth Ullman |
 | assistant to mr. rodgers | Trude Rittman |
@@ -781,13 +1417,12 @@ Cable's mission is to land on a Japanese-held island and report on Japanese ship
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

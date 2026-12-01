@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1964-09-21"
   opening: "1964-10-01"
   closing: "1964-10-24"
 counts:
-  previews: null
+  previews: 10
   performances: 28
   intermissions: 0
 runtime_minutes: null
@@ -156,12 +156,154 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Sheldon"
+      performer: "Charles Boaz"
+      person_id: "15988"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Second Technician"
+      performer: "Edwin Bordo"
+      person_id: "28438"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Stickles"
+      performer: "Bert Conway"
+      person_id: "9835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kalbfuss"
+      performer: "James Dukas"
+      person_id: "51430"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Imogen"
+      performer: "Alix Elias"
+      person_id: "3626"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bella"
+      performer: "Tresa Hughes"
+      person_id: "106122"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Winkleman"
+      performer: "Leon Janney"
+      person_id: "66224"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Aufschnitt"
+      performer: "Will Lee"
+      person_id: "109996"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Philip Bummidge"
+      performer: "Sam Levene"
+      person_id: "98139"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Louis Mott"
+      performer: "Sully Michaels"
+      person_id: "101977"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Madge"
+      performer: "Lucille Patton"
+      person_id: "69937"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Tante Frumkah"
+      performer: "Minerva Pious"
+      person_id: "80245"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Third Technician"
+      performer: "Phillip Pruneau"
+      person_id: "89930"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max"
+      performer: "Tony Roberts"
+      person_id: "105955"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Antique Dealer"
+      performer: "Ted Schwartz"
+      person_id: "103274"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Fiddleman"
+      performer: "Michael Vale"
+      person_id: "79254"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Pamela"
+      performer: "Ann Wedgeworth"
+      person_id: "5458"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Technician"
+      performer: "Walter Williams"
+      person_id: "109368"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Bella; Madge; Tante Frumkah"
+      performer: "Maurine Marlowe"
+      person_id: "pbp-maurinemarlowe"
+      covers: null
+      start: null
+      end: null
+    - character: "Imogen; Pamela"
+      performer: "Sandy Walsh"
+      person_id: "98563"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -172,6 +314,18 @@ people:
       role: "scenic designer"
       name: "David Hays"
       person_id: "21829"
+    - department: "design"
+      role: "Scenic Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Lighting Design"
+      name: "David Hays"
+      person_id: "21829"
+    - department: "design"
+      role: "Costume Design"
+      name: "Ann Roth"
+      person_id: "5403"
   producers:
     - role: "producer"
       name: "Inc. Stevens Productions"
@@ -179,11 +333,32 @@ people:
     - role: "associate producer"
       name: "Victor Samrock"
       person_id: "107230"
+    - role: "Producer"
+      name: "Stevens Productions, Inc."
+      person_id: "pbp-stevensproductionsinc"
+    - role: "Producer"
+      name: "Bonfils-Seawell Enterprises"
+      person_id: "pbp-bonfilsseawellenterprises"
+    - role: "Producer"
+      name: "David Oppenheim"
+      person_id: "pbp-davidoppenheim"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Associate Producer"
+      name: "Victor Samrock"
+      person_id: "107230"
   crew:
     - role: "production stage manager"
       name: "Bill Ross"
       person_id: "11259"
     - role: "stage manager"
+      name: "Perry Bruskin"
+      person_id: "88929"
+    - role: "Production Stage Manager"
+      name: "Bill Ross"
+      person_id: "11259"
+    - role: "Stage Manager"
       name: "Perry Bruskin"
       person_id: "88929"
   orchestra: []
@@ -217,12 +392,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -248,7 +420,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1964-10-01 |
-| Previewed from | — |
+| Previewed from | 1964-09-21 |
+| Previews | 10 |
 | Closed | 1964-10-24 |
 | Performances | 28 |
 | Intermissions | 0 |
@@ -264,6 +437,17 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| Antique Dealer | Ted Schwartz |
+| Aufschnitt | Will Lee |
+| Bella | Tresa Hughes |
+| Fiddleman | Michael Vale |
+| First Technician | Walter Williams |
+| Imogen | Alix Elias |
+| Kalbfuss | James Dukas |
+| Louis Mott | Sully Michaels |
+| Madge | Lucille Patton |
+| Max | Tony Roberts |
+| Pamela | Ann Wedgeworth |
 | Performer | Sully Michaels |
 | Performer | Ted Schwartz |
 | Performer | Tresa Hughes |
@@ -282,12 +466,26 @@ No pre-Broadway engagement recorded.
 | Performer | Phillip Pruneau |
 | Performer | Sam Levene |
 | Performer | Bert Conway |
+| Philip Bummidge | Sam Levene |
+| Second Technician | Edwin Bordo |
+| Sheldon | Charles Boaz |
+| Stickles | Bert Conway |
+| Tante Frumkah | Minerva Pious |
+| Third Technician | Phillip Pruneau |
+| Winkleman | Leon Janney |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Bella; Madge; Tante Frumkah | Maurine Marlowe | Understudy/Swing |
+| Imogen; Pamela | Sandy Walsh | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -297,12 +495,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Ann Roth |
+| Lighting Design | David Hays |
+| Scenic Design | David Hays |
 | costume designer | Ann Roth |
 | scenic designer | David Hays |
 
@@ -310,6 +512,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin, Victor Samrock |
+| Press Representative | Samuel Lurie |
+| Producer | Bonfils-Seawell Enterprises, David Oppenheim, Stevens Productions, Inc. |
 | associate producer | Victor Samrock |
 | press representative | Samuel Lurie |
 | producer | Inc. Stevens Productions |
@@ -318,6 +523,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Bill Ross |
+| Stage Manager | Perry Bruskin |
 | production stage manager | Bill Ross |
 | stage manager | Perry Bruskin |
 
@@ -329,6 +536,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Saul Bellow |
 | playwright | Saul Bellow |
 
 ## Box Office
@@ -349,8 +557,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -358,7 +564,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

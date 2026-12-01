@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1929-03-16"
-  closing: null
+  closing: "1929-03-31"
 counts:
   previews: null
   performances: 9
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1929-03-16"
-      end: null
+      end: "1929-03-31"
       note: null
   pre_broadway:
     flagged: false
@@ -219,6 +219,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Eddie Margolis"
+      performer: "Del Cleveland"
+      person_id: "22813"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "As himself"
+      performer: "Charles Hannan"
+      person_id: "16443"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,7 +241,14 @@ people:
       role: "director (staging)"
       name: "Hamilton MacFadden"
       person_id: "43015"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Hamilton MacFadden"
+      person_id: "43015"
+  producers:
+    - role: "Producer"
+      name: "Hamilton MacFadden"
+      person_id: "43015"
   crew: []
   orchestra: []
   replacements: []
@@ -264,7 +285,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -294,12 +314,13 @@ sources:
 | --- | --- |
 | Opened | 1929-03-16 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1929-03-31 |
 | Performances | 9 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -309,12 +330,14 @@ No pre-Broadway engagement recorded.
 
 | Character | Performer |
 | --- | --- |
+| As himself | Charles Hannan |
 | Ben Bishop (Swan River, Canada) | Edward Allen |
 | Benny Morris | Clyde Dilson |
 | Colonel Johns (Director of Rodeo) | William Balfour |
 | Derby Dan (Chugwater, Texas) | Slim Cavanaugh |
 | Dolly Shukas | Mary Alice Collins |
 | Dot Farley (Kirkland, Arizona) | Ruth Holden |
+| Eddie Margolis | Del Cleveland |
 | Eddie Margolis | Dell Cleveland |
 | Ernestine Boswell | Peggy Bolland |
 | Eva Bishop (Swan River, Canada) | Bobby Allen |
@@ -343,6 +366,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -351,6 +378,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Hamilton MacFadden |
 | director (staging) | Hamilton MacFadden |
 
 ## Design
@@ -359,7 +387,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Hamilton MacFadden |
 
 ## Stage Crew
 
@@ -373,6 +403,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Albert Wineman Barker, Charles Beahan, Edwin L. Barker |
 | playwright | Charles Beahan |
 
 ## Box Office
@@ -393,7 +424,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

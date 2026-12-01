@@ -170,7 +170,49 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Paul Carr"
+      performer: "Robert Crawley"
+      person_id: "93930"
+      covers: null
+      start: null
+      end: null
+    - character: "Morales"
+      performer: "Ernesto Gonzales"
+      person_id: "31629"
+      covers: null
+      start: null
+      end: null
+    - character: "Homer Fry; Rollie Evans"
+      performer: "Joseph Hardy"
+      person_id: "59653"
+      covers: null
+      start: null
+      end: null
+    - character: "Martha Evans"
+      performer: "Judith Hunter"
+      person_id: "60702"
+      covers: null
+      start: null
+      end: null
+    - character: "Charlie; John Nichols; Pete"
+      performer: "William Severs"
+      person_id: "111479"
+      covers: null
+      start: null
+      end: null
+    - character: "John Brown; Roy Slater"
+      performer: "John Thomas"
+      person_id: "58674"
+      covers: null
+      start: null
+      end: null
+    - character: "Doc; Harry Nichols"
+      performer: "Raymond Van Sickle"
+      person_id: "91814"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -178,14 +220,36 @@ people:
       role: "director"
       name: "John O'Shaughnessy"
       person_id: "58264"
+    - department: "direction"
+      role: "Director"
+      name: "John O'Shaughnessy"
+      person_id: "58264"
     - department: "design"
       role: "scenic designer"
       name: "Howard Bay"
       person_id: "47356"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Howard Bay"
+      person_id: "47356"
+    - department: "design"
+      role: "Costume Design"
+      name: "Audré"
+      person_id: "pbp-audre"
   producers:
     - role: "producer"
       name: "Milton Cassell"
       person_id: "80062"
+    - role: "Producer"
+      name: "Milton Cassell"
+      person_id: "80062"
+    - role: "Producer"
+      name: "Rita Allen"
+      person_id: "93442"
   crew:
     - role: "assistant stage manager"
       name: "Herbert Voss"
@@ -196,6 +260,15 @@ people:
     - role: "stage manager"
       name: "Robert Crawley"
       person_id: "93930"
+    - role: "Production Stage Manager"
+      name: "Phil Friedman"
+      person_id: "89573"
+    - role: "Stage Manager"
+      name: "Robert Crawley"
+      person_id: "93930"
+    - role: "Assistant Stage Manager"
+      name: "Herbert Voss"
+      person_id: "46747"
   orchestra: []
   replacements: []
 box_office:
@@ -227,12 +300,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -259,6 +330,7 @@ sources:
 | --- | --- |
 | Opened | 1960-02-01 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-02-02 |
 | Performances | 2 |
 | Intermissions | 0 |
@@ -299,7 +371,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Charlie; John Nichols; Pete | William Severs | Understudy/Swing |
+| Doc; Harry Nichols | Raymond Van Sickle | Understudy/Swing |
+| Homer Fry; Rollie Evans | Joseph Hardy | Understudy/Swing |
+| John Brown; Roy Slater | John Thomas | Understudy/Swing |
+| Martha Evans | Judith Hunter | Understudy/Swing |
+| Morales | Ernesto Gonzales | Understudy/Swing |
+| Paul Carr | Robert Crawley | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -309,18 +393,26 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | John O'Shaughnessy |
 | director | John O'Shaughnessy |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Audré |
+| Lighting Design | Howard Bay |
+| Scenic Design | Howard Bay |
 | scenic designer | Howard Bay |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Paul Groll |
+| General Manager | Monty Shaff |
+| Press Representative | Reuben Rabinovitch |
+| Producer | Milton Cassell, Rita Allen |
 | company manager | Paul Groll |
 | general manager | Monty Shaff |
 | press representative | Reuben Rabinovitch |
@@ -330,6 +422,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Herbert Voss |
+| Production Stage Manager | Phil Friedman |
+| Stage Manager | Robert Crawley |
 | assistant stage manager | Herbert Voss |
 | production stage manager | Phil Friedman |
 | stage manager | Robert Crawley |
@@ -342,6 +437,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on the novel by | Delmar Jackson |
+| Writer | Sheppard Kerman |
 | playwright | Sheppard Kerman |
 
 ## Box Office
@@ -363,7 +460,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -371,7 +467,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hayes Theatre"
+    - name: "Helen Hayes Theatre"
       city: "New York"
       start: "1960-04-19"
       end: "1960-06-01"
@@ -156,12 +156,94 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Customer at the Café"
+      performer: "Key Meersman"
+      person_id: "63736"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer at the Café"
+      performer: "Byron Mitchell"
+      person_id: "13647"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Clerk of the Court; Customer at the Café"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer at the Café"
+      performer: "Virginia Robinson"
+      person_id: "108008"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer at the Café; Servant"
+      performer: "Ken Edward Ruta"
+      person_id: "63154"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Customer at the Café"
+      performer: "Alicia Townsend"
+      person_id: "3543"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Joseph; Mace-Bearer; Servant"
+      performer: "Jonathan Anderson"
+      person_id: "59090"
+      covers: null
+      start: null
+      end: null
+    - character: "Mr. Justice Blanchard"
+      performer: "Felix Deebank"
+      person_id: "33607"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilly"
+      performer: "Key Meersman"
+      person_id: "63736"
+      covers: null
+      start: null
+      end: null
+    - character: "Armand"
+      performer: "Donald Moffat"
+      person_id: "24336"
+      covers: null
+      start: null
+      end: null
+    - character: "Barbette; Eugenie; Lucile; Paola"
+      performer: "Virginia Robinson"
+      person_id: "108008"
+      covers: null
+      start: null
+      end: null
+    - character: "Count Marcellus"
+      performer: "Ken Edward Ruta"
+      person_id: "63154"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Robert Helpmann"
+      person_id: "94237"
+    - department: "direction"
+      role: "Director"
       name: "Robert Helpmann"
       person_id: "94237"
     - department: "design"
@@ -172,15 +254,35 @@ people:
       role: "scenic designer"
       name: "Roger Furse"
       person_id: "95381"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Roger K Furse"
+      person_id: "95403"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Paul Morrison"
+      person_id: "87854"
   producers:
     - role: "producer"
       name: "Roger L Stevens"
       person_id: "95407"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Producer"
+      name: "S Hurok"
+      person_id: "97617"
   crew:
     - role: "production stage manager"
       name: "John Maxtone Graham"
       person_id: "58082"
     - role: "stage manager"
+      name: "Jonathan Anderson"
+      person_id: "59090"
+    - role: "Production Stage Manager"
+      name: "John Maxtone Graham"
+      person_id: "58082"
+    - role: "Stage Manager"
       name: "Jonathan Anderson"
       person_id: "59090"
   orchestra: []
@@ -229,11 +331,9 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -259,7 +359,7 @@ sources:
 
 # Duel of Angels
 
-*Original play · opened 19 April 1960 at the Hayes Theatre, New York*
+*Original play · opened 19 April 1960 at the Helen Hayes Theatre, New York*
 
 ## Summary
 
@@ -271,11 +371,12 @@ Duel of Angels  (1963) is an English-language adaptation by Christopher Fry of t
 | --- | --- |
 | Opened | 1960-04-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-06-01 |
 | Performances | 51 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hayes Theatre, New York |
+| Broadway theatre | Helen Hayes Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -288,7 +389,13 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Armand | John Merivale |
 | Barbette | Margaret Braidwood |
+| Clerk of the Court; Customer at the Café | Donald Moffat |
 | Count Marcellus | Peter Wyngarde |
+| Customer at the Café | Virginia Robinson |
+| Customer at the Café | Byron Mitchell |
+| Customer at the Café | Alicia Townsend |
+| Customer at the Café | Key Meersman |
+| Customer at the Café; Servant | Ken Edward Ruta |
 | Eugenie | Ludi Claire |
 | Gilly | Aina Niemela |
 | Joseph | James Valentine |
@@ -309,7 +416,18 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Armand | Donald Moffat | Understudy/Swing |
+| Barbette; Eugenie; Lucile; Paola | Virginia Robinson | Understudy/Swing |
+| Count Marcellus | Ken Edward Ruta | Understudy/Swing |
+| Gilly | Key Meersman | Understudy/Swing |
+| Joseph; Mace-Bearer; Servant | Jonathan Anderson | Understudy/Swing |
+| Mr. Justice Blanchard | Felix Deebank | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -319,12 +437,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Robert Helpmann |
 | director | Robert Helpmann |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Paul Morrison |
+| Scenic Design | Roger K Furse |
 | lighting designer | Paul Morrison |
 | scenic designer | Roger Furse |
 
@@ -332,6 +453,10 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Casting | Terry Fay |
+| Company Manager | Oscar E Olesen |
+| Press | William Fields |
+| Producer | Roger L Stevens, S Hurok |
 | casting | Terry Fay |
 | company manager | Oscar Olesen |
 | press representative | William Fields |
@@ -341,6 +466,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | John Maxtone Graham |
+| Stage Manager | Jonathan Anderson |
 | production stage manager | John Maxtone Graham |
 | stage manager | Jonathan Anderson |
 
@@ -352,6 +479,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Christopher Fry |
+| Translator | Christopher Fry |
+| Women's costumes designed | Christian Dior |
+| Writer | Jean Giraudoux |
 | playwright | Jean Giraudoux |
 
 ## Box Office
@@ -379,14 +510,13 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

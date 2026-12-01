@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1948-12-08"
       end: "1949-10-08"
@@ -219,6 +219,41 @@ people:
       start: null
       end: null
       note: null
+    - character: "Clerk; Royal Servant"
+      performer: "Terence Anderson"
+      person_id: "103414"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Prior Houghton; Servant"
+      performer: "Cecil Clovelly"
+      person_id: "15575"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician; Royal Servant"
+      performer: "Charles Ellis"
+      person_id: "16250"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Bailiff; Musician; Royal Servant"
+      performer: "Harold McGee"
+      person_id: "43366"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Musician; Royal Servant"
+      performer: "Malcolm Wells"
+      person_id: "71793"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -227,8 +262,16 @@ people:
       role: "composer (incidental music)"
       name: "Lehman Engel"
       person_id: "65787"
+    - department: "music"
+      role: "Incidental Music"
+      name: "Lehman Engel"
+      person_id: "65787"
     - department: "direction"
       role: "director (staging)"
+      name: "H C Potter"
+      person_id: "42541"
+    - department: "direction"
+      role: "Staging"
       name: "H C Potter"
       person_id: "42541"
     - department: "design"
@@ -243,8 +286,38 @@ people:
       role: "make-up designer"
       name: "Maurice Siederman"
       person_id: "77227"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Motley"
+      person_id: "pbp-motley"
+    - department: "design"
+      role: "Miss Redman's Hairstyle"
+      name: "Eugene Orosz"
+      person_id: "pbp-eugeneorosz"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Maurice Siederman"
+      person_id: "77227"
+    - department: "design"
+      role: "Miss Redman's Make-up designed"
+      name: "William H Zauder"
+      person_id: "110783"
   producers:
     - role: "producer"
+      name: "Leland Hayward"
+      person_id: "65886"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
+    - role: "Producer"
       name: "Leland Hayward"
       person_id: "65886"
   crew:
@@ -254,8 +327,36 @@ people:
     - role: "production stage manager"
       name: "Walter Wagner"
       person_id: "109352"
+    - role: "Production Stage Manager"
+      name: "Walter Wagner"
+      person_id: "109352"
+    - role: "Stage Manager"
+      name: "Scott Jackson"
+      person_id: "98998"
+    - role: "Stage Manager"
+      name: "Maury Tuckerman"
+      person_id: "77277"
+    - role: "Stage Manager"
+      name: "Terence Anderson"
+      person_id: "103414"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Polly Rowles"
+      person_id: "90311"
+      character: "Mary Boleyn"
+    - role: "Replacement Performer"
+      name: "George Collier"
+      person_id: "pbp-georgecollier"
+      character: "Prior Houghton"
+    - role: "Replacement Performer"
+      name: "Francis Bethencourt"
+      person_id: "34959"
+      character: "Royal Servant"
+    - role: "Replacement Performer"
+      name: "Walter Matthau"
+      person_id: "109196"
+      character: "Royal Servant; Servant"
 box_office:
   source: null
   first_week: null
@@ -352,7 +453,7 @@ sources:
 
 # Anne Of The Thousand Days
 
-*Original play · opened 08 December 1948 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 08 December 1948 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -366,11 +467,12 @@ Despite receiving some negative reviews and mixed reviews from The New York Time
 | --- | --- |
 | Opened | 1948-12-08 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1949-10-08 |
 | Performances | 288 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -384,9 +486,11 @@ No pre-Broadway engagement recorded.
 | Anne Boleyn | Joyce Redman |
 | Bailiff | Fred Ayers Cotton |
 | Bailiff | Harold McGee |
+| Bailiff; Musician; Royal Servant | Harold McGee |
 | Bishop Fisher | Harry Irvine |
 | Cardinal Wolsey | Percy Waram |
 | Clerk | Terence Anderson |
+| Clerk; Royal Servant | Terence Anderson |
 | Duke of Norfolk | John Williams |
 | Elizabeth Boleyn | Viola Keats |
 | Henry | Rex Harrison |
@@ -396,8 +500,11 @@ No pre-Broadway engagement recorded.
 | Mark Smeaton | John Merivale |
 | Mary Boleyn | Louise Platt |
 | Messenger | Harry Selby |
+| Musician; Royal Servant | Charles Ellis |
+| Musician; Royal Servant | Malcolm Wells |
 | Percy, Earl of Northumberland | Robert Duke |
 | Prior Houghton | Cecil Clovelly |
+| Prior Houghton; Servant | Cecil Clovelly |
 | Royal Servant | Charles Ellis |
 | Royal Servant | Malcolm Wells |
 | Servant | Ludlow Maury |
@@ -415,22 +522,39 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Mary Boleyn | Polly Rowles | Replacement Performer |
+| Prior Houghton | George Collier | Replacement Performer |
+| Royal Servant | Francis Bethencourt | Replacement Performer |
+| Royal Servant; Servant | Walter Matthau | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Incidental Music | Lehman Engel |
 | composer (incidental music) | Lehman Engel |
 
 ## Direction and Choreography
 
 | Role | Person |
 | --- | --- |
+| Staging | H C Potter |
 | director (staging) | H C Potter |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Motley |
+| Lighting Design | Jo Mielziner |
+| Make-Up Design | Maurice Siederman |
+| Miss Redman's Hairstyle | Eugene Orosz |
+| Miss Redman's Make-up designed | William H Zauder |
+| Scenic Design | Jo Mielziner |
 | costume designer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 | lighting designer | Jo Mielziner |
 | make-up designer | Maurice Siederman |
@@ -439,6 +563,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Business Manager | Victor Samrock |
+| Press Assistant | Arthur Cantor |
+| Press Representative | Walter Alford, William Fields |
+| Producer | Leland Hayward, The Playwrights' Company |
 | business manager | Victor Samrock |
 | press assistant | Arthur Cantor |
 | press representative | William Fields |
@@ -448,6 +576,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Walter Wagner |
+| Stage Manager | Maury Tuckerman, Scott Jackson, Terence Anderson |
 | production stage manager | Walter Wagner |
 | stage manager | Maury Tuckerman |
 
@@ -459,6 +589,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Mielziner | John Harvey |
+| Writer | Maxwell Anderson |
 | assistant to mr. mielziner | John Harvey |
 | playwright | Maxwell Anderson |
 | theatre operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

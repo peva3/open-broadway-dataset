@@ -129,13 +129,31 @@ people:
       role: "director"
       name: "Frank B Nichols"
       person_id: "35191"
+    - department: "direction"
+      role: "Director"
+      name: "Frank B Nichols"
+      person_id: "35191"
     - department: "design"
       role: "scenic designer"
       name: "Lee Watson"
       person_id: "65761"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Lee Watson"
+      person_id: "65761"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Lee Watson"
+      person_id: "65761"
+  producers:
+    - role: "Producer"
+      name: "Frank B Nichols"
+      person_id: "35191"
   crew:
     - role: "production stage manager"
+      name: "Robert Livingston"
+      person_id: "94432"
+    - role: "Production Stage Manager"
       name: "Robert Livingston"
       person_id: "94432"
   orchestra: []
@@ -201,6 +219,7 @@ sources:
 | --- | --- |
 | Opened | 1958-04-09 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1958-04-19 |
 | Performances | 13 |
 | Intermissions | 0 |
@@ -236,6 +255,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -244,24 +267,32 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Frank B Nichols |
 | director | Frank B Nichols |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Lee Watson |
+| Scenic Design | Lee Watson |
 | scenic designer | Lee Watson |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Norman Maibaum |
+| General Manager | Richard Horner |
+| Press Representative | Arthur Cantor, Gertrude Kirschner, Ted Goldsmith |
+| Producer | Frank B Nichols |
 | press representative | Arthur Cantor |
 
 ## Stage Crew
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Robert Livingston |
 | production stage manager | Robert Livingston |
 
 ## Orchestra

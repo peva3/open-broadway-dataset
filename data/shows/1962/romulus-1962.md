@@ -177,12 +177,88 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Other Gothic Soldier"
+      performer: "Drew Elliot"
+      person_id: "25816"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "First Gothic Soldier"
+      performer: "Allan Miller"
+      person_id: "3698"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Gothic Soldier"
+      performer: "Michael O'Reilly"
+      person_id: "79026"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Gothic Soldier"
+      performer: "Jim Oyster"
+      person_id: "55533"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Chef; Second Gothic Soldier"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Other Gothic Soldier"
+      performer: "Harvey Vincent"
+      person_id: "44602"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Romulus"
+      performer: "William LeMassena"
+      person_id: "111054"
+      covers: null
+      start: null
+      end: null
+    - character: "Julia"
+      performer: "Ruth Maynard"
+      person_id: "97310"
+      covers: null
+      start: null
+      end: null
+    - character: "Aemilian"
+      performer: "Edwin Sherin"
+      person_id: "28576"
+      covers: null
+      start: null
+      end: null
+    - character: "Rea"
+      performer: "Marcia Stillman"
+      person_id: "72188"
+      covers: null
+      start: null
+      end: null
+    - character: "Apollonius; Metellus; Ottaker; Otto Rupf"
+      performer: "Dolph Sweet"
+      person_id: "23848"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Joseph Anthony"
+      person_id: "59389"
+    - department: "direction"
+      role: "Director"
       name: "Joseph Anthony"
       person_id: "59389"
     - department: "design"
@@ -201,6 +277,22 @@ people:
       role: "lighting designer"
       name: "Peggy Clark"
       person_id: "88510"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Oliver Smith"
+      person_id: "85993"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lucinda Ballard"
+      person_id: "69975"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Clark"
+      person_id: "88510"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Florence Klotz"
+      person_id: "34110"
   producers:
     - role: "producer (in association with)"
       name: "Henry Guettel"
@@ -209,6 +301,15 @@ people:
       name: "Roger L Stevens"
       person_id: "95407"
     - role: "associate producer"
+      name: "Victor Samrock"
+      person_id: "107230"
+    - role: "Producer"
+      name: "Roger L Stevens"
+      person_id: "95407"
+    - role: "Associate Producer"
+      name: "Lyn Austin"
+      person_id: "70353"
+    - role: "Associate Producer"
       name: "Victor Samrock"
       person_id: "107230"
   crew:
@@ -221,8 +322,21 @@ people:
     - role: "stage manager"
       name: "Michael Sinclair"
       person_id: "79182"
+    - role: "Production Stage Manager"
+      name: "Leonard Patrick"
+      person_id: "66432"
+    - role: "Stage Manager"
+      name: "Michael Sinclair"
+      person_id: "79182"
+    - role: "Assistant Stage Manager"
+      name: "Harvey Vincent"
+      person_id: "44602"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "John Napier"
+      person_id: "58223"
+      character: "Metellus"
 box_office:
   source: null
   first_week: null
@@ -252,12 +366,10 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -284,6 +396,7 @@ sources:
 | --- | --- |
 | Opened | 1962-01-10 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1962-03-10 |
 | Performances | 69 |
 | Intermissions | 0 |
@@ -302,10 +415,16 @@ No pre-Broadway engagement recorded.
 | Achilles | Russell Collins |
 | Aemilian | Ted Van Griethuysen |
 | Apollonius | Graham Jarvis |
+| Chef; Second Gothic Soldier | Dolph Sweet |
+| First Gothic Soldier | Allan Miller |
 | First Gothic Soldier | Harvey Vincent |
 | Julia | Cathleen Nesbitt |
 | Julia | Ruth Maynard |
 | Metellus | George S Irving |
+| Other Gothic Soldier | Drew Elliot |
+| Other Gothic Soldier | Harvey Vincent |
+| Other Gothic Soldier | Jim Oyster |
+| Other Gothic Soldier | Michael O'Reilly |
 | Other Gothic Soldiers | Drew Elliot |
 | Other Gothic Soldiers | Jim Oyster |
 | Other Gothic Soldiers | Michael O'Reilly |
@@ -325,7 +444,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Aemilian | Edwin Sherin | Understudy/Swing |
+| Apollonius; Metellus; Ottaker; Otto Rupf | Dolph Sweet | Understudy/Swing |
+| Julia | Ruth Maynard | Understudy/Swing |
+| Rea | Marcia Stillman | Understudy/Swing |
+| Romulus | William LeMassena | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Metellus | John Napier | Replacement Performer |
 
 ## Music
 
@@ -335,12 +466,17 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Anthony |
 | director | Joseph Anthony |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Florence Klotz |
+| Costume Design | Lucinda Ballard |
+| Lighting Design | Peggy Clark |
+| Scenic Design | Oliver Smith |
 | assistant costume designer | Florence Klotz |
 | costume designer | Lucinda Ballard |
 | lighting designer | Peggy Clark |
@@ -350,6 +486,12 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Associate Producer | Lyn Austin, Victor Samrock |
+| Casting | Terry Fay |
+| Company Manager | Morton Gottlieb |
+| General Press Representative | Samuel Lurie |
+| Press Representative | Shirley Herz |
+| Producer | Roger L Stevens |
 | associate producer | Victor Samrock |
 | casting | Terry Fay |
 | company manager | Morton Gottlieb |
@@ -362,6 +504,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Harvey Vincent |
+| Production Stage Manager | Leonard Patrick |
+| Stage Manager | Michael Sinclair |
 | assistant stage manager | Harvey Vincent |
 | production stage manager | Leonard Patrick |
 | stage manager | Michael Sinclair |
@@ -374,6 +519,9 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book Adaptation | Gore Vidal |
+| Produced in Association with | Henry Guettel |
+| Writer | Friedrich Duerrenmatt |
 | playwright | Friedrich Duerrenmatt |
 | production assistant | Michael Mabry |
 | theatre owner / operator | J J Shubert |
@@ -397,7 +545,6 @@ No plot summary recorded.
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.
@@ -405,7 +552,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
+Flags: `no-box-office`, `no-wikipedia-match`
 
 ## Sources
 

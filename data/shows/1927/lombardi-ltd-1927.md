@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "revival"
 is_revival: true
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1927-06-06"
-  closing: null
+  closing: "1927-06-30"
 counts:
   previews: null
   performances: 24
@@ -22,7 +22,7 @@ venues:
     - name: "George M. Cohan's Theatre"
       city: "New York"
       start: "1927-06-06"
-      end: null
+      end: "1927-06-30"
       note: null
   pre_broadway:
     flagged: false
@@ -135,6 +135,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Muriel"
+      performer: "Adele Leroy"
+      person_id: "1017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Max Strohm"
+      performer: "Arthur Ross"
+      person_id: "89514"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -143,8 +157,18 @@ people:
       role: "director"
       name: "Cecil Owen"
       person_id: "15609"
+    - department: "direction"
+      role: "Director"
+      name: "Cecil Owen"
+      person_id: "15609"
   producers:
     - role: "producer"
+      name: "Murray Phillips"
+      person_id: "83055"
+    - role: "Producer"
+      name: "Murray Phillips' Repertory Theatre"
+      person_id: "pbp-murrayphillipsrepertorytheatre"
+    - role: "Producer"
       name: "Murray Phillips"
       person_id: "83055"
   crew: []
@@ -182,7 +206,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -220,12 +243,13 @@ Lombardi, Ltd. (also sometimes styled Lombardi Limited in publicity materials) i
 | --- | --- |
 | Opened | 1927-06-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1927-06-30 |
 | Performances | 24 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | George M. Cohan's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -241,9 +265,11 @@ No pre-Broadway engagement recorded.
 | James Hodgkins | John Saunders |
 | Lida Moore | Audrey Ridgewell |
 | Max Strohm | Arthur Ross |
+| Max Strohm | Arthur Ross |
 | Millie McNeal | Marion Abbott |
 | Mrs. Warrington Brown | Evelyn Carter Carrington |
 | Muriel | Adele Le Roy |
+| Muriel | Adele Leroy |
 | Norah Blake | Helen Dedens |
 | Phyllis Manning | Rita Vale |
 | Riccardo Tosello | Philip Tonge |
@@ -257,6 +283,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -265,6 +295,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Cecil Owen |
 | director | Cecil Owen |
 
 ## Design
@@ -275,6 +306,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Murray Phillips, Murray Phillips' Repertory Theatre |
 | producer | Murray Phillips |
 
 ## Stage Crew
@@ -289,6 +321,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Fanny Hatton, Frederic Hatton |
 | playwright | Fanny Hatton |
 
 ## Box Office
@@ -309,7 +342,6 @@ Tito Lombardi's struggling Fifth Avenue couture house is spiraling into financia
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

@@ -59,8 +59,15 @@ people:
       role: "director (staging)"
       name: "Norman Corwin"
       person_id: "85386"
+    - department: "direction"
+      role: "Staging"
+      name: "Norman Corwin"
+      person_id: "85386"
   producers:
     - role: "producer"
+      name: "Armand Deutsch"
+      person_id: "6639"
+    - role: "Producer"
       name: "Armand Deutsch"
       person_id: "6639"
   crew:
@@ -68,6 +75,12 @@ people:
       name: "Irving Sudrow"
       person_id: "48811"
     - role: "stage manager"
+      name: "Raymond Parker"
+      person_id: "91778"
+    - role: "Production Stage Manager"
+      name: "Irving Sudrow"
+      person_id: "48811"
+    - role: "Stage Manager"
       name: "Raymond Parker"
       person_id: "91778"
   orchestra: []
@@ -143,6 +156,7 @@ A printed text version, with commentary by Corwin and Sandburg, was then publish
 | --- | --- |
 | Opened | 1960-09-14 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1960-10-08 |
 | Performances | 29 |
 | Intermissions | 0 |
@@ -168,6 +182,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -176,6 +194,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Norman Corwin |
 | director (staging) | Norman Corwin |
 
 ## Design
@@ -186,6 +205,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Press Representative | Ben Washer, Frank Goodman |
+| Producer | Armand Deutsch |
 | press representative | Ben Washer |
 | producer | Armand Deutsch |
 
@@ -193,6 +214,8 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Irving Sudrow |
+| Stage Manager | Raymond Parker |
 | production stage manager | Irving Sudrow |
 | stage manager | Raymond Parker |
 
@@ -204,6 +227,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Based on works by | Carl Sandburg |
+| Miss Davis' Gowns | Orry Kelly |
+| Scenic Consultant | Virginia Johnston |
+| Writer | Norman Corwin |
 | playwright | Norman Corwin |
 | scenic consultant | Virginia Johnston |
 

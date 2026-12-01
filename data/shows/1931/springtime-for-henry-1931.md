@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1931-12-09"
-  closing: null
+  closing: "1932-05-28"
 counts:
   previews: null
   performances: 199
@@ -22,7 +22,7 @@ venues:
     - name: "Bijou Theatre"
       city: "New York"
       start: "1931-12-09"
-      end: null
+      end: "1932-05-28"
       note: null
   pre_broadway:
     flagged: false
@@ -73,8 +73,18 @@ people:
       role: "director (staging)"
       name: "Arthur Sircom"
       person_id: "7309"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Sircom"
+      person_id: "7309"
   producers:
     - role: "producer"
+      name: "Joseph Verner Reed"
+      person_id: "60079"
+    - role: "Producer"
+      name: "Kenneth MacGowan"
+      person_id: "63397"
+    - role: "Producer"
       name: "Joseph Verner Reed"
       person_id: "60079"
   crew: []
@@ -112,7 +122,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -150,12 +159,13 @@ Springtime for Henry is a 1934 American comedy film directed by Frank Tuttle and
 | --- | --- |
 | Opened | 1931-12-09 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1932-05-28 |
 | Performances | 199 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Bijou Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -177,6 +187,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -185,6 +199,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Sircom |
 | director (staging) | Arthur Sircom |
 
 ## Design
@@ -195,6 +210,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Joseph Verner Reed, Kenneth MacGowan |
 | producer | Joseph Verner Reed |
 
 ## Stage Crew
@@ -209,6 +225,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Benn W Levy |
 | playwright | Benn W Levy |
 
 ## Box Office
@@ -231,7 +248,6 @@ Later he dictates to Miss Smith in a sharp voice and she says that her husband i
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

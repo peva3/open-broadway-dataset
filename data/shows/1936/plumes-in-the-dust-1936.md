@@ -7,11 +7,11 @@ aliases: []
 show_type: "unknown"
 production_type: null
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1936-11-06"
-  closing: null
+  closing: "1936-11-30"
 counts:
   previews: null
   performances: 11
@@ -22,7 +22,7 @@ venues:
     - name: "46th Street Theatre"
       city: "New York"
       start: "1936-11-06"
-      end: null
+      end: "1936-11-30"
       note: null
   pre_broadway:
     flagged: false
@@ -212,6 +212,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "N.P. Willis"
+      performer: "William Jackson"
+      person_id: "110945"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "John Allan"
+      performer: "Charles Rann Kennedy"
+      person_id: "16879"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -220,11 +234,22 @@ people:
       role: "director (staging)"
       name: "Arthur Hopkins"
       person_id: "7072"
+    - department: "direction"
+      role: "Staging"
+      name: "Arthur Hopkins"
+      person_id: "7072"
     - department: "design"
       role: "scenic designer"
       name: "Thompson"
       person_id: "112104"
-  producers: []
+    - department: "design"
+      role: "Scenic Design"
+      name: "Woodman Thompson"
+      person_id: "pbp-woodmanthompson"
+  producers:
+    - role: "Producer"
+      name: "Arthur Hopkins"
+      person_id: "7072"
   crew: []
   orchestra: []
   replacements: []
@@ -261,7 +286,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -291,12 +315,13 @@ sources:
 | --- | --- |
 | Opened | 1936-11-06 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1936-11-30 |
 | Performances | 11 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | 46th Street Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -316,6 +341,7 @@ No pre-Broadway engagement recorded.
 | Elmira Shelton | Ruth Yorke |
 | Frances S. Osgood | Dorothea Petgen |
 | John Allan | Charles Kennedy |
+| John Allan | Charles Rann Kennedy |
 | John P. Kennedy | Earl Fleischman |
 | Lizzie | Artie Belle McGinty |
 | Lou | Pauline Myers |
@@ -328,6 +354,7 @@ No pre-Broadway engagement recorded.
 | Mrs. Maria Clemm | Mary Morris |
 | Mrs. Sutherland | Ada Potter |
 | N.P. Willis | William C Jackson |
+| N.P. Willis | William Jackson |
 | Nurse | Julia Fremont |
 | Rosalie Poe | Barbara Fulton |
 | Sarah Anne Lewis | Hedwig Schoch |
@@ -339,6 +366,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -347,17 +378,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Arthur Hopkins |
 | director (staging) | Arthur Hopkins |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Woodman Thompson |
 | scenic designer | Thompson |
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Arthur Hopkins |
 
 ## Stage Crew
 
@@ -371,6 +406,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Sophie Treadwell |
 | playwright | Sophie Treadwell |
 
 ## Box Office
@@ -391,7 +427,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

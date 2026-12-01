@@ -87,7 +87,14 @@ people:
       role: "director"
       name: "Lionel A Hyman"
       person_id: "67892"
-  producers: []
+    - department: "direction"
+      role: "Director"
+      name: "Lionel A Hyman"
+      person_id: "67892"
+  producers:
+    - role: "Producer"
+      name: "Lionel A Hyman"
+      person_id: "67892"
   crew: []
   orchestra: []
   replacements: []
@@ -154,6 +161,7 @@ sources:
 | --- | --- |
 | Opened | 1932-07-18 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 8 |
 | Intermissions | 0 |
@@ -183,6 +191,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -191,6 +203,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Lionel A Hyman |
 | director | Lionel A Hyman |
 
 ## Design
@@ -199,7 +212,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Lionel A Hyman |
 
 ## Stage Crew
 
@@ -213,6 +228,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Translator | Giza H. Von Hessen |
+| Writer | Adam Gostony |
 | playwright | Adam Gostony |
 
 ## Box Office

@@ -7,11 +7,11 @@ aliases: []
 show_type: "musical"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-06-26"
-  closing: null
+  closing: "1928-07-07"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Morosco Theatre"
       city: "New York"
       start: "1928-06-26"
-      end: null
+      end: "1928-07-07"
       note: null
   pre_broadway:
     flagged: false
@@ -289,6 +289,20 @@ people:
       start: null
       end: null
       note: null
+    - character: "Michael Graham"
+      performer: "Gene Raymond"
+      person_id: "38023"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Miss Gordon"
+      performer: "Katherine Hamill"
+      person_id: "62269"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -305,12 +319,32 @@ people:
       role: "lyricist"
       name: "Max Lief"
       person_id: "77362"
+    - department: "music"
+      role: "Lyricist"
+      name: "Max Lief"
+      person_id: "77362"
+    - department: "music"
+      role: "Lyricist"
+      name: "Nathaniel Lief"
+      person_id: "83970"
+    - department: "music"
+      role: "Lyricist"
+      name: "Mayor James J. Walker"
+      person_id: "pbp-mayorjamesjwalker"
     - department: "direction"
       role: "director (staging)"
       name: "Bertram Harrison"
       person_id: "10083"
     - department: "direction"
       role: "choreographer (musical staging)"
+      name: "Max Scheck"
+      person_id: "77403"
+    - department: "direction"
+      role: "Staging"
+      name: "Bertram Harrison"
+      person_id: "10083"
+    - department: "direction"
+      role: "Musical Staging"
       name: "Max Scheck"
       person_id: "77403"
     - department: "design"
@@ -321,8 +355,22 @@ people:
       role: "costume designer"
       name: "Unknown"
       person_id: "68529"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Livingston Platt"
+      person_id: "68124"
+    - department: "design"
+      role: "Costume Design"
+      name: "Lord and Taylor"
+      person_id: "pbp-lordandtaylor"
   producers:
     - role: "producer"
+      name: "Carl Reed"
+      person_id: "14362"
+    - role: "Producer"
+      name: "Elisabeth Marbury"
+      person_id: "29397"
+    - role: "Producer"
       name: "Carl Reed"
       person_id: "14362"
   crew: []
@@ -360,7 +408,6 @@ flags:
   - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -399,12 +446,13 @@ Say When is an American musical with music by Ray Henderson, lyrics by Ted Koehl
 | --- | --- |
 | Opened | 1928-06-26 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-07-07 |
 | Performances | 15 |
 | Intermissions | 1 |
 | Runtime | unknown |
 | Broadway theatre | Morosco Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -422,11 +470,13 @@ No pre-Broadway engagement recorded.
 | Diana Wynne | Dorothy Fitzgibbon |
 | Gregory Farnham | Bartlett Simmons |
 | Joe Turner | Roger Gray |
+| Michael Graham | Gene Raymond |
 | Michael Graham | Raymond Guion |
 | Miss Brady | Ruth Fallows |
 | Miss Carter | Joyce Arling |
 | Miss Custis | Mabel Martin |
 | Miss Davis | Peggy Fish |
+| Miss Gordon | Katherine Hamill |
 | Miss Gordon | Kathryn Hamill |
 | Miss Hewitt | Kathryn Hereford |
 | Miss Jackson | Ann Freshman |
@@ -458,10 +508,15 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Lyricist | Max Lief, Mayor James J. Walker, Nathaniel Lief |
 | composer | Kay Swift |
 | conductor | Ernest Cutting |
 | lyricist | Max Lief |
@@ -470,6 +525,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Musical Staging | Max Scheck |
+| Staging | Bertram Harrison |
 | choreographer (musical staging) | Max Scheck |
 | director (staging) | Bertram Harrison |
 
@@ -477,6 +534,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Lord and Taylor |
+| Scenic Design | Livingston Platt |
 | costume designer | Unknown |
 | scenic designer | Livingston Platt |
 
@@ -484,6 +543,7 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Carl Reed, Elisabeth Marbury |
 | producer | Carl Reed |
 
 ## Stage Crew
@@ -496,7 +556,15 @@ No orchestra credits recorded.
 
 ## Other Credits
 
-No other credits credits recorded.
+| Role | Person |
+| --- | --- |
+| Book | Calvin Brown |
+| Conducted | Ernest Cutting |
+| Featured Song Lyrics | Helen Wallace |
+| Featured Songs | Arthur Sheekman |
+| Lyrics | Frank Harling, Irma Hopper, Paul James, Raymond Klages |
+| Music | Daisy deSegonzak, Frank Harling, Irma Hopper, Jesse Greer, Kay Swift, Ray Perkins |
+| Source Material (from the play) | Amelie Rives, Gilbert Emery |
 
 ## Box Office
 
@@ -516,7 +584,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

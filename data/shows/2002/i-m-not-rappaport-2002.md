@@ -9,17 +9,17 @@ production_type: "revival"
 is_revival: true
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "2002-07-12"
   opening: "2002-07-25"
   closing: "2002-09-08"
 counts:
-  previews: null
+  previews: 15
   performances: 53
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "2002-07-25"
       end: "2002-09-08"
@@ -121,12 +121,50 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+  understudies:
+    - character: "Nat"
+      performer: "David S Howard"
+      person_id: "22236"
+      covers: null
+      start: null
+      end: null
+    - character: "Clara; Laurie"
+      performer: "Nurit Koppel"
+      person_id: "85578"
+      covers: null
+      start: null
+      end: null
+    - character: "Gilley"
+      performer: "Rob McClure"
+      person_id: "93611"
+      covers: null
+      start: null
+      end: null
+    - character: "Danforth; The Cowboy"
+      performer: "Michael Pemberton"
+      person_id: "79057"
+      covers: null
+      start: null
+      end: null
+    - character: "Midge"
+      performer: "Adam Wade"
+      person_id: "835"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "fight director"
+      name: "Rick Sordelet"
+      person_id: "93359"
+    - department: "direction"
+      role: "Director"
+      name: "Daniel Sullivan"
+      person_id: "21069"
+    - department: "direction"
+      role: "Fight Director"
       name: "Rick Sordelet"
       person_id: "93359"
     - department: "design"
@@ -165,11 +203,85 @@ people:
       role: "scenic designer"
       name: "Tony Walton"
       person_id: "105987"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Tony Walton"
+      person_id: "105987"
+    - department: "design"
+      role: "Costume Design"
+      name: "Teresa Snider Stein"
+      person_id: "103454"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Pat Collins"
+      person_id: "86779"
+    - department: "design"
+      role: "Sound Design"
+      name: "Peter Fitzgerald"
+      person_id: "89144"
+    - department: "design"
+      role: "Hair Design"
+      name: "Michael Laudati"
+      person_id: "78881"
+    - department: "design"
+      role: "Make-Up Design"
+      name: "Michael Laudati"
+      person_id: "78881"
+    - department: "design"
+      role: "Associate Scenic Designer"
+      name: "Michael Anania"
+      person_id: "78417"
+    - department: "design"
+      role: "Associate Lighting Designer"
+      name: "D M Wood"
+      person_id: "20355"
+    - department: "design"
+      role: "Associate Sound Designer"
+      name: "Duncan Edwards"
+      person_id: "25927"
+    - department: "design"
+      role: "Assistant Costume Designer"
+      name: "Sarah J Holden"
+      person_id: "98740"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "Mike Berelson"
+      person_id: "79568"
   producers:
     - role: "producer"
       name: "Bud Yorkin"
       person_id: "13394"
     - role: "associate producer"
+      name: "Sharon Fallon"
+      person_id: "99525"
+    - role: "Producer"
+      name: "Elliot Martin"
+      person_id: "30057"
+    - role: "Producer"
+      name: "Lewis Allen"
+      person_id: "66985"
+    - role: "Producer"
+      name: "Ronald Shapiro"
+      person_id: "pbp-ronaldshapiro"
+    - role: "Producer"
+      name: "Bud Yorkin"
+      person_id: "13394"
+    - role: "Producer"
+      name: "James Cushing"
+      person_id: "51379"
+    - role: "Producer"
+      name: "Roy Miller"
+      person_id: "96585"
+    - role: "Producer"
+      name: "Mari Nakachi"
+      person_id: "pbp-marinakachi"
+    - role: "Producer"
+      name: "Tommy DeMaio"
+      person_id: "105720"
+    - role: "Producer"
+      name: "Zandu Productions"
+      person_id: "pbp-zanduproductions"
+    - role: "Associate Producer"
       name: "Sharon Fallon"
       person_id: "99525"
   crew:
@@ -182,6 +294,15 @@ people:
     - role: "production stage manager"
       name: "Warren Crane"
       person_id: "109491"
+    - role: "Production Manager"
+      name: "Arthur P Siccardi"
+      person_id: "7224"
+    - role: "Production Stage Manager"
+      name: "Warren Crane"
+      person_id: "109491"
+    - role: "Stage Manager"
+      name: "Marlene Mancini"
+      person_id: "74878"
   orchestra: []
   replacements: []
 box_office:
@@ -257,11 +378,8 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -286,7 +404,7 @@ sources:
 
 # I'm Not Rappaport
 
-*Revival play · opened 25 July 2002 at the Booth Theatre (Broadway), New York*
+*Revival play · opened 25 July 2002 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -297,12 +415,13 @@ I'm Not Rappaport is a play by Herb Gardner, which originally ran on Broadway in
 | Field | Value |
 | --- | --- |
 | Opened | 2002-07-25 |
-| Previewed from | — |
+| Previewed from | 2002-07-12 |
+| Previews | 15 |
 | Closed | 2002-09-08 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -331,7 +450,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Clara; Laurie | Nurit Koppel | Understudy/Swing |
+| Danforth; The Cowboy | Michael Pemberton | Understudy/Swing |
+| Gilley | Rob McClure | Understudy/Swing |
+| Midge | Adam Wade | Understudy/Swing |
+| Nat | David S Howard | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -341,12 +470,25 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Daniel Sullivan |
+| Fight Director | Rick Sordelet |
 | fight director | Rick Sordelet |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Designer | Sarah J Holden |
+| Assistant Lighting Designer | Mike Berelson |
+| Associate Lighting Designer | D M Wood |
+| Associate Scenic Designer | Michael Anania |
+| Associate Sound Designer | Duncan Edwards |
+| Costume Design | Teresa Snider Stein |
+| Hair Design | Michael Laudati |
+| Lighting Design | Pat Collins |
+| Make-Up Design | Michael Laudati |
+| Scenic Design | Tony Walton |
+| Sound Design | Peter Fitzgerald |
 | assistant costume designer | Sarah J Holden |
 | assistant lighting designer | Mike Berelson |
 | associate lighting designer | D M Wood |
@@ -361,6 +503,15 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Eliran Murphy Group, Richard Robertson |
+| Associate Producer | Sharon Fallon |
+| Casting | Alison Franck |
+| Company Manager | Victoria Stevenson |
+| General Manager | Leonard Soloway |
+| General Press Representative | Bill Evans &amp; Associates |
+| Marketing | HHC Marketing, The Walton Group |
+| Press Representative | Jim Randolph |
+| Producer | Bud Yorkin, Elliot Martin, James Cushing, Lewis Allen, Mari Nakachi, Ronald Shapiro, Roy Miller, Tommy DeMaio, Zandu Productions |
 | associate producer | Sharon Fallon |
 | casting | Alison Franck |
 | company manager | Victoria Stevenson |
@@ -371,6 +522,9 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Manager | Arthur P Siccardi |
+| Production Stage Manager | Warren Crane |
+| Stage Manager | Marlene Mancini |
 | production manager | Arthur Siccardi |
 | production stage manager | Warren Crane |
 | stage manager | Marlene Mancini |
@@ -383,6 +537,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Walton | Joanie Schlafer |
+| Fight Captain | Jeb Brown |
+| Photographer | Carol Rosegg |
+| This Production First Presented by | Ford's Theatre, Paper Mill Playhouse, The Coconut Grove Playhouse |
+| Writer | Herb Gardner |
 | assistant to mr. walton | Joanie Schlafer |
 | fight captain | Jeb Brown |
 | playwright | Herb Gardner |
@@ -431,14 +590,10 @@ Nat: And you changed your name, too!
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
-
-Flags: `no-understudies`
 
 ## Sources
 

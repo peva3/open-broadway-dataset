@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1930-02-25"
-  closing: null
+  closing: "1930-03-08"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "Erlanger's Theatre"
       city: "New York"
       start: "1930-02-25"
-      end: null
+      end: "1930-03-08"
       note: null
   pre_broadway:
     flagged: false
@@ -198,6 +198,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Drina Andrassy"
+      performer: "Eva Casanova"
+      person_id: "32582"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -206,8 +213,15 @@ people:
       role: "director"
       name: "Joseph Mullen"
       person_id: "59873"
+    - department: "direction"
+      role: "Director"
+      name: "Joseph Mullen"
+      person_id: "59873"
   producers:
     - role: "producer"
+      name: "Hunter Williams"
+      person_id: "47812"
+    - role: "Producer"
       name: "Hunter Williams"
       person_id: "47812"
   crew: []
@@ -246,7 +260,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -276,12 +289,13 @@ sources:
 | --- | --- |
 | Opened | 1930-02-25 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1930-03-08 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | Erlanger's Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -294,6 +308,7 @@ No pre-Broadway engagement recorded.
 | Arpad Panna | George MacEntee |
 | Assistant Waiter | Frank W Taylor |
 | Czinka Lazzlo | Jules Epailly |
+| Drina Andrassy | Eva Casanova |
 | Drina Andrassy | Eve Casanova |
 | Fogarisi | Charles Carey |
 | Heinrich Stolzer | France Bendtsen |
@@ -322,6 +337,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -330,6 +349,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Joseph Mullen |
 | director | Joseph Mullen |
 
 ## Design
@@ -340,6 +360,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Hunter Williams |
 | producer | Hunter Williams |
 
 ## Stage Crew
@@ -354,6 +375,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Laurence Eyre |
 | playwright | Laurence Eyre |
 
 ## Box Office
@@ -374,7 +396,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

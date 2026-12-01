@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Booth Theatre (Broadway)"
+    - name: "Booth Theatre"
       city: "New York"
       start: "1943-06-16"
       end: "1943-08-07"
@@ -66,12 +66,23 @@ people:
       role: "director"
       name: "Edward Chodorov"
       person_id: "27765"
+    - department: "direction"
+      role: "Director"
+      name: "Edward Chodorov"
+      person_id: "27765"
     - department: "design"
       role: "scenic designer"
       name: "Frederick Fox"
       person_id: "36919"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Frederick Fox"
+      person_id: "36919"
   producers:
     - role: "producer"
+      name: "Max Gordon"
+      person_id: "77337"
+    - role: "Producer"
       name: "Max Gordon"
       person_id: "77337"
   crew: []
@@ -135,7 +146,7 @@ sources:
 
 # Those Endearing Young Charms
 
-*Original play · opened 16 June 1943 at the Booth Theatre (Broadway), New York*
+*Original play · opened 16 June 1943 at the Booth Theatre, New York*
 
 ## Summary
 
@@ -152,11 +163,12 @@ Those Endearing Young Charms (TV series), a short-lived television series that a
 | --- | --- |
 | Opened | 1943-06-16 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1943-08-07 |
 | Performances | 53 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Booth Theatre (Broadway), New York |
+| Broadway theatre | Booth Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -178,6 +190,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -186,18 +202,21 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Edward Chodorov |
 | director | Edward Chodorov |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Scenic Design | Frederick Fox |
 | scenic designer | Frederick Fox |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Producer | Max Gordon |
 | producer | Max Gordon |
 
 ## Stage Crew
@@ -212,6 +231,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Edward Chodorov |
 | playwright | Edward Chodorov |
 
 ## Box Office

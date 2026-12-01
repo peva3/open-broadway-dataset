@@ -7,11 +7,11 @@ aliases: []
 show_type: "play"
 production_type: "original"
 is_revival: false
-status: "open-ended"
+status: "closed"
 dates:
   preview_start: null
   opening: "1928-09-11"
-  closing: null
+  closing: "1928-09-30"
 counts:
   previews: null
   performances: 15
@@ -22,7 +22,7 @@ venues:
     - name: "National Theatre"
       city: "New York"
       start: "1928-09-11"
-      end: null
+      end: "1928-09-30"
       note: null
   pre_broadway:
     flagged: false
@@ -156,6 +156,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "George"
+      performer: "Frank J Collins"
+      person_id: "35594"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -164,7 +171,14 @@ people:
       role: "director (staging)"
       name: "Max Marcin"
       person_id: "77366"
-  producers: []
+    - department: "direction"
+      role: "Staging"
+      name: "Max Marcin"
+      person_id: "77366"
+  producers:
+    - role: "Producer"
+      name: "Max Marcin"
+      person_id: "77366"
   crew: []
   orchestra: []
   replacements: []
@@ -201,7 +215,6 @@ flags:
   - "no-box-office"
   - "no-wikipedia-match"
 gaps:
-  - "No closing date recorded."
   - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
@@ -231,12 +244,13 @@ sources:
 | --- | --- |
 | Opened | 1928-09-11 |
 | Previewed from | — |
-| Closed | open-ended |
+| Previews | unknown |
+| Closed | 1928-09-30 |
 | Performances | 15 |
 | Intermissions | 0 |
 | Runtime | unknown |
 | Broadway theatre | National Theatre, New York |
-| Status | open-ended |
+| Status | closed |
 
 ## Pre-Broadway
 
@@ -251,6 +265,7 @@ No pre-Broadway engagement recorded.
 | Burke | Harvey Helm |
 | Callahan | John T Samson |
 | George | Frank Collins |
+| George | Frank J Collins |
 | Guthrie Daniels | Edward Woods |
 | Helen Lorrimore | Janet McLeay |
 | Inspector Manning | John Miltern |
@@ -271,6 +286,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -279,6 +298,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Staging | Max Marcin |
 | director (staging) | Max Marcin |
 
 ## Design
@@ -287,7 +307,9 @@ No design credits recorded.
 
 ## Producing and Management
 
-No producing and management credits recorded.
+| Role | Person |
+| --- | --- |
+| Producer | Max Marcin |
 
 ## Stage Crew
 
@@ -301,6 +323,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Max Marcin, Samuel Shipman |
 | playwright | Samuel Shipman |
 
 ## Box Office
@@ -321,7 +344,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No closing date recorded.
 - No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.

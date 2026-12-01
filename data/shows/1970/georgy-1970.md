@@ -13,20 +13,20 @@ dates:
   opening: "1970-02-26"
   closing: "1970-02-28"
 counts:
-  previews: null
+  previews: 15
   performances: 4
   intermissions: 1
 runtime_minutes: null
 venues:
-  broadway: []
+  broadway:
+    - name: "Winter Garden Theatre"
+      city: "New York"
+      start: "1970-02-26"
+      end: "1970-02-28"
+      note: null
   pre_broadway:
-    flagged: true
-    engagements:
-      - name: "Winter Garden Theatre"
-        city: "London"
-        start: "1970-02-26"
-        end: "1970-02-28"
-        note: "Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York."
+    flagged: false
+    engagements: []
   tours: []
 people:
   cast:
@@ -331,7 +331,149 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Peter; Party Guest / Londoner / Etc."
+      performer: "Richard Quarry"
+      person_id: "93064"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Rick Atwell"
+      person_id: "93308"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Kathryn Doby"
+      person_id: "62608"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc"
+      performer: "Pi Douglass"
+      person_id: "90131"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Sherry Durham"
+      person_id: "99818"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Arthur Faria"
+      person_id: "6989"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Patricia Garland"
+      person_id: "86987"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Charles Goeddertz"
+      person_id: "16357"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Margot Head"
+      person_id: "72879"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Mary Jane Houdina"
+      person_id: "75904"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Jane Karel"
+      person_id: "52637"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Michon Peacock"
+      person_id: "79466"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Sal Pernice"
+      person_id: "97835"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Allan Sobek"
+      person_id: "3716"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Tony Stevens"
+      person_id: "105971"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Party Guest / Londoner / Etc."
+      performer: "Mary Zahn"
+      person_id: "76357"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Health Officer; Peg"
+      performer: "Myra Carter"
+      person_id: "83118"
+      covers: null
+      start: null
+      end: null
+    - character: "Meredith"
+      performer: "Barbara Monte Britton"
+      person_id: "8330"
+      covers: null
+      start: null
+      end: null
+    - character: "James Leamington; Ted"
+      performer: "John O'Leary"
+      person_id: "58258"
+      covers: null
+      start: null
+      end: null
+    - character: "Georgy"
+      performer: "Carol Prandis"
+      person_id: "14803"
+      covers: null
+      start: null
+      end: null
+    - character: "Peter"
+      performer: "Allan Sobek"
+      person_id: "3716"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -359,6 +501,22 @@ people:
       role: "dance music arranger"
       name: "Marvin Laird"
       person_id: "75475"
+    - department: "music"
+      role: "Musical Director"
+      name: "Elliot Lawrence"
+      person_id: "30056"
+    - department: "music"
+      role: "Associate Conductor"
+      name: "Gordon Lowry Harrell"
+      person_id: "41310"
+    - department: "music"
+      role: "Music Orchestrations"
+      name: "Eddie Sauter"
+      person_id: "26814"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Elliot Lawrence"
+      person_id: "30056"
     - department: "direction"
       role: "choreographer"
       name: "Howard Jeffrey"
@@ -367,6 +525,14 @@ people:
       role: "director"
       name: "Peter Hunt"
       person_id: "89233"
+    - department: "direction"
+      role: "Director"
+      name: "Peter Hunt"
+      person_id: "89233"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Howard Jeffrey"
+      person_id: "47444"
     - department: "design"
       role: "hair designer"
       name: "Ernest Adler"
@@ -379,6 +545,34 @@ people:
       role: "costume designer"
       name: "Patricia Zipprodt"
       person_id: "87134"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Costume Design"
+      name: "Patricia Zipprodt"
+      person_id: "87134"
+    - department: "design"
+      role: "Hair Design"
+      name: "Ernest Adler"
+      person_id: "31438"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Werner Sherer"
+      person_id: "109731"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "John D Quaglia"
+      person_id: "57215"
+    - department: "design"
+      role: "Assistant Hair Design"
+      name: "Bobby Abbott"
+      person_id: "12235"
   producers:
     - role: "producer"
       name: "Fred Coe"
@@ -386,6 +580,9 @@ people:
     - role: "assistant to the producer"
       name: "Nancy Simmons"
       person_id: "83590"
+    - role: "Producer"
+      name: "Fred Coe"
+      person_id: "36352"
   crew:
     - role: "assistant stage manager"
       name: "Lynn Montgomery"
@@ -396,6 +593,18 @@ people:
     - role: "production manager"
       name: "Porter Van Zandt"
       person_id: "90351"
+    - role: "Production Manager"
+      name: "Porter Van Zandt"
+      person_id: "90351"
+    - role: "Stage Manager"
+      name: "Philip Mandelker"
+      person_id: "89785"
+    - role: "Assistant Stage Manager"
+      name: "James Haire"
+      person_id: "51610"
+    - role: "Assistant Stage Manager"
+      name: "Lynn Montgomery"
+      person_id: "70459"
   orchestra: []
   replacements: []
 box_office:
@@ -457,18 +666,13 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "non-new-york-venue"
-  - "no-understudies"
   - "no-box-office"
 gaps:
   - "No preview start recorded; the preview count is also unknown."
-  - "No verified New York theatre recorded."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
-  - "The only recorded venue is outside New York; the Broadway house and opening date need verification."
 sources:
   - id: "obd-ibdb-2020"
     fields:
@@ -489,7 +693,7 @@ sources:
 
 # Georgy
 
-*Original musical · opened 26 February 1970 at the Winter Garden Theatre, London*
+*Original musical · opened 26 February 1970 at the Winter Garden Theatre, New York*
 
 ## Summary
 
@@ -501,20 +705,17 @@ Georgy is a musical with a book by Tom Mankiewicz, lyrics by Carole Bayer Sager 
 | --- | --- |
 | Opened | 1970-02-26 |
 | Previewed from | — |
+| Previews | 15 |
 | Closed | 1970-02-28 |
 | Performances | 4 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | pre-Broadway venue only |
+| Broadway theatre | Winter Garden Theatre, New York |
 | Status | closed |
-
-The seed source lists only a non-New York venue; the Broadway house and opening date still need verification.
 
 ## Pre-Broadway
 
-| Venue | City | Start | End | Note |
-| --- | --- | --- | --- | --- |
-| Winter Garden Theatre | London | 1970-02-26 | 1970-02-28 | Recorded as the production's venue in the seed source; treated as a pre-Broadway engagement because it is outside New York. |
+No pre-Broadway engagement recorded.
 
 ## Cast
 
@@ -552,11 +753,27 @@ The seed source lists only a non-New York venue; the Broadway house and opening 
 | James Leamington | John O'Leary |
 | Jos | John Castle |
 | Meredith | Melissa Hart |
+| Party Guest / Londoner / Etc | Pi Douglass |
+| Party Guest / Londoner / Etc. | Tony Stevens |
+| Party Guest / Londoner / Etc. | Charles Goeddertz |
+| Party Guest / Londoner / Etc. | Allan Sobek |
+| Party Guest / Londoner / Etc. | Jane Karel |
+| Party Guest / Londoner / Etc. | Kathryn Doby |
+| Party Guest / Londoner / Etc. | Arthur Faria |
+| Party Guest / Londoner / Etc. | Margot Head |
+| Party Guest / Londoner / Etc. | Mary Jane Houdina |
+| Party Guest / Londoner / Etc. | Mary Zahn |
+| Party Guest / Londoner / Etc. | Michon Peacock |
 | Party Guest / Londoner / Etc. | Barbara Monte Britton |
 | Party Guest / Londoner / Etc. | Neil Jones |
+| Party Guest / Londoner / Etc. | Patricia Garland |
 | Party Guest / Londoner / Etc. | Pi Douglass |
+| Party Guest / Londoner / Etc. | Rick Atwell |
+| Party Guest / Londoner / Etc. | Sal Pernice |
+| Party Guest / Londoner / Etc. | Sherry Durham |
 | Peg | Helena Carroll |
 | Peg | Myra Carter |
+| Peter; Party Guest / Londoner / Etc. | Richard Quarry |
 | Singer | Susan Goeppinger |
 | Singer | Del Horstmann |
 | Singer | Don Jay |
@@ -568,12 +785,26 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Georgy | Carol Prandis | Understudy/Swing |
+| Health Officer; Peg | Myra Carter | Understudy/Swing |
+| James Leamington; Ted | John O'Leary | Understudy/Swing |
+| Meredith | Barbara Monte Britton | Understudy/Swing |
+| Peter | Allan Sobek | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Associate Conductor | Gordon Lowry Harrell |
+| Music Orchestrations | Eddie Sauter |
+| Musical Director | Elliot Lawrence |
+| Vocal Arrangements | Elliot Lawrence |
 | associate conductor | Gordon Lowry Harrell |
 | composer | George Fischoff |
 | dance music arranger | Marvin Laird |
@@ -585,6 +816,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreographer | Howard Jeffrey |
+| Director | Peter Hunt |
 | choreographer | Howard Jeffrey |
 | director | Peter Hunt |
 
@@ -592,6 +825,11 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Hair Design | Bobby Abbott, John D Quaglia, Werner Sherer |
+| Costume Design | Patricia Zipprodt |
+| Hair Design | Ernest Adler |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | associate designer | John H Doepp |
 | costume designer | Patricia Zipprodt |
 | hair designer | Ernest Adler |
@@ -600,6 +838,12 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Ingram Ash |
+| Casting | Marion Dougherty Associates |
+| Company Manager | Sam Pagliaro |
+| General Manager | Ira Bernstein, Joseph Harris |
+| General Press Representative | Karl N Bernstein |
+| Producer | Fred Coe |
 | advertising | Ingram Ash |
 | assistant to the producer | Nancy Simmons |
 | casting | Marion Dougherty Associates |
@@ -613,6 +857,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | James Haire, Lynn Montgomery |
+| Production Manager | Porter Van Zandt |
+| Stage Manager | Philip Mandelker |
 | assistant stage manager | Lynn Montgomery |
 | production manager | Porter Van Zandt |
 | stage manager | Philip Mandelker |
@@ -625,6 +872,16 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Audio Design | Robert Liftin |
+| Based on the novel and screenplay | Margaret Forster |
+| Based on the screenplay | Peter Nichols |
+| Book | Tom Mankiewicz |
+| Dance Arrangements | Marvin Laird |
+| Dance Captain | Tony Stevens |
+| Lyricis | Carole Bayer Sager |
+| Music | George Fischoff |
+| Music Preparation | Arthur De Cenzo |
+| Produced in association with | Ira Bernstein, Joseph Harris |
 | assistant to howard jeffrey | Michael Shawn |
 | assistant to miss zipprodt | Sarah Gifft |
 | assistant to peter hunt | Marjorie Suisman |
@@ -663,15 +920,12 @@ The show tells the story of awkward, overweight, dowdy music teacher Georgy; her
 ## Data Gaps
 
 - No preview start recorded; the preview count is also unknown.
-- No verified New York theatre recorded.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-- The only recorded venue is outside New York; the Broadway house and opening date need verification.
 
-Flags: `non-new-york-venue`, `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

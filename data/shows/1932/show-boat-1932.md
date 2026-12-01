@@ -20,7 +20,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Casa Manana"
+    - name: "Casino Theatre"
       city: "New York"
       start: "1932-05-19"
       end: "1932-10-22"
@@ -675,6 +675,153 @@ people:
       start: null
       end: null
       note: null
+    - character: "Windy"
+      performer: "Alan Campbell"
+      person_id: "1779"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Jim; Backwoodsman"
+      performer: "Jack Daley"
+      person_id: "50176"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "George Blackwood"
+      person_id: "38388"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ethel; Ensemble"
+      performer: "Estelle Floyd"
+      person_id: "31759"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Vallon"
+      performer: "Thomas P Gunn"
+      person_id: "104689"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Hazel; Ensemble"
+      performer: "Maurine Holmes"
+      person_id: "77265"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Charlie; Ensemble"
+      performer: "J Louis Johnson"
+      person_id: "49603"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Dolly; Ensemble"
+      performer: "Tana Kamp"
+      person_id: "103027"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Bertha Belmore"
+      person_id: "9963"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Robert Raines"
+      person_id: "94699"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Mother Superior; Ensemble"
+      performer: "Mildred Schwenke"
+      person_id: "79875"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Sport; Pete"
+      performer: "James Swift"
+      person_id: "52192"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Kim; Magnolia"
+      performer: "Norma Terris"
+      person_id: "85340"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Faro Dealer; Jeb"
+      performer: "Gladstone Waldrup"
+      person_id: "40705"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Caja Eric"
+      person_id: "13984"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Frank"
+      performer: "Sam White"
+      person_id: "98232"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Old Lady on the Levee"
+      performer: "Laura Clairon"
+      person_id: "64876"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "John Frederik"
+      person_id: "57487"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble"
+      performer: "James A Lillard"
+      person_id: "51132"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Man with guitar"
+      performer: "Pat Mann"
+      person_id: "86822"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Ensemble; Gambler"
+      performer: "Phil Sheridan"
+      person_id: "89627"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -699,12 +846,32 @@ people:
       role: "musical director (vocal)"
       name: "William Vodery"
       person_id: "111645"
+    - department: "music"
+      role: "Musical Director"
+      name: "Oscar Bradley"
+      person_id: "86209"
+    - department: "music"
+      role: "Musical Director"
+      name: "Sammy Lee"
+      person_id: "98282"
     - department: "direction"
       role: "choreographer"
       name: "Sammy Lee"
       person_id: "98282"
     - department: "direction"
       role: "technical director"
+      name: "T Bernard McDonald"
+      person_id: "102755"
+    - department: "direction"
+      role: "Director"
+      name: "Oscar Hammerstein II"
+      person_id: "86224"
+    - department: "direction"
+      role: "Choreography"
+      name: "Sammy Lee"
+      person_id: "98282"
+    - department: "direction"
+      role: "Technical Director"
       name: "T Bernard McDonald"
       person_id: "102755"
     - department: "design"
@@ -715,10 +882,21 @@ people:
       role: "scenic designer"
       name: "Joseph Urban"
       person_id: "60074"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Joseph Urban"
+      person_id: "60074"
+    - department: "design"
+      role: "Costume Design"
+      name: "John Harkrider"
+      person_id: "57660"
   producers:
     - role: "producer"
       name: "Florenz Ziegfeld Jr."
       person_id: "34331"
+    - role: "Producer"
+      name: "Florenz Ziegfeld Jr."
+      person_id: "82703"
   crew:
     - role: "stage manager"
       name: "Herbert Burns"
@@ -726,8 +904,18 @@ people:
     - role: "assistant stage manager"
       name: "Murry Cohn"
       person_id: "83077"
+    - role: "Stage Manager"
+      name: "Herbert Burns"
+      person_id: "46544"
+    - role: "Assistant Stage Manager"
+      name: "Murry Cohn"
+      person_id: "83077"
   orchestra: []
-  replacements: []
+  replacements:
+    - role: "Replacement Performer"
+      name: "Stella Bailey"
+      person_id: "101034"
+      character: "Sister"
 box_office:
   source: null
   first_week: null
@@ -784,7 +972,7 @@ sources:
 
 # Show Boat
 
-*Revival musical · opened 19 May 1932 at the Casa Manana, New York*
+*Revival musical · opened 19 May 1932 at the Casino Theatre, New York*
 
 ## Summary
 
@@ -798,11 +986,12 @@ The musical was first produced in 1927 by Florenz Ziegfeld. The premiere of Show
 | --- | --- |
 | Opened | 1932-05-19 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1932-10-22 |
 | Performances | 180 |
 | Intermissions | 1 |
 | Runtime | unknown |
-| Broadway theatre | Casa Manana, New York |
+| Broadway theatre | Casino Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -815,7 +1004,9 @@ No pre-Broadway engagement recorded.
 | --- | --- |
 | Cap'n Andy | Charles Winninger |
 | Charlie (Doorman at the Trocadero) | J Louis Johnson |
+| Charlie; Ensemble | J Louis Johnson |
 | Dolly | Tana Kamp |
+| Dolly; Ensemble | Tana Kamp |
 | Ellie | Eva Puck |
 | Ensemble | Bessie Allison |
 | Ensemble | Tillie Thomas |
@@ -852,10 +1043,12 @@ No pre-Broadway engagement recorded.
 | Ensemble | Inez Persand |
 | Ensemble | J Mardo Brown |
 | Ensemble | Angeline Lawson |
+| Ensemble | James A Lillard |
 | Ensemble | James Lillard |
 | Ensemble | James McKay |
 | Ensemble | Ann Lee Patterson |
 | Ensemble | Jennie Salmons |
+| Ensemble | John Frederik |
 | Ensemble | John Fredrik |
 | Ensemble | John Mobley |
 | Ensemble | Joseph Olney |
@@ -880,21 +1073,32 @@ No pre-Broadway engagement recorded.
 | Ensemble | Richard McAllister |
 | Ensemble | Rose Mariella |
 | Ensemble | Bertha Fitzhugh Baker |
+| Ensemble; Gambler | Phil Sheridan |
+| Ensemble; Man with guitar | Pat Mann |
+| Ethel; Ensemble | Estelle Floyd |
 | Faro Dealer | Gladstone Waldrup |
+| Faro Dealer; Jeb | Gladstone Waldrup |
+| Frank | Sam White |
 | Frank | Sammy White |
 | Gaylord Ravenal | Dennis King |
+| Hazel; Ensemble | Maurine Holmes |
 | Jake | Robert Faricy |
 | Jim | Jack Daley |
+| Jim; Backwoodsman | Jack Daley |
 | Joe | Paul Robeson |
 | Julie | Helen Morgan |
 | Kim (child) | Evelyn Eaton |
+| Kim; Magnolia | Norma Terris |
 | La Belle Fatima | Dorothy Denese |
 | Landlady | Annie Hart |
 | Lottie | Gertrude Walker |
 | Magnolia | Norma Terris |
 | Mary | Mari Hellgren |
 | Mary (another child) | Mari Helgren |
+| Mother Superior; Ensemble | Mildred Schwenke |
 | Old Lady on Levee | Laura Clairon |
+| Old Lady on the Levee | Laura Clairon |
+| Old Sport; Pete | James Swift |
 | Parthy Ann Hawks | Edna May Oliver |
 | Pete | James Swift |
 | Queenie | Tess Gardella |
@@ -902,8 +1106,14 @@ No pre-Broadway engagement recorded.
 | Sister | V Ann Kaye |
 | Sister | V Anne Kaye |
 | Steve | Charles Ellis |
+| Unnamed role | Caja Eric |
+| Unnamed role | George Blackwood |
+| Unnamed role | Robert Raines |
+| Unnamed role | Bertha Belmore |
 | Vallon | Thomas Gunn |
+| Vallon | Thomas P Gunn |
 | Windy | A Alan Campbell |
+| Windy | Alan Campbell |
 | Windy | Allan Campbell |
 
 Roles are alphabetical; the source does not preserve billing order.
@@ -912,10 +1122,17 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Sister | Stella Bailey | Replacement Performer |
+
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Musical Director | Oscar Bradley, Sammy Lee |
 | composer | Jerome Kern |
 | composer/lyricist (additional) | Joseph E Howard |
 | lyricist | Oscar Hammerstein II |
@@ -926,6 +1143,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Choreography | Sammy Lee |
+| Director | Oscar Hammerstein II |
+| Technical Director | T Bernard McDonald |
 | choreographer | Sammy Lee |
 | technical director | T Bernard McDonald |
 
@@ -933,6 +1153,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Costume Design | John Harkrider |
+| Scenic Design | Joseph Urban |
 | costume designer | John Harkrider |
 | scenic designer | Joseph Urban |
 
@@ -940,6 +1162,9 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| General Manager | Nick Holde |
+| Press Representative | Arthur J Levy |
+| Producer | Florenz Ziegfeld Jr. |
 | general manager | Nick Holde |
 | general press representative | Arthur J Levy |
 | producer | Florenz Ziegfeld Jr. |
@@ -948,6 +1173,8 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Murry Cohn |
+| Stage Manager | Herbert Burns |
 | assistant stage manager | Murry Cohn |
 | stage manager | Herbert Burns |
 
@@ -959,6 +1186,14 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Book | Oscar Hammerstein II |
+| Lyrics | Oscar Hammerstein II |
+| Lyrics for "Bill" | P G Wodehouse |
+| Music | Jerome Kern |
+| Music and Lyrics for "After the Ball" | Charles K. Harris |
+| Music and Lyrics for "Goodbye, My Lady Love" | Joseph E Howard |
+| Resident Manager | P.G. Thomas |
+| Source Material (from the novel) | Edna Ferber |
 | source material (based on novel) | Edna Ferber |
 
 ## Box Office

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Shubert Theatre (Broadway)"
+    - name: "Sam S. Shubert Theatre"
       city: "New York"
       start: "1941-10-22"
       end: "1942-01-10"
@@ -191,6 +191,13 @@ people:
       start: null
       end: null
       note: null
+    - character: "Madeline Guest"
+      performer: "Helen Hayes"
+      person_id: "pbp-helenhayes"
+      billing: null
+      start: null
+      end: null
+      note: null
   understudies: []
   swings: []
   standbys: []
@@ -199,14 +206,32 @@ people:
       role: "director"
       name: "Alfred Lunt"
       person_id: "3008"
+    - department: "direction"
+      role: "Director"
+      name: "Alfred Lunt"
+      person_id: "3008"
     - department: "design"
       role: "lighting designer"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Jo Mielziner"
+      person_id: "55771"
+    - department: "design"
+      role: "Lighting Design"
       name: "Jo Mielziner"
       person_id: "55771"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
       person_id: "80"
+    - role: "Producer"
+      name: "The Theatre Guild"
+      person_id: "pbp-thetheatreguild"
+    - role: "Producer"
+      name: "The Playwrights' Company"
+      person_id: "103876"
   crew:
     - role: "assistant stage manager"
       name: "Jacqueline Paige"
@@ -214,6 +239,15 @@ people:
     - role: "production stage manager"
       name: "John Haggott"
       person_id: "57634"
+    - role: "Production Stage Manager"
+      name: "John Haggott"
+      person_id: "57634"
+    - role: "Assistant Stage Manager"
+      name: "Jacqueline Paige"
+      person_id: "50978"
+    - role: "Assistant Stage Manager"
+      name: "Guy Moneypenny"
+      person_id: "42358"
   orchestra: []
   replacements: []
 box_office:
@@ -272,7 +306,7 @@ sources:
 
 # Candle in the Wind
 
-*Original play · opened 22 October 1941 at the Shubert Theatre (Broadway), New York*
+*Original play · opened 22 October 1941 at the Sam S. Shubert Theatre, New York*
 
 ## Summary
 
@@ -288,11 +322,12 @@ Film rights were sold to Fox for $35,000.
 | --- | --- |
 | Opened | 1941-10-22 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | 1942-01-10 |
 | Performances | 95 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Shubert Theatre (Broadway), New York |
+| Broadway theatre | Sam S. Shubert Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -321,6 +356,7 @@ No pre-Broadway engagement recorded.
 | M. Fleury | Stanley Jessup |
 | Madame Fleury | Michelette Burani |
 | Madeline Guest | "i" Helen Hayes |
+| Madeline Guest | Helen Hayes |
 | Maisie Tompkins | Evelyn Varden |
 | Mercy | Nell Harrison |
 | Raoul St. Cloud | Louis Borell |
@@ -333,6 +369,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -341,18 +381,24 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Alfred Lunt |
 | director | Alfred Lunt |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Jo Mielziner |
+| Scenic Design | Jo Mielziner |
 | lighting designer | Jo Mielziner |
 
 ## Producing and Management
 
 | Role | Person |
 | --- | --- |
+| Company Manager | Harry Essex |
+| Press Representative | William Fields |
+| Producer | The Playwrights' Company, The Theatre Guild |
 | company manager | Harry Essex |
 | press representative | William Fields |
 | producer | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -361,6 +407,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Guy Moneypenny, Jacqueline Paige |
+| Production Stage Manager | John Haggott |
 | assistant stage manager | Jacqueline Paige |
 | production stage manager | John Haggott |
 
@@ -372,6 +420,8 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Supervisor | Maxwell Anderson |
+| Writer | Maxwell Anderson |
 | playwright | Maxwell Anderson |
 | production supervisor | Maxwell Anderson |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |

@@ -9,7 +9,7 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-04-09"
   opening: "1996-04-25"
   closing: "1999-01-10"
 counts:
@@ -135,7 +135,168 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "'da Beat; Lil' Dahlin'"
+      performer: "Savion Glover"
+      person_id: "98884"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Baakari Wilder"
+      person_id: "8017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'da Singer; The Chanteuse"
+      performer: "Ann Duquesnay"
+      person_id: "5255"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Lynette G DuPré"
+      person_id: "70396"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Tina Fabrique"
+      person_id: "105125"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "'da Voice; The Voice"
+      performer: "Jeffrey Wright"
+      person_id: "54370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Curtis McClarin"
+      person_id: "20140"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jeffrey Wright"
+      person_id: "54370"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Flash; Performer"
+      performer: "Vincent Bingham"
+      person_id: "107394"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Jason Samuels"
+      person_id: "53186"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Omar A Edwards"
+      person_id: "86061"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; The Kid"
+      performer: "Dulé Hill"
+      person_id: "25919"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Marshall L. Davis Jr."
+      person_id: "pbp-marshallldavisjr"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Unnamed role"
+      performer: "Joseph Monroe Webb"
+      person_id: "59865"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Grin; Performer"
+      performer: "Jimmy Tate"
+      person_id: "55711"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Performer; Uncle Huck-A-Buck"
+      performer: "Baakari Wilder"
+      person_id: "8017"
+      billing: null
+      start: null
+      end: null
+      note: null
+    - character: "Drummer"
+      performer: "Jared Crawford"
+      person_id: "53062"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "For Ann Duquesnay"
+      performer: "Lynette G DuPré"
+      person_id: "70396"
+      covers: null
+      start: null
+      end: null
+    - character: "For Jeffrey Wright"
+      performer: "Mark Gerald Douglas"
+      person_id: "74635"
+      covers: null
+      start: null
+      end: null
+    - character: "For Savion Glover"
+      performer: "Baakari Wilder"
+      person_id: "8017"
+      covers: null
+      start: null
+      end: null
+    - character: "For Baakari Wilder"
+      performer: "Dulé Hill"
+      person_id: "25919"
+      covers: null
+      start: null
+      end: null
+    - character: "For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder"
+      performer: "Omar A Edwards"
+      person_id: "86061"
+      covers: null
+      start: null
+      end: null
+    - character: "For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder"
+      performer: "Derick K Grant"
+      person_id: "23141"
+      covers: null
+      start: null
+      end: null
+    - character: "For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder"
+      performer: "Joseph Monroe Webb"
+      person_id: "59865"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
@@ -159,6 +320,26 @@ people:
       role: "musical director"
       name: "Zane Mark"
       person_id: "112516"
+    - department: "music"
+      role: "Musical Director"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "music"
+      role: "Conductor"
+      name: "Zane Mark"
+      person_id: "112516"
+    - department: "music"
+      role: "Music Orchestrator"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Musical Supervisor"
+      name: "Daryl Waters"
+      person_id: "21371"
+    - department: "music"
+      role: "Vocal Arrangements"
+      name: "Ann Duquesnay"
+      person_id: "5255"
     - department: "direction"
       role: "director"
       name: "George C Wolfe"
@@ -167,6 +348,22 @@ people:
       role: "choreographer"
       name: "Savion Glover"
       person_id: "98884"
+    - department: "direction"
+      role: "Director"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - department: "direction"
+      role: "Choreographer"
+      name: "Savion Glover"
+      person_id: "98884"
+    - department: "direction"
+      role: "Assistant to the Director"
+      name: "Julie E. Smith"
+      person_id: "pbp-julieesmith"
+    - department: "direction"
+      role: "NYSF Executive Director"
+      name: "Laurie Beckelman"
+      person_id: "65174"
     - department: "design"
       role: "projection designer"
       name: "Inc. Batwin & Robin Productions"
@@ -187,6 +384,58 @@ people:
       role: "scenic designer"
       name: "Riccardo Hernandez"
       person_id: "92430"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Riccardo Hernandez"
+      person_id: "92430"
+    - department: "design"
+      role: "Costume Design"
+      name: "Paul Tazewell"
+      person_id: "88040"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Jules Fisher"
+      person_id: "60857"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Peggy Eisenhauer"
+      person_id: "88542"
+    - department: "design"
+      role: "Sound Design"
+      name: "Dan Moses Schreier"
+      person_id: "20711"
+    - department: "design"
+      role: "Projection Design"
+      name: "batwin + robin productions"
+      person_id: "pbp-batwinrobinproductions"
+    - department: "design"
+      role: "Wig Design"
+      name: "Bettie Rogers"
+      person_id: "10435"
+    - department: "design"
+      role: "Associate Scenic Design"
+      name: "Edward Pierce"
+      person_id: "28208"
+    - department: "design"
+      role: "Assistant to Scenic Designer"
+      name: "Paula Sjoblom"
+      person_id: "pbp-paulasjoblom"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Austin K Sanderson"
+      person_id: "7786"
+    - department: "design"
+      role: "Assistant Costume Design"
+      name: "Moe Schell"
+      person_id: "pbp-moeschell"
+    - department: "design"
+      role: "Assistant Lighting Designer"
+      name: "David Lander"
+      person_id: "21954"
+    - department: "design"
+      role: "Assistant Sound Design"
+      name: "Andrew Keister"
+      person_id: "4733"
   producers:
     - role: "producer"
       name: "Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh"
@@ -197,6 +446,21 @@ people:
     - role: "nysf associate producer"
       name: "Wiley Hausam"
       person_id: "109858"
+    - role: "Producer"
+      name: "George C Wolfe"
+      person_id: "38480"
+    - role: "NYSF Executive Producer"
+      name: "Joey Parnes"
+      person_id: "56665"
+    - role: "Producer"
+      name: "The Joseph Papp Public Theater / New York Shakespeare Festival"
+      person_id: "pbp-thejosephpapppublictheaternewyorkshakespearefestival"
+    - role: "Associate Producer"
+      name: "Wiley Hausam"
+      person_id: "109858"
+    - role: "NYSF Artistic Producer"
+      name: "Rosemarie Tichler"
+      person_id: "96268"
   crew:
     - role: "nysf production manager"
       name: "Bonnie Metzgar"
@@ -207,8 +471,105 @@ people:
     - role: "stage manager"
       name: "Rick Steiger"
       person_id: "93363"
-  orchestra: []
-  replacements: []
+    - role: "NYSF Production Manager"
+      name: "Bonnie Metzgar"
+      person_id: "12436"
+    - role: "Production Stage Manager"
+      name: "Bonnie Panson"
+      person_id: "12441"
+    - role: "Stage Manager"
+      name: "Gwendolyn M Gilliam"
+      person_id: "42443"
+    - role: "Stage Manager"
+      name: "Rick Steiger"
+      person_id: "93363"
+    - role: "Production Stage Manager"
+      name: "Beverly Jenkins"
+      person_id: "10941"
+    - role: "Stage Manager"
+      name: "Kenneth J McGee"
+      person_id: "63364"
+    - role: "Stage Manager"
+      name: "Morris Beasley"
+      person_id: "pbp-morrisbeasley"
+  orchestra:
+    - instrument: "Keyboards"
+      performer: "Zane Mark"
+      person_id: "112516"
+      chair: null
+    - instrument: "Bass"
+      performer: "Luico Hopper"
+      person_id: "70104"
+      chair: null
+    - instrument: "Drums"
+      performer: "Leroy Clouden"
+      person_id: "pbp-leroyclouden"
+      chair: null
+    - instrument: "Guitar/Harmonica"
+      performer: "Vince Henry"
+      person_id: "pbp-vincehenry"
+      chair: null
+    - instrument: "Keyboards"
+      performer: "Lafayette Harris"
+      person_id: "pbp-lafayetteharris"
+      chair: null
+    - instrument: "Reeds"
+      performer: "Zane Paul Zacharoff"
+      person_id: "112518"
+      chair: null
+    - instrument: "Trumpet"
+      performer: "David Rogers"
+      person_id: "22205"
+      chair: null
+  replacements:
+    - role: "Replacement Performer"
+      name: "Aisha de+Haas"
+      person_id: "1514"
+      character: "'da Singer"
+    - role: "Replacement Performer"
+      name: "Darrell Dove Jr."
+      person_id: "pbp-darrelldovejr"
+      character: "Drummer"
+    - role: "Replacement Performer"
+      name: "Larry Wright"
+      person_id: "pbp-larrywright"
+      character: "Drummer"
+    - role: "Replacement Performer"
+      name: "David Peter Chapman"
+      person_id: "22135"
+      character: "For Jared Crawford and Raymond King"
+    - role: "Replacement Performer"
+      name: "Derick K Grant"
+      person_id: "23141"
+      character: "For Omar A. Edwards, Dulé Hill, Jimmy Tate, Baakari Wilder"
+    - role: "Replacement Performer"
+      name: "Jason Samuels"
+      person_id: "53186"
+      character: "For Omar A. Edwards, Dulé Hill, Jimmy Tate, Baakari Wilder"
+    - role: "Replacement Performer"
+      name: "Joseph Monroe Webb"
+      person_id: "59865"
+      character: "For Omar A. Edwards, Dulé Hill, Jimmy Tate, Baakari Wilder"
+    - role: "Replacement Performer"
+      name: "Dormeshia Sumbry Edwards"
+      person_id: "24784"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Mark Gerald Douglas"
+      person_id: "74635"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "George Patterson"
+      person_id: "pbp-georgepatterson"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Jason E. Bernard"
+      person_id: "pbp-jasonebernard"
+      character: "Performer"
+    - role: "Replacement Performer"
+      name: "Sekou Torbert"
+      person_id: "pbp-sekoutorbert"
+      character: "Performer"
 box_office:
   source: "playbill-weekly+corgis-broadway-weekly"
   first_week: "1996-04-14"
@@ -989,7 +1350,7 @@ awards:
     result: "nominated"
     recipient: "Reg E. Gaines"
     recipient_type: "person"
-    person_id: null
+    person_id: "pbp-regegaines"
     productions:
       - "Bring in 'da Noise/Bring in 'da Funk"
     production_ids:
@@ -1092,12 +1453,9 @@ source_material:
   author: null
 adaptations: []
 recordings: []
-flags:
-  - "no-understudies"
+flags: []
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
-  - "No orchestra players or instruments recorded."
+  - "Preview start is known but the number of previews is not recorded."
   - "No plot section found in the matched article."
   - "Casting-change dates and replacement timelines are not recorded."
   - "Source material, adaptations and recordings are not imported yet."
@@ -1135,7 +1493,8 @@ Bring in 'da Noise, Bring in 'da Funk is a musical that debuted Off-Broadway at 
 | Field | Value |
 | --- | --- |
 | Opened | 1996-04-25 |
-| Previewed from | — |
+| Previewed from | 1996-04-09 |
+| Previews | unknown |
 | Closed | 1999-01-10 |
 | Performances | 1,135 |
 | Intermissions | 1 |
@@ -1152,31 +1511,78 @@ No pre-Broadway engagement recorded.
 | Character | Performer |
 | --- | --- |
 | 'da Beat | Savion Glover |
+| 'da Beat; Lil' Dahlin' | Savion Glover |
+| 'da Singer; The Chanteuse | Ann Duquesnay |
 | 'da Voice | Jeffrey Wright |
+| 'da Voice; The Voice | Jeffrey Wright |
 | da Singer | Lynette G DuPré |
 | da Voice | Mark Gerald Douglas |
 | Drummer | David Peter Chapman |
+| Drummer | Jared Crawford |
 | Drummer | Raymond King |
 | Drummers | Jared Crawford |
 | Ensemble | Vincent Bingham |
+| Flash; Performer | Vincent Bingham |
 | Grin & Flash | Jimmy Tate |
+| Grin; Performer | Jimmy Tate |
 | Performer | Derick K Grant |
 | Performer | Dulé Hill |
 | Performer | Joseph Monroe Webb |
 | Performer | Baakari Wilder |
 | Performer | Omar A Edwards |
+| Performer; The Kid | Dulé Hill |
+| Performer; Uncle Huck-A-Buck | Baakari Wilder |
 | The Chanteuse | Ann Duquesnay |
+| Unnamed role | Tina Fabrique |
+| Unnamed role | Curtis McClarin |
+| Unnamed role | Jason Samuels |
+| Unnamed role | Jeffrey Wright |
+| Unnamed role | Joseph Monroe Webb |
+| Unnamed role | Lynette G DuPré |
+| Unnamed role | Baakari Wilder |
+| Unnamed role | Omar A Edwards |
+| Unnamed role | Marshall L. Davis Jr. |
 
 Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| For Ann Duquesnay | Lynette G DuPré | Understudy/Swing |
+| For Baakari Wilder | Dulé Hill | Understudy/Swing |
+| For Jeffrey Wright | Mark Gerald Douglas | Understudy/Swing |
+| For Savion Glover | Baakari Wilder | Understudy/Swing |
+| For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder | Derick K Grant | Understudy/Swing |
+| For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder | Joseph Monroe Webb | Understudy/Swing |
+| For Vincent Bingham, Dulé Hill, Jimmy Tate, Baakari Wilder | Omar A Edwards | Understudy/Swing |
+
+## Cast Replacements
+
+| Character | Performer | Credit |
+| --- | --- | --- |
+| 'da Singer | Aisha de+Haas | Replacement Performer |
+| Drummer | Darrell Dove Jr. | Replacement Performer |
+| Drummer | Larry Wright | Replacement Performer |
+| For Jared Crawford and Raymond King | David Peter Chapman | Replacement Performer |
+| For Omar A. Edwards, Dulé Hill, Jimmy Tate, Baakari Wilder | Derick K Grant | Replacement Performer |
+| For Omar A. Edwards, Dulé Hill, Jimmy Tate, Baakari Wilder | Jason Samuels | Replacement Performer |
+| For Omar A. Edwards, Dulé Hill, Jimmy Tate, Baakari Wilder | Joseph Monroe Webb | Replacement Performer |
+| Performer | Dormeshia Sumbry Edwards | Replacement Performer |
+| Performer | Mark Gerald Douglas | Replacement Performer |
+| Performer | George Patterson | Replacement Performer |
+| Performer | Jason E. Bernard | Replacement Performer |
+| Performer | Sekou Torbert | Replacement Performer |
 
 ## Music
 
 | Role | Person |
 | --- | --- |
+| Conductor | Zane Mark |
+| Music Orchestrator | Daryl Waters |
+| Musical Director | Zane Mark |
+| Musical Supervisor | Daryl Waters |
+| Vocal Arrangements | Ann Duquesnay |
 | composer | Daryl Waters |
 | lyricist | George C Wolfe |
 | musical director | Zane Mark |
@@ -1187,6 +1593,10 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to the Director | Julie E. Smith |
+| Choreographer | Savion Glover |
+| Director | George C Wolfe |
+| NYSF Executive Director | Laurie Beckelman |
 | choreographer | Savion Glover |
 | director | George C Wolfe |
 
@@ -1194,6 +1604,17 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Costume Design | Austin K Sanderson, Moe Schell |
+| Assistant Lighting Designer | David Lander |
+| Assistant Sound Design | Andrew Keister |
+| Assistant to Scenic Designer | Paula Sjoblom |
+| Associate Scenic Design | Edward Pierce |
+| Costume Design | Paul Tazewell |
+| Lighting Design | Jules Fisher, Peggy Eisenhauer |
+| Projection Design | batwin + robin productions |
+| Scenic Design | Riccardo Hernandez |
+| Sound Design | Dan Moses Schreier |
+| Wig Design | Bettie Rogers |
 | costume designer | Paul Tazewell |
 | lighting designer | Jules Fisher |
 | projection designer | Inc. Batwin & Robin Productions |
@@ -1204,6 +1625,16 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Serino Coyne |
+| Assistant Company Manager | James King |
+| Associate Producer | Wiley Hausam |
+| Company Manager | Judith Drasner, Kim Sellon |
+| NYSF Artistic Producer | Rosemarie Tichler |
+| NYSF Casting | Heidi Griffiths, Jordan Thaler |
+| NYSF Executive Producer | Joey Parnes |
+| NYSF General Press Representative | Carol R Fineman |
+| NYSF Marketing | Evan Shapiro |
+| Producer | George C Wolfe, The Joseph Papp Public Theater / New York Shakespeare Festival |
 | advertising | Inc. Serino Coyne |
 | assistant company manager | Percy Gibson |
 | company manager | Kim Sellon |
@@ -1218,18 +1649,42 @@ No understudies, standbys or swings recorded.
 
 | Role | Person |
 | --- | --- |
+| NYSF Production Manager | Bonnie Metzgar |
+| Production Stage Manager | Beverly Jenkins, Bonnie Panson |
+| Stage Manager | Gwendolyn M Gilliam, Kenneth J McGee, Morris Beasley, Rick Steiger |
 | nysf production manager | Bonnie Metzgar |
 | production stage manager | Bonnie Panson |
 | stage manager | Rick Steiger |
 
 ## Orchestra
 
-No orchestra credits recorded.
+| Role | Person |
+| --- | --- |
+| Bass | Luico Hopper |
+| Drums | Leroy Clouden |
+| Guitar/Harmonica | Vince Henry |
+| Keyboards | Lafayette Harris, Zane Mark |
+| Reeds | Zane Paul Zacharoff |
+| Trumpet | David Rogers |
 
 ## Other Credits
 
 | Role | Person |
 | --- | --- |
+| Artistic Associate | Kevin Kline |
+| Assistant Dance Captain | Jason Samuels, Marshall L. Davis Jr. |
+| Based on an idea by | George C Wolfe, Savion Glover |
+| Book | Reg E. Gaines |
+| Conception | George C Wolfe |
+| Dance Captain | Baakari Wilder, Derick K Grant |
+| Lyrics | Ann Duquesnay, George C Wolfe, Reg E. Gaines |
+| Music | Ann Duquesnay, Daryl Waters, Zane Mark |
+| Musical Coordinator | Seymour Red Press |
+| NYSF Dramaturg | John Dias |
+| NYSF Literary Manager | Shelby Jiggetts |
+| Photographer | Carol Rosegg, Martha Swope and Associates, Michal Daniel |
+| Rehearsal Drummer | Leroy Clouden |
+| Rehearsal Pianist | Lafayette Harris |
 | assistant dance captain | Jason Samuels |
 | dance captain | Baakari Wilder |
 | musical coordinator | "Red" Seymour Press |
@@ -1282,14 +1737,10 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
-- No orchestra players or instruments recorded.
+- Preview start is known but the number of previews is not recorded.
 - No plot section found in the matched article.
 - Casting-change dates and replacement timelines are not recorded.
 - Source material, adaptations and recordings are not imported yet.
-
-Flags: `no-understudies`
 
 ## Sources
 

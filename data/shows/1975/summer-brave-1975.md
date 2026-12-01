@@ -9,17 +9,17 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1975-10-24"
   opening: "1975-10-26"
   closing: "1975-11-09"
 counts:
-  previews: null
+  previews: 3
   performances: 18
   intermissions: 0
 runtime_minutes: null
 venues:
   broadway:
-    - name: "ANTA Washington Square Theatre"
+    - name: "ANTA Theatre"
       city: "New York"
       start: "1975-10-26"
       end: "1975-11-09"
@@ -149,12 +149,65 @@ people:
       start: null
       end: null
       note: null
-  understudies: []
+    - character: "Irma Kronkite"
+      performer: "Patricia O’Connell"
+      person_id: "87078"
+      billing: null
+      start: null
+      end: null
+      note: null
+  understudies:
+    - character: "Rosemary Sydney"
+      performer: "Patricia O’Connell"
+      person_id: "87078"
+      covers: null
+      start: null
+      end: null
+    - character: "Beano; Bomber"
+      performer: "Bill Barrett"
+      person_id: "11033"
+      covers: null
+      start: null
+      end: null
+    - character: "Alan Seymour; Hal Carter"
+      performer: "Richard DeFabees"
+      person_id: "92652"
+      covers: null
+      start: null
+      end: null
+    - character: "Flo Owens; Irma Kronkite; Mrs. Helen Potts"
+      performer: "Alice Drummond"
+      person_id: "3232"
+      covers: null
+      start: null
+      end: null
+    - character: "Christine Schoenwalder; Madge Owens; Millie Owens"
+      performer: "Stephanie Kurz"
+      person_id: "101151"
+      covers: null
+      start: null
+      end: null
+    - character: "Newsboy"
+      performer: "Jason La Padura"
+      person_id: "53147"
+      covers: null
+      start: null
+      end: null
+    - character: "Howard Bevans"
+      performer: "FJ O'Neil"
+      person_id: "33335"
+      covers: null
+      start: null
+      end: null
   swings: []
   standbys: []
   creative:
     - department: "direction"
       role: "director"
+      name: "Michael Montel"
+      person_id: "78997"
+    - department: "direction"
+      role: "Director"
       name: "Michael Montel"
       person_id: "78997"
     - department: "design"
@@ -169,6 +222,18 @@ people:
       role: "scenic designer"
       name: "Stuart Wurtzel"
       person_id: "101883"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Stuart Wurtzel"
+      person_id: "101883"
+    - department: "design"
+      role: "Costume Design"
+      name: "Donald Brooks"
+      person_id: "24181"
+    - department: "design"
+      role: "Lighting Designer"
+      name: "David F Segal"
+      person_id: "21718"
   producers:
     - role: "producer (original producer)"
       name: "American Bicentennial Theatre"
@@ -179,6 +244,21 @@ people:
     - role: "producer"
       name: "Sally Sears"
       person_id: "97982"
+    - role: "Producer"
+      name: "Barry M Brown"
+      person_id: "8562"
+    - role: "Producer"
+      name: "Burry Fredrik"
+      person_id: "13535"
+    - role: "Producer"
+      name: "Fritz Holt"
+      person_id: "37199"
+    - role: "Producer"
+      name: "Sally Sears"
+      person_id: "97982"
+    - role: "Original Producer"
+      name: "The Kennedy Center Xerox American Bicentennial Theatre"
+      person_id: "pbp-thekennedycenterxeroxamericanbicentennialtheatre"
   crew:
     - role: "assistant stage manager"
       name: "Bill Barrett"
@@ -189,6 +269,15 @@ people:
     - role: "stage manager"
       name: "Jason La Padura"
       person_id: "53147"
+    - role: "Stage Manager"
+      name: "Dyanne Hochman"
+      person_id: "25996"
+    - role: "Stage Manager"
+      name: "Jason La Padura"
+      person_id: "53147"
+    - role: "Assistant Stage Manager"
+      name: "Bill Barrett"
+      person_id: "11033"
   orchestra: []
   replacements: []
 box_office:
@@ -220,11 +309,8 @@ source_material:
 adaptations: []
 recordings: []
 flags:
-  - "no-understudies"
   - "no-box-office"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
-  - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No weekly grosses, ticket prices or attendance recorded."
   - "No plot section found in the matched article."
@@ -248,7 +334,7 @@ sources:
 
 # Summer Brave
 
-*Original play · opened 26 October 1975 at the ANTA Washington Square Theatre, New York*
+*Original play · opened 26 October 1975 at the ANTA Theatre, New York*
 
 ## Summary
 
@@ -259,12 +345,13 @@ Summer Brave is a play by William Inge, a revision of his Pulitzer Prize-winning
 | Field | Value |
 | --- | --- |
 | Opened | 1975-10-26 |
-| Previewed from | — |
+| Previewed from | 1975-10-24 |
+| Previews | 3 |
 | Closed | 1975-11-09 |
 | Performances | 18 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | ANTA Washington Square Theatre, New York |
+| Broadway theatre | ANTA Theatre, New York |
 | Status | closed |
 
 ## Pre-Broadway
@@ -286,6 +373,7 @@ No pre-Broadway engagement recorded.
 | Howard Bevans | FJ O'Neil |
 | Howard Bevans | Joe Ponazecki |
 | Irma Kronkite | Patricia O'Connell |
+| Irma Kronkite | Patricia O’Connell |
 | Madge Owens | Jill Eikenberry |
 | Millie Owens | Sheila K Adams |
 | Mrs. Helen Potts | Martha Greenhouse |
@@ -297,7 +385,19 @@ Roles are alphabetical; the source does not preserve billing order.
 
 ## Understudies, Standbys and Swings
 
-No understudies, standbys or swings recorded.
+| Character | Performer | Credit |
+| --- | --- | --- |
+| Alan Seymour; Hal Carter | Richard DeFabees | Understudy/Swing |
+| Beano; Bomber | Bill Barrett | Understudy/Swing |
+| Christine Schoenwalder; Madge Owens; Millie Owens | Stephanie Kurz | Understudy/Swing |
+| Flo Owens; Irma Kronkite; Mrs. Helen Potts | Alice Drummond | Understudy/Swing |
+| Howard Bevans | FJ O'Neil | Understudy/Swing |
+| Newsboy | Jason La Padura | Understudy/Swing |
+| Rosemary Sydney | Patricia O’Connell | Understudy/Swing |
+
+## Cast Replacements
+
+No cast replacements recorded.
 
 ## Music
 
@@ -307,12 +407,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Michael Montel |
 | director | Michael Montel |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Costume Design | Donald Brooks |
+| Lighting Designer | David F Segal |
+| Scenic Design | Stuart Wurtzel |
 | costume designer | Donald Brooks |
 | lighting designer | David Segal |
 | scenic designer | Stuart Wurtzel |
@@ -321,6 +425,13 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Matthew Serino, Michael DeLuise, The Blaine Thompson Agency |
+| Casting | Terry Fay |
+| Company Manager | David Wyler |
+| General Manager | Marvin A. Krauss Associates |
+| Original Producer | The Kennedy Center Xerox American Bicentennial Theatre |
+| Press Representative | Shirley Herz |
+| Producer | Barry M Brown, Burry Fredrik, Fritz Holt, Sally Sears |
 | advertising | Matthew Serino |
 | casting | Terry Fay |
 | company manager | David Wyler |
@@ -334,6 +445,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant Stage Manager | Bill Barrett |
+| Stage Manager | Dyanne Hochman, Jason La Padura |
 | assistant stage manager | Bill Barrett |
 | production stage manager | Dyanne Hochman |
 | stage manager | Jason La Padura |
@@ -346,6 +459,10 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Dances staged | Michel Stuart |
+| Produced for the Kennedy Center & Xerox Corporation | Richmond Crinkley, Roger L Stevens |
+| Produced in Association with | Robert V Straus |
+| The Revised Version of the Pulitzer-Prize Winning Comedy "Picnic" By | William Inge |
 | assistant to messrs. brown & holt | Amos Abrams |
 | playwright | William Inge |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
@@ -368,8 +485,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
-- No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No weekly grosses, ticket prices or attendance recorded.
 - No plot section found in the matched article.
@@ -377,7 +492,7 @@ No plot summary recorded.
 - Source material, adaptations and recordings are not imported yet.
 - No Tony Award nominations or wins recorded for this production.
 
-Flags: `no-understudies`, `no-box-office`
+Flags: `no-box-office`
 
 ## Sources
 

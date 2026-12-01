@@ -9,11 +9,11 @@ production_type: "original"
 is_revival: false
 status: "closed"
 dates:
-  preview_start: null
+  preview_start: "1996-04-20"
   opening: "1996-04-24"
   closing: "1996-05-05"
 counts:
-  previews: null
+  previews: 4
   performances: 12
   intermissions: 0
 runtime_minutes: null
@@ -45,6 +45,10 @@ people:
       role: "director"
       name: "Leslie Megahey"
       person_id: "66734"
+    - department: "direction"
+      role: "Director"
+      name: "Leslie Megahey"
+      person_id: "66734"
     - department: "design"
       role: "scenic designer"
       name: "Bethia Jane Green"
@@ -57,11 +61,26 @@ people:
       role: "lighting designer"
       name: "Richard Winkler"
       person_id: "93268"
+    - department: "design"
+      role: "Scenic Design"
+      name: "Bethia Jane Green"
+      person_id: "10368"
+    - department: "design"
+      role: "Lighting Design"
+      name: "Richard Winkler"
+      person_id: "93268"
+    - department: "design"
+      role: "Sound Design"
+      name: "Christopher Bond"
+      person_id: "18020"
   producers:
     - role: "producer (in association with)"
       name: "Geffen Playhouse"
       person_id: "37872"
     - role: "producer"
+      name: "John Heyman"
+      person_id: "57716"
+    - role: "Producer"
       name: "John Heyman"
       person_id: "57716"
   crew:
@@ -71,6 +90,12 @@ people:
     - role: "production stage manager"
       name: "Thomas P Carr"
       person_id: "104687"
+    - role: "Production Stage Manager"
+      name: "Thomas P Carr"
+      person_id: "104687"
+    - role: "Stage Manager"
+      name: "Newton Cole"
+      person_id: "84499"
   orchestra: []
   replacements: []
 box_office:
@@ -120,7 +145,6 @@ flags:
   - "no-understudies"
   - "no-wikipedia-match"
 gaps:
-  - "No preview start recorded; the preview count is also unknown."
   - "No understudies, standbys or swings recorded."
   - "No orchestra players or instruments recorded."
   - "No Wikipedia article matched, so no summary or plot is recorded."
@@ -149,7 +173,8 @@ sources:
 | Field | Value |
 | --- | --- |
 | Opened | 1996-04-24 |
-| Previewed from | — |
+| Previewed from | 1996-04-20 |
+| Previews | 4 |
 | Closed | 1996-05-05 |
 | Performances | 12 |
 | Intermissions | 0 |
@@ -173,6 +198,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -181,12 +210,16 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Leslie Megahey |
 | director | Leslie Megahey |
 
 ## Design
 
 | Role | Person |
 | --- | --- |
+| Lighting Design | Richard Winkler |
+| Scenic Design | Bethia Jane Green |
+| Sound Design | Christopher Bond |
 | lighting designer | Richard Winkler |
 | scenic designer | Bethia Jane Green |
 | sound designer | Christopher Bond |
@@ -195,6 +228,11 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Advertising | Russek Advertising |
+| Company Manager | Joann Swanson |
+| General Manager | Richard Martini |
+| General Press Representative | Cromarty and Company, Peter Cromarty |
+| Producer | John Heyman |
 | advertising | Russek Advertising |
 | company manager | Joann Swanson |
 | general manager | Richard Martini |
@@ -206,6 +244,8 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Production Stage Manager | Thomas P Carr |
+| Stage Manager | Newton Cole |
 | production stage manager | Thomas P Carr |
 | stage manager | Newton Cole |
 
@@ -217,6 +257,11 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Assistant to Mr. Winkler | Alexandra Pontone |
+| Devised by | Leslie Megahey, Nicol Williamson |
+| Photographer | Craig Schwartz, Michael Tighe |
+| Produced in Association with | Freddie Hancock, Geffen Playhouse, Meridian Theatrical, Inc |
+| Technical Supervisor | Christopher C Smith |
 | technical supervisor | Christopher C Smith |
 | theatre owner / operator | Ltd. (general Managers Jeff Wilson 101 Productions Wendy Orsh |
 
@@ -251,7 +296,6 @@ No plot summary recorded.
 
 ## Data Gaps
 
-- No preview start recorded; the preview count is also unknown.
 - No understudies, standbys or swings recorded.
 - No orchestra players or instruments recorded.
 - No Wikipedia article matched, so no summary or plot is recorded.

@@ -19,7 +19,7 @@ counts:
 runtime_minutes: null
 venues:
   broadway:
-    - name: "Hudson Theatre (Broadway)"
+    - name: "Hudson Theatre"
       city: "New York"
       start: "1931-06-04"
       end: null
@@ -115,8 +115,15 @@ people:
       role: "director"
       name: "Patrick Kearney"
       person_id: "87208"
+    - department: "direction"
+      role: "Director"
+      name: "Patrick Kearney"
+      person_id: "87208"
   producers:
     - role: "producer"
+      name: "Jules J Leventhal"
+      person_id: "60868"
+    - role: "Producer"
       name: "Jules J Leventhal"
       person_id: "60868"
   crew: []
@@ -177,7 +184,7 @@ sources:
 
 # A Regular Guy
 
-*Original play · opened 04 June 1931 at the Hudson Theatre (Broadway), New York*
+*Original play · opened 04 June 1931 at the Hudson Theatre, New York*
 
 ## Run
 
@@ -185,11 +192,12 @@ sources:
 | --- | --- |
 | Opened | 1931-06-04 |
 | Previewed from | — |
+| Previews | unknown |
 | Closed | open-ended |
 | Performances | 13 |
 | Intermissions | 0 |
 | Runtime | unknown |
-| Broadway theatre | Hudson Theatre (Broadway), New York |
+| Broadway theatre | Hudson Theatre, New York |
 | Status | open-ended |
 
 ## Pre-Broadway
@@ -218,6 +226,10 @@ Roles are alphabetical; the source does not preserve billing order.
 
 No understudies, standbys or swings recorded.
 
+## Cast Replacements
+
+No cast replacements recorded.
+
 ## Music
 
 No music credits recorded.
@@ -226,6 +238,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Director | Patrick Kearney |
 | director | Patrick Kearney |
 
 ## Design
@@ -236,6 +249,7 @@ No design credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Producer | Jules J Leventhal |
 | producer | Jules J Leventhal |
 
 ## Stage Crew
@@ -250,6 +264,7 @@ No orchestra credits recorded.
 
 | Role | Person |
 | --- | --- |
+| Writer | Patrick Kearney |
 | playwright | Patrick Kearney |
 
 ## Box Office
