@@ -302,16 +302,19 @@ carries one open licence.
   press and casting. That is exactly the crew bucket the corpus is missing.
 - **Where:** every Internet Archive item in `subject:("playbill")` and
   `subject:("theater programs")`, paged 100 at a time.
-- **Coverage measured:** **832 unique items** enumerated, **498 with a
-  downloadable `_djvu` text** (the rest are restricted, dark or have no OCR),
-  **201 print a staff term**, and **60 parse into at least one role/name row
-  (102 rows total)** with `src/broadway_charts/playbill_scan.py`.
+- **Coverage measured:** **999 unique items** enumerated across the two
+  subject queries after de-duplication, **616 with a downloadable `_djvu`
+  text** (the rest are restricted, dark or have no OCR), **242 print a staff
+  term**, and **70 parse into at least one role/name row (113 rows total)**
+  with `src/broadway_charts/playbill_scan.py`.
 - **Matching:** a scan joins a production only through the committed manifest
   `data/scans/manifest.json`, which pins the item identifier to a rendered
   public id and opening year. Matching on the item title alone is not safe —
-  the same sweep produced 14 false pairs from generic Canadian CIHM titles
-  ("Comedy", "Company", "Joseph", "America") and one unverifiable Canadian
-  programme that mentions *The Amazing Dr. Clitterhouse* without a date.
+  the automatic joiner produced 19 candidate pairs, of which 18 are false —
+  generic Canadian CIHM titles ("Comedy", "Company", "Joseph", "America",
+  "Paradise", "Romeo and Juliet" from an anthology, "The Geisha") and one
+  unverifiable Canadian programme that mentions *The Amazing Dr. Clitterhouse*
+  without a date.
 - **Parser:** OCR prints rows as `Role .......... Name` or
   `Name .......... Role`, sometimes two to a line. A row survives only when one
   cell is a known staff role and the other is a 2-3 word capitalised name;
@@ -323,7 +326,7 @@ carries one open licence.
   superintendent, associate press representative, advertising representative.
   Every name is read from its own printed line, and the production had no crew
   credit at all before this.
-- **Why only one:** of 498 readable scans, 60 parse, and nearly all are
+- **Why only one:** of 616 readable scans, 70 parse, and nearly all are
   regional or university houses. The roughly twelve real Broadway Playbills in
   the set (*Porgy and Bess* 1953, *Show Boat*, *Candide* 1957, *A Raisin in the
   Sun* 1960, *Sail Away* 1961, *Pacific Overtures* 1976, *Waitress* 2018,
