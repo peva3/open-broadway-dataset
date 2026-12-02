@@ -222,7 +222,7 @@ awards:
     result: "won"
     recipient: "Richard Burton"
     recipient_type: "person"
-    person_id: "92566"
+    person_id: "92567"
     productions:
       - "The Lady's Not for Burning"
     production_ids:

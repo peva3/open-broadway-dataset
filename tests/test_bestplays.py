@@ -101,3 +101,7 @@ def test_fill_adds_a_director_only_when_none_is_credited():
 
     directed = make_show(credits=(Credit(person_id="9", role="Staging", character=None),))
     assert bestplays.fill(directed, entry, people) == ([], [])
+
+def test_clean_name_rejects_two_credits_welded_together():
+    assert bestplays._clean_name("Lew Fields Seymour Felix", {"lew", "sam"}) is None
+    assert bestplays._clean_name("George C. Tyler", {"george", "sam"}) == "George C Tyler"

@@ -145,7 +145,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Laurence Marston"
+      person_id: "65132"
   producers:
     - role: "producer"
       name: "J A Gauvin"
@@ -285,7 +289,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Laurence Marston |
 
 ## Design
 
@@ -348,3 +354,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Topaze (play)](https://en.wikipedia.org/wiki/Topaze_%28play%29) (CC BY-SA).
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof1930300mant): director from the season's play list.

@@ -138,7 +138,11 @@ people:
   understudies: []
   swings: []
   standbys: []
-  creative: []
+  creative:
+    - department: "direction"
+      role: "Director"
+      name: "Lew Morton"
+      person_id: "66964"
   producers:
     - role: "producer"
       name: "Charles Dillingham"
@@ -284,7 +288,9 @@ No music credits recorded.
 
 ## Direction and Choreography
 
-No direction and choreography credits recorded.
+| Role | Person |
+| --- | --- |
+| Director | Lew Morton |
 
 ## Design
 
@@ -347,3 +353,4 @@ Flags: `no-understudies`, `no-box-office`
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
 - `wikipedia` — [Stepping Out (play)](https://en.wikipedia.org/wiki/Stepping_Out_%28play%29) (CC BY-SA).
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bwb_T4-AQP-683): director from the season's play list.

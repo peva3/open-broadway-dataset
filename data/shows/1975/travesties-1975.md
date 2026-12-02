@@ -317,7 +317,7 @@ awards:
     result: "won"
     recipient: "John Wood"
     recipient_type: "person"
-    person_id: "82765"
+    person_id: "58856"
     productions:
       - "Travesties"
     production_ids:
@@ -380,10 +380,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---

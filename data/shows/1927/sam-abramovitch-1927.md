@@ -560,4 +560,4 @@ Flags: `no-understudies`, `no-box-office`, `no-wikipedia-match`
 ## Sources
 
 - `obd-ibdb-2020` — Open Broadway Data database-use export (IBDB-derived snapshot, circa 2020). Treated as a seed, not an authority.
-- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bwb_S0-CNC-473): director from the season's play list.
+- `bestplays` — [The Best Plays yearbook](https://archive.org/details/bestplaysof192610000unse_t4e3): director from the season's play list.

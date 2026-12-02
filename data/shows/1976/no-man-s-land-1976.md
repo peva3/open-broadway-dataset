@@ -247,7 +247,7 @@ awards:
     result: "won"
     recipient: "John Gielgud"
     recipient_type: "person"
-    person_id: "57551"
+    person_id: "100351"
     productions:
       - "No Man's Land"
     production_ids:
@@ -352,7 +352,7 @@ awards:
     result: "won"
     recipient: "John Gielgud"
     recipient_type: "person"
-    person_id: "57551"
+    person_id: "100351"
     productions:
       - "No Man's Land"
     production_ids:
@@ -385,10 +385,10 @@ sources:
       - "summary"
       - "plot"
       - "awards_text"
-  - id: "playbill"
+  - id: "tonyawards"
     fields:
       - "awards"
-  - id: "tonyawards"
+  - id: "playbill"
     fields:
       - "awards"
 ---

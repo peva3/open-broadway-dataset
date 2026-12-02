@@ -225,25 +225,46 @@ carries one open licence.
 - **What:** Burns Mantle's annual *The Best Plays of …*, whose "Plays Produced
   in New York" section lists every Broadway production of the season with
   performance count, house, opening date, cast and a `Staged by …` line.
-- **Where:** Internet Archive scans. Only four seasons are both downloadable and
-  complete: 1926-27 (`bwb_S0-CNC-473`), 1927-28 (`bestplaysof192710000burn`),
-  1928-29 (`bwb_T4-AQP-683`), 1929-30 (`bestplaysof192930000burn`), cached under
-  `data/cache/bestplays/` by `scripts/fetch_bestplays.py`. Later volumes are
-  401/403-restricted or were scanned without the season list.
-- **Use here:** directors only. An entry is matched by normalized title **and** a
-  printed opening date within 120 days; entries whose date did not OCR are
-  rejected rather than guessed. The director name must be 2–3 capitalised
-  tokens whose first token is a known given name in the corpus. Productions
-  that already print any direction credit (`Director`, `Staging`, …) are left
-  alone.
-- **Result:** 5 productions gained a director (Sam Abramovitch, Speak Easy, He
-  Walked in Her Sleep, Subway Express, Diana), each verified against the
-  `Staged by` line in its own entry.
+- **Where:** Internet Archive. Every item matching `title:("best plays")`,
+  `title:("the best plays")`, `title:("burns mantle")`, `creator:("Mantle,
+  Burns")`, `title:("theatre world")` and `title:("theater world")` was
+  enumerated with paginated `rows=100` queries: **695 unique identifiers**. A
+  djvu-text probe of all 695 found **89 downloadable scans over 200 KB**; 74
+  relevant volumes were cached by `scripts/fetch_bestplays.py` under
+  `data/cache/bestplays/` (the rest were British drama, the *Dramatic Mirror*
+  or unrelated anthologies). 14 seasons yield entries:
+
+| Season | Entries | With director | | Season | Entries | With director |
+| --- | ---: | ---: | --- | --- | ---: | ---: |
+| 1926-27 | 264 | 188 | | 1937-38 | 103 | 75 |
+| 1927-28 | 209 | 165 | | 1938-39 | 77 | 71 |
+| 1928-29 | 191 | 150 | | 1939-40 | 74 | 69 |
+| 1929-30 | 212 | 161 | | 1940-41 | 51 | 47 |
+| 1930-31 | 190 | 145 | | 1941-42 | 71 | 64 |
+| 1931-32 | 212 | 164 | | 1943-44 | 97 | 75 |
+| 1934-35 | 168 | 120 | | 1944-45 | 97 | 78 |
+
+  The 1944-45 scan carries only the ten best plays, and 1932-34, 1935-37 and
+  1942-43 have no accessible season list at all.
+- **Use here:** directors only. An entry is matched by normalized title, house
+  and a printed opening date within 120 days; when several scans describe the
+  same opening, the one whose credits survived OCR wins. The name must be two
+  or three substantial words, the first a known given name; scans that weld two
+  credits together (`Lew Fields Seymour Felix`) are rejected. Productions that
+  already print any creative credit at all are left alone.
+- **Result:** 12 productions gained a director, each verified verbatim against
+  the `Staged by` line in its cited volume (11 exact; *Speak Easy* prints
+  `Staged by Myron C, Fagan`), taking creative coverage from 7,001 to 7,012.
+- **Precision:** agreement with credits already in the corpus is **0.775** for
+  director (1,163/1,501), 0.89 settings, 0.78 choreographer, 0.50 costumes and
+  0.21 for `Music by` (the corpus records composers under other roles), all
+  below the 0.9 bar. That is why only productions with a completely empty
+  creative list are filled; the 12 are on those shows.
 - **Limits:** the yearbook prints no crew, understudies or orchestra (0
-  `Settings by`, 0 `Costumes by`, 1–5 `Stage manager` per volume), and the cast
-  columns OCR into garbage. Cast extraction measured 0.864 precision on
-  Playbill-covered shows — below the 0.9 ingestion bar — and would have added
-  **zero** cast credits to the gap productions, so cast is not ingested.
+  `Settings by` on the early volumes, 0 `Costumes by`, 1–5 `Stage manager` per
+  volume), and the cast columns OCR into garbage. Cast extraction measured
+  0.864 precision on Playbill-covered shows and would have added **zero** cast
+  credits to the gap productions, so cast is not ingested.
 
 ## Evaluated and rejected
 
@@ -285,7 +306,7 @@ Measured on all 7,360 rendered productions after the Playbill award build.
 | Field | Have | Missing | Why the remainder is not obtainable |
 | --- | ---: | ---: | --- |
 | cast | 7,068 | 292 | 4 of the 292 were filled from Variety opening reviews; 193 gaps have a matched Playbill page that contains no person list at all (verified by refetching *The Coast of Utopia*, *Decordoba and His Ballet* and *Marriage / I Forgot*); 103 have no Playbill index entry. The rest are undated, concert or variety bills. |
-| creative | 7,005 | 355 | 4 of the 355 were filled with a director from the Best Plays yearbooks; 233 of the gaps are 1920s–40s productions whose programs printed no writing or design credits; modern gaps are concert and dance bills with no book or designers. |
+| creative | 7,012 | 348 | 12 of the 348 were filled with a director from the Best Plays yearbooks; most remaining gaps are 1920s–40s productions whose programs printed no writing or design credits, plus concert and dance bills with no book or designers. |
 | producers | 7,096 | 264 | 126 of the gaps are pre-1950; the seed and Playbill both lack a producer line for them. |
 | crew | 3,888 | 3,472 | 2,985 of the 3,452 shows with an explicit empty list opened 1920–1949. Stage management, press and company management were not printed before the 1950s, so no public source holds them. |
 | understudies | 2,421 | 4,939 | 3,392 of 4,900 explicit gaps opened 1920–1949. Understudies were rarely credited before the 1950s, and Playbill's list is empty for shows that had no formal covers. |

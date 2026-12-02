@@ -127,8 +127,8 @@ people:
   creative:
     - department: "direction"
       role: "Director"
-      name: "Myron Fagan"
-      person_id: "pbp-myronfagan"
+      name: "Myron C Fagan"
+      person_id: "83154"
   producers:
     - role: "producer"
       name: "William B Friedlander"
@@ -258,7 +258,7 @@ No music credits recorded.
 
 | Role | Person |
 | --- | --- |
-| Director | Myron Fagan |
+| Director | Myron C Fagan |
 
 ## Design
 

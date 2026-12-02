@@ -30,13 +30,23 @@ MONTHS = {
 
 SECTION = "PLAYS PRODUCED IN NEW YORK"
 SEASON = re.compile(
-    r"([A-Z][a-z]+) \d{1,2}, (\d{4})\s*[—–-]\s*([A-Z][a-z]+) \d{1,2}, (\d{4})"
+    r"(\d{4})\s*[—–-]\s*(?:[A-Za-z]+ \d{1,2}, )?(\d{4})"
 )
 PERF = re.compile(r"^\((\d+)\s+performances?\)", re.I)
 PAGE = re.compile(r"^(THE BEST PLAYS OF \d{4}-\d{2}\b.*|\d{1,3})$")
 TITLE = re.compile(r"^[A-Z0-9][A-Z0-9 ,'&!?.\-]{2,70}$")
 DATE = re.compile(r"\b([A-Z][a-z]+) (\d{1,2}), (\d{4})")
-STAGED = re.compile(r"^Staged by ([A-Z][^.;]{2,70})\.?\s*$")
+VENUE = re.compile(r"\bat the ([A-Z][A-Za-z'’ .]+?(?:Theatre|Theater|Playhouse|Opera House|Hall|Garden))", re.I)
+CREDIT_LINES = (
+    ("Director", re.compile(r"^Staged by (.+)", re.I)),
+    ("Settings", re.compile(r"^(?:Settings|Scenery)(?: and lighting)? by (.+)", re.I)),
+    ("Costumes", re.compile(r"^Costumes by (.+)", re.I)),
+    ("Lighting", re.compile(r"^Lighting by (.+)", re.I)),
+    ("Choreographer", re.compile(r"^Dances(?: and musical numbers)? by (.+)", re.I)),
+    ("Music", re.compile(r"^Music by (.+)", re.I)),
+)
+PARTICLES = {"de", "van", "von", "der", "la", "le", "di", "da", "du", "del"}
+NAME = re.compile(r"[A-Z][A-Za-z'\u2019\-]+")
 
 
 @dataclass(frozen=True)
@@ -45,7 +55,15 @@ class Entry:
 
     title: str
     opening: date | None
-    director: str | None
+    credits: tuple[tuple[str, str], ...] = ()
+    venue: str | None = None
+
+    @property
+    def director(self) -> str | None:
+        for role, name in self.credits:
+            if role == "Director":
+                return name
+        return None
 
 
 @dataclass(frozen=True)
@@ -60,6 +78,11 @@ class Volume:
 def norm(text: str) -> str:
     """Lower-case, strip punctuation, collapse spaces."""
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9 ]", " ", text.lower())).strip()
+
+
+def _squeeze(text: str) -> str:
+    """Collapse the double spaces OCR inserts between words in older scans."""
+    return "\n".join(re.sub(r"[ \t]+", " ", line).strip() for line in text.splitlines())
 
 
 def _section_start(lines: list[str]) -> int | None:
@@ -94,6 +117,13 @@ def _entry_starts(lines: list[str], start: int) -> list[tuple[int, int]]:
     return marks
 
 
+def _venue(text: str) -> str | None:
+    match = VENUE.search(text)
+    if not match:
+        return None
+    return re.sub(r"\s+", " ", match.group(1)).strip()
+
+
 def _opening(text: str) -> date | None:
     for match in DATE.finditer(text):
         month = MONTHS.get(match.group(1).lower())
@@ -107,31 +137,67 @@ def _opening(text: str) -> date | None:
 
 
 def _name_ok(tokens: list[str], given: set[str]) -> bool:
-    """A director name is 2–3 capitalised tokens with a known given name."""
-    if not 2 <= len(tokens) <= 3 or not tokens[0].lower() in given:
+    """A credited name is 2–3 capitalised tokens with a known given name."""
+    while tokens and tokens[0].lower() in PARTICLES:
+        tokens = tokens[1:]
+    if not 2 <= len(tokens) <= 4 or not tokens[0].lower() in given:
         return False
-    return all(token[0].isupper() for token in tokens)
+    return all(token[0].isupper() for token in tokens[1:])
 
 
-def _director(block: list[str], given: set[str]) -> str | None:
-    for line in block:
-        match = STAGED.match(line.strip())
-        if not match:
+def _clean_name(value: str, given: set[str]) -> str | None:
+    """Trim a credit value at its first clause break and validate the name."""
+    text = value.split(";")[0]
+    text = re.split(r"\s+(?:and|with)\s+", text)[0]
+    text = text.strip(" .,")
+    words = text.split()
+    if not 1 < len(words) <= 5:
+        return None
+    if not words[0].lower() in given:
+        return None
+    # OCR sometimes welds two credits together ("Lew Fields Seymour Felix").
+    # Real names carry at most three substantial words; the rest are particles
+    # or initials.
+    substantial = [
+        word
+        for word in words
+        if word.lower() not in PARTICLES and len(word.strip(".,()")) > 1
+    ]
+    if len(substantial) > 3:
+        return None
+    for word in words[1:]:
+        clean = word.strip(".,()")
+        if not clean:
+            return None
+        if clean.lower() in PARTICLES:
             continue
-        tokens = re.findall(r"[A-Z][A-Za-z'’\-]+", match.group(1))
-        if _name_ok(tokens[:3], given):
-            return " ".join(tokens[:3])
-    return None
+        if not clean[0].isupper():
+            return None
+    return " ".join(word.strip(".,") for word in words)
+
+
+def _credits(block: list[str], given: set[str]) -> tuple[tuple[str, str], ...]:
+    found: list[tuple[str, str]] = []
+    for line in block:
+        text = line.strip()
+        for role, pattern in CREDIT_LINES:
+            match = pattern.match(text)
+            if not match:
+                continue
+            name = _clean_name(match.group(1), given)
+            if name and (role, name) not in found:
+                found.append((role, name))
+    return tuple(found)
 
 
 def parse_volume(text: str, identifier: str, given: set[str]) -> Volume:
     """Parse one yearbook's plays-produced section."""
-    lines = text.splitlines()
+    lines = _squeeze(text).splitlines()
     start = _section_start(lines)
     if start is None:
         return Volume(identifier, "", ())
     season_match = SEASON.search(" ".join(lines[start + 1 : start + 8]))
-    season = f"{season_match.group(2)}-{season_match.group(4)[2:]}" if season_match else ""
+    season = f"{season_match.group(1)}-{season_match.group(2)[2:]}" if season_match else ""
     marks = _entry_starts(lines, start)
     entries = []
     for position, (title_at, perf_at) in enumerate(marks):
@@ -142,7 +208,8 @@ def parse_volume(text: str, identifier: str, given: set[str]) -> Volume:
             Entry(
                 title=lines[title_at].strip().title(),
                 opening=_opening(head),
-                director=_director(block, given),
+                credits=_credits(block, given),
+                venue=_venue(head),
             )
         )
     return Volume(identifier, season, tuple(entries))
@@ -165,26 +232,56 @@ def index(volumes: list[Volume]) -> dict[str, list[tuple[Entry, str]]]:
     return by_title
 
 
-def choose(entries: list[Entry], opening: date | None) -> Entry | None:
+def choose(entries: list[Entry], opening: date | None, venue: str | None = None) -> Entry | None:
     """Pick the entry whose printed opening date is closest to the corpus date."""
     if not entries or opening is None:
         return None
     dated = [entry for entry in entries if entry.opening is not None]
     if not dated:
         return None
-    best = min(dated, key=lambda entry: abs((entry.opening - opening).days))
+    if venue:
+        wanted = set(norm(venue).split()) - {""}
+        wanted -= {"theatre", "theater", "playhouse"}
+        same = [
+            entry
+            for entry in dated
+            if entry.venue and (set(norm(entry.venue).split()) - {"theatre", "theater", "playhouse"}) & wanted
+        ]
+        if same:
+            dated = same
+        elif any(entry.venue for entry in dated):
+            return None
+    # Several scans of one season may describe the same opening; when their
+    # dates tie, prefer the entry whose credits survived OCR.
+    best = min(
+        dated,
+        key=lambda entry: (abs((entry.opening - opening).days), 0 if entry.credits else 1),
+    )
     return best if abs((best.opening - opening).days) <= 120 else None
 
 
 def fill(show, entry: Entry, people, by_name=None):
-    """Add the yearbook director to a show that has none."""
-    if not entry.director:
+    """Add the yearbook's creative credits to a show that has none at all.
+
+    Yearbook credits agree with the corpus's existing credits only about
+    three times in four (director) and less for design roles, so the source is
+    only trusted where the production has no creative credit to contradict it.
+    """
+    if not entry.credits:
         return [], []
+    creative = ("direct", "staging", "setting", "scenic", "costume", "light",
+                "choreograph", "music", "compose", "design")
     if any(
-        (credit.role or "").lower().startswith("direct")
-        or "staging" in (credit.role or "").lower()
+        any(key in (credit.role or "").lower() for key in creative)
         for credit in show.credits
     ):
         return [], []
-    rows = (CreditLine(name=entry.director, playbill_id="", roles=("Director",)),)
-    return fill_credits(show, Credits(production=rows), people, by_name)
+    rows = []
+    seen_director = False
+    for role, name in entry.credits:
+        if role == "Director":
+            if seen_director:
+                continue
+            seen_director = True
+        rows.append(CreditLine(name=name, playbill_id="", roles=(role,)))
+    return fill_credits(show, Credits(production=tuple(rows)), people, by_name)
